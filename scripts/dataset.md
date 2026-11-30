@@ -41,7 +41,7 @@ Browse it at [enshittification.peng.ly](https://enshittification.peng.ly), see h
 | `services.csv`  | a service                  | `service`, `name`, `company`, `url`, `wikipedia`, `crw` (its Consumer Rights Wiki page), `changes` (how many it has)                                                                                                                                       |
 | `companies.csv` | a company                  | `id`, `name`, `url`, `wikipedia`                                                                                                                                                                                                                           |
 
-`service` joins every file to `services.csv`, and `company` there joins to `companies.csv`.
+`service` joins every file to `services.csv`, and `company` there joins to `companies.csv`. A change's `id` is only unique within its service, so `sources.csv` and `prices.csv` find theirs in `changes.csv` by `service` and `change` together.
 
 ## Updates
 
