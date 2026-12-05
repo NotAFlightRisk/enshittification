@@ -1,0 +1,108 @@
+service: tile
+name: Tile
+company: life360
+url: https://www.life360.com
+wikipedia: https://en.wikipedia.org/wiki/Tile_(company)
+
+changes:
+  - id: tile-app-retired
+    date: 2026-11-17
+    date_kind: announced
+    category: removed-feature
+    title: Life360 retires the Tile app, and some older Tiles and partner products may not work in it
+    what_changed: >-
+      Life360 said on 17 November 2026 that the Tile app is going away over the coming months, and
+      Tile owners will need a free Life360 account and app. It says Tiles from 2019 and later work
+      in Life360 but some older ones may not after the move, and its help centre lists Tile partner
+      products that don't work in the Life360 app, including Bose SoundSport Wireless, Poly,
+      Sennheiser, laptops and early Skullcandy headsets. In April 2025 it had said the Tile app
+      would remain fully functional.
+    before: The Tile app
+    after: The Life360 app and account, with some older Tiles and partner products unsupported
+    user_impact: >-
+      Tile owners have to move their trackers to Life360's app and account, and people with some
+      older Tiles or Tile-enabled products from Bose, Skullcandy and others may find they don't work
+      in Life360.
+    company_said: >-
+      Life360 said keeping track of people, pets and things shouldn't take a pile of apps, that one
+      app makes for better experiences, and that moving is free and Tiles in Life360 don't need a
+      subscription.
+    severity: 2
+    status: scheduled
+    related: [google-nest/nest-app-retired]
+    sources:
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: The Tile app is going away, and the Life360 app is the new home for your Tiles.
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: Why the Tile app is going away over the coming months
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: Tiles from 2019 and later work in Life360.
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: Some older Tiles may not work after migration.
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: >-
+          To move your Tiles, open your invitation, create a free Life360 account with the same email
+          as your Tile account, and move all your Tiles at once.
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: >-
+          Because keeping track of the people, pets, and things you care about most shouldn't take a
+          pile of apps.
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: >-
+          We want every member, Tile owners included, to get better experiences over time, and one
+          app makes that happen.
+      - url: https://www.life360.com/blog/tile-app-moving-to-life360
+        publisher: Life360
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261205022503/https://www.life360.com/blog/tile-app-moving-to-life360
+        quote: >-
+          Using your Tiles in the Life360 app does not require a subscription. They will continue to
+          be free to use.
+      - url: https://support.life360.com/hc/en-us/articles/23053396514199-Ring-My-Tile-in-the-Life360-App
+        publisher: Life360 Help Center
+        kind: primary
+        published: 2025-03-24
+        archive: pending
+        quote: >-
+          The following Tile and partner products will not work in the Life360 app: Lost and Found
+          Labels Bose SoundSport Wireless Poly (Plantronics) Sennheiser Laptops Keysmart Nomad Bianca
+          Early versions (2018-2019) of Skullcandy headsets
+      - url: https://www.life360.com/blog/tile-is-now-life360
+        publisher: Life360
+        kind: primary
+        published: 2025-04-22
+        archive: pending
+        quote: Will the Tile app still work? Absolutely! The Tile app will remain fully functional.
+    added: 2026-12-05
+    updated: 2026-12-05
+    sources_checked: 2026-12-05
+    status_checked: 2026-12-05

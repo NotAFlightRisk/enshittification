@@ -334,3 +334,8 @@
 - id: happiest-baby
   name: Happiest Baby
   url: https://www.happiestbaby.com
+
+- id: life360
+  name: Life360
+  url: https://www.life360.com
+  wikipedia: https://en.wikipedia.org/wiki/Life360
