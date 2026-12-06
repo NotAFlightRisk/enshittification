@@ -5,7 +5,173 @@ url: https://www.audible.com
 crw: https://consumerrights.wiki/w/Audible
 wikipedia: https://en.wikipedia.org/wiki/Audible_(service)
 
+plans:
+  - id: plus-us
+    name: Plus
+    region: US
+    currency: USD
+    billing: month
+    since: 2020-08
+    price: 7.95
+    source:
+      url: https://www.audible.com/about/newsroom/all-you-can-listen-membership-option-audible-plus-rolls-out-in-preview
+      publisher: Audible Newsroom
+      kind: primary
+      published: 2020-08-24
+      archive: https://web.archive.org/web/20200826204339/https://www.audible.com/about/newsroom/all-you-can-listen-membership-option-audible-plus-rolls-out-in-preview
+      quote: >-
+        The Audible Plus $7.95 offering will sit alongside Audible’s premium credit-based
+        subscription option, which has been renamed Audible Premium Plus.
+
+  - id: premium-us
+    name: Premium (was Premium Plus)
+    region: US
+    currency: USD
+    billing: month
+    since: 2020-08
+    price: 14.95
+    incomplete: >-
+      Audible's credit plan was on sale before it was renamed Premium Plus in August 2020, and we
+      haven't traced when it launched, so it's listed, not charted.
+    source:
+      url: https://www.audible.com/about/newsroom/all-you-can-listen-membership-option-audible-plus-rolls-out-in-preview
+      publisher: Audible Newsroom
+      kind: primary
+      published: 2020-08-24
+      archive: https://web.archive.org/web/20200826204339/https://www.audible.com/about/newsroom/all-you-can-listen-membership-option-audible-plus-rolls-out-in-preview
+      quote: >-
+        For $14.95, Audible Premium Plus members will have access to the Audible Plus catalog and
+        will also receive one credit a month
+
+  - id: premium-annual-us
+    name: Premium annual, 12 credits (was Premium Plus Annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2020-08
+    price: 149.5
+    incomplete: >-
+      This plan first turns up on Audible's plans page in August 2020, as Premium Plus Annual, and
+      we haven't traced when Audible first sold it, so it's listed, not charted.
+    source:
+      url: https://www.audible.com/ep/memberbenefits
+      publisher: Audible
+      kind: pricing-page
+      published: 2020-08-29
+      archive: https://web.archive.org/web/20200829162842/https://www.audible.com/ep/memberbenefits
+      quote: Subscribe to the Audible Premium Plus Annual plan for $149.50 a year.
+
+  - id: premium-annual-24-us
+    name: Premium annual, 24 credits (was Premium Plus Annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2021-05
+    price: 229.5
+    incomplete: >-
+      This plan first turns up in a May 2021 capture of Audible's plans page, and we haven't traced
+      when Audible first sold it, so it's listed, not charted.
+    source:
+      url: https://www.audible.com/ep/memberbenefits
+      publisher: Audible
+      kind: pricing-page
+      published: 2021-05-01
+      archive: https://web.archive.org/web/20210501132633/https://www.audible.com/ep/memberbenefits
+      quote: >-
+        Audible Premium Plus Annual - 24 Credits $229.50/year: includes the Plus Catalog + 24
+        credits a year for any premium selection titles.
+
+  - id: standard-us
+    name: Standard
+    region: US
+    currency: USD
+    billing: month
+    since: 2026-03-03
+    price: 8.99
+    source:
+      url: https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+      publisher: Audible Newsroom
+      kind: primary
+      published: 2026-03-03
+      archive: https://web.archive.org/web/20260303172356/https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+      quote: Priced at $8.99 USD in the U.S., with comparable pricing across other marketplaces
+
 changes:
+  - id: plus-closed-to-new-members
+    date: 2026-03-03
+    date_kind: effective
+    category: removed-feature
+    title: Audible closes its $7.95 Plus plan to new members, so plans start at $8.99
+    what_changed: >-
+      Audible closed its $7.95-a-month Plus plan to new members on 3 March 2026, the day
+      it launched Standard at $8.99 a month in the US. Plus gave unlimited listening from the Plus
+      Catalog, while Standard has 1 audiobook a month plus unlimited listening from a curated
+      library, and Audible's plans page went from starting at $7.95 a month to $8.99. People already
+      on Plus can stay on it.
+    before: Plans from $7.95 a month, for Plus
+    after: Plans from $8.99 a month, for Standard
+    user_impact: >-
+      New members in the US can't get Plus any more, so the cheapest way in costs $8.99 a month
+      rather than $7.95, while people already on Plus can stay on it at $7.95.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://help.audible.com/s/article/learn-about-audible-plus
+        publisher: Audible Help Center
+        kind: primary
+        published: 2026-06-17
+        archive: https://web.archive.org/web/20260617074442/https://help.audible.com/s/article/learn-about-audible-plus
+        quote: >-
+          Starting March 3, 2026, Audible Plus is available only for current Audible Plus members.
+          Audible Premium is still available for new members.
+      - url: https://help.audible.com/s/article/learn-about-audible-plus
+        publisher: Audible Help Center
+        kind: primary
+        published: 2026-06-17
+        archive: https://web.archive.org/web/20260617074442/https://help.audible.com/s/article/learn-about-audible-plus
+        quote: >-
+          Audible Plus $7.95/month Access to unlimited streaming and listening from the Audible Plus
+          Catalog Available only to current Audible Plus members
+      - url: https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+        publisher: Audible Newsroom
+        kind: primary
+        published: 2026-03-03
+        archive: https://web.archive.org/web/20260303172356/https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+        quote: >-
+          Audible today announced the launch of its new Standard membership plan in the United
+          States
+      - url: https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+        publisher: Audible Newsroom
+        kind: primary
+        published: 2026-03-03
+        archive: https://web.archive.org/web/20260303172356/https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+        quote: >-
+          featuring one audiobook per month from Audible's unmatched catalog, plus unlimited
+          listening from a curated library
+      - url: https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+        publisher: Audible Newsroom
+        kind: primary
+        published: 2026-03-03
+        archive: https://web.archive.org/web/20260303172356/https://www.audible.com/about/newsroom/audible-expands-subscription-offerings-with-new-standard-membership-plan
+        quote: Priced at $8.99 USD in the U.S.
+      - url: https://www.audible.com/ep/memberbenefits
+        publisher: Audible
+        kind: pricing-page
+        published: 2025-05-11
+        archive: https://web.archive.org/web/20250511235641/https://www.audible.com/ep/memberbenefits
+        quote: Membership starts at just $7.95/mo.
+      - url: https://www.audible.com/ep/memberbenefits
+        publisher: Audible
+        kind: pricing-page
+        published: 2026-04-01
+        archive: https://web.archive.org/web/20260401051827/https://www.audible.com/ep/memberbenefits
+        quote: Membership starts at just $8.99/mo.
+    added: 2026-12-06
+    updated: 2026-12-06
+    sources_checked: 2026-12-06
+    status_checked: 2026-12-06
+
   - id: web-download-removed
     date: 2026-08-11
     date_kind: reported
