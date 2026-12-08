@@ -90,8 +90,11 @@
       launch.
     </p>
     <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-    <div class="scroller" role="region" aria-labelledby="newer" tabindex="0">
+    <div class="scroller" role="region" aria-labelledby="newer-table" tabindex="0">
       <table class="league">
+        <caption id="newer-table" class="visually-hidden">
+          Plans launched since January 2020, by their rise since launch
+        </caption>
         <thead>
           <tr>
             <th scope="col">Plan</th>
