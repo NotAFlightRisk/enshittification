@@ -154,7 +154,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
 
   - id: new-app-missing-features
     date: 2024-05-07
@@ -288,4 +288,4 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
