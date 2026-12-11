@@ -133,4 +133,76 @@ changes:
     added: 2026-12-04
     updated: 2026-12-04
     sources_checked: 2026-12-04
-    status_checked: 2026-12-04
+    status_checked: 2026-12-11
+
+  - id: premium-price-2026
+    date: 2026-12-04
+    date_kind: reported
+    category: price-rise
+    title: Happiest Baby raises the Snoo's Premium app from $19.99 to $24.99 a month
+    what_changed: >-
+      By December 2026, Happiest Baby was charging $24.99 a month for Premium features in the
+      Snoo's app, up from $19.99. Its app page still listed $19.99 in late November. The 6-month
+      and 12-month plans went from $99.99 and $149.99 to $124.99 and $199.99.
+    before: $19.99 a month
+    after: $24.99 a month
+    user_impact: >-
+      Parents with a secondhand or borrowed Snoo, and anyone keeping Premium after their free months
+      ran out, had to pay $5 more a month to get weaning mode, level lock and the other Premium
+      settings.
+    severity: 2
+    status: in-force
+    prices: [{ plan: premium-us, from: 19.99, to: 24.99 }]
+    related: [snoo/premium-app-paywall]
+    sources:
+      - url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        publisher: Happiest Baby
+        kind: primary
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261204153037/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        quote: >-
+          can enjoy the Premium Happiest Baby App settings and features for $24.99/month
+      - url: https://www.happiestbaby.com/pages/app
+        publisher: Happiest Baby
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122045551/https://www.happiestbaby.com/pages/app
+        quote: >-
+          Premium is included free with all authorized SNOO purchases and rentals, or available by
+          subscription starting at $19.99/month.
+      - url: https://www.happiestbaby.com/pages/app
+        publisher: Happiest Baby
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122045551/https://www.happiestbaby.com/pages/app
+        quote: 6-Month $99.99 ($16.67/mo) Save over 15% compared to Monthly plan.
+      - url: https://www.happiestbaby.com/pages/app
+        publisher: Happiest Baby
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122045551/https://www.happiestbaby.com/pages/app
+        quote: 12-Month $149.99 ($12.50/mo)
+      - url: https://www.happiestbaby.com/pages/app
+        publisher: Happiest Baby
+        kind: primary
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211021105/https://www.happiestbaby.com/pages/app
+        quote: >-
+          Premium is included free with all authorized SNOO purchases and rentals, or available by
+          subscription starting at $24.99/month.
+      - url: https://www.happiestbaby.com/pages/app
+        publisher: Happiest Baby
+        kind: primary
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211021105/https://www.happiestbaby.com/pages/app
+        quote: 6-Month $124.99 ($20.83/mo) Save over 15% compared to Monthly plan.
+      - url: https://www.happiestbaby.com/pages/app
+        publisher: Happiest Baby
+        kind: primary
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211021105/https://www.happiestbaby.com/pages/app
+        quote: 12-Month $199.99 ($16.66/mo)
+    added: 2026-12-11
+    updated: 2026-12-11
+    sources_checked: 2026-12-11
+    status_checked: 2026-12-11
