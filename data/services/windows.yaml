@@ -63,6 +63,77 @@ changes:
     sources_checked: 2026-11-19
     status_checked: 2026-12-07
 
+  - id: solitaire-ads
+    date: 2015-07-29
+    date_kind: effective
+    category: ads
+    title: Windows 10 brings Solitaire back with ads, and $9.99 a year to get rid of them
+    question: When did Windows Solitaire start showing ads?
+    what_changed: >-
+      Windows 10 came out in July 2015 with Solitaire preinstalled again, as the Microsoft Solitaire
+      Collection, and it showed ads. Taking them away meant paying for Premium at $1.49 a month or
+      $9.99 a year. In December 2026 Windows Latest found the Windows 11 app still showing ads, with
+      Premium at $2.99 a month or $19.99 a year.
+    before: Solitaire came free with Windows, from 3.0 to 7
+    after: Ads, or $1.49 a month or $9.99 a year for Premium
+    user_impact: >-
+      People playing the Solitaire that came with Windows 10 got full-window ads of 15 or 30 seconds
+      that couldn't be skipped, though PC Gamer found they didn't come up often.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.pcgamer.com/windows-10-solitaire-requires-a-subscription-to-remove-ads/
+        publisher: PC Gamer
+        kind: press
+        published: 2015-07-29
+        archive: https://web.archive.org/web/20150730081720/http://www.pcgamer.com/windows-10-solitaire-requires-a-subscription-to-remove-ads/
+        quote: comes, as it used to in the pre-Win8 days, with Solitaire preinstalled.
+      - url: https://www.pcgamer.com/windows-10-solitaire-requires-a-subscription-to-remove-ads/
+        publisher: PC Gamer
+        kind: press
+        published: 2015-07-29
+        archive: https://web.archive.org/web/20150730081720/http://www.pcgamer.com/windows-10-solitaire-requires-a-subscription-to-remove-ads/
+        quote: >-
+          They run over the full Solitaire window, some for 15 seconds and some for 30 seconds
+      - url: https://www.pcgamer.com/windows-10-solitaire-requires-a-subscription-to-remove-ads/
+        publisher: PC Gamer
+        kind: press
+        published: 2015-07-29
+        archive: https://web.archive.org/web/20150730081720/http://www.pcgamer.com/windows-10-solitaire-requires-a-subscription-to-remove-ads/
+        quote: they can't be aborted
+      - url: https://time.com/3977862/windows-10-solitaire/
+        publisher: Time
+        kind: press
+        published: 2015-07-29
+        archive: https://web.archive.org/web/20150730150901/http://time.com/3977862/windows-10-solitaire/
+        quote: users can pay $1.49 per month or $9.99 per year
+      - url: https://time.com/3977862/windows-10-solitaire/
+        publisher: Time
+        kind: press
+        published: 2015-07-29
+        archive: https://web.archive.org/web/20150730150901/http://time.com/3977862/windows-10-solitaire/
+        quote: >-
+          A premium version of the game was also released for Windows 8, but the title wasn't
+          pre-installed in the operating system as it is in Windows 10.
+      - url: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+        publisher: Windows Latest
+        kind: press
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261211022837/https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+        quote: >-
+          While Solitaire is free to play, the app offered to remove ads for $2.99 a month or $19.99 a
+          year on my PC.
+      - url: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+        publisher: Windows Latest
+        kind: press
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261211022837/https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+        quote: Solitaire was free from Windows 3.0 to Windows 7
+    added: 2026-12-11
+    updated: 2026-12-11
+    sources_checked: 2026-12-11
+    status_checked: 2026-12-11
+
   - id: cortana-search-edge-only
     date: 2016-04-28
     date_kind: announced
