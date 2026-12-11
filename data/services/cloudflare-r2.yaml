@@ -1,0 +1,59 @@
+service: cloudflare-r2
+name: Cloudflare R2
+company: cloudflare
+url: https://www.cloudflare.com/developer-platform/products/r2/
+
+changes:
+  - id: storage-price-2027
+    date: 2026-12-08
+    date_kind: announced
+    effective: 2027-01-01
+    category: price-rise
+    title: Cloudflare raises R2 Standard storage from $0.015 to $0.0185 per GB a month
+    what_changed: >-
+      Cloudflare said on 8 December 2026 that R2 Standard storage would go from $0.015 to $0.0185
+      per GB a month. New pay-as-you-go subscriptions pay the new rate from 1 January 2027, and
+      existing ones from 15 March 2027. Contract customers keep their rates until they renew.
+    before: $0.015 per GB a month
+    after: $0.0185 per GB a month
+    user_impact: >-
+      Pay-as-you-go customers storing more than R2's free 10 GB a month would pay more for every GB of
+      Standard storage above it.
+    company_said: >-
+      Cloudflare said hardware costs were rising globally, and the change let it keep offering R2
+      without egress fees.
+    severity: 1
+    status: scheduled
+    sources:
+      - url: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+        publisher: Cloudflare
+        kind: primary
+        published: 2026-12-08
+        archive: https://web.archive.org/web/20261209204459/https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+        quote: >-
+          R2 Standard storage pricing is changing from $0.015 per GB-month to $0.0185 per GB-month.
+      - url: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+        publisher: Cloudflare
+        kind: primary
+        published: 2026-12-08
+        archive: https://web.archive.org/web/20261209204459/https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+        quote: >-
+          If your subscription started before January 1, 2027, you keep the $0.015 per GB-month rate until March 15, 2027, then pay $0.0185 per GB-month.
+      - url: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+        publisher: Cloudflare
+        kind: primary
+        published: 2026-12-08
+        archive: https://web.archive.org/web/20261209204459/https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+        quote: >-
+          As hardware costs rise globally, this change lets Cloudflare keep offering R2 without egress fees
+      - url: https://developers.cloudflare.com/r2/pricing/
+        publisher: Cloudflare
+        kind: pricing-page
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211024814/https://developers.cloudflare.com/r2/pricing/
+        quote: >-
+          R2 Standard storage pricing is changing from $0.015 / GB-month to $0.0185 / GB-month
+    added: 2026-12-11
+    updated: 2026-12-11
+    sources_checked: 2026-12-11
+    status_checked: 2026-12-11
