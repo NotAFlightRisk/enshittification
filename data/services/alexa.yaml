@@ -91,7 +91,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
 
   - id: do-not-send-voice-recordings-removed
     date: 2025-03-28
@@ -163,15 +163,16 @@ changes:
     what_changed: >-
       The Verge reported on 9 October 2025 that full-screen ads tagged sponsored were showing up on
       Echo Show smart displays, even between photos in Photo Frame mode. Unlike some earlier ads on
-      the Show, they can't be turned off.
+      the Show, they can't be turned off. By December 2026 Amazon's own help page said the Echo Show
+      shows ads marked Sponsored that can't be turned off, only skipped with a swipe.
     user_impact: >-
-      Echo Show owners who got the ads saw them on the home screen with no setting to switch them
-      off, only a swipe to skip.
+      Echo Show owners saw the ads on the home screen with no setting to switch them off, only a
+      swipe to skip.
     company_said: >-
       Amazon said advertising is a small part of the experience and helps customers discover new
       content and products, and that they can swipe to skip an ad or give feedback.
     severity: 2
-    status: test
+    status: in-force
     regions: [US]
     sources:
       - url: https://www.theverge.com/report/797672/amazon-echo-show-ads-alexa-plus
@@ -197,7 +198,69 @@ changes:
         quote: >-
           Advertising is a small part of the experience, and it helps customers discover new content
           and products they may be interested in.
+      - url: https://www.amazon.com/gp/help/customer/display.html?nodeId=TqC5ruU7Qjys2SnYt8
+        publisher: Amazon Customer Service
+        kind: primary
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211023544/https://www.amazon.com/gp/help/customer/display.html?nodeId=TqC5ruU7Qjys2SnYt8
+        quote: >-
+          These ads are marked with Sponsored at the bottom of the screen. You can't turn off these ads,
+          but you can skip an ad by swiping from right to the left on the screen.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-11
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
+
+  - id: echo-show-autoplay-video-ads
+    date: 2026-09-30
+    date_kind: effective
+    category: ads
+    title: Amazon adds full-screen video ads that play by themselves on Alexa+ Echo Shows
+    what_changed: >-
+      Amazon Ads said on 30 September 2026 that short video ads would now play full screen on Echo
+      Show devices running Alexa+. Videos of 15 seconds or less start by themselves with the sound
+      off, and longer ones, up to 120 seconds, start once someone taps or asks Alexa to play them. It
+      launched in the US, the UK and Germany.
+    user_impact: >-
+      Echo Show owners on Alexa+ could now get sponsored videos that start moving on their own, with
+      the sound off until they tap or ask Alexa to play them.
+    severity: 1
+    status: in-force
+    regions: [US, GB, DE]
+    related: [alexa/echo-show-full-screen-ads]
+    sources:
+      - url: https://advertising.amazon.com/resources/whats-new/full-screen-autoplay-ads-on-alexa-plus
+        publisher: Amazon Ads
+        kind: primary
+        published: 2026-09-30
+        archive: https://web.archive.org/web/20261211024117/https://advertising.amazon.com/resources/whats-new/full-screen-autoplay-ads-on-alexa-plus
+        quote: >-
+          Advertisers can now serve a full-screen video ad that autoplays on Alexa+ Echo show devices.
+      - url: https://advertising.amazon.com/resources/whats-new/full-screen-autoplay-ads-on-alexa-plus
+        publisher: Amazon Ads
+        kind: primary
+        published: 2026-09-30
+        archive: https://web.archive.org/web/20261211024117/https://advertising.amazon.com/resources/whats-new/full-screen-autoplay-ads-on-alexa-plus
+        quote: >-
+          Videos that are 15 seconds or less auto play. Longer videos up to 120 seconds run as
+          Click-to-Video.
+      - url: https://www.techrepublic.com/article/news-alexa-plus-autoplay-video-ads/
+        publisher: TechRepublic
+        kind: press
+        published: 2026-10-06
+        archive: https://web.archive.org/web/20261211024026/https://www.techrepublic.com/article/news-alexa-plus-autoplay-video-ads/
+        quote: >-
+          The format is available through Amazon DSP in the US, UK, and Germany for managed-service
+          and self-service advertisers.
+      - url: https://www.techrepublic.com/article/news-alexa-plus-autoplay-video-ads/
+        publisher: TechRepublic
+        kind: press
+        published: 2026-10-06
+        archive: https://web.archive.org/web/20261211024026/https://www.techrepublic.com/article/news-alexa-plus-autoplay-video-ads/
+        quote: >-
+          For Echo Show owners, sponsored content can now begin moving as soon as it appears, although
+          sound stays off until the user chooses to engage.
+    added: 2026-12-11
+    updated: 2026-12-11
+    sources_checked: 2026-12-11
+    status_checked: 2026-12-11
