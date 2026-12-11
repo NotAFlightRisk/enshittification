@@ -285,7 +285,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-11
 
   - id: ps3-vita-store-closure
     date: 2021-03
@@ -513,7 +513,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-11
 
   - id: discovery-removal
     date: 2023-12
@@ -725,7 +725,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-11
 
   - id: disc-production-ends
     date: 2026-07-01
