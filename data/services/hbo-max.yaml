@@ -232,7 +232,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
 
   - id: 4k-ultimate-only
     date: 2023-04-12
@@ -292,7 +292,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
 
   - id: price-2024
     date: 2024-06-04
@@ -340,7 +340,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
 
   - id: paid-sharing
     date: 2025-09
@@ -479,4 +479,4 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-11
