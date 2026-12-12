@@ -198,3 +198,60 @@ changes:
     updated: 2026-12-04
     sources_checked: 2026-12-04
     status_checked: 2026-12-04
+
+  - id: student-plan-ends
+    date: 2026-08
+    date_kind: reported
+    category: removed-feature
+    title: Hulu swaps its $1.99 student plan for a $6.49 bundle with Disney+
+    question: Does Hulu still have a student discount?
+    what_changed: >-
+      Hulu's student page dropped its $1.99 a month deal between 3 August and 1 September 2026, and
+      offers a Disney+ and Hulu bundle for $6.49 instead. The old deal was for Hulu with ads by
+      itself, while the page now says the student discount is only for the bundle, also with ads. It
+      goes up to the normal price, $12.99 a month, once you're no longer a student.
+    before: $1.99 a month for Hulu with ads
+    after: $6.49 a month for Hulu and Disney+, both with ads
+    user_impact: >-
+      US students who only want Hulu can't sign up for it at a student price on that page any more,
+      and have to pay for Disney+ as well.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [hulu/price-2026]
+    sources:
+      - url: https://www.hulu.com/student
+        publisher: Hulu
+        kind: primary
+        published: 2026-08-03
+        archive: https://web.archive.org/web/20260803160734/https://www.hulu.com/student
+        quote: >-
+          The student discount is available only for standalone subscribers to the Hulu (with ads)
+          plan.
+      - url: https://www.hulu.com/student
+        publisher: Hulu
+        kind: primary
+        published: 2026-08-03
+        archive: https://web.archive.org/web/20260803160734/https://www.hulu.com/student
+        quote: >-
+          Hulu Student Deal: $1.99/month
+      - url: https://www.hulu.com/student
+        publisher: Hulu
+        kind: primary
+        published: 2026-09-01
+        archive: https://web.archive.org/web/20260901194632/https://www.hulu.com/student
+        quote: >-
+          Student discount offer for ad-supported Disney+, Hulu Bundle plan only: $6.49/month so
+          long as student enrollment status remains verified, then $12.99/month or then-current,
+          regular monthly price.
+      - url: https://www.hulu.com/student
+        publisher: Hulu
+        kind: primary
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261209204948/https://www.hulu.com/student
+        quote: >-
+          Student discount offer for ad-supported Disney+, Hulu Bundle plan only: $6.49/month so long as student enrollment status remains verified
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
