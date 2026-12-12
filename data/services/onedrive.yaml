@@ -80,3 +80,52 @@ changes:
     updated: 2026-12-01
     sources_checked: 2026-11-20
     status_checked: 2026-12-07
+
+  - id: samsung-gallery-sync-ends
+    date: 2026-09-30
+    date_kind: effective
+    category: removed-feature
+    title: Samsung Gallery stops syncing photos to OneDrive
+    question: When did Samsung Gallery stop syncing with OneDrive?
+    what_changed: >-
+      Samsung's Gallery app stopped syncing photos and videos to OneDrive on 30 September 2026. The
+      link between people's Samsung and Microsoft accounts was removed, and Microsoft said the
+      photos stored in OneDrive would disappear from Gallery. Nothing was deleted, and people can
+      still back up by turning on camera backup in the OneDrive app.
+    before: Backed up to OneDrive from the Gallery app
+    after: Through camera backup in the OneDrive app
+    user_impact: >-
+      Galaxy owners who backed up through Gallery had to set up camera backup in the OneDrive app to
+      keep going, and look at their older backed-up photos in OneDrive instead.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.samsung.com/uk/support/mobile-devices/what-has-changed-with-sync-with-onedrive-in-the-gallery-app/
+        publisher: Samsung UK Support
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261212123411/https://www.samsung.com/uk/support/mobile-devices/what-has-changed-with-sync-with-onedrive-in-the-gallery-app/
+        quote: >-
+          The Gallery Sync with Microsoft OneDrive was discontinued on the 30th of September 2026.
+          The connection between your Microsoft account and your Samsung account was also removed.
+      - url: https://support.microsoft.com/en-us/onedrive/changes-to-samsung-gallery-sync-and-onedrive
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-05-14
+        archive: https://web.archive.org/web/20261204101420/https://support.microsoft.com/en-us/onedrive/changes-to-samsung-gallery-sync-and-onedrive
+        quote: >-
+          After September 30, 2026, Samsung Gallery will no longer sync photos to OneDrive. All
+          photos stored in OneDrive will disappear from your Samsung Gallery app.
+      - url: https://support.microsoft.com/en-us/onedrive/changes-to-samsung-gallery-sync-and-onedrive
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-05-14
+        archive: https://web.archive.org/web/20261204101420/https://support.microsoft.com/en-us/onedrive/changes-to-samsung-gallery-sync-and-onedrive
+        quote: >-
+          If you previously used Samsung Gallery to OneDrive sync feature, you will need to update
+          your camera roll settings to continue backing up new photos and videos and to access any
+          photos you have already backed up via the OneDrive app.
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
