@@ -63,7 +63,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-12
 
   - id: api-review-and-feed-cutoff
     date: 2015-11-17
@@ -114,7 +114,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-12
 
   - id: ranked-feed
     date: 2016-06
@@ -171,7 +171,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-12
 
   - id: legacy-api-cut-early
     date: 2018-04-04
@@ -240,7 +240,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-12
 
   - id: meta-ai-search-bar
     date: 2024-04-18
@@ -446,7 +446,7 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-12
 
   - id: ai-chats-ad-targeting
     date: 2025-10-01
@@ -502,4 +502,4 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-12
