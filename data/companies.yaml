@@ -344,3 +344,8 @@
   name: Whip Media
   url: https://whipmedia.com
   wikipedia: https://en.wikipedia.org/wiki/Whip_Media
+
+- id: anthropic
+  name: Anthropic
+  url: https://www.anthropic.com
+  wikipedia: https://en.wikipedia.org/wiki/Anthropic
