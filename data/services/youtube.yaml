@@ -459,6 +459,79 @@ changes:
     sources_checked: 2026-11-20
     status_checked: 2026-12-07
 
+  - id: music-lyrics-premium-test
+    date: 2026-02-07
+    date_kind: reported
+    category: paywall
+    title: YouTube Music tests putting lyrics behind Premium
+    question: When did YouTube Music start limiting lyrics for free users?
+    what_changed: >-
+      YouTube Music was found limiting lyrics for free users on 7 February 2026, blurring them after
+      a few songs without YouTube Premium or Music Premium. Lyrics had been free since 2020. Google
+      said on 9 February that it was an experiment with a small percentage of ad-supported users,
+      and that most people wouldn't see a change.
+    before: Full lyrics for free
+    after: A few free views in the test, then only the first lines without Premium
+    user_impact: >-
+      Free users in the test could only see the first few lines of a song once they'd run out of
+      views, with the rest blurred. Music Premium was $10.99 a month in the US.
+    company_said: >-
+      Google said it often runs experiments on YouTube Music to inform its decisions about feature
+      improvements.
+    severity: 2
+    status: test
+    related: [spotify/lyrics-free-limit, spotify/lyrics-premium-test]
+    sources:
+      - url: https://9to5google.com/2026/02/07/youtube-music-lyrics-premium/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-02-07
+        archive: https://web.archive.org/web/20260210173046/https://9to5google.com/2026/02/07/youtube-music-lyrics-premium/
+        quote: >-
+          Lyrics in YouTube Music now require a YouTube Premium or Music Premium subscription.
+      - url: https://www.macrumors.com/2026/02/09/youtube-music-paywalls-song-lyrics/
+        publisher: MacRumors
+        kind: press
+        published: 2026-02-09
+        archive: https://web.archive.org/web/20260617160729/https://www.macrumors.com/2026/02/09/youtube-music-paywalls-song-lyrics/
+        quote: >-
+          Originally introduced in 2020 as a free feature, song lyrics now sit behind a paywall
+      - url: https://www.androidauthority.com/youtube-music-lyrics-paywall-wide-rollout-3638956/
+        publisher: Android Authority
+        kind: press
+        published: 2026-02-09
+        archive: https://web.archive.org/web/20260714092444/https://www.androidauthority.com/youtube-music-lyrics-paywall-wide-rollout-3638956/
+        quote: >-
+          We are running an experiment with a small percentage of ad-supported users that may impact
+          their ability to access the lyrics feature repeatedly.
+      - url: https://www.phonearena.com/news/premium-subscription-now-required-to-access-popular-youtube-music-feature_id178040
+        publisher: PhoneArena
+        kind: press
+        published: 2026-02-09
+        archive: https://web.archive.org/web/20260216101109/https://www.phonearena.com/news/premium-subscription-now-required-to-access-popular-youtube-music-feature_id178040
+        quote: >-
+          We often run experiments on YouTube Music to better inform our decisions around feature
+          improvements. The majority of our global users will not see any changes to the lyrics
+          feature.
+      - url: https://www.phonearena.com/news/premium-subscription-now-required-to-access-popular-youtube-music-feature_id178040
+        publisher: PhoneArena
+        kind: press
+        published: 2026-02-09
+        archive: https://web.archive.org/web/20260216101109/https://www.phonearena.com/news/premium-subscription-now-required-to-access-popular-youtube-music-feature_id178040
+        quote: >-
+          you'll see only a few lines of the lyrics with the rest blurred and unscrollable
+      - url: https://www.phonearena.com/news/premium-subscription-now-required-to-access-popular-youtube-music-feature_id178040
+        publisher: PhoneArena
+        kind: press
+        published: 2026-02-09
+        archive: https://web.archive.org/web/20260216101109/https://www.phonearena.com/news/premium-subscription-now-required-to-access-popular-youtube-music-feature_id178040
+        quote: >-
+          Priced in the U.S. for $10.99 per month
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
+
   - id: premium-price-2026
     date: 2026-04-10
     date_kind: reported
