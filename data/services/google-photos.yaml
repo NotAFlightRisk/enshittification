@@ -145,3 +145,67 @@ changes:
     updated: 2026-11-22
     sources_checked: 2026-11-22
     status_checked: 2026-11-22
+
+  - id: unlimited-plan-ends
+    date: 2026-03-31
+    date_kind: effective
+    category: removed-feature
+    title: Google Photos loses its last unlimited storage plan, sold through T-Mobile
+    question: Can you still get unlimited Google Photos storage?
+    what_changed: >-
+      T-Mobile stopped offering Google One on 31 March 2026, and with it the 2TB + Unlimited Google
+      Photos plan, the last way to buy unlimited storage. It was $15 a month and had been closed to
+      new sign-ups since 30 September 2025. Subscribers had to move to a Google One plan billed by
+      Google, without the unlimited photos, or cancel.
+    before: $15 a month for 2TB and unlimited Google Photos, on T-Mobile
+    after: A Google One plan without unlimited photos
+    user_impact: >-
+      T-Mobile customers who paid for unlimited Google Photos had to switch to a plan where their
+      photos count towards its storage, or lose access to the space they were using.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [google-photos/unlimited-storage-end]
+    sources:
+      - url: https://www.t-mobile.com/support/plans-features/google-one
+        publisher: T-Mobile Support
+        kind: primary
+        published: 2026-03-13
+        archive: https://web.archive.org/web/20260313200846/https://www.t-mobile.com/support/plans-features/google-one
+        quote: >-
+          After the transition, the 500GB and 2TB + Unlimited Photos & Videos plans will no longer
+          be available. Customers can choose a standard Google One plan that best fits their needs.
+      - url: https://www.t-mobile.com/support/plans-features/google-one
+        publisher: T-Mobile Support
+        kind: primary
+        published: 2026-03-13
+        archive: https://web.archive.org/web/20260313200846/https://www.t-mobile.com/support/plans-features/google-one
+        quote: >-
+          Starting March 31, 2026 , T-Mobile will no longer offer Google One subscriptions.
+      - url: https://9to5google.com/2026/03/16/google-photos-unlimited-storage-subscription-ends/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-03-16
+        archive: https://web.archive.org/web/20260421082026/https://9to5google.com/2026/03/16/google-photos-unlimited-storage-subscription-ends/
+        quote: >-
+          As of September 30, 2025, T-Mobile has shut down Google One enrollment and, in turn, cut
+          off access to the only remaining way to get unlimited Google Photos storage.
+      - url: https://9to5google.com/2026/03/16/google-photos-unlimited-storage-subscription-ends/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-03-16
+        archive: https://web.archive.org/web/20260421082026/https://9to5google.com/2026/03/16/google-photos-unlimited-storage-subscription-ends/
+        quote: >-
+          Any subscribers still on the plan will be moved to a Google One plan managed by Google
+          which, in turn, will ditch the unlimited Google Photos perk.
+      - url: https://9to5google.com/2026/03/16/google-photos-unlimited-storage-subscription-ends/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-03-16
+        archive: https://web.archive.org/web/20260421082026/https://9to5google.com/2026/03/16/google-photos-unlimited-storage-subscription-ends/
+        quote: >-
+          At just $15/month, it was a compelling offer.
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
