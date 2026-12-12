@@ -1,0 +1,174 @@
+service: claude
+name: Claude
+company: anthropic
+url: https://claude.ai
+wikipedia: https://en.wikipedia.org/wiki/Claude_(AI)
+
+changes:
+  - id: weekly-limits
+    date: 2025-08-28
+    date_kind: effective
+    category: paywall
+    title: Claude adds weekly limits to its Pro and Max plans
+    question: When did Claude add weekly limits?
+    what_changed: >-
+      Anthropic put weekly usage limits on Claude's Pro and Max plans on 28 August 2025, on top of
+      the ones that reset every few hours. One was for overall use and the other was for Claude Opus
+      4, its most advanced model at the time. Announcing them on 28 July, Anthropic said they'd
+      affect less than 5% of subscribers, and that Max subscribers could buy more usage at API
+      rates.
+    before: Only limits that reset every few hours
+    after: Weekly limits too
+    user_impact: >-
+      Subscribers who used Claude Code heavily, on plans costing from $20 to $200 a month, could hit
+      the weekly limit and have to wait for it to reset.
+    company_said: >-
+      Anthropic said some people were running Claude Code continuously in the background, and a
+      handful were sharing accounts and reselling access.
+    severity: 1
+    status: in-force
+    related: [geforce-now/playtime-cap-everyone]
+    sources:
+      - url: https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20261210134816/https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        quote: >-
+          The new rate limits will go into effect August 28 for subscribers to Anthropic’s
+          $20-per-month Pro plan, as well as its $100- and $200-per-month Max plans
+      - url: https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20261210134816/https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        quote: >-
+          one is an overall usage limit, whereas the other is specific to Anthropic’s most advanced
+          AI model, Claude Opus 4.
+      - url: https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20261210134816/https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        quote: >-
+          We estimate they’ll apply to less than 5% of subscribers based on current usage.
+      - url: https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20261210134816/https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/
+        quote: >-
+          Anthropic says Max subscribers can purchase additional usage, beyond what the rate limit
+          provides, at standard API rates.
+      - url: https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
+        publisher: Claude Help Center
+        kind: primary
+        published: 2026-12-12
+        archive: https://web.archive.org/web/20261212095426/https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
+        quote: >-
+          weekly limits that reset once every week
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
+
+  - id: third-party-apps-cut-off
+    date: 2026-04-04
+    date_kind: effective
+    category: api-restriction
+    title: Claude subscriptions stop covering use in OpenClaw and other third-party tools
+    question: When did Claude subscriptions stop covering OpenClaw?
+    what_changed: >-
+      Anthropic stopped Claude subscriptions covering OpenClaw on 4 April 2026, and said other
+      third-party tools would follow. People had to pay for extra usage on top of their plan, or use
+      an API key, which is billed by usage.
+    before: Third-party tools counted towards a plan's normal limits
+    after: Pay-as-you-go on top of the plan, or an API key
+    user_impact: >-
+      People who ran OpenClaw on a Claude plan had to pay extra to carry on with Claude, through
+      extra usage or the API. Anthropic offered refunds to subscribers.
+    company_said: >-
+      Anthropic said its subscriptions weren't built for how third-party tools use them, and that it
+      was managing its growth to serve customers sustainably.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2026-06-15
+      what: >-
+        Anthropic said on 13 May 2026 that third-party tools could use Claude plans again, through a
+        separate, fixed monthly credit. It paused that on 15 June, and said they still draw from a plan's
+        normal limits.
+      sources:
+        - url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+          publisher: Claude Help Center
+          kind: primary
+          published: 2026-10-30
+          archive: https://web.archive.org/web/20261211044643/https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+          quote: >-
+            Claude Agent SDK, claude -p , and third-party app usage still draw from your subscription
+            limits.
+        - url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+          publisher: Claude Help Center
+          kind: primary
+          published: 2026-10-30
+          archive: https://web.archive.org/web/20261211044643/https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+          quote: >-
+            Update June 15, 2026: We’ve paused the previously-announced changes to Claude Agent SDK
+            usage.
+        - url: https://venturebeat.com/technology/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscriptions-with-a-catch
+          publisher: VentureBeat
+          kind: press
+          published: 2026-05-13
+          archive: https://web.archive.org/web/20260514110131/https://venturebeat.com/technology/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscriptions-with-a-catch
+          quote: >-
+            restricted to a fixed, non-rollover monthly credit
+        - url: https://venturebeat.com/technology/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscriptions-with-a-catch
+          publisher: VentureBeat
+          kind: press
+          published: 2026-05-13
+          archive: https://web.archive.org/web/20260514110131/https://venturebeat.com/technology/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscriptions-with-a-catch
+          quote: >-
+            Anthropic reinstates OpenClaw and third-party agent usage on Claude subscriptions
+    sources:
+      - url: https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-04
+        archive: https://web.archive.org/web/20261105095432/https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        quote: >-
+          no longer be able to use your Claude subscription limits for third-party harnesses
+          including OpenClaw.
+      - url: https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-04
+        archive: https://web.archive.org/web/20261105095432/https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        quote: >-
+          applies to all third-party harnesses and will be rolled out to more shortly.
+      - url: https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-04
+        archive: https://web.archive.org/web/20261105095432/https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        quote: >-
+          subscriptions weren’t built for the usage patterns of these third-party tools
+      - url: https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-04
+        archive: https://web.archive.org/web/20261105095432/https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/
+        quote: >-
+          Anthropic is still offering full refunds for subscribers
+      - url: https://venturebeat.com/technology/anthropic-cuts-off-the-ability-to-use-claude-subscriptions-with-openclaw-and
+        publisher: VentureBeat
+        kind: press
+        published: 2026-04-04
+        archive: https://web.archive.org/web/20260420000610/https://venturebeat.com/technology/anthropic-cuts-off-the-ability-to-use-claude-subscriptions-with-openclaw-and
+        quote: >-
+          users will now need to opt into a pay-as-you-go "extra usage" billing system or utilize
+          Anthropic's application programming interface (API), which charges for every token of
+          usage
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
