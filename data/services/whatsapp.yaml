@@ -197,3 +197,143 @@ changes:
     updated: 2026-12-01
     sources_checked: 2026-12-01
     status_checked: 2026-11-21
+
+  - id: ai-chatbots-banned
+    date: 2026-01-15
+    date_kind: effective
+    category: api-restriction
+    title: WhatsApp bars ChatGPT and other general-purpose AI chatbots
+    question: When did ChatGPT stop working on WhatsApp?
+    what_changed: >-
+      WhatsApp barred ChatGPT and other general-purpose AI chatbots from its business API on 15
+      January 2026, when its new terms took effect. After regulators stepped in, Meta let rival
+      assistants on in Italy, Brazil, the EU and Turkey, and it charges their makers per message in
+      Europe and Brazil. The maker of the AI agent Instinct said in December 2026 that it would be
+      removed on 14 December, except in places like Europe, Brazil and Turkey.
+    before: AI chatbots like ChatGPT and Copilot in WhatsApp
+    after: No general-purpose chatbots but Meta AI, except where regulators stepped in
+    user_impact: >-
+      People who used ChatGPT or Copilot inside WhatsApp had to switch to those companies' own apps
+      or websites, and Copilot chats didn't move with them. Businesses can still use AI to answer
+      their own customers.
+    company_said: >-
+      Meta said the business API was built to help businesses support their customers, and that
+      chatbots had put a burden on its systems it wasn't ready for.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.whatsapp.com/legal/business-solution-terms
+        publisher: WhatsApp
+        kind: primary
+        published: 2026-03-06
+        archive: https://web.archive.org/web/20260922014306/https://www.whatsapp.com/legal/business-solution-terms
+        quote: >-
+          are strictly prohibited from accessing or using the WhatsApp Business Solution, whether
+          directly or indirectly, for the purposes of providing, delivering, offering, selling, or
+          otherwise making available such technologies when such technologies are the primary
+          (rather than incidental or ancillary) functionality being made available for use
+      - url: https://openai.com/index/chatgpt-whatsapp-transition/
+        publisher: OpenAI
+        kind: press
+        published: 2025-10-21
+        archive: https://web.archive.org/web/20261019161931/https://openai.com/index/chatgpt-whatsapp-transition/
+        quote: >-
+          Unfortunately, due to a policy and terms change from WhatsApp, ChatGPT will no longer be
+          available on WhatsApp after January 15, 2026.
+      - url: https://openai.com/index/chatgpt-whatsapp-transition/
+        publisher: OpenAI
+        kind: press
+        published: 2025-10-21
+        archive: https://web.archive.org/web/20261019161931/https://openai.com/index/chatgpt-whatsapp-transition/
+        quote: >-
+          We’ve loved seeing more than 50 million of you chat, create, and learn with ChatGPT on
+          WhatsApp.
+      - url: https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-10-18
+        archive: https://web.archive.org/web/20261211131231/https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/
+        quote: >-
+          Meta’s new rules go into effect from today. Companies like OpenAI, Perplexity, and
+          Microsoft have already announced that their WhatsApp chatbot will stop working.
+      - url: https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-10-18
+        archive: https://web.archive.org/web/20261211131231/https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/
+        quote: >-
+          Meta said that the new chatbot use cases placed a lot of burden on its system with
+          increased message volume and required a different kind of support, which the company
+          wasn’t ready for.
+      - url: https://techcrunch.com/2025/11/25/microsofts-ai-chatbot-copilot-leaves-whatsapp-on-january-15/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-11-25
+        archive: https://web.archive.org/web/20260311180712/https://techcrunch.com/2025/11/25/microsofts-ai-chatbot-copilot-leaves-whatsapp-on-january-15/
+        quote: >-
+          After that date, users on WhatsApp won’t be able to chat with the AI unless they switch to
+          Microsoft’s own Copilot mobile apps or use the chatbot via the web
+      - url: https://techcrunch.com/2026/03/05/meta-will-allow-rival-ai-chatbots-on-whatsapp-in-europe-but-for-a-fee/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-03-05
+        archive: https://web.archive.org/web/20261022121705/https://techcrunch.com/2026/03/05/meta-will-allow-rival-ai-chatbots-on-whatsapp-in-europe-but-for-a-fee/
+        quote: >-
+          Meta says it will allow general-purpose AI chatbot providers to offer their services on
+          WhatsApp for a fee
+      - url: https://techcrunch.com/2026/03/06/after-europe-whatsapp-will-let-rival-ai-companies-offer-chatbots-in-brazil/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-03-06
+        archive: https://web.archive.org/web/20260313074429/https://techcrunch.com/2026/03/06/after-europe-whatsapp-will-let-rival-ai-companies-offer-chatbots-in-brazil/
+        quote: >-
+          Meta is now allowing rival AI companies to provide their chatbots on WhatsApp to Brazilian
+          users for a fee
+      - url: https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-12-10
+        archive: https://web.archive.org/web/20261211101259/https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+        quote: >-
+          have taken action against Meta, forcing the company to allow rival AI assistants there.
+      - url: https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-12-10
+        archive: https://web.archive.org/web/20261211101259/https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+        quote: >-
+          has also been told to remove its agent from the chat platform
+      - url: https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-10-18
+        archive: https://web.archive.org/web/20261211131231/https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/
+        quote: >-
+          It also means Meta AI is the only assistant available on the chat app.
+      - url: https://techcrunch.com/2025/11/25/microsofts-ai-chatbot-copilot-leaves-whatsapp-on-january-15/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-11-25
+        archive: https://web.archive.org/web/20260311180712/https://techcrunch.com/2025/11/25/microsofts-ai-chatbot-copilot-leaves-whatsapp-on-january-15/
+        quote: >-
+          their chat history isn’t being preserved when they make the move to Microsoft’s platform
+      - url: https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-12-10
+        archive: https://web.archive.org/web/20261211101259/https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+        quote: >-
+          personal agent will be removed from WhatsApp on December 14, except in some places like
+          Europe, Brazil, and Turkey
+      - url: https://techcrunch.com/2026/03/05/meta-will-allow-rival-ai-chatbots-on-whatsapp-in-europe-but-for-a-fee/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-03-05
+        archive: https://web.archive.org/web/20261022121705/https://techcrunch.com/2026/03/05/meta-will-allow-rival-ai-chatbots-on-whatsapp-in-europe-but-for-a-fee/
+        quote: >-
+          Notably, the policy does not apply to businesses that are using AI to serve customers on
+          WhatsApp.
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
