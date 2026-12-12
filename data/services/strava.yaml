@@ -152,3 +152,109 @@ changes:
     updated: 2026-11-23
     sources_checked: 2026-11-23
     status_checked: 2026-11-23
+
+  - id: api-subscription
+    date: 2026-06-30
+    date_kind: effective
+    category: api-restriction
+    title: Strava makes developers of smaller apps pay for a subscription to use its API
+    what_changed: >-
+      Strava started requiring a subscription from existing Standard Tier API developers on 30 June
+      2026, after new ones on 1 June. It's $11.99 a month, though that can vary by country, and the
+      tier covers apps with up to 9,999 users. Developers who'd used the API in 2026 without a
+      subscription were offered 3 months free. On 1 September Strava also removed club activities,
+      members and admins from the API, and limited segment exploring to approved Extended Access
+      apps.
+    before: Free API access, with club activities, members and admins
+    after: A subscription, $11.99 a month, and no club activities, members or admins
+    user_impact: >-
+      Developers of hobby and smaller apps who didn't already pay for Strava had to subscribe to
+      keep using the API, and apps that showed a club's members and activities couldn't load them
+      any more.
+    company_said: >-
+      Strava said scraping attempts had degraded performance for everyone, and that community
+      engagement with the club data didn't justify maintaining it.
+    severity: 1
+    status: in-force
+    related: [strava/api-data-sharing-limits, spotify/developer-mode-limits]
+    sources:
+      - url: https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        publisher: Strava Community Hub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20261207181817/https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        quote: >-
+          Subscription required for existing Standard Tier developers . A Strava subscription will
+          be required to access the API as a Standard Tier developer. Active developers* without a
+          current subscription are entitled to 3-months free
+      - url: https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        publisher: Strava Community Hub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20261207181817/https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        quote: >-
+          Subscription required for all new Standard Tier developers.
+      - url: https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        publisher: Strava Community Hub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20261207181817/https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        quote: >-
+          Active developers are classified as those who have made an API request in 2026
+      - url: https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        publisher: Strava Community Hub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20261207181817/https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        quote: >-
+          scraping attempts have degraded platform performance for everyone
+      - url: https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        publisher: Strava Community Hub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20261207181817/https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428
+        quote: >-
+          will be deprecated, as their community engagement does not support their maintenance
+      - url: https://communityhub.strava.com/developers-knowledge-base-14/strava-api-faq-12906
+        publisher: Strava Community Hub
+        kind: primary
+        published: 2026-06-04
+        archive: https://web.archive.org/web/20261119104520/https://communityhub.strava.com/developers-knowledge-base-14/strava-api-faq-12906
+        quote: >-
+          The Standard Tier supports apps serving up to 9,999 athletes.
+      - url: https://communityhub.strava.com/developers-knowledge-base-14/strava-api-faq-12906
+        publisher: Strava Community Hub
+        kind: primary
+        published: 2026-06-04
+        archive: https://web.archive.org/web/20261119104520/https://communityhub.strava.com/developers-knowledge-base-14/strava-api-faq-12906
+        quote: >-
+          If your app scales and is approved for 10,000 or more athletes, you would then fall within
+          the Extended Access Tier.
+      - url: https://developers.strava.com/docs/changelog/
+        publisher: Strava Developers
+        kind: primary
+        published: 2026-09-01
+        archive: https://web.archive.org/web/20261009014751/https://developers.strava.com/docs/changelog/
+        quote: >-
+          Club Activities , Club Members , and Club Admins endpoints removed Explore Segments
+          endpoint restricted to approved Extended Access Tier developers
+      - url: https://techcrunch.com/2026/06/01/strava-declares-war-on-scrapers-ahead-of-ipo/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20261022155821/https://techcrunch.com/2026/06/01/strava-declares-war-on-scrapers-ahead-of-ipo/
+        quote: >-
+          developers could previously start building apps on Strava through a free, tiered access
+          program
+      - url: https://techcrunch.com/2026/06/01/strava-declares-war-on-scrapers-ahead-of-ipo/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20261022155821/https://techcrunch.com/2026/06/01/strava-declares-war-on-scrapers-ahead-of-ipo/
+        quote: >-
+          Now the company is adding a flat $11.99 per month fee for all developers, though it noted
+          the price may vary by geography.
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
