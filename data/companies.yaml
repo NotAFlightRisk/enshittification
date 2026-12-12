@@ -339,3 +339,8 @@
   name: Cloudflare
   url: https://www.cloudflare.com
   wikipedia: https://en.wikipedia.org/wiki/Cloudflare
+
+- id: whip-media
+  name: Whip Media
+  url: https://whipmedia.com
+  wikipedia: https://en.wikipedia.org/wiki/Whip_Media
