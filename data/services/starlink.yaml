@@ -1,0 +1,322 @@
+service: starlink
+name: Starlink
+company: spacex
+url: https://starlink.com
+wikipedia: https://en.wikipedia.org/wiki/Starlink
+
+changes:
+  - id: price-2022
+    date: 2022-03-22
+    date_kind: announced
+    effective: 2022-04-22
+    category: price-rise
+    title: Starlink goes from $99 to $110 a month, and the kit from $499 to $599
+    what_changed: >-
+      Starlink told customers on 22 March 2022 that its monthly price would go from $99 to $110, and
+      different emails gave 22 April and 9 May as the start. The kit went from $499 to $599 for new
+      orders that day. People who'd already paid a deposit and were waiting for one had to pay $549.
+    before: $99 a month and $499 for the kit
+    after: $110 a month and $599 for the kit
+    user_impact: >-
+      Customers paid more every month, and people on the waiting list paid more for the kit than the
+      price they'd signed up for.
+    company_said: >-
+      Starlink said the only reason for the rises was to keep up with inflation.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [starlink/prices-by-capacity]
+    sources:
+      - url: https://www.engadget.com/starlink-price-increase-elon-musk-224036155.html
+        publisher: Engadget
+        kind: press
+        published: 2022-03-22
+        archive: https://web.archive.org/web/20230610052402/https://www.engadget.com/starlink-price-increase-elon-musk-224036155.html
+        quote: >-
+          In addition, the Starlink monthly service price will increase from $99 to $110. The new
+          price will apply to your subscription on 4/22/2022.
+      - url: https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        publisher: The Register
+        kind: press
+        published: 2022-03-23
+        archive: https://web.archive.org/web/20260118223036/https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        quote: >-
+          An email to users posted on Reddit showed a hike from $499 to $549 for Starlink deposit
+          holders waiting for hardware, and a jump to $599 for new orders.
+      - url: https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        publisher: The Register
+        kind: press
+        published: 2022-03-23
+        archive: https://web.archive.org/web/20260118223036/https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        quote: >-
+          The hardware rise is effective immediately, while the subscription increase will take
+          place from May 9.
+      - url: https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        publisher: The Register
+        kind: press
+        published: 2022-03-23
+        archive: https://web.archive.org/web/20260118223036/https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        quote: >-
+          The sole purpose of these adjustments is to keep pace with rising inflation
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
+
+  - id: prices-by-capacity
+    date: 2023-02-22
+    date_kind: announced
+    effective: 2023-04-24
+    category: price-rise
+    title: Starlink prices go by local capacity, with $120 a month where it's limited
+    question: Why does Starlink cost more in some areas?
+    what_changed: >-
+      Starlink told US customers in February 2023 that its price would depend on their area's
+      capacity, straight away for new ones and from 24 April for the rest. Areas with limited
+      capacity went from $110 to $120 a month, and ones with excess capacity dropped to $90. The
+      emails didn't say how it decided which was which.
+    before: $110 a month
+    after: $120 where capacity is limited, $90 where there's spare
+    user_impact: >-
+      Customers in areas with limited capacity had to pay $10 more a month for the same service,
+      about a year after the last rise, while others paid $20 less.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [starlink/price-2022, starlink/dynamic-pricing]
+    sources:
+      - url: https://www.theregister.com/2023/02/23/starlink_performance_improves/
+        publisher: The Register
+        kind: press
+        published: 2023-02-23
+        archive: https://web.archive.org/web/20251017004207/https://www.theregister.com/2023/02/23/starlink_performance_improves/
+        quote: >-
+          there would be a $10 increase to $120 per month in areas where there is limited capacity,
+          but there would be a $20 decrease to $90 per month in areas where there is excess capacity
+      - url: https://www.theregister.com/2023/02/23/starlink_performance_improves/
+        publisher: The Register
+        kind: press
+        published: 2023-02-23
+        archive: https://web.archive.org/web/20251017004207/https://www.theregister.com/2023/02/23/starlink_performance_improves/
+        quote: >-
+          The price changes will roll out to existing subscribers from April 24, while new
+          subscribers will be charged the updated prices immediately.
+      - url: https://www.shacknews.com/article/134286/starlink-new-pricing-area-limited-excess-capacity
+        publisher: Shacknews
+        kind: press
+        published: 2023-02-22
+        archive: https://web.archive.org/web/20250428054650/https://www.shacknews.com/article/134286/starlink-new-pricing-area-limited-excess-capacity
+        quote: >-
+          The emails do not go into detail on how Starlink determines which areas are considered
+          "limited" or "excess".
+      - url: https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        publisher: The Register
+        kind: press
+        published: 2022-03-23
+        archive: https://web.archive.org/web/20260118223036/https://www.theregister.com/2022/03/23/starlink_spacex_spendy/
+        quote: >-
+          The monthly service price will also jump from $99 to $110.
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
+
+  - id: free-pause-ends
+    date: 2025-08
+    date_kind: reported
+    category: paywall
+    title: Starlink replaces free pausing with Standby Mode at $5 a month
+    question: When did Starlink stop letting you pause for free?
+    what_changed: >-
+      Starlink started replacing its free pause with a paid Standby Mode in August 2025, at $5 a
+      month in the US. Pausing had let people stop paying while they weren't using it, and they now
+      had to take Standby Mode or have their service cancelled. In the US it does come with
+      unlimited low-speed data, where a paused dish had no connection at all.
+    before: Pause for free, with no data
+    after: $5 a month to pause, with low-speed data
+    user_impact: >-
+      People on Roam, Residential and Priority plans who used to pause for free had to pay for it,
+      and keeping a dish on hold for a year cost $60.
+    severity: 2
+    status: in-force
+    related: [starlink/price-2026]
+    sources:
+      - url: https://www.notebookcheck.net/Free-Starlink-pause-morphs-into-5-month-Standby-Mode-with-unlimited-low-speed-data-as-10-Roam-plan-is-gone.1086060.0.html
+        publisher: Notebookcheck
+        kind: press
+        published: 2025-08
+        archive: https://web.archive.org/web/20260722012913/https://www.notebookcheck.net/Free-Starlink-pause-morphs-into-5-month-Standby-Mode-with-unlimited-low-speed-data-as-10-Roam-plan-is-gone.1086060.0.html
+        quote: >-
+          Starlink is forcing subscribers to "upgrade" from its free pause service, which froze
+          monthly payments when the service was not needed, to a paid pause with Standby Mode option
+          that charges $5 per month.
+      - url: https://www.notebookcheck.net/Free-Starlink-pause-morphs-into-5-month-Standby-Mode-with-unlimited-low-speed-data-as-10-Roam-plan-is-gone.1086060.0.html
+        publisher: Notebookcheck
+        kind: press
+        published: 2025-08
+        archive: https://web.archive.org/web/20260722012913/https://www.notebookcheck.net/Free-Starlink-pause-morphs-into-5-month-Standby-Mode-with-unlimited-low-speed-data-as-10-Roam-plan-is-gone.1086060.0.html
+        quote: >-
+          or opt out and have their service line cancelled, leaving them no option to continue with
+          free pausing
+      - url: https://www.notebookcheck.net/Free-Starlink-pause-morphs-into-5-month-Standby-Mode-with-unlimited-low-speed-data-as-10-Roam-plan-is-gone.1086060.0.html
+        publisher: Notebookcheck
+        kind: press
+        published: 2025-08
+        archive: https://web.archive.org/web/20260722012913/https://www.notebookcheck.net/Free-Starlink-pause-morphs-into-5-month-Standby-Mode-with-unlimited-low-speed-data-as-10-Roam-plan-is-gone.1086060.0.html
+        quote: >-
+          will have to pay $60 annually for the privilege
+      - url: https://bgr.com/1939530/starlink-alienating-customers-pause-feature-standby-mode
+        publisher: BGR
+        kind: press
+        published: 2025-08-13
+        archive: https://web.archive.org/web/20261024213039/https://www.bgr.com/1939530/starlink-alienating-customers-pause-feature-standby-mode/
+        quote: >-
+          the company will soon do away with its free "pause" service feature, which has allowed
+          many Starlink users to pause their internet service when they don't need it
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
+
+  - id: price-2026
+    date: 2026-05
+    date_kind: announced
+    effective: 2026-06-18
+    category: price-rise
+    title: Starlink raises US plans by $5 to $10 a month, and doubles Standby Mode to $10
+    question: How much did Starlink prices go up in 2026?
+    what_changed: >-
+      Starlink raised its US prices in May 2026 by $5 to $10 a month, straight away for new
+      customers and from 18 June for existing ones. Residential Max went from $120 to $130, the 200
+      Mbps plan from $80 to $85 and the 100 Mbps one from $50 to $55, while Roam Unlimited went from
+      $165 to $175. Standby Mode, the paid way to pause, doubled from $5 to $10.
+    before: $50 to $120 a month for Residential, and $5 for Standby Mode
+    after: $55 to $130 a month for Residential, and $10 for Standby Mode
+    user_impact: >-
+      US customers on every consumer plan but Roam 300GB had to pay more, and keeping a dish in
+      Standby Mode cost twice as much.
+    company_said: >-
+      SpaceX said it supported ongoing improvements and investment in affordable products and
+      services as global operating costs rise.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [starlink/free-pause-ends, starlink/dynamic-pricing]
+    sources:
+      - url: https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        publisher: The Next Web
+        kind: press
+        published: 2026-05-18
+        archive: https://web.archive.org/web/20261111130247/https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        quote: >-
+          the 100 Mbps tier went from $50 to $55, the 200 Mbps tier from $80 to $85, and the MAX
+          tier, which offers the fastest available speeds, from $120 to $130
+      - url: https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        publisher: The Next Web
+        kind: press
+        published: 2026-05-18
+        archive: https://web.archive.org/web/20261111130247/https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        quote: >-
+          will apply to existing customers from their next billing cycle on or after 18 June
+      - url: https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        publisher: The Next Web
+        kind: press
+        published: 2026-05-18
+        archive: https://web.archive.org/web/20261111130247/https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        quote: >-
+          Roam 100GB moved from $50 to $55, and Roam Unlimited from $165 to $175
+      - url: https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        publisher: The Next Web
+        kind: press
+        published: 2026-05-18
+        archive: https://web.archive.org/web/20261111130247/https://thenextweb.com/news/starlink-price-increase-standby-mode-roam-residential
+        quote: >-
+          supports ongoing improvements and investment in affordable, high-performance products and
+          services as global operating costs continue to rise.
+      - url: https://9to5google.com/2026/06/10/starlink-drops-purchase-option-raises-prices-for-some-plans/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-06-10
+        archive: https://web.archive.org/web/20260611175514/https://9to5google.com/2026/06/10/starlink-drops-purchase-option-raises-prices-for-some-plans/
+        quote: >-
+          increase to $130/month and $175/month, respectively. The Roam 300GB plan seems to hang
+          steady at $80/month
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
+
+  - id: dynamic-pricing
+    date: 2026-11
+    date_kind: reported
+    category: price-rise
+    title: Starlink brings in dynamic pricing, with rises of up to 20% in busy US areas
+    question: When did Starlink start dynamic pricing?
+    what_changed: >-
+      Starlink brought in dynamic pricing for US home plans around the start of November 2026, so
+      the price depends on how busy its network is in each area. It began in parts of Kansas,
+      Missouri and Nebraska, then some customers in other states were told their price was going up
+      by 10% to 20%, which made Residential Max as much as $156 a month. Others got a cut instead,
+      and places with room to spare had half-price offers for new customers.
+    before: $130 a month for Residential Max
+    after: Up to $156 a month for Residential Max, depending on the area
+    user_impact: >-
+      Residential customers in busy areas faced paying up to $312 a year more, months after the last
+      rise, and SpaceX told the first ones to expect a price review roughly every quarter.
+    company_said: >-
+      SpaceX said there's less capacity to go around as more people in an area sign up, and that
+      prices could come down as it adds more.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [starlink/prices-by-capacity, starlink/price-2026]
+    sources:
+      - url: https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-11-08
+        archive: https://web.archive.org/web/20261120163248/https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        quote: >-
+          Residential subscribers in states from Virginia to Alaska have been told their rates are
+          rising 10% to 20%, which puts the Residential Max plan at as high as $156 a month.
+      - url: https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-11-08
+        archive: https://web.archive.org/web/20261120163248/https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        quote: >-
+          The pricing system first appeared last week on Residential plans in parts of Kansas,
+          Missouri and Nebraska.
+      - url: https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-11-08
+        archive: https://web.archive.org/web/20261120163248/https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        quote: >-
+          Going from $130 to $156 a month adds $312 a year.
+      - url: https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-11-08
+        archive: https://web.archive.org/web/20261120163248/https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        quote: >-
+          We will be reviewing prices on a regular basis, roughly quarterly, and you may see more
+          frequent changes than we've made historically or compared to other providers.
+      - url: https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-11-08
+        archive: https://web.archive.org/web/20261120163248/https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        quote: >-
+          as we expand capacity, service pricing in your area may be lowered.
+      - url: https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-11-08
+        archive: https://web.archive.org/web/20261120163248/https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
+        quote: >-
+          selling the same service to new customers for as much as half off
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12

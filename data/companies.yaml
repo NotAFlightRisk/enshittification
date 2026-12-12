@@ -349,3 +349,8 @@
   name: Anthropic
   url: https://www.anthropic.com
   wikipedia: https://en.wikipedia.org/wiki/Anthropic
+
+- id: spacex
+  name: SpaceX
+  url: https://www.spacex.com
+  wikipedia: https://en.wikipedia.org/wiki/SpaceX
