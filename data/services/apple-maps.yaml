@@ -1,0 +1,80 @@
+service: apple-maps
+name: Apple Maps
+company: apple
+url: https://www.apple.com/maps/
+wikipedia: https://en.wikipedia.org/wiki/Apple_Maps
+
+changes:
+  - id: search-ads
+    date: 2026-08
+    date_kind: effective
+    category: ads
+    title: Apple Maps starts showing ads in search and Suggested Places in the US and Canada
+    question: When did Apple Maps get ads?
+    what_changed: >-
+      Apple Maps started showing ads in the US and Canada in August 2026, after Apple announced them
+      on 24 March. They're at the top of search results and in Suggested Places, a new section that
+      recommends places before you search, and they're marked with an Ad badge. MacRumors reported
+      that there's no option to turn them off.
+    before: No ads in Maps
+    after: Ads in search results and Suggested Places
+    user_impact: >-
+      iPhone and iPad users in the US and Canada can see businesses that paid to be there at the top
+      of a search, in the maps app that came with the device.
+    company_said: >-
+      Apple said the ads give businesses a new way to be discovered, and that your location and the
+      ads you see and interact with aren't associated with your Apple Account.
+    severity: 2
+    status: in-force
+    regions: [US, CA]
+    sources:
+      - url: https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-03-24
+        archive: https://web.archive.org/web/20261121075038/https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
+        quote: >-
+          Ads on Maps will appear when users search in Maps, and can appear at the top of a user’s
+          search results based on relevance, as well as at the top of a new Suggested Places
+          experience in Maps
+      - url: https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-03-24
+        archive: https://web.archive.org/web/20261121075038/https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
+        quote: >-
+          A user’s location and the ads they see and interact with in Maps are not associated with a
+          user’s Apple Account.
+      - url: https://9to5mac.com/2026/08/25/apple-maps-launches-ads-on-iphone-heres-whats-new/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-08-25
+        archive: https://web.archive.org/web/20260926034325/https://9to5mac.com/2026/08/25/apple-maps-launches-ads-on-iphone-heres-whats-new/
+        quote: >-
+          Apple confirmed to 9to5Mac that the ads rollout in Maps began in the last few days.
+      - url: https://9to5mac.com/2026/08/25/apple-maps-launches-ads-on-iphone-heres-whats-new/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-08-25
+        archive: https://web.archive.org/web/20260926034325/https://9to5mac.com/2026/08/25/apple-maps-launches-ads-on-iphone-heres-whats-new/
+        quote: >-
+          Ads appear just like every other business listing, except they have a small blue badge
+          that says ‘Ad.’
+      - url: https://www.macrumors.com/2026/04/24/apple-maps-ads-what-to-expect/
+        publisher: MacRumors
+        kind: press
+        published: 2026-04-24
+        archive: https://web.archive.org/web/20260717212758/https://www.macrumors.com/2026/04/24/apple-maps-ads-what-to-expect/
+        quote: >-
+          Ads will be displayed for all users in the U.S. and Canada.
+      - url: https://www.macrumors.com/2026/04/24/apple-maps-ads-what-to-expect/
+        publisher: MacRumors
+        kind: press
+        published: 2026-04-24
+        archive: https://web.archive.org/web/20260717212758/https://www.macrumors.com/2026/04/24/apple-maps-ads-what-to-expect/
+        quote: >-
+          Similar to ads in the App Store , there will be no option to turn off ads in
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
