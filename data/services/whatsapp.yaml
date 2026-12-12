@@ -10,12 +10,14 @@ changes:
     date: 2016-08-25
     date_kind: announced
     category: tracking
-    title: WhatsApp says it will share phone numbers with Facebook for ads and friend suggestions
+    title: WhatsApp says it will connect phone numbers with Facebook for ads and friend suggestions
     what_changed: >-
       WhatsApp said on 25 August 2016 that it would connect phone numbers with Facebook's systems,
-      so Facebook could offer friend suggestions and more relevant ads. It would also
-      coordinate with Facebook to track how often people use its services, and people who'd
-      already accepted the new terms had 30 days to opt out of sharing their account information.
+      so Facebook could offer friend suggestions and more relevant ads. It would also coordinate
+      with Facebook to track how often people use its services, and people who'd already accepted
+      the new terms had 30 days to opt out of sharing their account information. Its privacy policy
+      still allows for ads across Meta's products, though since 2025 its help centre has said other
+      Meta apps can't use WhatsApp personal data for ads unless people turn on an optional feature.
     user_impact: >-
       WhatsApp users with a Facebook account could get Facebook ads and friend suggestions based on
       their WhatsApp phone number.
@@ -49,10 +51,24 @@ changes:
         quote: >-
           Don’t worry if you’ve already accepted those new terms, however - you’ve still got 30 days
           to opt out.
+      - url: https://www.whatsapp.com/legal/privacy-policy
+        publisher: WhatsApp
+        kind: primary
+        published: 2021-01-04
+        archive: https://web.archive.org/web/20261201060227/https://www.whatsapp.com/legal/privacy-policy
+        quote: >-
+          showing relevant offers and ads across the Meta Company Products
+      - url: https://faq.whatsapp.com/1303762270462331
+        publisher: WhatsApp Help Center
+        kind: primary
+        published: 2025-05-18
+        archive: https://web.archive.org/web/20250518074449/https://faq.whatsapp.com/1303762270462331
+        quote: >-
+          access to WhatsApp personal data is restricted so it cannot be used by other Meta apps
     added: 2026-11-21
-    updated: 2026-12-01
-    sources_checked: 2026-12-01
-    status_checked: 2026-11-21
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
 
   - id: privacy-policy-ultimatum-2021
     date: 2021-02
@@ -129,13 +145,14 @@ changes:
     date: 2025-06-16
     date_kind: announced
     category: ads
-    title: WhatsApp says it will put ads in Status and paid channel promotion in the Updates tab
+    title: WhatsApp puts ads in Status and paid channel promotion in the Updates tab
     what_changed: >-
-      Meta said on 16 June 2025 that WhatsApp would show ads in Status and let channels pay to be
-      promoted in the Updates tab, rolling out over several months. Ads use info like your country
-      or city, language, the channels you follow and how you interact with ads, plus info from
-      across your Meta accounts if you've added WhatsApp to Accounts Center, but not personal
-      messages, calls or groups.
+      Meta said on 16 June 2025 that WhatsApp would show ads in Status and let channels pay for
+      promotion, and both were worldwide by 27 February 2026. Ads use info like your country or
+      city, language, the channels you follow and how you interact with ads, plus info from across
+      your Meta accounts if you've added WhatsApp to Accounts Center, but not personal messages,
+      calls or groups. In Europe, people who are 18 or older and have WhatsApp in Accounts Center
+      can pay to remove them, at €4 a month through the app stores.
     user_impact: >-
       People using the Updates tab get ads there, in an app WhatsApp had promised in 2016 would stay
       free of third-party banner ads, while personal chats stay ad-free.
@@ -193,10 +210,34 @@ changes:
         quote: >-
           For people that have chosen to add WhatsApp to Accounts Center, we'll also use your ad
           preferences and info from across your Meta accounts.
+      - url: https://wabetainfo.com/whatsapp-is-rolling-out-promoted-channels-and-status-ads-globally/
+        publisher: WABetaInfo
+        kind: press
+        published: 2026-02-27
+        archive: https://web.archive.org/web/20261117022903/https://wabetainfo.com/whatsapp-is-rolling-out-promoted-channels-and-status-ads-globally/
+        quote: >-
+          WhatsApp announced that Promoted Channels and ads in Status are available in the Updates
+          tab worldwide.
+      - url: https://wabetainfo.com/whatsapp-is-rolling-out-promoted-channels-and-status-ads-globally/
+        publisher: WABetaInfo
+        kind: press
+        published: 2026-02-27
+        archive: https://web.archive.org/web/20261117022903/https://wabetainfo.com/whatsapp-is-rolling-out-promoted-channels-and-status-ads-globally/
+        quote: >-
+          In the European Region, WhatsApp lets users choose whether to use Status and Channels with
+          ads for free or subscribe to remove ads
+      - url: https://wabetainfo.com/whatsapp-is-rolling-out-promoted-channels-and-status-ads-globally/
+        publisher: WABetaInfo
+        kind: press
+        published: 2026-02-27
+        archive: https://web.archive.org/web/20261117022903/https://wabetainfo.com/whatsapp-is-rolling-out-promoted-channels-and-status-ads-globally/
+        quote: >-
+          Subscribing using the Apple App Store or Google Play Store will cost €4.00 per month to
+          remove ads from your WhatsApp account.
     added: 2026-11-21
-    updated: 2026-12-01
-    sources_checked: 2026-12-01
-    status_checked: 2026-11-21
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
 
   - id: ai-chatbots-banned
     date: 2026-01-15
