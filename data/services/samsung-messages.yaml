@@ -1,0 +1,83 @@
+service: samsung-messages
+name: Samsung Messages
+company: samsung
+url: https://www.samsung.com/us/apps/samsung-messages/
+
+changes:
+  - id: us-shutdown
+    date: 2026-07-06
+    date_kind: effective
+    category: removed-feature
+    title: Samsung Messages stops sending texts in the US, and points people to Google Messages
+    question: When did Samsung Messages stop working?
+    what_changed: >-
+      Samsung ended its Messages app in the US on 6 July 2026, on Galaxy devices running Android 12
+      or newer. It can't send messages any more, other than to emergency services and the emergency
+      contacts set on the phone, and people were told to switch to Google Messages. Devices on
+      Android 11 or lower weren't affected, and Samsung said it had no plans to end it in other
+      countries.
+    before: Samsung's own texting app
+    after: Google Messages, or another texting app
+    user_impact: >-
+      People in the US using Samsung Messages on Android 12 or newer had to move to a different app,
+      and an older Tizen watch, like the Galaxy Watch3, can still send texts but not show the full
+      message history.
+    company_said: >-
+      Samsung called Google Messages an upgrade, with scam detection, RCS group chats across Android
+      and iOS, and Gemini features.
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.samsung.com/us/support/troubleshoot/TSG10010566/
+        publisher: Samsung Support
+        kind: primary
+        published: 2026-07-06
+        archive: https://web.archive.org/web/20260706212226/https://www.samsung.com/us/support/troubleshoot/TSG10010566/
+        quote: >-
+          Samsung Messages will reach its End of Service (EOS) in the US starting July 6, 2026, for
+          devices running Android 12 or newer versions.
+      - url: https://www.samsung.com/us/support/troubleshoot/TSG10010566/
+        publisher: Samsung Support
+        kind: primary
+        published: 2026-11-16
+        archive: https://web.archive.org/web/20261116084607/https://www.samsung.com/us/support/troubleshoot/TSG10010566/
+        quote: >-
+          After July 6, 2026, Samsung Messages will be unusable for sending messages except for
+          emergency calls.
+      - url: https://www.samsung.com/us/apps/samsung-messages/
+        publisher: Samsung
+        kind: primary
+        published: 2026-10-24
+        archive: https://web.archive.org/web/20261024010202/https://www.samsung.com/us/apps/samsung-messages/
+        quote: >-
+          The Samsung Messages application has been discontinued. Users on an older Android OS
+          (Android 11 or lower) are not affected by this End of Service.
+      - url: https://www.samsung.com/us/apps/samsung-messages/
+        publisher: Samsung
+        kind: primary
+        published: 2026-10-24
+        archive: https://web.archive.org/web/20261024010202/https://www.samsung.com/us/apps/samsung-messages/
+        quote: >-
+          Therefore, after the discontinuation of Samsung Messages, those older Tizen OS watches
+          will no longer be able to see the full message conversation history on their watch
+      - url: https://www.sammobile.com/news/samsung-messages-not-going-away-for-everyone-all-you-need-to-know/
+        publisher: SamMobile
+        kind: press
+        published: 2026-05-05
+        archive: https://web.archive.org/web/20261012234457/https://www.sammobile.com/news/samsung-messages-not-going-away-for-everyone-all-you-need-to-know/
+        quote: >-
+          Samsung currently has no plans to discontinue Samsung Messages in countries other than the
+          USA.
+      - url: https://9to5google.com/2026/04/04/samsung-messages-discontinued-us/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-04-04
+        archive: https://web.archive.org/web/20260419191608/https://9to5google.com/2026/04/04/samsung-messages-discontinued-us/
+        quote: >-
+          sending messages via Samsung Messages on your phone will no longer be possible, except for
+          emergency service numbers or emergency contacts defined in your device.
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
