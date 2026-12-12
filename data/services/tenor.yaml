@@ -1,0 +1,80 @@
+service: tenor
+name: Tenor
+company: google
+url: https://tenor.com
+wikipedia: https://en.wikipedia.org/wiki/Tenor_(website)
+
+changes:
+  - id: api-shutdown
+    date: 2026-06-30
+    date_kind: effective
+    category: api-restriction
+    title: Google shuts down the Tenor API behind GIF pickers in other apps
+    question: When did the Tenor API shut down?
+    what_changed: >-
+      Google shut down the Tenor API on 30 June 2026, having turned away new sign-ups since 13
+      January. X, Discord, WhatsApp and Bluesky were among the apps that moved to other GIF
+      libraries. Tenor's website and its GIFs in Google's own apps, like Gboard and Google Messages,
+      carried on.
+    before: Apps could search Tenor's GIFs through its API
+    after: Tenor's own site and apps, and Google's apps like Gboard
+    user_impact: >-
+      Apps that hadn't switched had every request to the API refused, and people on X could find
+      fewer GIFs to pick from after it moved.
+    company_said: >-
+      Google said it was focusing its resources on enhancing its core products.
+    severity: 4
+    status: in-force
+    related: [google-photos/library-api-cut]
+    sources:
+      - url: https://support.google.com/tenor/answer/10455265
+        publisher: Tenor Help
+        kind: primary
+        published: 2026-08-27
+        archive: https://web.archive.org/web/20260827213429/https://support.google.com/tenor/answer/10455265
+        quote: >-
+          As part of an ongoing effort to focus resources on enhancing our core products, we've made
+          the decision to sunset the Tenor API on June 30, 2026.
+      - url: https://support.google.com/tenor/answer/10455265
+        publisher: Tenor Help
+        kind: primary
+        published: 2026-08-27
+        archive: https://web.archive.org/web/20260827213429/https://support.google.com/tenor/answer/10455265
+        quote: >-
+          January 13, 2026: New API key sign-ups and new integrations will no longer be accepted.
+      - url: https://support.google.com/tenor/answer/10455265
+        publisher: Tenor Help
+        kind: primary
+        published: 2026-08-27
+        archive: https://web.archive.org/web/20260827213429/https://support.google.com/tenor/answer/10455265
+        quote: >-
+          After June 30, 2026, if you haven't transitioned out of the API, any attempt to make an
+          API request will fail with an error message.
+      - url: https://9to5google.com/2026/06/30/google-tenor-api-gif-updates/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-06-30
+        archive: https://web.archive.org/web/20260703012203/https://9to5google.com/2026/06/30/google-tenor-api-gif-updates/
+        quote: >-
+          you might notice fewer GIF options when posting. Other platforms affected include Discord,
+          WhatsApp, and Bluesky.
+      - url: https://9to5google.com/2026/06/30/google-tenor-api-gif-updates/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-06-30
+        archive: https://web.archive.org/web/20260703012203/https://9to5google.com/2026/06/30/google-tenor-api-gif-updates/
+        quote: >-
+          Tenor.com remains available with full search capabilities, and integrations within Google
+          products are also still active, including Gboard, Google Messages, and more.
+      - url: https://www.pcgamer.com/hardware/google-kills-yet-another-api-shutting-out-all-non-google-platforms-from-favoured-gif-database/
+        publisher: PC Gamer
+        kind: press
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260701153755/https://www.pcgamer.com/hardware/google-kills-yet-another-api-shutting-out-all-non-google-platforms-from-favoured-gif-database/
+        quote: >-
+          Discord has dabbled with both Giphy and Klipy integration, though appears to be sticking
+          with the latter. WhatsApp and Bluesky have followed suit.
+    added: 2026-12-12
+    updated: 2026-12-12
+    sources_checked: 2026-12-12
+    status_checked: 2026-12-12
