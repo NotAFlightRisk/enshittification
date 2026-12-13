@@ -137,6 +137,64 @@ changes:
     sources_checked: 2026-11-20
     status_checked: 2026-11-20
 
+  - id: ai-mode-ads-international
+    date: 2026-10-28
+    date_kind: announced
+    category: ads
+    title: Google brings ads in AI Mode to 10 new countries, including Canada and India
+    what_changed: >-
+      Google said on 28 October 2026 that it was rolling out ads in AI Mode, its AI search, to 10
+      new countries. They're Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria,
+      Pakistan, the Philippines and Singapore, with Brazil, Mexico and the UK planned for the last
+      quarter of 2026.
+    user_impact: >-
+      People using AI Mode in those 10 countries began getting ads labelled Sponsored as Google
+      rolled them out, and people in the US could get them in follow-up questions too.
+    company_said: >-
+      Google said its research showed people were comfortable with ads in AI Mode and found them
+      highly relevant.
+    severity: 1
+    status: in-force
+    regions: [AU, CA, IN, KE, MY, NZ, NG, PK, PH, SG]
+    related: [google-search/ai-overviews-ads]
+    sources:
+      - url: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/
+        publisher: Google Ads Blog
+        kind: primary
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261029035241/https://blog.google/products/ads-commerce/ads-in-ai-mode-global/
+        quote: >-
+          Now we're scaling ads in AI Mode in Australia, Canada, India, Kenya, Malaysia, New Zealand,
+          Nigeria, Pakistan, the Philippines, and Singapore. In Q4 2026, we plan to expand to
+          additional locales, including Brazil, Mexico, and the United Kingdom.
+      - url: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/
+        publisher: Google Ads Blog
+        kind: primary
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261029035241/https://blog.google/products/ads-commerce/ads-in-ai-mode-global/
+        quote: >-
+          To allow ads in follow-up queries in AI Mode, we are launching multiturn ads in the U.S.
+          Ads will be clearly labeled as “Sponsored.”
+      - url: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/
+        publisher: Google Ads Blog
+        kind: primary
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261029035241/https://blog.google/products/ads-commerce/ads-in-ai-mode-global/
+        quote: >-
+          Our research shows that people are comfortable with ads in AI Mode and find them highly
+          relevant.
+      - url: https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261028220246/https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/
+        quote: >-
+          Today, we're announcing the expansion of ads in AI mode into international markets
+    added: 2026-12-13
+    updated: 2026-12-13
+    sources_checked: 2026-12-13
+    status_checked: 2026-12-13
+
   - id: view-image-button-removed
     date: 2018-02-15
     date_kind: announced
