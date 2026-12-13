@@ -1,0 +1,80 @@
+service: tapas
+name: Tapas
+company: kakao-entertainment
+url: https://tapas.io
+wikipedia: https://en.wikipedia.org/wiki/Tapas_Media
+
+changes:
+  - id: end-of-service
+    date: 2026-09-22
+    date_kind: announced
+    effective: 2027-03-31
+    category: bricked
+    title: Tapas is shutting down, and readers will lose the episodes they unlocked
+    what_changed: >-
+      Kakao Entertainment said on 22 September 2026 that it would shut down Tapas, its North
+      American webcomic platform. On 1 October Tapas set the end of service for 31 March 2027 and
+      stopped readers getting any more Ink, the currency they unlock episodes with, free Ink
+      included. Readers can spend what Ink they have until then, but lose access to everything
+      they've unlocked when the service ends.
+    before: Episodes unlocked with Ink, readable on Tapas
+    after: No Tapas, and no access to unlocked episodes, after 31 March 2027
+    user_impact: >-
+      Readers lose access to every episode they unlocked on Tapas, get no refund for the Ink they
+      bought, and can't move what they unlocked to Kakao Page, Kakao Webtoon or any other Kakao
+      service.
+    severity: 4
+    status: scheduled
+    related: [microsoft-store/ebooks-deleted, crunchyroll/funimation-digital-copies]
+    sources:
+      - url: https://tapas.io/newsfeed/272
+        publisher: Tapas
+        kind: primary
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001071838/https://tapas.io/newsfeed/272
+        quote: >-
+          With this transition, users can no longer acquire Ink starting October 1, 2026. Users will
+          be able to use any remaining Ink until March 31, 2027. The end of service date is March 31,
+          2027
+      - url: https://tapas.io/newsfeed/271
+        publisher: Tapas
+        kind: primary
+        published: 2026-09-30
+        archive: https://web.archive.org/web/20261003162106/https://tapas.io/newsfeed/271
+        quote: >-
+          After the end of service on March 31, 2027, you will no longer be able to access Tapas,
+          including any previously unlocked content.
+      - url: https://tapas.io/newsfeed/271
+        publisher: Tapas
+        kind: primary
+        published: 2026-09-30
+        archive: https://web.archive.org/web/20261003162106/https://tapas.io/newsfeed/271
+        quote: >-
+          The ability to acquire additional Ink, including free Ink, will no longer be available
+          starting October 1, 2026.
+      - url: https://tapas.io/newsfeed/271
+        publisher: Tapas
+        kind: primary
+        published: 2026-09-30
+        archive: https://web.archive.org/web/20261003162106/https://tapas.io/newsfeed/271
+        quote: >-
+          Content unlocked on Tapas cannot be transferred to another Kakao service or platform.
+      - url: https://tapas.io/newsfeed/271
+        publisher: Tapas
+        kind: primary
+        published: 2026-09-30
+        archive: https://web.archive.org/web/20261003162106/https://tapas.io/newsfeed/271
+        quote: >-
+          As stated in our Refund Policy , all Ink transactions are final and non-refundable.
+      - url: https://www.animenewsnetwork.com/news/2026-10-01/tapas-to-end-service-in-march-2027-leaving-readers-without-access-to-purchased-content/.242384
+        publisher: Anime News Network
+        kind: press
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261003161840/https://www.animenewsnetwork.com/news/2026-10-01/tapas-to-end-service-in-march-2027-leaving-readers-without-access-to-purchased-content/.242384
+        quote: >-
+          Kakao Entertainment announced on September 22 that it planns to shut down its North
+          American webtoon platform Tapas
+    added: 2026-12-13
+    updated: 2026-12-13
+    sources_checked: 2026-12-13
+    status_checked: 2026-12-13

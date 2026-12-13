@@ -354,3 +354,8 @@
   name: SpaceX
   url: https://www.spacex.com
   wikipedia: https://en.wikipedia.org/wiki/SpaceX
+
+- id: kakao-entertainment
+  name: Kakao Entertainment
+  url: https://www.kakaoent.com
+  wikipedia: https://en.wikipedia.org/wiki/Kakao_Entertainment
