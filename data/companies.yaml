@@ -368,3 +368,8 @@
 - id: brilliant-nextgen
   name: Brilliant NextGen
   url: https://www.brilliant.tech
+
+- id: udio
+  name: Udio
+  url: https://www.udio.com
+  wikipedia: https://en.wikipedia.org/wiki/Udio
