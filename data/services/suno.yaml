@@ -1,0 +1,87 @@
+service: suno
+name: Suno
+company: suno
+url: https://suno.com
+wikipedia: https://en.wikipedia.org/wiki/Suno_AI
+
+changes:
+  - id: download-limits
+    date: 2026-08-10
+    date_kind: announced
+    effective: 2026-09-03
+    category: paywall
+    title: Suno caps downloads at 20 songs a month on Pro and 60 on Premier
+    what_changed: >-
+      Suno said on 10 August 2026 that from 3 September Pro subscribers could download 20 songs a
+      month and Premier subscribers 60. More cost extra, free accounts got 7 in all, and the limits
+      covered songs made before then too. Premier subscribers could still download without a limit
+      from Suno Studio.
+    before: Annual plans that included unlimited downloads
+    after: 20 downloads a month on Pro and 60 on Premier, with more for sale
+    user_impact: >-
+      Pro and Premier subscribers could only take so many songs off Suno a month (listening and
+      sharing on Suno stayed unlimited), including people who'd paid for a year that included
+      unlimited downloads, and Suno told them they could cancel.
+    company_said: Suno said limiting downloads would make it harder for bad actors to mass-export music.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://suno.com/blog/suno-updates-tos
+        publisher: Suno
+        kind: primary
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20260810195815/https://suno.com/blog/suno-updates-tos
+        quote: >-
+          On September 3, we will introduce the following download limits based on your tier: Free:
+          Up to 7 (lifetime) trial downloads Pro: 20 downloads per month Premier: 60 downloads per
+          month
+      - url: https://suno.com/blog/suno-updates-tos
+        publisher: Suno
+        kind: primary
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20260810195815/https://suno.com/blog/suno-updates-tos
+        quote: >-
+          For Premier subscribers who use Suno Studio, our professional production suite for
+          generating and manipulating stems and samples, there are no download limits. For users who
+          would like to download beyond their limit, additional downloads will be available for
+          purchase.
+      - url: https://help.suno.com/en/articles/13614785
+        publisher: Suno Help
+        kind: primary
+        published: 2026-11-25
+        archive: https://web.archive.org/web/20261213021552/https://help.suno.com/en/articles/13614785
+        quote: >-
+          Download limits apply to all music on Suno starting September 3, including songs created
+          before that date.
+      - url: https://help.suno.com/en/articles/13614785
+        publisher: Suno Help
+        kind: primary
+        published: 2026-11-25
+        archive: https://web.archive.org/web/20261213021552/https://help.suno.com/en/articles/13614785
+        quote: >-
+          I paid for an annual plan that included unlimited downloads. What are my options? If you
+          no longer wish to be a subscriber, you can cancel your plan
+      - url: https://help.suno.com/en/articles/13614785
+        publisher: Suno Help
+        kind: primary
+        published: 2026-11-25
+        archive: https://web.archive.org/web/20261213021552/https://help.suno.com/en/articles/13614785
+        quote: >-
+          limiting downloads will make it harder for bad actors to mass-export music
+      - url: https://help.suno.com/en/articles/13614785
+        publisher: Suno Help
+        kind: primary
+        published: 2026-11-25
+        archive: https://web.archive.org/web/20261213021552/https://help.suno.com/en/articles/13614785
+        quote: Streaming and sharing on Suno remain unlimited on every plan.
+      - url: https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-09-09
+        archive: https://web.archive.org/web/20260909122016/https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up/
+        quote: >-
+          It also recently also introduced new download limits based on the account’s tier.
+    added: 2026-12-13
+    updated: 2026-12-13
+    sources_checked: 2026-12-13
+    status_checked: 2026-12-13

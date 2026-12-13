@@ -354,3 +354,8 @@
   name: SpaceX
   url: https://www.spacex.com
   wikipedia: https://en.wikipedia.org/wiki/SpaceX
+
+- id: suno
+  name: Suno
+  url: https://suno.com
+  wikipedia: https://en.wikipedia.org/wiki/Suno_AI
