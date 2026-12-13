@@ -1,0 +1,86 @@
+service: pixel-watch
+name: Pixel Watch
+company: google
+url: https://store.google.com/us/category/watches_trackers
+wikipedia: https://en.wikipedia.org/wiki/Pixel_Watch
+
+changes:
+  - id: safety-signal-ends
+    date: 2026-10-08
+    date_kind: announced
+    effective: 2026-12-12
+    category: removed-feature
+    title: LTE Pixel Watch 2 and 3 lose Safety Signal, their safety connection without a carrier plan
+    what_changed: >-
+      Google said on 8 October 2026 that Safety Signal on the Pixel Watch 2 and 3 would end on 12
+      December 2026. It gave LTE watches without a carrier plan LTE connectivity from Google for
+      safety features like Emergency SOS and Fall Detection, first with Fitbit Premium and then with
+      Google Health Premium. After that, those features need a phone, an internet connection or a
+      carrier plan on the watch.
+    before: Safety Signal with a Premium subscription
+    after: A phone, internet or a carrier plan on the watch
+    user_impact: >-
+      Pixel Watch 2 and 3 LTE owners who used Safety Signal would need a carrier plan on the watch
+      for its safety features to work away from their phone and an internet connection.
+    severity: 1
+    status: scheduled
+    regions: [US, CA, GB, DE]
+    sources:
+      - url: https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        publisher: Google Pixel Watch Help
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213162824/https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        quote: As of December 12, 2026, this feature will no longer be available without a carrier plan.
+      - url: https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        publisher: Google Pixel Watch Help
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213162824/https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        quote: subscription service that provides LTE connectivity from Google to use safety features
+      - url: https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        publisher: Google Pixel Watch Help
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213162824/https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        quote: >-
+          To keep using Pixel Watch safety features while you're away from your phone, set up a
+          standard LTE plan through supported mobile carriers.
+      - url: https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        publisher: Google Pixel Watch Help
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213162824/https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        quote: Safety Signal is only available in the United States, Canada, United Kingdom, and Germany.
+      - url: https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008184634/https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        quote: Google says support for Safety Signal will end on December 12
+      - url: https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008184634/https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        quote: >-
+          That includes Emergency SOS for quick access to emergency services, and Fall Detection
+      - url: https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008184634/https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        quote: Now, those features require a phone or internet connection.
+      - url: https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008184634/https://9to5google.com/2026/10/08/google-ending-safety-signal-support-pixel-watch/
+        quote: >-
+          All of those still worked for Fitbit Premium, and then for Google Health Premium users on the
+          Pixel Watch 2 or 3 LTE models, as long as the watch didn't have a Bluetooth or cellular plan
+          connected.
+    added: 2026-12-13
+    updated: 2026-12-13
+    sources_checked: 2026-12-13
+    status_checked: 2026-12-13
