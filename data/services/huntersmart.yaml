@@ -1,0 +1,85 @@
+service: huntersmart
+name: HunterSMART
+company: hunter-fan-company
+url: https://www.hunterfan.com
+
+changes:
+  - id: google-alexa-link-ends
+    date: 2026-11-09
+    date_kind: reported
+    effective: 2027-01-01
+    category: removed-feature
+    title: HunterSMART ceiling fans lose their Google Home and Alexa link
+    what_changed: >-
+      Hunter said in an email reported on 9 November 2026 that its HunterSMART fans' Google Home and
+      Alexa link would stop on 1 January 2027. Voice commands, scenes and automations that go through
+      it stop working then, and to keep using Google Home or Alexa an eligible fan has to move to
+      Matter and be paired again, which takes a firmware update on some models and new hardware on
+      others.
+    before: HunterSMART fans controlled from Google Home and Alexa through Hunter's cloud
+    after: Google Home and Alexa only through Matter, for fans that can move to it
+    user_impact: >-
+      HunterSMART owners lose Google Home and Alexa control unless their fan can move to Matter,
+      though the remote and Hunter's own app keep working.
+    company_said: >-
+      Hunter said Matter was designed for interoperability across compatible smart-home platforms and
+      devices.
+    severity: 3
+    status: scheduled
+    sources:
+      - url: https://9to5google.com/2026/11/09/hunter-ceiling-fans-google-home-amazon-alexa-support/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-11-09
+        archive: https://web.archive.org/web/20261110031410/https://9to5google.com/2026/11/09/hunter-ceiling-fans-google-home-amazon-alexa-support/
+        quote: >-
+          Beginning January 1, 2027, the legacy cloud-to-cloud connections used for app linking
+          between the HunterSMART™ mobile apps and Google Home and/or Amazon Alexa will no longer be
+          supported.
+      - url: https://9to5google.com/2026/11/09/hunter-ceiling-fans-google-home-amazon-alexa-support/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-11-09
+        archive: https://web.archive.org/web/20261110031410/https://9to5google.com/2026/11/09/hunter-ceiling-fans-google-home-amazon-alexa-support/
+        quote: >-
+          After this date, Google home and Alexa functionality that relies on this legacy cloud
+          connection will no longer work for HunterSMART fans, including voice commands, scenes, and
+          automations.
+      - url: https://9to5google.com/2026/11/09/hunter-ceiling-fans-google-home-amazon-alexa-support/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-11-09
+        archive: https://web.archive.org/web/20261110031410/https://9to5google.com/2026/11/09/hunter-ceiling-fans-google-home-amazon-alexa-support/
+        quote: >-
+          Hunter’s app and the included remote will continue to work, but connections to smart home
+          ecosystems will not.
+      - url: https://www.hunterfan.com/pages/matter
+        publisher: Hunter
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213023900/https://www.hunterfan.com/pages/matter
+        quote: >-
+          Depending on your fan, Matter compatibility may require a firmware update or updated
+          hardware components.
+      - url: https://www.hunterfan.com/pages/matter
+        publisher: Hunter
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213023900/https://www.hunterfan.com/pages/matter
+        quote: >-
+          However, your fan’s core operation—including fan and lighting control through the included
+          remote control or other installed controls, as applicable—will continue to function as
+          designed.
+      - url: https://www.hunterfan.com/pages/matter
+        publisher: Hunter
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213023900/https://www.hunterfan.com/pages/matter
+        quote: >-
+          Hunter is preparing to transition eligible HunterSMART™ fans to Matter, an industry-standard
+          smart-home connectivity protocol designed to support interoperability across compatible
+          smart-home platforms and devices.
+    added: 2026-12-13
+    updated: 2026-12-13
+    sources_checked: 2026-12-13
+    status_checked: 2026-12-13
