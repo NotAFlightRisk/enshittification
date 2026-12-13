@@ -1,0 +1,61 @@
+service: brilliant
+name: Brilliant
+company: brilliant-nextgen
+url: https://www.brilliant.tech
+
+changes:
+  - id: smartthings-needs-max
+    date: 2026-11
+    date_kind: announced
+    effective: 2026-12
+    category: paywall
+    title: Brilliant puts its SmartThings integration behind a $9.99 a month subscription
+    what_changed: >-
+      Brilliant said in November 2026 that from December its SmartThings integration would need a
+      Brilliant Max subscription, at $9.99 a month or $99.99 a year. Brilliant's controls
+      reach devices from Deako, Leviton, Lutron and other brands through SmartThings, and its help
+      centre now lists the integration as a subscription feature that stops working when the
+      subscription ends.
+    before: SmartThings devices controlled from Brilliant's panels and app, no subscription
+    after: Brilliant Max at $9.99 a month or $99.99 a year for them
+    user_impact: >-
+      From December, controlling SmartThings devices from Brilliant's panels and app needs a Brilliant
+      Max subscription, which Brilliant charges for monthly or yearly.
+    severity: 2
+    status: scheduled
+    sources:
+      - url: https://support.brilliant.tech/hc/en-us/articles/360018808811-SmartThings-Integration
+        publisher: Brilliant Support
+        kind: primary
+        published: 2026-11-09
+        archive: https://web.archive.org/web/20261116080050/https://support.brilliant.tech/hc/en-us/articles/360018808811-SmartThings-Integration
+        quote: >-
+          Starting December 2026, Samsung SmartThings will require a subscription to Brilliant Max
+      - url: https://support.brilliant.tech/hc/en-us/articles/59603832346139-What-are-Core-Services-Connected-Services-and-Subscription-Features
+        publisher: Brilliant Support
+        kind: primary
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261213022835/https://support.brilliant.tech/hc/en-us/articles/59603832346139-What-are-Core-Services-Connected-Services-and-Subscription-Features
+        quote: >-
+          Premium integrations: Samsung SmartThings, which connects to and controls compatible
+          brands such as Deako, Leviton, and Lutron
+      - url: https://support.brilliant.tech/hc/en-us/articles/59603832346139-What-are-Core-Services-Connected-Services-and-Subscription-Features
+        publisher: Brilliant Support
+        kind: primary
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261213022835/https://support.brilliant.tech/hc/en-us/articles/59603832346139-What-are-Core-Services-Connected-Services-and-Subscription-Features
+        quote: >-
+          If your subscription ends, Subscription Features stop functioning.
+      - url: https://www.brilliant.tech/pages/brilliant-max
+        publisher: Brilliant
+        kind: pricing-page
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213022857/https://www.brilliant.tech/pages/brilliant-max
+        quote: >-
+          Access Premium Integrations, such as Samsung SmartThings (Required Starting December 2026)
+          Upgrade to the latest generation Brilliant Controls with our Faceplate Upgrade Program
+          (annual subscription required) $9.99/month or $99.99/year
+    added: 2026-12-13
+    updated: 2026-12-13
+    sources_checked: 2026-12-13
+    status_checked: 2026-12-13
