@@ -248,3 +248,81 @@ changes:
     updated: 2026-12-01
     sources_checked: 2026-12-01
     status_checked: 2026-12-01
+
+  - id: ai-training-terms
+    date: 2026-10-26
+    date_kind: announced
+    effective: 2026-12-16
+    category: ai
+    title: Etsy's terms spell out that it can train AI on sellers' listings, photos and reviews
+    what_changed: >-
+      Etsy published new Terms of Use on 26 October 2026 that name AI training as a use of what people
+      post, from 16 December. Its licence to listing photos, descriptions, videos, reviews and
+      community posts was already broad, and the new wording lets Etsy and its partners use them to
+      develop and train AI, subject to opt-out rights in its privacy policy.
+    user_impact: >-
+      Listings, photos, reviews and posts on Etsy can be used to train its AI, and the new policies
+      don't identify a general way for US sellers to keep their listings out while they carry on
+      selling.
+    company_said: >-
+      Etsy said the change was meant to let it use what people post to improve AI tools for sellers,
+      show buyers the most relevant items and help detect fraud.
+    severity: 1
+    status: scheduled
+    sources:
+      - url: https://www.etsy.com/legal/terms-of-use
+        publisher: Etsy
+        kind: primary
+        published: 2026-10-26
+        archive: https://web.archive.org/web/20261028012519/https://www.etsy.com/legal/terms-of-use
+        quote: >-
+          This also includes the right for us and our third party partners and vendors to use Your
+          Content to develop, train, test and improve artificial intelligence and machine learning
+          technologies, including to improve the Services and/or help keep them safe, subject to any
+          applicable opt-out rights described in our Privacy Policy.
+      - url: https://www.etsy.com/legal/terms-of-use
+        publisher: Etsy
+        kind: primary
+        published: 2026-10-26
+        archive: https://web.archive.org/web/20261028012519/https://www.etsy.com/legal/terms-of-use
+        quote: >-
+          This policy is effective on December 16, 2026.
+      - url: https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        publisher: Value Added Resource
+        kind: press
+        published: 2026-10-29
+        archive: https://web.archive.org/web/20261105151359/https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        quote: >-
+          Under the updated Terms of Use , published October 26 and effective December 16, 2026,
+          sellers and other users continue to retain ownership of the content they upload, including
+          listing photos, descriptions, videos, reviews and community posts
+      - url: https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        publisher: Value Added Resource
+        kind: press
+        published: 2026-10-29
+        archive: https://web.archive.org/web/20261105151359/https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        quote: >-
+          neither policy identifies a general mechanism specifically allowing US sellers to exclude
+          their listing photos, descriptions or other uploaded content from AI training while
+          continuing to sell on Etsy.
+      - url: https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        publisher: Value Added Resource
+        kind: press
+        published: 2026-10-29
+        archive: https://web.archive.org/web/20261105151359/https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        quote: >-
+          The existing license was already broad enough to give Etsy extensive rights to use seller
+          content, so the new language does not necessarily mean the company is beginning AI training
+          with that information for the first time.
+      - url: https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        publisher: Value Added Resource
+        kind: press
+        published: 2026-10-29
+        archive: https://web.archive.org/web/20261105151359/https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
+        quote: >-
+          like AI-powered tools that make running a shop easier for sellers, surfacing the most
+          relevant items for buyers, and technology that helps detect fraud.
+    added: 2026-12-13
+    updated: 2026-12-13
+    sources_checked: 2026-12-13
+    status_checked: 2026-12-13
