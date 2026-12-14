@@ -5,6 +5,11 @@
 <b>🌐 <a href="https://enshittification.peng.ly/">enshittification.peng.ly</a></b><br />
 </p>
 
+<p align="center">
+<a href="https://enshittification.peng.ly/"><img src="screenshot.png" width="540" alt="The home page, with a caution sign saying big tech gets worse after you sign up, a counter of days since it last made something worse, and the incident log month by month" /></a>
+<a href="https://enshittification.peng.ly/"><img src="screenshot-phone.png" width="246" alt="The same page on a phone" /></a>
+</p>
+
 <details>
   <summary>Contents</summary>
 
