@@ -13,10 +13,11 @@ changes:
     title: LTE Pixel Watch 2 and 3 lose Safety Signal, their safety connection without a carrier plan
     what_changed: >-
       Google said on 8 October 2026 that Safety Signal on the Pixel Watch 2 and 3 would end on 12
-      December 2026. It gave LTE watches without a carrier plan LTE connectivity from Google for
-      safety features like Emergency SOS and Fall Detection, first with Fitbit Premium and then with
-      Google Health Premium. After that, those features need a phone, an internet connection or a
-      carrier plan on the watch.
+      December 2026. Its help page says the service stays on for a 30-day transition after that. It
+      gave LTE watches without a carrier plan LTE connectivity from Google for safety features
+      like Emergency SOS and Fall Detection, first with Fitbit Premium and then with Google Health
+      Premium. Once it's gone, those features need a phone, an internet connection or a carrier plan
+      on the watch.
     before: Safety Signal with a Premium subscription
     after: A phone, internet or a carrier plan on the watch
     user_impact: >-
@@ -32,6 +33,14 @@ changes:
         published: 2026-12-13
         archive: https://web.archive.org/web/20261213162824/https://support.google.com/googlepixelwatch/answer/13889549?hl=en
         quote: As of December 12, 2026, this feature will no longer be available without a carrier plan.
+      - url: https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        publisher: Google Pixel Watch Help
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213162824/https://support.google.com/googlepixelwatch/answer/13889549?hl=en
+        quote: >-
+          The service will remain active for a 30-day transition period, after which Safety Signal
+          connectivity will end.
       - url: https://support.google.com/googlepixelwatch/answer/13889549?hl=en
         publisher: Google Pixel Watch Help
         kind: primary
@@ -80,7 +89,10 @@ changes:
           All of those still worked for Fitbit Premium, and then for Google Health Premium users on the
           Pixel Watch 2 or 3 LTE models, as long as the watch didn't have a Bluetooth or cellular plan
           connected.
+    corrections:
+      - date: 2026-12-15
+        what: Added the 30-day transition Google's help page gives after 12 December.
     added: 2026-12-13
-    updated: 2026-12-13
+    updated: 2026-12-15
     sources_checked: 2026-12-13
-    status_checked: 2026-12-13
+    status_checked: 2026-12-15
