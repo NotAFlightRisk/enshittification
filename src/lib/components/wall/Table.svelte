@@ -197,8 +197,12 @@
       width: 2.25rem;
     }
 
-    .ticks li:nth-child(even) b {
-      visibility: hidden;
+    .ticks li:nth-child(even) {
+      border-left-color: transparent;
+
+      & b {
+        visibility: hidden;
+      }
     }
   }
 </style>
