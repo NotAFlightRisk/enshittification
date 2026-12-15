@@ -1,0 +1,107 @@
+service: harvest
+name: Harvest
+company: bending-spoons
+url: https://www.getharvest.com
+wikipedia: https://en.wikipedia.org/wiki/Harvest_(software)
+
+changes:
+  - id: usage-based-pricing
+    date: 2026-08-13
+    date_kind: reported
+    category: price-rise
+    title: Harvest switches to usage-based pricing, raising some bills by up to 1,500%
+    what_changed: >-
+      Bloomberg Law reported on 13 August 2026 that Harvest had told a freelancer his annual
+      subscription would renew at $2,547.60, up from $211.20. The BBC reported a week later that
+      customers were finding out about Harvest's new usage-based pricing as their subscriptions came
+      up for renewal. Harvest used to charge a flat monthly fee for each user, and now also charges
+      for active projects, clients and tasks, and for the revenue invoiced through it. One UK
+      consultancy's monthly bill went from $130 to $2,110, and one person in the US said their
+      annual charge went from $2,800 to $23,000.
+    before: A flat monthly fee for each user
+    after: A fee for each user, plus charges for active projects, clients, tasks and invoiced revenue
+    user_impact: >-
+      Some customers, a freelancer among them, were told their renewal would cost many times what
+      they'd paid, and could switch plans, ask Harvest for a lower price or leave.
+    company_said: >-
+      Harvest told the BBC that customers on outdated legacy plans, some dating back to 2011, faced
+      larger increases because the product had become significantly more powerful, and that it emails
+      customers 30 days and again 10 days before renewal.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.bbc.com/news/articles/clyq011414eo
+        publisher: BBC News
+        kind: press
+        published: 2026-08-20
+        archive: https://web.archive.org/web/20261121071715/https://www.bbc.com/news/articles/clyq011414eo
+        quote: >-
+          Richard Haldenby, head of UK consultancy firm Salentis, told the BBC his monthly bill had risen from $130 (£95.50) to $2,110.
+      - url: https://www.bbc.com/news/articles/clyq011414eo
+        publisher: BBC News
+        kind: press
+        published: 2026-08-20
+        archive: https://web.archive.org/web/20261121071715/https://www.bbc.com/news/articles/clyq011414eo
+        quote: >-
+          with one person in the US saying their annual charge went from $2,800 to $23,000
+      - url: https://www.bbc.com/news/articles/clyq011414eo
+        publisher: BBC News
+        kind: press
+        published: 2026-08-20
+        archive: https://web.archive.org/web/20261121071715/https://www.bbc.com/news/articles/clyq011414eo
+        quote: >-
+          Until the change, businesses paid a flat monthly fee for each user.
+      - url: https://www.bbc.com/news/articles/clyq011414eo
+        publisher: BBC News
+        kind: press
+        published: 2026-08-20
+        archive: https://web.archive.org/web/20261121071715/https://www.bbc.com/news/articles/clyq011414eo
+        quote: >-
+          Under the new usage-based pricing model, businesses can also be charged according to the number of active projects, clients and tasks they have - as well as the amount of revenue they invoice through the platform.
+      - url: https://www.bbc.com/news/articles/clyq011414eo
+        publisher: BBC News
+        kind: press
+        published: 2026-08-20
+        archive: https://web.archive.org/web/20261121071715/https://www.bbc.com/news/articles/clyq011414eo
+        quote: >-
+          Many businesses who pay annually are only now finding out about the increase, as their payment is now coming up for renewal.
+      - url: https://www.bbc.com/news/articles/clyq011414eo
+        publisher: BBC News
+        kind: press
+        published: 2026-08-20
+        archive: https://web.archive.org/web/20261121071715/https://www.bbc.com/news/articles/clyq011414eo
+        quote: >-
+          legacy plans, some dating back to 2011, faced larger price increases
+      - url: https://www.bbc.com/news/articles/clyq011414eo
+        publisher: BBC News
+        kind: press
+        published: 2026-08-20
+        archive: https://web.archive.org/web/20261121071715/https://www.bbc.com/news/articles/clyq011414eo
+        quote: >-
+          customers are notified "30 days" by email and then "10 days before their renewal date"
+      - url: https://news.bloomberglaw.com/ip-law/bending-spoons-customers-decry-outrageous-app-price-hikes
+        publisher: Bloomberg Law
+        kind: press
+        published: 2026-08-13
+        archive: https://web.archive.org/web/20261215114137/https://news.bloomberglaw.com/ip-law/bending-spoons-customers-decry-outrageous-app-price-hikes
+        quote: >-
+          His freelance business last paid $211.20 for an annual subscription.
+      - url: https://news.bloomberglaw.com/ip-law/bending-spoons-customers-decry-outrageous-app-price-hikes
+        publisher: Bloomberg Law
+        kind: press
+        published: 2026-08-13
+        archive: https://web.archive.org/web/20261215114137/https://news.bloomberglaw.com/ip-law/bending-spoons-customers-decry-outrageous-app-price-hikes
+        quote: >-
+          the company notified Martin that the subscription would renew at a higher price — a twelvefold
+          jump to $2,547.60
+      - url: https://support.getharvest.com/hc/en-us/articles/31447072608397-Information-about-pricing-plans
+        publisher: Harvest Help Center
+        kind: primary
+        published: 2026-12-14
+        archive: https://web.archive.org/web/20261215114054/https://support.getharvest.com/hc/en-us/articles/31447072608397-Information-about-pricing-plans
+        quote: >-
+          With Flex you pay a per-seat rate plus usage-based charges calculated on your prior billing period's activity: active projects, active clients, active tasks, and invoicing.
+    added: 2026-12-15
+    updated: 2026-12-15
+    sources_checked: 2026-12-15
+    status_checked: 2026-12-15
