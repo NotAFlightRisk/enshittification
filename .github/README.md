@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-<a href="https://enshittification.peng.ly/"><img src="screenshot.png" width="540" alt="The home page, with a caution sign saying big tech gets worse after you sign up, a counter of days since it last made something worse, and the incident log month by month" /></a>
+<a href="https://enshittification.peng.ly/"><img src="screenshot.png" width="540" alt="The home page, with the days since big tech last made something worse, the longest streak in five years, and the worst changes lately" /></a>
 <a href="https://enshittification.peng.ly/"><img src="screenshot-phone.png" width="246" alt="The same page on a phone" /></a>
 </p>
 
@@ -24,11 +24,11 @@
 
 ## About
 
-When a service you use gets worse, the question you type has a date in it: "when did YouTube add unskippable ads", "Spotify price history". This answers it. There's a page per change that opens with the date, a timeline per service, a price history per paid plan with inflation alongside, and a [price league](https://enshittification.peng.ly/prices) of which subscriptions have gone up most since 2020.
+When a service you use gets worse, the question you type has a date in it: "when did YouTube add unskippable ads", "Spotify price history". This answers it. There's a page per change that opens with the date, a timeline per service, a price history per paid plan with inflation alongside, and a [price league](https://enshittification.peng.ly/prices) of which subscriptions have gone up most since 2020. [The wall](https://enshittification.peng.ly/the-wall) puts every service in one table you can filter by kind, how bad, year or owner, and [your bill](https://enshittification.peng.ly/bill) adds up what your own subscriptions cost now against any year since 2010.
 
 Every entry is written from its sources, and every source has a quote and an archived copy in the Wayback Machine. A script checks each quote really is in its source, and that every number in an entry turns up in one of them, on every pull request and again every four weeks.
 
-Each change is graded 1 to 5 by how badly it hit people, and shown as caution, warning or danger, but there's no total score. The signs on the wall are what's been logged so far.
+Each change is graded 1 to 5 by how badly it hit people, and shown as caution, warning or danger, but there's no total score to quote. The wall only uses the grades to put the worst at the top.
 
 ---
 
