@@ -1,0 +1,95 @@
+service: wetransfer
+name: WeTransfer
+company: bending-spoons
+url: https://wetransfer.com
+wikipedia: https://en.wikipedia.org/wiki/WeTransfer
+
+changes:
+  - id: free-monthly-cap
+    date: 2024-12-16
+    date_kind: announced
+    category: paywall
+    title: WeTransfer limits its free plan to 10 transfers and 3GB a month
+    question: When did WeTransfer start limiting free transfers?
+    what_changed: >-
+      WeTransfer said on 16 December 2024 that its free plan would be limited to 10 transfers and 3GB
+      of files a month, for existing and new users from mid-December. WeTransfer called it the
+      introduction of monthly limits for the Free plan. Free users could now send files up to 3GB
+      instead of 2GB, and got password protection, portals, reviews and file requests. Its help
+      centre now counts the limit as 10 transfers or 3GB in any rolling 30-day period.
+    before: Free transfers of up to 2GB, with no monthly limit
+    after: 10 transfers or 3GB in any 30 days
+    user_impact: >-
+      Free users who sent more than 10 transfers or 3GB a month had to wait for their allowance to
+      come back or pay. The new $6.99 a month Starter plan raised the 3GB to 300GB but kept the 10
+      transfers, and Ultimate had no limit.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: >-
+          Going forward, free users can complete up to 10 transfers and share up to 3GB-worth of
+          files every month.
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: >-
+          These new plans are available starting mid-December 2024 for all existing and new
+          customers.
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: the introduction of monthly limits for the Free plan
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: You can now send files up to 3GB in size (increased from 2GB).
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: >-
+          These include unlimited portals, reviews, and file requests and password protection for
+          every transfer.
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: at just $6.99 per month, it's our most affordable plan ever
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: >-
+          In addition to 10 monthly transfers and the many advanced features included in the Free
+          plan, Starter includes a higher monthly upload limit (300GB vs 3GB in the Free plan).
+      - url: https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        publisher: WeTransfer
+        kind: primary
+        published: 2024-12-16
+        archive: https://web.archive.org/web/20241217191923/https://wetransfer.com/blog/story/2025-wetransfer-plans-remix-see-our-latest-plans
+        quote: Ultimate has all the perks and unlimited freedom that came with the former Premium plan.
+      - url: https://wetransfer.com/help-center/subscriptions/plan-limits
+        publisher: WeTransfer Help Center
+        kind: primary
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261209124821/https://wetransfer.com/help-center/subscriptions/plan-limits
+        quote: >-
+          Free — send up to 10 transfers (or 3 GB total) in any 30-day rolling window.
+    added: 2026-12-15
+    updated: 2026-12-15
+    sources_checked: 2026-12-15
+    status_checked: 2026-12-15
