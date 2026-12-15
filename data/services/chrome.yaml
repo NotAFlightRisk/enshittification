@@ -193,10 +193,18 @@ changes:
           This decision by Google is going to affect Arch's chromium package a bit earlier, on March
           2, when Chromium 89 gets released. We know for sure that data syncing will stop working
           (passwords, bookmarks, etc.).
+      - url: https://www.chromium.org/developers/how-tos/api-keys/
+        publisher: The Chromium Projects
+        kind: primary
+        published: 2026-12-08
+        archive: https://web.archive.org/web/20261208193856/https://www.chromium.org/developers/how-tos/api-keys/
+        quote: >-
+          for security and privacy reasons the generation of this OAuth 2.0 token is restricted.
+          This means that signing in to Chromium is restricted
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-15
 
   - id: privacy-sandbox-topics
     date: 2023-09-07
@@ -233,8 +241,8 @@ changes:
         - url: https://privacysandbox.google.com/overview/status
           publisher: Privacy Sandbox (Google)
           kind: primary
-          published: 2026-11-20
-          archive: https://web.archive.org/web/20261120131155/https://privacysandbox.google.com/overview/status
+          published: 2026-12-15
+          archive: https://web.archive.org/web/20261215162738/https://privacysandbox.google.com/overview/status
           quote: Topics Deprecated and removed from Chrome.
     sources:
       - url: https://privacysandbox.com/news/privacy-sandbox-for-the-web-reaches-general-availability
@@ -258,7 +266,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-15
 
   - id: manifest-v2-phase-out
     date: 2024-10
