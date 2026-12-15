@@ -4,6 +4,74 @@ company: storj
 url: https://www.storj.io
 
 changes:
+  - id: free-tier-ends
+    date: 2024-02-26
+    date_kind: announced
+    effective: 2024-04-01
+    category: paywall
+    title: Storj ends its free tier, telling free users to upgrade or have their accounts frozen
+    what_changed: >-
+      Storj said on 26 February 2024 that it would end its free tier on 1 April 2024. Free tier users
+      had until 31 March to upgrade to a Pro account or move their data off before their accounts
+      were frozen, and Pro accounts stopped getting the free tier coupon. Storj's pricing page offered
+      a 30-day free trial instead.
+    before: 'Free tier: 25 GB of storage, 25 GB of egress a month'
+    after: A 30-day free trial, then a Pro account
+    user_impact: >-
+      Free tier users had to pay for a Pro account, or move their data off before their accounts were
+      frozen, and Pro customers lost the free tier coupon.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://forum.storj.io/t/discontinuation-of-the-storj-free-tier/25332
+        publisher: Storj Forum
+        kind: primary
+        published: 2024-02-26
+        archive: https://web.archive.org/web/20240308234407/https://forum.storj.io/t/discontinuation-of-the-storj-free-tier/25332
+        quote: >-
+          Current users of the Free Tier have from now until March 31 to upgrade to a Pro Account to
+          continue using Storj.
+      - url: https://forum.storj.io/t/discontinuation-of-the-storj-free-tier/25332
+        publisher: Storj Forum
+        kind: primary
+        published: 2024-02-26
+        archive: https://web.archive.org/web/20240308234407/https://forum.storj.io/t/discontinuation-of-the-storj-free-tier/25332
+        quote: >-
+          For users who already have a Pro Account, they will no longer receive the Free Tier
+          coupon.
+      - url: https://forum.storj.io/t/discontinuation-of-the-storj-free-tier/25332
+        publisher: Storj Forum
+        kind: primary
+        published: 2024-02-26
+        archive: https://web.archive.org/web/20240308234407/https://forum.storj.io/t/discontinuation-of-the-storj-free-tier/25332
+        quote: >-
+          We are encouraging users who do not want to upgrade to a Pro Account to migrate any data
+          off Storj before their accounts are frozen.
+      - url: https://www.storj.io/pricing
+        publisher: Storj
+        kind: primary
+        published: 2024-04-08
+        archive: https://web.archive.org/web/20240408083134/https://www.storj.io/pricing
+        quote: 'NOTE: The Storj Free Tier is being deprecated on April 1, 2024.'
+      - url: https://www.storj.io/pricing
+        publisher: Storj
+        kind: pricing-page
+        published: 2024-04-08
+        archive: https://web.archive.org/web/20240408083134/https://www.storj.io/pricing
+        quote: Experience and test our cloud object storage completely free for 30 days.
+      - url: https://www.storj.io/pricing
+        publisher: Storj
+        kind: pricing-page
+        published: 2024-02-01
+        archive: https://web.archive.org/web/20240201191248/https://www.storj.io/pricing
+        quote: >-
+          Experience and test our distributed cloud storage for free. Discover a better way to store
+          and access your data. Storage limit 25 GB Egress limit per month 25 GB
+    added: 2026-12-15
+    updated: 2026-12-15
+    sources_checked: 2026-12-15
+    status_checked: 2026-12-15
+
   - id: legacy-pricing-ends
     date: 2026-06
     date_kind: announced
