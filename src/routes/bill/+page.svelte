@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
   import { SvelteSet } from 'svelte/reactivity';
+  import { afterNavigate } from '$app/navigation';
   import Crumbs from '#lib/components/Crumbs.svelte';
   import Seo from '#lib/components/Seo.svelte';
   import Controls from '#lib/components/bill/Controls.svelte';
@@ -40,10 +40,12 @@
     remember();
   }
 
-  onMount(() => {
+  afterNavigate(({ type, shallow }) => {
+    if (type === 'goto' && shallow) return;
     const asked = fromQuery(location.search, data.plans, data.years);
-    region = asked.region ?? region;
+    region = asked.region ?? 'US';
     year = asked.year ?? startYear(data.years);
+    picked.clear();
     for (const key of asked.plans ?? []) picked.add(key);
   });
 </script>
