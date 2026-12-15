@@ -1,0 +1,68 @@
+service: galaxy-z
+name: Samsung Galaxy Z
+company: samsung
+url: https://www.samsung.com/us/smartphones/galaxy-z/
+
+changes:
+  - id: screen-protector-fee
+    date: 2026-12-01
+    date_kind: effective
+    category: paywall
+    title: Samsung ends free screen protector swaps on Galaxy Z foldables and charges $39
+    question: When did Samsung start charging to replace Galaxy Z screen protectors?
+    what_changed: >-
+      Samsung started charging $39 plus tax to replace the inner screen protector on a Galaxy Z
+      foldable in the US on 1 December 2026. Its promotion had given buyers a free replacement within
+      12 months of purchase, with later ones at $19.99 plus tax, and the new fee covers replacements
+      done from that date on phones bought before it too.
+    before: A free replacement within 12 months, then $19.99 plus tax
+    after: $39 plus tax for every replacement
+    user_impact: >-
+      Galaxy Z owners in the US, who Samsung advises not to remove or apply the screen protector
+      themselves, pay $39 plus tax for each replacement, including those still in their first year.
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.samsung.com/us/support/service/galaxy-z-screen-protector-replacement/
+        publisher: Samsung Support
+        kind: primary
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201141952/https://www.samsung.com/us/support/service/galaxy-z-screen-protector-replacement/
+        quote: Starting December 1, 2026, replacements will cost $39.00 + tax.
+      - url: https://www.samsung.com/us/support/service/z-screen-protector-promo/
+        publisher: Samsung Support
+        kind: primary
+        published: 2026-09-14
+        archive: https://web.archive.org/web/20260914013504/https://www.samsung.com/us/support/service/z-screen-protector-promo/
+        quote: >-
+          the promotion covers the re-application of a new screen protector within 12 months of
+          purchase at no charge, with subsequent applications available at $19.99
+      - url: https://www.samsung.com/us/support/service/galaxy-z-screen-protector-replacement/
+        publisher: Samsung Support
+        kind: primary
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201141952/https://www.samsung.com/us/support/service/galaxy-z-screen-protector-replacement/
+        quote: >-
+          we recommend having an authorized specialist with the proper equipment to align and apply
+          the screen protector without causing any damage to the display
+      - url: https://www.droid-life.com/2026/11/30/samsung-screen-protector-replacement-fee/
+        publisher: Droid Life
+        kind: press
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261202071938/https://www.droid-life.com/2026/11/30/samsung-screen-protector-replacement-fee/
+        quote: >-
+          For services performed on or after December 1, 2026, screen protector replacement for
+          Galaxy Z Series devices will be subject to a service fee of $39.00 + tax.
+      - url: https://9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261215160844/https://9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends/
+        quote: >-
+          The policy change applies to all users, including those who already bought a Galaxy
+          foldable
+    added: 2026-12-15
+    updated: 2026-12-15
+    sources_checked: 2026-12-15
+    status_checked: 2026-12-15
