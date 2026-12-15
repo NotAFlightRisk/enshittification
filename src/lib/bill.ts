@@ -67,8 +67,8 @@ export const usualYear = yearOf(baseline);
 export const startYear = (years: number[]) =>
   years.includes(usualYear) ? usualYear : years.at(-1)!;
 
-/** One row per service matching a search, popular ones first and everything else A-Z */
-export function sections(plans: Plan[], search = '') {
+/** One row per service matching a search, popular ones by their rise since a year, the rest A-Z */
+export function sections(plans: Plan[], year: number, search = '') {
   const needle = search.trim().toLowerCase();
   const hits = plans.filter(({ serviceName, name }) =>
     `${serviceName} ${name}`.toLowerCase().includes(needle)
@@ -79,10 +79,14 @@ export function sections(plans: Plan[], search = '') {
     plans: list
   }));
   const rank = (id: string) => popular.indexOf(id);
+  const rise = ({ plans }: Row) =>
+    Math.max(...plans.map(({ now, then }) => (then[year] ? now / then[year].price : 0)));
   return [
     {
       name: 'Popular',
-      rows: rows.filter(({ id }) => rank(id) >= 0).sort((a, b) => rank(a.id) - rank(b.id))
+      rows: rows
+        .filter(({ id }) => rank(id) >= 0)
+        .sort((a, b) => rise(b) - rise(a) || rank(a.id) - rank(b.id))
     },
     {
       name: 'Everything else',

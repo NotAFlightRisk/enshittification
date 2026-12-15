@@ -29,7 +29,7 @@
     </button>
   </th>
   <td class="num total">{changes.length}</td>
-  {#each ['danger', 'warning'] as const as level (level)}
+  {#each ['brutal', 'shitty'] as const as level (level)}
     <td class="num level">
       {#if levels[level]}<b data-level={level}>{levels[level]}</b>{/if}
     </td>

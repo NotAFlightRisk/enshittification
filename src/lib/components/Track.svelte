@@ -95,7 +95,7 @@
       scale: 1.3;
     }
 
-    [data-level='caution'] & {
+    [data-level='annoying'] & {
       width: 3px;
       height: calc(var(--mark) * 1.3);
       border: 0;

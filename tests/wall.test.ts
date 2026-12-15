@@ -55,7 +55,7 @@ describe('read', () => {
   });
 
   it('round-trips through write', () => {
-    const search = '?kind=ads,paywall&level=danger&q=tube+ads&sort=az&open=tube';
+    const search = '?kind=ads,paywall&level=brutal&q=tube+ads&sort=az&open=tube';
     expect(write(read(search, known))).toBe(search);
     expect(write({ picked: blank(), text: '  ', sort: 'worst', open: [] })).toBe('');
   });
@@ -66,7 +66,7 @@ describe('narrow', () => {
     const picked = { ...blank(), kind: ['paywall'] };
     const shown = narrow(rows, picked, '', today);
     expect(shown.map(({ row }) => row.id)).toEqual(['tube']);
-    expect(shown[0]).toMatchObject({ early: 1, points: 8, levels: { danger: 1 } });
+    expect(shown[0]).toMatchObject({ early: 1, points: 8, levels: { brutal: 1 } });
   });
 
   it('matches every search word across name, owner and title', () => {
@@ -90,9 +90,9 @@ describe('order and tally', () => {
   });
 
   it('counts each facet as if its own picks were clear', () => {
-    const counts = tally(rows, { ...blank(), kind: ['paywall'], level: ['danger'] }, '');
+    const counts = tally(rows, { ...blank(), kind: ['paywall'], level: ['brutal'] }, '');
     expect(counts.kind.get('ads')).toBe(1);
-    expect(counts.level.get('caution')).toBeUndefined();
+    expect(counts.level.get('annoying')).toBeUndefined();
     expect(counts.owner.get('giant')).toBe(1);
     expect(counts.owner.get('small')).toBeUndefined();
   });

@@ -3,9 +3,9 @@
 </script>
 
 <ul class="key" aria-label="Key">
-  <li title={levels.danger.means}><span class="mark" data-level="danger"></span>Danger</li>
-  <li title={levels.warning.means}><span class="mark" data-level="warning"></span>Warning</li>
-  <li title={levels.caution.means}><span class="tick"></span>Caution</li>
+  <li title={levels.brutal.means}><span class="mark" data-level="brutal"></span>Brutal</li>
+  <li title={levels.shitty.means}><span class="mark" data-level="shitty"></span>Shitty</li>
+  <li title={levels.annoying.means}><span class="tick"></span>Annoying</li>
   <li><span class="mark hollow"></span>Reversed or only tested</li>
   <li><span class="mark ahead"></span>Not in force yet</li>
 </ul>

@@ -28,7 +28,7 @@ When a service you use gets worse, the question you type has a date in it: "when
 
 Every entry is written from its sources, and every source has a quote and an archived copy in the Wayback Machine. A script checks each quote really is in its source, and that every number in an entry turns up in one of them, on every pull request and again every four weeks.
 
-Each change is graded 1 to 5 by how badly it hit people, and shown as caution, warning or danger, but there's no total score to quote. The wall only uses the grades to put the worst at the top.
+Each change is graded 1 to 5 by how badly it hit people, and shown as annoying, shitty or brutal, but there's no total score to quote. The wall only uses the grades to put the worst at the top.
 
 ---
 

@@ -22,7 +22,7 @@
   const busiest = $derived(Math.max(1, ...years.map((year) => countOf('year', year))));
   const groups = $derived([
     { facet: 'kind', legend: 'Kind', ids: Object.keys(categories) },
-    { facet: 'level', legend: 'Level', ids: ['danger', 'warning', 'caution'] },
+    { facet: 'level', legend: 'Level', ids: ['brutal', 'shitty', 'annoying'] },
     { facet: 'status', legend: 'Status', ids: Object.keys(statuses) },
     { facet: 'year', legend: 'Year', ids: years }
   ] satisfies { facet: Facet; legend: string; ids: string[] }[]);

@@ -19,6 +19,7 @@
   --warning: #ff7a00;
   --danger: #d42a1a;
   --on-danger: #fff;
+  --good: light-dark(#17692f, #4ac26b);
   --focus: light-dark(#000, var(--caution));
   --highlight: color-mix(in srgb, var(--caution) 20%, var(--paper));
   --tape: repeating-linear-gradient(-45deg, var(--caution) 0 0.5rem, var(--edge) 0 1rem);
@@ -144,15 +145,15 @@ a {
   --on-level: var(--edge);
 }
 
-[data-level='caution'] {
+[data-level='annoying'] {
   --level: var(--caution);
 }
 
-[data-level='warning'] {
+[data-level='shitty'] {
   --level: var(--warning);
 }
 
-[data-level='danger'] {
+[data-level='brutal'] {
   --level: var(--danger);
   --on-level: var(--on-danger);
 }

@@ -89,7 +89,7 @@ export function narrow(rows: Row[], picked: Picked, text: string, today: string)
       (change) => misses(change, row, picked, query)?.length === 0
     );
     if (!changes.length) return [];
-    const levels: Record<Level, number> = { caution: 0, warning: 0, danger: 0 };
+    const levels: Record<Level, number> = { annoying: 0, shitty: 0, brutal: 0 };
     for (const { severity } of changes) levels[levelOf(severity)]++;
     return {
       row,

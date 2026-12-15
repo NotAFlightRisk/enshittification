@@ -28,7 +28,7 @@
 
   const plans = $derived(data.plans.filter((plan) => plan.region === region));
   const chosen = $derived(plans.filter(({ key }) => picked.has(key)));
-  const groups = $derived(sections(plans, search));
+  const groups = $derived(sections(plans, year, search));
   const sums = $derived(totals(chosen, year));
   const currency = $derived(currencies[region]);
 

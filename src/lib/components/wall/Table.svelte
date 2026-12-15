@@ -27,7 +27,7 @@
       <tr>
         <th scope="col" class="service" aria-sort={sorted('az')}>Service</th>
         <th scope="col" class="num total" aria-sort={sorted('most')}>Changes</th>
-        {#each ['danger', 'warning'] as const as level (level)}
+        {#each ['brutal', 'shitty'] as const as level (level)}
           <th scope="col" class="level" title={levels[level].name}>
             <span class="swatch" data-level={level}></span>
             <span class="visually-hidden">{levels[level].name}</span>

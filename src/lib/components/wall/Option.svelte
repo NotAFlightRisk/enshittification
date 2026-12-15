@@ -27,7 +27,7 @@
   {#if facet === 'kind'}
     <Pictogram kind={id as Category} />
   {:else if facet === 'level'}
-    <span class={id === 'caution' ? 'tick' : 'swatch'} data-level={id}></span>
+    <span class={id === 'annoying' ? 'tick' : 'swatch'} data-level={id}></span>
   {/if}
   <span class="name">{name}</span>
   {#if share !== undefined}

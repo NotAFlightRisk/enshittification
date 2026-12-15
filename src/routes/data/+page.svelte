@@ -44,8 +44,8 @@
 <section class="prose">
   <h2>Downloads</h2>
   <ul>
-    <li><a href="/api/changes.json">changes.json</a>: every change with its sources, plans and prices</li>
-    <li><a href="/api/changes.csv">changes.csv</a>: one row per change, for a spreadsheet</li>
+    <li><a href="/api/changes.json" data-sveltekit-reload>changes.json</a>: every change with its sources, plans and prices</li>
+    <li><a href="/api/changes.csv" data-sveltekit-reload>changes.csv</a>: one row per change, for a spreadsheet</li>
     <li>
       <a href={site.huggingface} rel="external">Hugging Face</a>: changes, sources, prices, services and companies,
       a CSV each

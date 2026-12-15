@@ -83,7 +83,7 @@
       </div>
       <div>
         <dt>Status</dt>
-        <dd>{statuses[entry.status]}</dd>
+        <dd class:reversed={entry.status === 'reversed'}>{statuses[entry.status]}</dd>
       </div>
       <div>
         <dt>Where</dt>
@@ -262,6 +262,11 @@
 
     & summary {
       cursor: pointer;
+    }
+
+    & .reversed {
+      color: var(--good);
+      font-weight: 700;
     }
   }
 

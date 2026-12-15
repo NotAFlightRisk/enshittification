@@ -42,7 +42,7 @@
     <li><a href="/data">Data (CC BY 4.0)</a></li>
     <li><a href="/corrections">Corrections</a></li>
     <li><a href="/about">How it's made</a></li>
-    <li><a href="/feed.xml">Atom feed</a></li>
+    <li><a href="/feed.xml" data-sveltekit-reload>Atom feed</a></li>
     <li><a href={site.repo} rel="external">Source on GitHub</a></li>
   </ul>
 </footer>

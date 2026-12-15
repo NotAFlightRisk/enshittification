@@ -5,7 +5,7 @@ import { isHollow, levelOf, line, type Entry, type Line } from '#lib/data/types.
 const resets = {
   'price-rise': ({ category }: Entry) => category === 'price-rise',
   ads: ({ category }: Entry) => category === 'ads',
-  loss: ({ severity, status }: Entry) => levelOf(severity) === 'danger' && !isHollow(status)
+  loss: ({ severity, status }: Entry) => levelOf(severity) === 'brutal' && !isHollow(status)
 };
 
 export type Reset = keyof typeof resets;

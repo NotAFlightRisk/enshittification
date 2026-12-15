@@ -42,7 +42,7 @@
       <p class="tags">
         {#if serious}<em>{level}</em>{/if}
         {#if showStatus && change.status !== 'in-force'}
-          <span>{statuses[change.status]}</span>
+          <span class:reversed={change.status === 'reversed'}>{statuses[change.status]}</span>
         {/if}
       </p>
     </li>
@@ -124,6 +124,11 @@
     & span {
       border: var(--thin) solid var(--ink-soft);
       color: var(--ink-soft);
+
+      &.reversed {
+        border-color: var(--good);
+        color: var(--good);
+      }
     }
   }
 

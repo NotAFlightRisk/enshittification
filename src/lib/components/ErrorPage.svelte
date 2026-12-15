@@ -14,7 +14,7 @@
 />
 
 <section class="gone">
-  <Sign level={missing ? 'warning' : 'danger'}>
+  <Sign level={missing ? 'shitty' : 'brutal'}>
     <h1>
       {missing
         ? 'This page has been removed to improve your experience'

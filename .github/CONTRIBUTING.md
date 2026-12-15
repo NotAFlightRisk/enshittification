@@ -41,7 +41,7 @@ Give every change a `severity` from 1 to 5, which is how bad it was for the peop
 - `4` lost something people relied on, like the third-party apps they used cut off, or a feed or API their tools were built on shut down
 - `5` critical, like something people bought turned into e-waste, or a service millions relied on switched off
 
-The sign's colour comes from the grade: 1 and 2 are caution, 3 is warning, and 4 and 5 are danger, which lead the homepage.
+The sign's colour comes from the grade: 1 and 2 are annoying, 3 is shitty, and 4 and 5 are brutal, which lead the homepage.
 
 Titles say what happened in plain words with no adjectives ("YouTube hides the public dislike count", not "YouTube kills dislikes"). Keep the jokes for the issues.
 

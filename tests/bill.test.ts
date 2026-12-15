@@ -21,14 +21,22 @@ const brit = plan('netflix/standard-uk', 11, { 2020: null }, { region: 'UK', cur
 
 describe('bill', () => {
   it('puts popular services first and the rest A-Z', () => {
-    const [top, rest] = sections([zed, acme, flix]);
+    const [top, rest] = sections([zed, acme, flix], 2020);
     expect(top).toMatchObject({ name: 'Popular', rows: [{ id: 'netflix' }] });
     expect(rest.rows.map(({ id }) => id)).toEqual(['acme', 'zed']);
   });
 
+  it('leads popular with what was around that year, biggest rise first', () => {
+    const fresh = plan('netflix/new-us', 20, { 2020: null });
+    const spot = plan('spotify/premium-us', 15, { 2020: { price: 12 } });
+    const mouse = plan('disney-plus/basic-us', 15, { 2020: { price: 5 } });
+    const [top] = sections([fresh, spot, mouse], 2020);
+    expect(top.rows.map(({ id }) => id)).toEqual(['disney-plus', 'spotify', 'netflix']);
+  });
+
   it('filters rows by service or plan name', () => {
-    expect(sections([zed, acme, flix], ' PRO ')).toMatchObject([{ rows: [{ id: 'acme' }] }]);
-    expect(sections([zed], 'nothing')).toEqual([]);
+    expect(sections([zed, acme, flix], 2020, ' PRO ')).toMatchObject([{ rows: [{ id: 'acme' }] }]);
+    expect(sections([zed], 2020, 'nothing')).toEqual([]);
   });
 
   it('adds up a year then and now, leaving out plans that did not exist', () => {

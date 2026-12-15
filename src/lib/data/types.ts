@@ -11,18 +11,18 @@ export const categories = {
 } as const;
 
 export const levels = {
-  caution: { name: 'Caution', means: 'An annoyance, but you can live with it' },
-  warning: { name: 'Warning', means: 'Made a lot worse, but you can still use it' },
-  danger: { name: 'Danger', means: 'Took away something people paid for or relied on' }
+  annoying: { name: 'Annoying', means: 'An annoyance, but you can live with it' },
+  shitty: { name: 'Shitty', means: 'Made a lot worse, but you can still use it' },
+  brutal: { name: 'Brutal', means: 'Took away something people paid for or relied on' }
 } as const;
 
 /** Each change is graded 1 to 5, and its sign shows the level that grade falls in */
 export const severities = {
-  1: 'caution',
-  2: 'caution',
-  3: 'warning',
-  4: 'danger',
-  5: 'danger'
+  1: 'annoying',
+  2: 'annoying',
+  3: 'shitty',
+  4: 'brutal',
+  5: 'brutal'
 } as const;
 
 export const statuses = {
@@ -67,9 +67,9 @@ export const isHollow = (status: Status) => status === 'reversed' || status === 
 
 export const levelOf = (severity: Severity) => severities[severity];
 
-/** Warning or danger, and not since reversed or only tested */
+/** Shitty or brutal, and not since reversed or only tested */
 export const isSerious = ({ severity, status }: Pick<Entry, 'severity' | 'status'>) =>
-  levelOf(severity) !== 'caution' && !isHollow(status);
+  levelOf(severity) !== 'annoying' && !isHollow(status);
 
 export interface Source {
   url: string;

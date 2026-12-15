@@ -28,9 +28,9 @@ const colour = { ground: '#e6e6e1', ink: '#000', soft: '#4a4a45', line: '#b8b8b1
 const condensed = { fontFamily: 'Barlow Condensed', fontWeight: 700 };
 const blank = { plate: '#fff', ink: '#000' };
 const level: Record<Level, typeof blank> = {
-  caution: { plate: '#ffc400', ink: '#000' },
-  warning: { plate: '#ff7a00', ink: '#000' },
-  danger: { plate: '#d42a1a', ink: '#fff' }
+  annoying: { plate: '#ffc400', ink: '#000' },
+  shitty: { plate: '#ff7a00', ink: '#000' },
+  brutal: { plate: '#d42a1a', ink: '#fff' }
 };
 
 type Child = Node | string | false | undefined;
@@ -265,7 +265,7 @@ function priceImage(id: string) {
         `${money(first.price, plan.currency)} in ${yearOf(first.date)}`
       ),
       div({ fontSize: 92 }, `${money(last.price, plan.currency)} now`),
-      div({ fontSize: 48, color: level.danger.plate }, percent(last.price / first.price - 1))
+      div({ fontSize: 48, color: level.brutal.plate }, percent(last.price / first.price - 1))
     )
   );
 }
