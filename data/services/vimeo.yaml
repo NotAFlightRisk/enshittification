@@ -1,0 +1,106 @@
+service: vimeo
+name: Vimeo
+company: bending-spoons
+url: https://vimeo.com
+wikipedia: https://en.wikipedia.org/wiki/Vimeo
+
+changes:
+  - id: studio-plan-required
+    date: 2026-09-04
+    date_kind: reported
+    category: price-rise
+    title: Vimeo requires accounts it classes as businesses to use its $400 a month Studio plan
+    what_changed: >-
+      PetaPixel reported on 4 September 2026 that Vimeo had begun moving accounts it sees as business
+      users onto Studio, a $400 a month plan billed annually. Vimeo's Plan Usage Policy says accounts
+      used by or for a company, team, nonprofit or other organisation must use a business plan, and
+      that Vimeo may require an account to move. Customers are emailed 30 days before their renewal.
+    user_impact: >-
+      Accounts Vimeo classed as business users had to move to Studio, at $4,800 a year against $900
+      for Advanced, an individual plan, unless a support review found an individual plan still fit.
+    company_said: >-
+      Bending Spoons told PetaPixel that accounts with business characteristics under the Plan Usage
+      Policy had to be on Studio, and that this applied to less than 10% of paying customers.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        publisher: PetaPixel
+        kind: press
+        published: 2026-09-04
+        archive: https://web.archive.org/web/20260904213114/https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        quote: >-
+          Vimeo disagrees and has begun switching some users to a new, significantly more expensive
+          subscription tier at its own discretion.
+      - url: https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        publisher: PetaPixel
+        kind: press
+        published: 2026-09-04
+        archive: https://web.archive.org/web/20260904213114/https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        quote: It's $400 per month when billed annually.
+      - url: https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        publisher: PetaPixel
+        kind: press
+        published: 2026-09-04
+        archive: https://web.archive.org/web/20260904213114/https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        quote: >-
+          Advanced, which includes support for 10 users and 7TB of storage, is $75 per month when
+          billed as part of an annual subscription.
+      - url: https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        publisher: PetaPixel
+        kind: press
+        published: 2026-09-04
+        archive: https://web.archive.org/web/20260904213114/https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        quote: The jump from $900 a year to $4,800 per year is substantial
+      - url: https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        publisher: PetaPixel
+        kind: press
+        published: 2026-09-04
+        archive: https://web.archive.org/web/20260904213114/https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        quote: >-
+          Customers required to be on Studio have accounts with characteristics that classify them
+          as a business user under our Plan Usage Policy this applies to less than 10% of paying
+          customers
+      - url: https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        publisher: PetaPixel
+        kind: press
+        published: 2026-09-04
+        archive: https://web.archive.org/web/20260904213114/https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        quote: >-
+          Customers identified for the Studio plan are notified via email 30 days ahead of their
+          renewal
+      - url: https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        publisher: PetaPixel
+        kind: press
+        published: 2026-09-04
+        archive: https://web.archive.org/web/20260904213114/https://petapixel.com/2026/09/04/vimeo-can-decide-to-change-your-plan-and-force-you-to-pay-5x-more/
+        quote: >-
+          If, after review, an account is still eligible for an Individual plan, Vimeo will let
+          customers stick with their current option.
+      - url: https://vimeo.com/legal/policies/plan-usage
+        publisher: Vimeo
+        kind: primary
+        published: 2026-06-30
+        archive: https://web.archive.org/web/20260702184222/https://vimeo.com/legal/policies/plan-usage
+        quote: >-
+          Accounts used by or for a company, team, nonprofit, government entity, educational
+          institution, or other organization must use a plan in this category.
+      - url: https://vimeo.com/legal/policies/plan-usage
+        publisher: Vimeo
+        kind: primary
+        published: 2026-06-30
+        archive: https://web.archive.org/web/20260702184222/https://vimeo.com/legal/policies/plan-usage
+        quote: >-
+          Vimeo may determine which plans are available to your account or require you to transition
+          to a different plan based on the factors below.
+      - url: https://vimeo.com/blog/post/update-on-vimeo-plans
+        publisher: Vimeo
+        kind: primary
+        published: 2026-11-06
+        archive: https://web.archive.org/web/20261215113528/https://vimeo.com/blog/post/update-on-vimeo-plans
+        quote: >-
+          Accounts identified for business use aren’t allowed to use our new individual plans.
+    added: 2026-12-15
+    updated: 2026-12-15
+    sources_checked: 2026-12-15
+    status_checked: 2026-12-15
