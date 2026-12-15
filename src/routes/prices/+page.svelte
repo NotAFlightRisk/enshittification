@@ -68,8 +68,9 @@
             <td>{money(row.now, row.currency)}</td>
             <td class="rise" class:beyond={beyond(row)}>
               {percent(row.rise)}
-              {#if row.inflation !== undefined}<small>Inflation {percent(row.inflation)}</small
-                >{/if}
+              {#if row.inflation !== undefined}<small>
+                  Inflation {percent(row.inflation)}
+                </small>{/if}
             </td>
             <td class="chart"><RiseBar rise={row.rise} inflation={row.inflation} scale={max} /></td>
           </tr>

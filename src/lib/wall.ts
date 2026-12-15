@@ -25,7 +25,7 @@ export type Facet = (typeof facets)[number];
 export type Picked = Record<Facet, string[]>;
 export type Known = Record<Facet | 'open', string[]>;
 
-export const sorts = { worst: 'Worst', most: 'Most', latest: 'Latest', az: 'A–Z' } as const;
+export const sorts = { worst: 'Worst', most: 'Most', latest: 'Latest', az: 'A-Z' } as const;
 export type Sort = keyof typeof sorts;
 
 export interface State {

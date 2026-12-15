@@ -7,8 +7,9 @@
     changes,
     from,
     to,
-    axis = false
-  }: { changes: Line[]; from: number; to: number; axis?: boolean } = $props();
+    axis = false,
+    tabbable = true
+  }: { changes: Line[]; from: number; to: number; axis?: boolean; tabbable?: boolean } = $props();
 
   const span = $derived(to + 1 - from);
   const shown = $derived(changes.filter(({ date }) => yearFraction(date) >= from));
@@ -31,6 +32,7 @@
       >
         <a
           href={change.path}
+          tabindex={tabbable ? undefined : -1}
           aria-label="{shortDate(change.date)}, {level(change)}: {change.title}"
         >
           <span class="tip" aria-hidden="true">
@@ -44,7 +46,7 @@
   {#if axis}
     <ol class="axis" aria-hidden="true">
       {#each yearsBetween(from, to) as year (year)}
-        <li><span>{year}</span><span>’{String(year).slice(2)}</span></li>
+        <li><span>{year}</span><span>'{String(year).slice(2)}</span></li>
       {/each}
     </ol>
   {/if}
@@ -180,8 +182,12 @@
       }
     }
 
-    .dense .axis li:nth-child(even) span {
-      display: none;
+    .dense .axis li {
+      overflow: visible;
+
+      &:nth-child(even) span {
+        display: none;
+      }
     }
   }
 

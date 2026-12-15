@@ -20,6 +20,7 @@
   --danger: #d42a1a;
   --on-danger: #fff;
   --focus: light-dark(#000, var(--caution));
+  --highlight: color-mix(in srgb, var(--caution) 20%, var(--paper));
   --tape: repeating-linear-gradient(-45deg, var(--caution) 0 0.5rem, var(--edge) 0 1rem);
 
   --font-body: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;

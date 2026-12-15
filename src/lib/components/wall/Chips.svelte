@@ -33,7 +33,7 @@
     </li>
   {/each}
   {#if text.trim()}
-    <li><span class="query">“{text.trim()}”</span></li>
+    <li><span class="query">"{text.trim()}"</span></li>
   {/if}
   <li><button type="button" class="clear" onclick={clear}>Clear all</button></li>
 </ul>

@@ -31,9 +31,9 @@
                 />
                 <span>{planVariant(plan)}</span>
                 <span class="price">
-                  {money(plan.now, plan.currency)}<small aria-hidden="true"
-                    >/{perShort[plan.billing]}</small
-                  ><span class="visually-hidden">{perBilling[plan.billing]}</span>
+                  {money(plan.now, plan.currency)}<small aria-hidden="true">
+                    /{perShort[plan.billing]}
+                  </small><span class="visually-hidden">{perBilling[plan.billing]}</span>
                 </span>
               </label>
             {/each}
@@ -113,7 +113,7 @@
     cursor: pointer;
 
     &:hover {
-      background: color-mix(in srgb, var(--caution) 20%, var(--paper));
+      background: var(--highlight);
     }
 
     &:has(:checked) {

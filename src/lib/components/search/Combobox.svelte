@@ -199,7 +199,7 @@
     cursor: pointer;
 
     &[aria-selected='true'] {
-      background: light-dark(#fff3c4, #3a3320);
+      background: var(--highlight);
       box-shadow: inset var(--thick) 0 0 var(--caution);
     }
   }

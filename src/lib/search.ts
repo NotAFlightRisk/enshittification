@@ -105,6 +105,6 @@ export function find(index: Index, raw: string): Group[] {
       6
     )
   ].filter(({ total }) => total);
-  const all = { id: 'all', href: wallSearch(raw), label: `Everything matching “${raw.trim()}”` };
+  const all = { id: 'all', href: wallSearch(raw), label: `Everything matching "${raw.trim()}"` };
   return [...groups, group('All', [all], 1)];
 }

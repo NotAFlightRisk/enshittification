@@ -55,7 +55,7 @@
     {#if data.coming.length}
       <ChangeList changes={data.coming} showStatus={false} showEffective />
       {#if data.more}
-        <a class="more" href="/latest">and {data.more} more on the way</a>
+        <a class="more" href="/the-wall?status=scheduled">and {data.more} more on the way</a>
       {/if}
     {:else}
       <p>Nothing announced and not yet in force. Give it a week.</p>

@@ -123,7 +123,7 @@
     }
   }
 
-  @media (max-width: 56rem) {
+  @media (max-width: 40rem) {
     .figures {
       grid-template-columns: 1fr;
 

@@ -22,9 +22,11 @@
       type="button"
       aria-expanded={opened}
       aria-controls={opened ? drawer : undefined}
-      onclick={flip}>{row.name}</button
+      onclick={flip}
     >
-    <a class="owner" href="/company/{row.company}">{row.owner}</a>
+      {row.name}
+      <span class="owner">{row.owner}</span>
+    </button>
   </th>
   <td class="num total">{changes.length}</td>
   {#each ['danger', 'warning'] as const as level (level)}
@@ -34,7 +36,7 @@
   {/each}
   <td class="last"><time datetime={last}>{shortDate(last)}</time></td>
   <td class="num early">{early || ''}</td>
-  <td class="timeline"><Track changes={layered(changes)} {from} {to} /></td>
+  <td class="timeline"><Track changes={layered(changes)} {from} {to} tabbable={false} /></td>
 </tr>
 {#if opened}
   <tr class="more" id={drawer}>
@@ -67,6 +69,8 @@
   }
 
   button {
+    display: block;
+    width: 100%;
     padding: 0;
     border: 0;
     background: none;
@@ -94,17 +98,11 @@
   }
 
   .owner {
-    position: relative;
     display: block;
     padding-left: 1rem;
     font-size: var(--text-xs);
     font-weight: 400;
     color: var(--ink-soft);
-    text-decoration: none;
-
-    &:hover {
-      text-decoration: underline;
-    }
   }
 
   .level b {

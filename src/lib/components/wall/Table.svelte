@@ -35,14 +35,14 @@
         {/each}
         <th scope="col" class="last" aria-sort={sorted('latest')}>Latest</th>
         <th scope="col" class="num early">
-          <span aria-hidden="true">&lt;’{String(start).slice(2)}</span>
+          <span aria-hidden="true">&lt;'{String(start).slice(2)}</span>
           <span class="visually-hidden">Before {start}</span>
         </th>
         <th scope="col" class="timeline">
           <span class="visually-hidden">Timeline, {start} to {to}</span>
           <ol class="ticks" aria-hidden="true">
             {#each years as year (year)}
-              <li><b>{year}</b><b>’{String(year).slice(2)}</b></li>
+              <li><b>{year}</b><b>'{String(year).slice(2)}</b></li>
             {/each}
           </ol>
         </th>
