@@ -1,7 +1,7 @@
 import { render } from 'svelte/server';
 import PriceLeague from '../src/routes/prices/+page.svelte';
 import { describe, expect, it } from 'vitest';
-import { inflate, league, onSale, priceOn } from '#lib/prices.ts';
+import { inflate, league, leagueRow, onSale, priceOn } from '#lib/prices.ts';
 import type { Cpi, PlanHistory } from '#lib/data/types.ts';
 
 const cpi = (monthly: Record<string, number>): Cpi => ({
@@ -90,11 +90,8 @@ describe('prices', () => {
 
 it('gives the newer plans section and its scrollable table distinct accessible names', () => {
   const fresh = plan('fresh', [['2022-01-01', 5]]);
-  const data = {
-    ...league([fresh], { US: us }, '2020-01', '2026-11-18'),
-    baseline: '2020-01',
-    cpiTo: '2026-10'
-  };
+  const { ranked, newer } = league([fresh], { US: us }, '2020-01', '2026-11-18');
+  const data = { ranked: ranked.map(leagueRow), newer: newer.map(leagueRow), cpiTo: '2026-10' };
   const { body } = render(PriceLeague, { props: { data } });
   const sectionLabel = body.match(/<section aria-labelledby="([^"]+)"/)?.[1];
   const scrollerLabel = body.match(/role="region" aria-labelledby="([^"]+)"/)?.[1];

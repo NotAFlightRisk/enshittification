@@ -1,4 +1,4 @@
-import { firstSentence } from '#lib/data/check.ts';
+import { effectiveOf, firstSentence } from '#lib/data/check.ts';
 import { formatDate, shortDate, yearOf } from '#lib/dates.ts';
 import { listOf, plural } from '#lib/format.ts';
 import {
@@ -37,14 +37,26 @@ export function serviceTitle(service: Service) {
   return `${service.name}: every ${listOf(topKinds(service.changes))} since ${firstYear(service.changes)}, dated`;
 }
 
+type Dated = Pick<Entry, 'date' | 'status'>;
+
 /** Changes in force or tried by a day, leaving out ones only announced */
-export const happenedBy = (changes: Entry[], today: string) =>
+export const happenedBy = <T extends Dated>(changes: T[], today: string) =>
   changes.filter(({ date, status }) => date <= today && status !== 'scheduled');
 
-/** The newest change that has actually happened, so a scheduled one doesn't count as the latest */
-const latestOf = (changes: Entry[], today: string) => happenedBy(changes, today)[0] ?? changes[0];
+/** Changes announced and not in force yet, soonest first, leaving out any whose day has passed */
+export const comingBy = (changes: Entry[], today: string) =>
+  changes
+    .filter(
+      ({ date, effective = date, status }) =>
+        status === 'scheduled' && effective >= today.slice(0, effective.length)
+    )
+    .toSorted((a, b) => effectiveOf(a).localeCompare(effectiveOf(b)));
 
-const stuckBy = (changes: Entry[], today: string) =>
+/** The newest change that has actually happened, so a scheduled one doesn't count as the latest */
+export const latestOf = <T extends Dated>(changes: T[], today: string) =>
+  happenedBy(changes, today)[0] ?? changes[0];
+
+const stuckBy = <T extends Dated>(changes: T[], today: string) =>
   happenedBy(changes, today).filter(({ status }) => !isHollow(status));
 
 /** The most serious change that happened and stuck, the newest if there's a tie */
@@ -56,12 +68,16 @@ export function worstOf(changes: Entry[], today: string): Entry | undefined {
   );
 }
 
-/** Worst record first, each grade worth double the one below, so one 5 beats fifteen 1s */
-export function rankServices(services: Service[], today: string) {
-  const weight = ({ changes }: Service) =>
-    stuckBy(changes, today).reduce((total, { severity }) => total + 2 ** (severity - 1), 0);
-  return services.toSorted((a, b) => weight(b) - weight(a));
-}
+/** What a change weighs in a ranking, each grade double the one below, so one 5 beats fifteen 1s */
+export const points = ({ severity }: Pick<Entry, 'severity'>) => 2 ** (severity - 1);
+
+/** A service's record: the points of every change that happened and stuck */
+export const record = (changes: (Dated & Pick<Entry, 'severity'>)[], today: string) =>
+  stuckBy(changes, today).reduce((total, change) => total + points(change), 0);
+
+/** Worst record first */
+export const rankServices = (services: Service[], today: string) =>
+  services.toSorted((a, b) => record(b.changes, today) - record(a.changes, today));
 
 export function serviceDescription(service: Service, today: string) {
   const latest = latestOf(service.changes, today);
@@ -82,6 +98,12 @@ export const changeDescription = (entry: Entry) => firstSentence(entry.what_chan
 /** Thin pages stay out of the index until there's more on them */
 export const changeIndexed = (entry: Entry) => Boolean(entry.question) || entry.sources.length > 1;
 export const listIndexed = (changes: Entry[]) => changes.length >= 5;
+
+/** "12 ad changes at 3 services since 2019", the line under a list's heading */
+export function listLede(changes: Entry[], [one, many] = ['change', 'changes']) {
+  const services = new Set(changes.map(({ service }) => service)).size;
+  return `${plural(changes.length, one, many)} at ${plural(services, 'service')} since ${firstYear(changes)}.`;
+}
 
 /** "YouTube Premium" for plans called "YouTube Premium" and "YouTube Premium Family" */
 export function productName(service: Service | { name: string; plans: PlanHistory[] }) {

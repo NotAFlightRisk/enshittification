@@ -1,45 +1,23 @@
 <script lang="ts">
-  import Tag from '#lib/components/Tag.svelte';
-  import { categories, levelKeys, levels, type Category } from '#lib/data/types.ts';
-
-  let { only }: { only?: Category[] } = $props();
-
-  const shown = $derived(
-    (Object.keys(categories) as Category[]).filter((category) => !only || only.includes(category))
-  );
+  import { levels } from '#lib/data/types.ts';
 </script>
 
-<div class="legend">
-  <ul aria-label="Kinds of change">
-    {#each shown as category (category)}
-      <li><Tag {category} link /></li>
-    {/each}
-  </ul>
-  <ul aria-label="How bad, and when">
-    {#each levelKeys as level (level)}
-      <li title={levels[level].means}>
-        <span class="swatch" data-level={level}></span>{levels[level].name}
-      </li>
-    {/each}
-    <li><span class="swatch"></span>Reversed or only tested</li>
-    <li><span class="swatch ahead"></span>Not in force yet</li>
-    <li><span class="today"></span>Today</li>
-  </ul>
-</div>
+<ul class="key" aria-label="Key">
+  <li title={levels.danger.means}><span class="mark" data-level="danger"></span>Danger</li>
+  <li title={levels.warning.means}><span class="mark" data-level="warning"></span>Warning</li>
+  <li title={levels.caution.means}><span class="tick"></span>Caution</li>
+  <li><span class="mark hollow"></span>Reversed or only tested</li>
+  <li><span class="mark ahead"></span>Not in force yet</li>
+</ul>
 
 <style>
-  .legend {
-    display: grid;
-    gap: var(--space-3);
-    font-size: var(--text-sm);
-  }
-
-  ul {
+  .key {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--space-2) var(--space-5);
+    gap: var(--space-1) var(--space-5);
     padding: 0;
     list-style: none;
+    font-size: var(--text-sm);
   }
 
   li {
@@ -48,8 +26,26 @@
     gap: var(--space-2);
   }
 
-  .today {
-    height: 1.3em;
-    border-left: 2px dashed var(--danger);
+  .mark {
+    width: 0.8rem;
+    height: 0.8rem;
+    border: var(--medium) solid var(--edge);
+    background: var(--level);
+  }
+
+  .tick {
+    width: 3px;
+    height: 1rem;
+    background: var(--ink-soft);
+  }
+
+  .hollow,
+  .ahead {
+    border-color: var(--ink-soft);
+    background: var(--paper);
+  }
+
+  .ahead {
+    border-style: dashed;
   }
 </style>

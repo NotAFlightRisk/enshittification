@@ -1,5 +1,6 @@
 import { error } from '@sveltejs/kit';
 import { data, years } from '#lib/server/data.ts';
+import { line } from '#lib/data/types.ts';
 import { yearOf } from '#lib/dates.ts';
 import { listIndexed } from '#lib/seo.ts';
 import { plural } from '#lib/format.ts';
@@ -15,7 +16,8 @@ export const load = ({ params }) => {
   const at = all.indexOf(year);
   return {
     year,
-    changes,
+    changes: changes.map(line),
+    lede: `${plural(changes.length, 'change')} at ${plural(services, 'service')}.`,
     title: `What got worse in ${year}: ${plural(changes.length, 'change')} at ${plural(services, 'service')}`,
     description: `Every price rise, new ad, paywall and removed feature logged for ${year}, newest first, each with its date and sources.`,
     indexed: listIndexed(changes),

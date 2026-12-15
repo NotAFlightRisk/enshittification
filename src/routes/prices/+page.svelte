@@ -1,9 +1,10 @@
 <script lang="ts">
   import Crumbs from '#lib/components/Crumbs.svelte';
+  import RiseBar from '#lib/components/prices/RiseBar.svelte';
   import Seo from '#lib/components/Seo.svelte';
   import { formatDate, shortDate } from '#lib/dates.ts';
   import { money, perBilling, percent } from '#lib/format.ts';
-  import type { Rise } from '#lib/prices.ts';
+  import type { LeagueRow as Row } from '#lib/prices.ts';
 
   let { data } = $props();
   const crumbs = [
@@ -13,9 +14,11 @@
   const [top] = $derived(data.ranked);
   const description = $derived(
     top
-      ? `${top.plan.serviceName} ${top.plan.name} (${top.plan.region}) is up ${percent(top.rise)} since January 2020, against ${percent(top.inflation ?? 0)} inflation. Every subscription plan still on sale since 2020, ranked like for like.`
+      ? `${top.serviceName} ${top.variant} (${top.region}) is up ${percent(top.rise)} since January 2020, against ${percent(top.inflation ?? 0)} inflation. Every subscription plan still on sale since 2020, ranked like for like.`
       : 'Every subscription plan still on sale since January 2020, ranked by how much it has gone up, like for like.'
   );
+  const scale = (rows: Row[]) => Math.max(...rows.map(({ rise }) => rise), 0.5);
+  const beyond = ({ rise, inflation }: Row) => inflation !== undefined && rise > inflation;
 </script>
 
 <Seo
@@ -29,53 +32,55 @@
 <header class="page-head">
   <Crumbs {crumbs} />
   <h1>Which subscriptions have gone up most since 2020</h1>
-  <p>
-    Every plan that was on sale in January 2020 and still is, same plan, same country, same billing
-    period, ranked by how much it's gone up. Inflation over the same months sits next to it, so
-    anything above that line is the company's own doing.
-  </p>
+  <p>Same plan, same country, January 2020 against today. Inflation explains some of it.</p>
 </header>
 
-{#snippet row(rise: Rise, rank?: number)}
-  <tr>
-    {#if rank}<td class="rank">{rank}</td>{/if}
-    <th scope="row">
-      <a href="/{rise.plan.service}/price-history">{rise.plan.serviceName} {rise.plan.name}</a>
-      <span>{rise.plan.region}, {perBilling[rise.plan.billing]}</span>
-    </th>
-    <td>
-      {money(rise.from, rise.plan.currency)}{#if !rank}<span>, {shortDate(rise.since)}</span>{/if}
-    </td>
-    <td>{money(rise.now, rise.plan.currency)}</td>
-    <td class="rise">{percent(rise.rise)}</td>
-    <td>{rise.inflation === undefined ? 'n/a' : percent(rise.inflation)}</td>
-  </tr>
-{/snippet}
-
-{#if data.ranked.length}
+{#snippet table(rows: Row[], id: string, label: string, ranked: boolean)}
+  {@const max = scale(rows)}
   <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-  <div class="scroller" role="region" aria-labelledby="ranked" tabindex="0">
+  <div class="scroller" role="region" aria-labelledby={id} tabindex="0">
     <table class="league">
-      <caption id="ranked" class="visually-hidden">
-        Plans ranked by their rise since January 2020
-      </caption>
+      <caption {id} class="visually-hidden">{label}</caption>
       <thead>
         <tr>
-          <th scope="col" class="rank">#</th>
+          {#if ranked}<th scope="col" class="rank">#</th>{/if}
           <th scope="col">Plan</th>
-          <th scope="col">Jan 2020</th>
+          <th scope="col">{ranked ? 'Jan 2020' : 'At launch'}</th>
           <th scope="col">Now</th>
           <th scope="col">Rise</th>
-          <th scope="col">Inflation</th>
+          <th scope="col" class="chart">
+            <span class="key"><i class="kept"></i>Inflation <i class="beyond"></i>Beyond it</span>
+          </th>
         </tr>
       </thead>
       <tbody>
-        {#each data.ranked as rise, index (rise.plan.key)}
-          {@render row(rise, index + 1)}
+        {#each rows as row, index (row.key)}
+          <tr>
+            {#if ranked}<td class="rank">{index + 1}</td>{/if}
+            <th scope="row">
+              <a href="/{row.service}/price-history">{row.serviceName}</a>
+              {#if row.variant !== row.serviceName}{row.variant}{/if}
+              <span>{row.region}, {perBilling[row.billing]}</span>
+            </th>
+            <td>
+              {money(row.from, row.currency)}{#if !ranked}<span>, {shortDate(row.since)}</span>{/if}
+            </td>
+            <td>{money(row.now, row.currency)}</td>
+            <td class="rise" class:beyond={beyond(row)}>
+              {percent(row.rise)}
+              {#if row.inflation !== undefined}<small>Inflation {percent(row.inflation)}</small
+                >{/if}
+            </td>
+            <td class="chart"><RiseBar rise={row.rise} inflation={row.inflation} scale={max} /></td>
+          </tr>
         {/each}
       </tbody>
     </table>
   </div>
+{/snippet}
+
+{#if data.ranked.length}
+  {@render table(data.ranked, 'ranked', 'Plans ranked by their rise since January 2020', true)}
 {:else}
   <p class="empty">
     No plans with a full price history back to 2020 yet. They're being sourced one rise at a time.
@@ -85,32 +90,13 @@
 {#if data.newer.length}
   <section aria-labelledby="newer">
     <h2 id="newer">Launched since</h2>
-    <p>
-      These didn't exist in January 2020, so they can't be ranked fairly. Here's their rise since
-      launch.
-    </p>
-    <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-    <div class="scroller" role="region" aria-labelledby="newer-table" tabindex="0">
-      <table class="league">
-        <caption id="newer-table" class="visually-hidden">
-          Plans launched since January 2020, by their rise since launch
-        </caption>
-        <thead>
-          <tr>
-            <th scope="col">Plan</th>
-            <th scope="col">At launch</th>
-            <th scope="col">Now</th>
-            <th scope="col">Rise</th>
-            <th scope="col">Inflation</th>
-          </tr>
-        </thead>
-        <tbody>
-          {#each data.newer as rise (rise.plan.key)}
-            {@render row(rise)}
-          {/each}
-        </tbody>
-      </table>
-    </div>
+    <p>Too new to rank against 2020, so here's their rise since launch.</p>
+    {@render table(
+      data.newer,
+      'newer-table',
+      'Plans launched since January 2020, by their rise since launch',
+      false
+    )}
   </section>
 {/if}
 
@@ -128,11 +114,22 @@
   }
 
   table {
-    & tbody th a {
-      text-decoration: none;
+    & tbody th {
+      font-weight: 400;
 
-      &:hover {
-        text-decoration: underline 2px;
+      & a {
+        font-weight: 700;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline 2px;
+        }
+      }
+
+      & span {
+        display: block;
+        font-size: var(--text-sm);
+        color: var(--ink-soft);
       }
     }
 
@@ -145,9 +142,52 @@
     color: var(--ink-soft);
   }
 
+  thead th {
+    white-space: nowrap;
+  }
+
   .rise {
     font-size: var(--text-md);
     font-weight: 800;
+
+    &.beyond {
+      color: light-dark(var(--danger), #ff6b5a);
+    }
+
+    & small {
+      display: none;
+      font-size: var(--text-xs);
+      font-weight: 400;
+      color: var(--ink-soft);
+    }
+  }
+
+  .chart {
+    width: 28%;
+  }
+
+  .key {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: 400;
+    white-space: nowrap;
+
+    & i {
+      width: 0.8rem;
+      height: 0.8rem;
+
+      &.kept {
+        background: var(--line);
+      }
+
+      &.beyond {
+        margin-left: var(--space-2);
+        background: var(--danger);
+      }
+    }
   }
 
   section {
@@ -167,8 +207,13 @@
       font-size: var(--text-sm);
     }
 
-    .rank {
+    .rank,
+    .chart {
       display: none;
+    }
+
+    .rise small {
+      display: block;
     }
   }
 </style>

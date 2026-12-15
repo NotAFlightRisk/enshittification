@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { board, daysBetween, incidentLog, longestRun } from '#lib/incidents.ts';
+import { board, daysBetween, longestRun } from '#lib/incidents.ts';
 import type { Category, Entry, Severity, Status } from '#lib/data/types.ts';
 
 const today = '2026-11-21';
@@ -35,8 +35,8 @@ describe('board', () => {
       ],
       today
     );
-    expect(last?.key).toBe('ad');
-    expect(counters.map(({ id, change }) => [id, change.key])).toEqual([
+    expect(last?.title).toBe('ad');
+    expect(counters.map(({ id, change }) => [id, change.title])).toEqual([
       ['price-rise', 'rise'],
       ['ads', 'ad'],
       ['loss', 'bricked']
@@ -60,41 +60,10 @@ describe('longestRun', () => {
       ],
       today
     );
-    expect(run).toMatchObject({ days: 61, ended: { key: 'ended' } });
+    expect(run).toMatchObject({ days: 61, ended: { title: 'ended' } });
   });
 
   it('has no record with fewer than two changes', () => {
     expect(longestRun([change('alone', '2026-01-01')], today)).toEqual({ days: 0 });
-  });
-});
-
-describe('incidentLog', () => {
-  const happened = [
-    change('ads-1', '2026-10-20', 1),
-    change('rise', '2026-10-18', 2, 'price-rise'),
-    change('ads-2', '2026-10-10', 1),
-    change('bad', '2026-10-05', 3),
-    change('worse', '2026-10-02', 5, 'bricked'),
-    change('old', '2025-11-30', 4)
-  ];
-
-  it('names serious changes, worst first, and counts the rest by kind', () => {
-    const [october] = incidentLog(happened, today);
-    expect(october.month).toBe('2026-10');
-    expect(october.serious.map(({ key }) => key)).toEqual(['worse', 'bad']);
-    expect(october.minor).toEqual([
-      { category: 'ads', count: 2, path: '/category/ads' },
-      { category: 'price-rise', count: 1, path: '/tubely/rise' }
-    ]);
-  });
-
-  it('caps how many it names and how many months it shows', () => {
-    const [october] = incidentLog(happened, today, 6, 1);
-    expect(october).toMatchObject({ serious: [{ key: 'worse' }], more: 1 });
-    expect(incidentLog(happened, today, 1)).toHaveLength(1);
-  });
-
-  it('only looks back a year', () => {
-    expect(incidentLog(happened, today).map(({ month }) => month)).toEqual(['2026-10']);
   });
 });

@@ -27,7 +27,6 @@ export const load = ({ params }) => {
     worst: worstOf(found.changes, built),
     hasPrices: launched(found.plans, built).length > 0,
     plans,
-    today: built,
     from: firstYear(found.changes),
     to: Math.max(yearOf(found.changes[0].date), yearOf(built)),
     years: [...Map.groupBy(found.changes, ({ date }) => yearOf(date))]

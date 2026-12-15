@@ -1,6 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { data } from '#lib/server/data.ts';
-import { firstYear, listIndexed } from '#lib/seo.ts';
+import { line } from '#lib/data/types.ts';
+import { firstYear, listIndexed, listLede } from '#lib/seo.ts';
 import { listOf, plural } from '#lib/format.ts';
 
 export const entries = () => data().companies.map(({ id }) => ({ company: id }));
@@ -15,7 +16,8 @@ export const load = ({ params }) => {
   return {
     company,
     services: own.map(({ service, name }) => ({ service, name })),
-    changes: list,
+    changes: list.map(line),
+    lede: listLede(list),
     title: `${company.name}: every change at ${names} since ${firstYear(list)}, dated`,
     description: `${plural(list.length, 'change')} at ${names}, newest first, each with its date and sources.`,
     indexed: listIndexed(list)

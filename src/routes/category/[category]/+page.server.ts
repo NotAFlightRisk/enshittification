@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { data } from '#lib/server/data.ts';
-import { categories, type Category } from '#lib/data/types.ts';
-import { firstYear, listIndexed, nouns } from '#lib/seo.ts';
+import { categories, line, type Category } from '#lib/data/types.ts';
+import { firstYear, listIndexed, listLede, nouns } from '#lib/seo.ts';
 import { listOf, plural } from '#lib/format.ts';
 
 export const entries = () => Object.keys(categories).map((category) => ({ category }));
@@ -14,7 +14,7 @@ export const load = ({ params }) => {
   const [one, many] = nouns[category];
   return {
     category,
-    changes,
+    changes: changes.map(line),
     heading: categories[category],
     title: changes.length
       ? `Every ${one} since ${firstYear(changes)}, dated and sourced`
@@ -22,6 +22,7 @@ export const load = ({ params }) => {
     description: changes.length
       ? `${plural(changes.length, one, many)} at ${listOf(services)}, newest first, each with its date and sources.`
       : `No ${many} logged yet. Which, frankly, is suspicious.`,
+    lede: changes.length ? listLede(changes, [one, many]) : undefined,
     indexed: listIndexed(changes)
   };
 };

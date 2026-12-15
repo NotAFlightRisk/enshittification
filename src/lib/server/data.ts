@@ -28,18 +28,10 @@ export function span() {
   return { from: first, to: Math.max(last, yearOf(data().built)) };
 }
 
-/** The wall's rows, worst first, the years it spans and how many changes each year had */
+/** The worst services first, and the years their changes span */
 export function wall(limit?: number) {
-  const { services, changes, built } = data();
-  const perYear = Map.groupBy(changes, ({ date }) => yearOf(date));
-  return {
-    rows: rankServices(services, built)
-      .slice(0, limit)
-      .map(({ service, name, changes }) => ({ id: service, name, path: `/${service}`, changes })),
-    ...span(),
-    today: built,
-    totals: Object.fromEntries([...perYear].map(([year, list]) => [year, list.length]))
-  };
+  const { services, built } = data();
+  return { rows: rankServices(services, built).slice(0, limit), ...span() };
 }
 
 /** What a change page needs to know about its neighbours */

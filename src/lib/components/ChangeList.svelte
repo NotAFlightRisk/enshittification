@@ -1,7 +1,7 @@
 <script lang="ts">
   import Pictogram from '#lib/components/Pictogram.svelte';
   import { shortDate } from '#lib/dates.ts';
-  import { categories, isHollow, levelOf, levels, statuses, type Entry } from '#lib/data/types.ts';
+  import { categories, isSerious, levelOf, levels, statuses, type Line } from '#lib/data/types.ts';
 
   let {
     changes,
@@ -10,61 +10,64 @@
     showEffective = false,
     hidden = new Set()
   }: {
-    changes: Entry[];
+    changes: Line[];
     showService?: boolean;
     showStatus?: boolean;
     showEffective?: boolean;
     hidden?: Set<string>;
   } = $props();
+
+  const named = ({ title, serviceName }: Line) => !showService || title.startsWith(serviceName);
 </script>
 
 <ol class="changes">
-  {#each changes as change (change.key)}
+  {#each changes as change (change.path)}
     {@const when = showEffective ? (change.effective ?? change.date) : change.date}
-    <li hidden={hidden.has(change.category)}>
+    {@const level = levels[levelOf(change.severity)].name}
+    {@const serious = isSerious(change)}
+    <li
+      class:loud={serious}
+      data-level={levelOf(change.severity)}
+      hidden={hidden.has(change.category)}
+    >
       <Pictogram kind={change.category} severity={change.severity} status={change.status} />
+      <span class="visually-hidden">
+        {categories[change.category]}{serious ? '' : `, ${level}`}
+      </span>
       <time datetime={when}>{shortDate(when)}</time>
-      <div class="what">
-        <a href={change.path}>
-          {#if showService && !change.title.startsWith(change.serviceName)}<b>
-              {change.serviceName}
-            </b>{/if}
-          {change.title}
-        </a>
-        <p class="meta">
-          <span>{categories[change.category]}</span>
-          <span
-            class="level"
-            class:danger={levelOf(change.severity) === 'danger' && !isHollow(change.status)}
-            data-level={levelOf(change.severity)}
-          >
-            {levels[levelOf(change.severity)].name}
-          </span>
-          {#if showStatus && change.status !== 'in-force'}
-            <span class="status">{statuses[change.status]}</span>
-          {/if}
-        </p>
-      </div>
+      <a href={change.path}>
+        {#if !named(change)}<b>{change.serviceName}</b>{/if}
+        <span>{change.title}</span>
+      </a>
+      <p class="tags">
+        {#if serious}<em>{level}</em>{/if}
+        {#if showStatus && change.status !== 'in-force'}
+          <span>{statuses[change.status]}</span>
+        {/if}
+      </p>
     </li>
   {/each}
 </ol>
 
 <style>
   .changes {
-    container-type: inline-size;
     padding: 0;
     list-style: none;
     border-top: var(--medium) solid var(--ink);
   }
 
   li {
-    --sign-size: 1.75rem;
+    --sign-size: 1.5rem;
     display: grid;
-    grid-template-columns: var(--sign-size) 6.5rem 1fr;
-    align-items: start;
-    gap: var(--space-1) var(--space-4);
-    padding-block: var(--space-3);
+    grid-template-columns: var(--sign-size) 6.5rem minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: var(--space-1) var(--space-3);
+    padding-block: var(--space-2);
     border-bottom: var(--thin) solid var(--line);
+
+    & > :global(svg) {
+      align-self: start;
+    }
 
     &[hidden] {
       display: none;
@@ -72,84 +75,78 @@
   }
 
   time {
-    padding-top: 0.2em;
-    font-family: var(--font-sign);
-    font-size: var(--text-md);
-    font-weight: 600;
-    line-height: 1.2;
-  }
-
-  .what {
-    display: grid;
-    gap: var(--space-1);
+    font-size: var(--text-sm);
+    color: var(--ink-soft);
+    white-space: nowrap;
   }
 
   a {
-    font-weight: 600;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--space-2);
+    line-height: 1.35;
     text-decoration: none;
 
-    &:hover {
-      text-decoration: underline 2px;
+    &:hover span {
+      text-decoration: underline;
     }
   }
 
   b {
     font-weight: 700;
-    margin-right: 0.25em;
+  }
 
-    &::after {
-      content: ':';
+  .loud a span {
+    font-weight: 600;
+  }
+
+  .tags {
+    display: flex;
+    gap: var(--space-2);
+    font-family: var(--font-sign);
+    font-size: var(--text-sm);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    & em,
+    & span {
+      padding: 0 var(--space-2);
+    }
+
+    & em {
+      background: var(--level);
+      color: var(--on-level);
+      font-style: normal;
+    }
+
+    & span {
+      border: var(--thin) solid var(--ink-soft);
+      color: var(--ink-soft);
     }
   }
 
-  .meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-1) var(--space-3);
-    font-size: var(--text-sm);
-    color: var(--ink-soft);
-  }
-
-  .level,
-  .status {
-    font-family: var(--font-sign);
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-  }
-
-  .danger,
-  .status {
-    padding: 0 var(--space-2);
-  }
-
-  .danger {
-    background: var(--level);
-    color: var(--on-level);
-  }
-
-  .status {
-    border: var(--thin) solid var(--ink-soft);
-  }
-
-  @container (max-width: 36rem) {
+  @media (max-width: 40rem) {
     li {
-      grid-template-columns: var(--sign-size) 1fr;
-      row-gap: 0;
+      grid-template-columns: var(--sign-size) minmax(0, 1fr) auto;
+
+      & > :global(svg) {
+        grid-row: span 2;
+      }
     }
 
     time {
-      padding-top: 0;
-      font-size: var(--text-base);
-    }
-
-    li > :global(svg) {
-      grid-row: span 2;
-    }
-
-    .what {
       grid-column: 2;
+    }
+
+    a {
+      grid-column: 2 / -1;
+    }
+
+    .tags {
+      grid-row: 1;
+      grid-column: 3;
     }
   }
 </style>

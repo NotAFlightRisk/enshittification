@@ -67,7 +67,3 @@ export const height = (placed: Mark[]) => ({
 
 export const yearsBetween = (from: number, to: number) =>
   Array.from({ length: to - from + 1 }, (_, index) => from + index);
-
-/** Where today falls on the same line */
-export const nowAt = (from: number, to: number, today: string) =>
-  ((yearFraction(today) - from) / (to + 1 - from)) * 100;
