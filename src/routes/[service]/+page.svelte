@@ -1,16 +1,16 @@
 <script lang="ts">
   import { SvelteSet } from 'svelte/reactivity';
+  import Card from '#lib/components/Card.svelte';
   import ChangeList from '#lib/components/ChangeList.svelte';
   import Crumbs from '#lib/components/Crumbs.svelte';
   import Facts from '#lib/components/Facts.svelte';
   import Legend from '#lib/components/Legend.svelte';
   import Pictogram from '#lib/components/Pictogram.svelte';
   import Seo from '#lib/components/Seo.svelte';
-  import Sign from '#lib/components/Sign.svelte';
-  import Wall from '#lib/components/Wall.svelte';
+  import Track from '#lib/components/Track.svelte';
   import { formatDate } from '#lib/dates.ts';
   import { plural } from '#lib/format.ts';
-  import { categories, levelOf, type Category } from '#lib/data/types.ts';
+  import { categories, levelOf, levels, type Category } from '#lib/data/types.ts';
 
   let { data } = $props();
   const { service, worst } = $derived(data);
@@ -33,13 +33,10 @@
   description={data.description}
   path="/{service.service}"
   {crumbs}
-  alt="{service.name}'s wall: {plural(
-    service.changes.length,
-    'change'
-  )} as warning signs from {data.from} to {data.to}."
+  alt="{service.name}: {plural(service.changes.length, 'change')} from {data.from} to {data.to}."
 />
 
-<header class="head">
+<header class="page-head">
   <Crumbs {crumbs} />
   <h1>{service.name}</h1>
   <p>
@@ -50,25 +47,18 @@
 
 {#if worst}
   <div class="worst">
-    <Sign level={levelOf(worst.severity)}>
-      <a class="headline" href={worst.path}>
-        <Pictogram kind={worst.category} severity={worst.severity} />
-        {worst.title}
-      </a>
-      <p>{formatDate(worst.date)}, {categories[worst.category].toLowerCase()}</p>
-    </Sign>
+    <Card
+      change={worst}
+      tag="Worst so far"
+      note="{levels[levelOf(worst.severity)].name}, {formatDate(worst.date)}"
+      big
+    />
   </div>
 {/if}
 
-<figure class="strip">
-  <Wall
-    rows={[{ id: service.service, name: service.name, path: '', changes: service.changes }]}
-    from={data.from}
-    to={data.to}
-    today={data.today}
-    big
-  />
-  <figcaption><Legend only={kinds} /></figcaption>
+<figure class="timeline">
+  <Track changes={service.changes} from={data.from} to={data.to} axis />
+  <figcaption><Legend /></figcaption>
 </figure>
 
 <div class="split">
@@ -84,7 +74,7 @@
   </div>
 
   <section class="history" aria-labelledby="every">
-    <h2 id="every">Every change, newest first</h2>
+    <h2 id="every">Every change</h2>
     {#if kinds.length > 1}
       <div class="filters" role="group" aria-label="Show kinds of change">
         {#each kinds as kind (kind)}
@@ -120,46 +110,20 @@
 </aside>
 
 <style>
-  .head {
-    display: grid;
-    gap: var(--space-3);
-
-    & p {
-      font-size: var(--text-md);
-      color: var(--ink-soft);
-    }
-  }
-
   .worst {
     max-width: 56rem;
     margin-top: var(--space-6);
-
-    & p {
-      margin-top: var(--space-2);
-      color: var(--ink-soft);
-    }
   }
 
-  .headline {
-    --sign-size: 2.75rem;
-    display: flex;
-    align-items: center;
-    gap: var(--space-4);
-    font-family: var(--font-sign);
-    font-size: var(--text-xl);
-    font-weight: 700;
-    line-height: 1.05;
-    text-decoration: none;
-
-    &:hover {
-      text-decoration: underline 3px;
-    }
-  }
-
-  .strip {
+  .timeline {
+    --track-mark: 1rem;
+    --track-height: 2.5rem;
     display: grid;
-    gap: var(--space-5);
+    gap: var(--space-4);
     margin-block: var(--space-7);
+    padding: var(--space-5);
+    border: var(--medium) solid var(--edge);
+    background: var(--paper);
   }
 
   .split {
@@ -245,9 +209,8 @@
   }
 
   @media (max-width: 40rem) {
-    .headline {
-      --sign-size: 2rem;
-      font-size: var(--text-lg);
+    .timeline {
+      padding: var(--space-3);
     }
   }
 </style>

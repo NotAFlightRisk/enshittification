@@ -67,6 +67,10 @@ export const isHollow = (status: Status) => status === 'reversed' || status === 
 
 export const levelOf = (severity: Severity) => severities[severity];
 
+/** Warning or danger, and not since reversed or only tested */
+export const isSerious = ({ severity, status }: Pick<Entry, 'severity' | 'status'>) =>
+  levelOf(severity) !== 'caution' && !isHollow(status);
+
 export interface Source {
   url: string;
   publisher: string;
@@ -149,6 +153,26 @@ export interface Entry extends Change {
   key: string;
   path: string;
 }
+
+const lineFields = [
+  'path',
+  'serviceName',
+  'date',
+  'effective',
+  'category',
+  'severity',
+  'status',
+  'title'
+] as const;
+
+/** A change cut down to one line of a list */
+export type Line = Pick<Entry, (typeof lineFields)[number]>;
+
+/** Cuts a change down to a line, leaving out fields it doesn't have */
+export const line = (change: Line): Line =>
+  Object.fromEntries(
+    lineFields.flatMap((field) => (change[field] === undefined ? [] : [[field, change[field]]]))
+  ) as Line;
 
 export interface Step {
   date: string;

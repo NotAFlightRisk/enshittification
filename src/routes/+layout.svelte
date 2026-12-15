@@ -1,6 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
   import Glyphs from '#lib/components/Glyphs.svelte';
+  import Search from '#lib/components/search/Search.svelte';
   import { site } from '#lib/site.ts';
   import '../app.css';
 
@@ -23,6 +24,7 @@
     <img src="/icon.svg" alt="" width="44" height="44" />
     <span>The Enshittification Index</span>
   </a>
+  <Search />
   <nav aria-label="Main">
     {#each nav as { href, label } (href)}
       <a {href} aria-current={page.url.pathname === href ? 'page' : undefined}>{label}</a>

@@ -3,6 +3,20 @@ import type { Cpi, PlanHistory, Step } from '#lib/data/types.ts';
 
 export const charted = (plans: PlanHistory[]) => plans.filter((plan) => !plan.incomplete);
 
+/** The month the price league measures every rise from */
+export const baseline = '2020-01';
+
+/** A plan's name without its old names or a repeat of its service's, as "Premium" or "Monthly" */
+export function planVariant({ name, serviceName }: Pick<PlanHistory, 'name' | 'serviceName'>) {
+  const short = name
+    .replace(/\s*\(was [^)]*\)/, '')
+    .replace(/,? was [^(]*?(?=\s*\(|$)/, '')
+    .trim();
+  const bare = short.startsWith(`${serviceName} `) ? short.slice(serviceName.length + 1) : short;
+  const plain = bare.replace(/^\((.*)\)$/, '$1');
+  return plain.charAt(0).toUpperCase() + plain.slice(1);
+}
+
 /** The step in force on a day, or nothing if the plan hadn't launched */
 export function stepAt(plan: PlanHistory, date: string): Step | undefined {
   const day = startOf(date);
@@ -60,6 +74,20 @@ export interface Rise {
   rise: number;
   inflation?: number;
 }
+
+/** A league row cut down to what a page shows */
+export const leagueRow = ({ plan, ...rest }: Rise) => ({
+  ...rest,
+  key: plan.key,
+  service: plan.service,
+  serviceName: plan.serviceName,
+  variant: planVariant(plan),
+  region: plan.region,
+  billing: plan.billing,
+  currency: plan.currency
+});
+
+export type LeagueRow = ReturnType<typeof leagueRow>;
 
 /** Every current plan's rise since a day, ranked, plus the ones launched after it */
 export function league(plans: PlanHistory[], cpi: Record<string, Cpi>, since: string, on: string) {

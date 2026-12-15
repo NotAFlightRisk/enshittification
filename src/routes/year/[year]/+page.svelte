@@ -8,6 +8,8 @@
   heading="What got worse in {data.year}"
   title={data.title}
   description={data.description}
+  lede={data.lede}
+  by="month"
   path="/year/{data.year}"
   crumbs={[
     { name: 'Home', path: '/' },
@@ -17,8 +19,8 @@
   noindex={!data.indexed}
 >
   <p class="links">
-    {#if data.previous}<a href="/year/{data.previous}">{data.previous}</a>{/if}
-    {#if data.next}<a href="/year/{data.next}">{data.next}</a>{/if}
+    {#if data.previous}<a href="/year/{data.previous}" rel="prev">← {data.previous}</a>{/if}
+    {#if data.next}<a href="/year/{data.next}" rel="next">{data.next} →</a>{/if}
   </p>
 </ListPage>
 

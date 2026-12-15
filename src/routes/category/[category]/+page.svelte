@@ -8,6 +8,7 @@
   heading={data.heading}
   title={data.title}
   description={data.description}
+  lede={data.lede}
   path="/category/{data.category}"
   crumbs={[
     { name: 'Home', path: '/' },

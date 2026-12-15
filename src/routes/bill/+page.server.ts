@@ -1,6 +1,7 @@
 import { data } from '#lib/server/data.ts';
 import { yearOf } from '#lib/dates.ts';
 import { inflate, latestMonth, onSale, priceOn, stepsBy } from '#lib/prices.ts';
+import type { Plan } from '#lib/bill.ts';
 
 const firstYear = 2010;
 
@@ -10,9 +11,10 @@ export const load = () => {
   return {
     years,
     cpiTo: latestMonth(cpi.US),
-    plans: onSale(plans, built).map((plan) => ({
+    plans: onSale(plans, built).map((plan): Plan => ({
       key: plan.key,
-      service: plan.serviceName,
+      serviceId: plan.service,
+      serviceName: plan.serviceName,
       name: plan.name,
       region: plan.region,
       currency: plan.currency,

@@ -61,4 +61,11 @@ export function shortDate(date: string) {
 
 export const monthOf = (date: string) => startOf(date).slice(0, 7);
 
+/** The same day some years earlier */
+export const yearsBefore = (date: string, years: number) =>
+  `${yearOf(date) - years}${date.slice(4)}`;
+
+/** "Mar" for any date in March */
+export const shortMonth = (date: string) => months[(parts(date)[1] ?? 1) - 1].slice(0, 3);
+
 export const today = () => new Date().toISOString().slice(0, 10);
