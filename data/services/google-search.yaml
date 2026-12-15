@@ -132,10 +132,18 @@ changes:
         quote: >-
           We’ve found that people who engage with AI Overviews are more satisfied with their search
           results, and find ads appearing above and below the overview helpful.
+      - url: https://support.google.com/google-ads/answer/18826097
+        publisher: Google Ads Help
+        kind: primary
+        published: 2026-12-15
+        archive: https://web.archive.org/web/20261215162715/https://support.google.com/google-ads/answer/18826097?hl=en
+        quote: >-
+          When a search or conversation has commercial relevance, ads can appear directly within or
+          alongside these AI-generated responses
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-15
 
   - id: ai-mode-ads-international
     date: 2026-10-28
