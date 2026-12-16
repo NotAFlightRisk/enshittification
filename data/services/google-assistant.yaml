@@ -51,8 +51,15 @@ changes:
         quote: >-
           Besides adding a date and time, you’ve long been able to specify a location for reminders,
           like “Remind me to buy milk at Costco.”
+      - url: https://support.google.com/googlehome/answer/16722329
+        publisher: Google Home Help
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216022134/https://support.google.com/googlehome/answer/16722329?hl=en
+        quote: >-
+          Important: The option to set tasks for a certain location is no longer available.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-16
     sources_checked: 2026-11-21
     status_checked: 2026-11-21
 
