@@ -88,3 +88,95 @@ changes:
     updated: 2026-12-03
     sources_checked: 2026-12-03
     status_checked: 2026-12-03
+
+  - id: codex-shared-usage
+    date: 2026-12
+    date_kind: effective
+    category: paywall
+    title: ChatGPT and Codex move to one shared usage allowance on paid plans
+    question: When did ChatGPT and Codex start sharing usage limits?
+    what_changed: >-
+      OpenAI started moving ChatGPT and Codex onto one shared usage allowance in December 2026, for
+      Plus, Pro and Business subscribers. It had told users in an email reported on 2 November, and
+      had started with a small group of Pro subscribers by 25 November. Text chats on the Instant
+      model stay unlimited and don't count against it.
+    before: Separate usage for ChatGPT and Codex
+    after: One allowance for both, with Instant text chats unlimited
+    user_impact: >-
+      Plus, Pro and Business subscribers who use up the shared allowance have to wait for a reset,
+      upgrade or, where it's offered, buy credits to keep using higher reasoning or Codex, and OpenAI
+      said a small fraction of its heaviest users may hit their limits sooner.
+    company_said: >-
+      OpenAI said it was bringing Chat and Work together so people no longer had to switch tabs, and
+      that it expected the vast majority wouldn't need to wait for a reset more often than before.
+    severity: 1
+    status: in-force
+    related: [claude/weekly-limits]
+    sources:
+      - url: https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-11-25
+        archive: https://web.archive.org/web/20261206032336/https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+        quote: >-
+          An OpenAI spokesperson told TechCrunch that while most users are not expected to face more
+          frequent usage resets, a small fraction of its heaviest users may hit their limits sooner.
+      - url: https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-11-25
+        archive: https://web.archive.org/web/20261206032336/https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+        quote: >-
+          While the rollout has started for a small group of users, OpenAI plans to bring shared
+          usage limits more broadly in December, per its support page.
+      - url: https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-11-02
+        archive: https://web.archive.org/web/20261102152444/https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/
+        quote: >-
+          OpenAI also said with this transition, both ChatGPT and Codex will draw tokens from the same
+          allowance pool.
+      - url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+        publisher: OpenAI Help Center
+        kind: primary
+        published: 2026-12-14
+        archive: pending
+        quote: >-
+          ChatGPT and Codex now share one usage allowance. Text chats on Instant remain unlimited, even
+          if you reach your limit.
+      - url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+        publisher: OpenAI Help Center
+        kind: primary
+        published: 2026-12-14
+        archive: pending
+        quote: >-
+          The unified experience is rolling out on ChatGPT Plus, Pro, and Business tiers starting
+          today across mobile, web, and desktop.
+      - url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+        publisher: OpenAI Help Center
+        kind: primary
+        published: 2026-12-14
+        archive: pending
+        quote: >-
+          We're simplifying the ChatGPT experience so you no longer have to switch between Chat and
+          Work tabs to get things done.
+      - url: https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt
+        publisher: OpenAI Help Center
+        kind: primary
+        published: 2026-12-14
+        archive: pending
+        quote: >-
+          To use higher reasoning, advanced models, or Codex again, you can wait for your allowance
+          to reset, upgrade your plan, or buy credits for eligible features where available.
+      - url: https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt
+        publisher: OpenAI Help Center
+        kind: primary
+        published: 2026-12-14
+        archive: pending
+        quote: >-
+          We expect the vast majority of people won’t need to wait for a reset more often than before.
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
