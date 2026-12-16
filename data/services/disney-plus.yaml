@@ -235,6 +235,61 @@ changes:
     sources_checked: 2026-11-19
     status_checked: 2026-12-07
 
+  - id: originals-pulled-2023
+    date: 2023-05-26
+    date_kind: effective
+    category: removed-feature
+    title: Disney pulls more than 50 titles from Disney+ and Hulu, including the Willow series
+    what_changed: >-
+      Disney removed more than 50 shows and movies from Disney+ and Hulu on 26 May 2023, among them
+      Disney+ series like Willow and Big Shot. Hulu lost titles including Dollface and Y: The Last Man. Disney
+      told the SEC it would take an impairment charge on the content it removed.
+    user_impact: >-
+      Subscribers everywhere lost more than 50 shows and movies on Disney+ and Hulu, Willow and
+      Dollface among them.
+    company_said: >-
+      Disney said it was reviewing its streaming content for alignment with a strategic change in
+      approach to content curation.
+    severity: 2
+    status: in-force
+    related: [hbo-max/originals-pulled, paramount-plus/originals-pulled]
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1744489/000174448923000107/dis-20230526.htm
+        publisher: The Walt Disney Company (SEC filing)
+        kind: primary
+        published: 2023-06-02
+        archive: https://web.archive.org/web/20230603065044/https://www.sec.gov/Archives/edgar/data/1744489/000174448923000107/dis-20230526.htm
+        quote: >-
+          On May 26, 2023, the Company removed certain produced content from its DTC services. As a
+          result, the Company will record a $1.5 billion impairment charge in its fiscal third quarter
+          financial statements
+      - url: https://www.sec.gov/Archives/edgar/data/1744489/000174448923000107/dis-20230526.htm
+        publisher: The Walt Disney Company (SEC filing)
+        kind: primary
+        published: 2023-06-02
+        archive: https://web.archive.org/web/20230603065044/https://www.sec.gov/Archives/edgar/data/1744489/000174448923000107/dis-20230526.htm
+        quote: >-
+          is in the process of reviewing content, primarily on its direct-to-consumer (“DTC”)
+          services, for alignment with a strategic change in approach to content curation
+      - url: https://www.thewrap.com/disney-content-reduction-disney-plus-hulu-willow/
+        publisher: TheWrap
+        kind: press
+        published: 2023-05-18
+        archive: https://web.archive.org/web/20230610135739/https://www.thewrap.com/disney-content-reduction-disney-plus-hulu-willow/
+        quote: >-
+          Several titles, including Disney+’s “Willow” and “Big Shot” and Hulu’s “Dollface” and “Y:
+          The Last Man,” will no longer be available to stream globally beginning May 26.
+      - url: https://variety.com/2023/digital/news/disney-plus-hulu-content-removed-willow-dollface-1235618280/
+        publisher: Variety
+        kind: press
+        published: 2023-05-18
+        archive: https://web.archive.org/web/20261208083016/https://variety.com/2023/digital/news/disney-plus-hulu-content-removed-willow-dollface-1235618280/
+        quote: with the media company pulling off more than 50 titles
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
+
   - id: premium-price-2023
     date: 2023-08-09
     date_kind: announced
