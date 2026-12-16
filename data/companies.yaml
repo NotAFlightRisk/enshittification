@@ -386,3 +386,8 @@
   name: Walmart
   url: https://corporate.walmart.com
   wikipedia: https://en.wikipedia.org/wiki/Walmart
+
+- id: echostar
+  name: EchoStar
+  url: https://www.echostar.com
+  wikipedia: https://en.wikipedia.org/wiki/EchoStar

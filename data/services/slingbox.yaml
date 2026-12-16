@@ -1,0 +1,66 @@
+service: slingbox
+name: Slingbox
+company: echostar
+url: https://www.slingbox.com
+wikipedia: https://en.wikipedia.org/wiki/Slingbox
+
+changes:
+  - id: servers-shut-down
+    date: 2020-11-09
+    date_kind: announced
+    effective: 2022-11-09
+    category: bricked
+    title: Sling Media switches off the Slingbox servers, and every Slingbox stops working
+    question: When did Slingbox stop working?
+    what_changed: >-
+      Sling Media said on 9 November 2020 that it was discontinuing all Slingbox products, and that
+      on 9 November 2022 it would take the Slingbox servers offline. It did, and all Slingbox devices
+      and services became inoperable. It said it wouldn't share the firmware's source code or license the
+      software.
+    user_impact: >-
+      Everyone with a Slingbox, which let people watch their own TV over the internet, was left with
+      a box that no longer worked.
+    company_said: >-
+      Sling Media said advances in technology and streaming had changed the TV industry and demand for
+      Slingbox had decreased, so it was focusing on products for DISH TV and Sling TV.
+    severity: 5
+    status: in-force
+    sources:
+      - url: https://www.slingbox.com/
+        publisher: Slingbox
+        kind: primary
+        published: 2022-12-03
+        archive: https://web.archive.org/web/20221203234826/https://www.slingbox.com/
+        quote: As announced, we took the Slingbox servers permanently offline November 9, 2022.
+      - url: https://www.slingbox.com/
+        publisher: Slingbox
+        kind: primary
+        published: 2022-12-03
+        archive: https://web.archive.org/web/20221203234826/https://www.slingbox.com/
+        quote: >-
+          The demand for Slingbox has decreased. As a result, we are focusing our efforts on
+          continuing to develop and enhance innovative products for DISH TV and SLING TV
+      - url: https://www.slingbox.com/
+        publisher: Slingbox
+        kind: primary
+        published: 2022-12-03
+        archive: https://web.archive.org/web/20221203234826/https://www.slingbox.com/
+        quote: We cannot license the software or make it open source.
+      - url: https://www.slingbox.com/
+        publisher: Slingbox
+        kind: primary
+        published: 2022-11-02
+        archive: https://web.archive.org/web/20221102141047/https://www.slingbox.com/
+        quote: at which point all Slingbox devices and services will become inoperable
+      - url: https://www.theverge.com/2020/11/9/21557578/slingbox-discontinued-servers-sunset
+        publisher: The Verge
+        kind: press
+        published: 2020-11-09
+        archive: https://web.archive.org/web/20201110002639/https://www.theverge.com/2020/11/9/21557578/slingbox-discontinued-servers-sunset
+        quote: >-
+          Dish subsidiary Sling Media is discontinuing all Slingbox products and will permanently
+          shut down the Slingbox servers on or around November 9th, 2022
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
