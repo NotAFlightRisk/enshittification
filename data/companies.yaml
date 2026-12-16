@@ -369,6 +369,11 @@
   name: Brilliant NextGen
   url: https://www.brilliant.tech
 
+- id: atlassian
+  name: Atlassian
+  url: https://www.atlassian.com
+  wikipedia: https://en.wikipedia.org/wiki/Atlassian
+
 - id: udio
   name: Udio
   url: https://www.udio.com

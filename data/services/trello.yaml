@@ -1,0 +1,79 @@
+service: trello
+name: Trello
+company: atlassian
+url: https://trello.com
+wikipedia: https://en.wikipedia.org/wiki/Trello
+
+changes:
+  - id: free-collaborator-limit
+    date: 2024-03-04
+    date_kind: announced
+    effective: 2024-04-08
+    category: paywall
+    title: Trello limits free Workspaces to 10 collaborators, and ones over it go view-only
+    what_changed: >-
+      Atlassian said on 4 March 2024 that free Trello Workspaces would be limited to 10 collaborators,
+      counting members, guests and pending invitations. From 8 April 2024 a free Workspace with 10 or
+      more couldn't add anyone, and from 20 May 2024 the boards in one with more than 10 went view-only.
+    user_impact: >-
+      Anyone with more than 10 collaborators in a free Workspace had to upgrade to a paid plan or
+      remove people, or they could only look at their boards, not change them.
+    company_said: >-
+      Atlassian said the limit was consistent with those for the free editions of its other products.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.atlassian.com/blog/trello/new-collaborator-limits
+        publisher: Atlassian
+        kind: primary
+        published: 2024-03-04
+        archive: https://web.archive.org/web/20240305202840/https://www.atlassian.com/blog/trello/new-collaborator-limits
+        quote: >-
+          Free Workspaces in Trello will soon be limited to 10 collaborators. “Collaborators” include
+          Workspace members, guests, and pending invitations.
+      - url: https://www.atlassian.com/blog/trello/new-collaborator-limits
+        publisher: Atlassian
+        kind: primary
+        published: 2024-03-04
+        archive: https://web.archive.org/web/20240305202840/https://www.atlassian.com/blog/trello/new-collaborator-limits
+        quote: >-
+          If your free Trello Workspace already has 10 or more collaborators, you won’t be able to add
+          new collaborators to the Workspace
+      - url: https://www.atlassian.com/blog/trello/new-collaborator-limits
+        publisher: Atlassian
+        kind: primary
+        published: 2024-03-04
+        archive: https://web.archive.org/web/20240305202840/https://www.atlassian.com/blog/trello/new-collaborator-limits
+        quote: >-
+          If your free Trello Workspace has more than 10 collaborators, the boards in this Workspace
+          will become view-only.
+      - url: https://www.atlassian.com/blog/trello/new-collaborator-limits
+        publisher: Atlassian
+        kind: primary
+        published: 2024-03-04
+        archive: https://web.archive.org/web/20240305202840/https://www.atlassian.com/blog/trello/new-collaborator-limits
+        quote: >-
+          This limit is consistent with those currently in place for the free editions of other
+          Atlassian products.
+      - url: https://community.atlassian.com/t5/Trello-articles/Update-on-Collaborator-Limit-for-Free-Trello-Workspaces/ba-p/2628752
+        publisher: Atlassian Community
+        kind: primary
+        published: 2024-03-04
+        archive: https://web.archive.org/web/20240423194409/https://community.atlassian.com/t5/Trello-articles/Update-on-Collaborator-Limit-for-Free-Trello-Workspaces/ba-p/2628752
+        quote: Starting April 8, 2024
+      - url: https://community.atlassian.com/t5/Trello-articles/Update-on-Collaborator-Limit-for-Free-Trello-Workspaces/ba-p/2628752
+        publisher: Atlassian Community
+        kind: primary
+        published: 2024-03-04
+        archive: https://web.archive.org/web/20240423194409/https://community.atlassian.com/t5/Trello-articles/Update-on-Collaborator-Limit-for-Free-Trello-Workspaces/ba-p/2628752
+        quote: Starting May 20, 2024
+      - url: https://trello.com/pricing
+        publisher: Trello
+        kind: pricing-page
+        published: 2024-06-01
+        archive: https://web.archive.org/web/20240601165948/https://trello.com/pricing
+        quote: Up to 10 collaborators
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
