@@ -1,0 +1,118 @@
+service: echelon
+name: Echelon
+company: echelon
+url: https://echelonfit.com
+
+changes:
+  - id: third-party-apps-blocked
+    date: 2025-07-25
+    date_kind: reported
+    category: api-restriction
+    title: Echelon's firmware update blocks unofficial apps like QZ on its exercise machines
+    what_changed: >-
+      Ars Technica reported on 25 July 2025 that an Echelon firmware update made its exercise
+      machines connect to Echelon's servers to work properly. An updated machine checks that it's
+      online and connected to Echelon before it sends data to an app over Bluetooth, which broke
+      unofficial apps like QZ that connected Echelon machines to platforms like Peloton and Strava.
+      Echelon said on 29 July that it was adding jailbreak detection and that using unauthorised
+      third-party apps would void the warranty.
+    before: Worked with free or cheap third-party apps like QZ
+    after: Needs constant internet access, and a subscription for more than the basics
+    user_impact: >-
+      Owners who installed the update lost the unofficial apps they used with their machines, like
+      QZ, and 404 Media said anything beyond the most basic features then needed an Echelon
+      subscription.
+    company_said: >-
+      Echelon said a third-party app bypassed its system architecture, raising concerns over device
+      integrity, user safety and licensing, and that its Freestyle Mode stays free.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-25
+        archive: https://web.archive.org/web/20250725205139/https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/
+        quote: >-
+          the firmware update forces Echelon machines to connect to Echelon’s servers in order to work
+          properly.
+      - url: https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-25
+        archive: https://web.archive.org/web/20250725205139/https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/
+        quote: >-
+          A user online reported that as a result of updating his machine, it is no longer syncing
+          with apps like QZ, and he is unable to view his machine's exercise metrics in the Echelon
+          app without an Internet connection.
+      - url: https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-25
+        archive: https://web.archive.org/web/20250725205139/https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/
+        quote: >-
+          app that connects Echelon machines to third-party fitness platforms, like Peloton, Strava,
+          and Apple HealthKit
+      - url: https://www.404media.co/developer-unlocks-newly-enshittified-echelon-exercise-bikes-but-cant-legally-release-his-software/
+        publisher: 404 Media
+        kind: press
+        published: 2025-08-27
+        archive: https://web.archive.org/web/20250827204836/https://www.404media.co/developer-unlocks-newly-enshittified-echelon-exercise-bikes-but-cant-legally-release-his-software/
+        quote: >-
+          Witherspoon says that, basically, Echelon added an authentication layer to its products,
+          where the piece of exercise equipment checks to make sure that it is online and connected to
+          Echelon’s servers before it begins to send information from the equipment to an app over
+          Bluetooth.
+      - url: https://www.404media.co/developer-unlocks-newly-enshittified-echelon-exercise-bikes-but-cant-legally-release-his-software/
+        publisher: 404 Media
+        kind: press
+        published: 2025-08-27
+        archive: https://web.archive.org/web/20250827204836/https://www.404media.co/developer-unlocks-newly-enshittified-echelon-exercise-bikes-but-cant-legally-release-his-software/
+        quote: >-
+          Echelon was popular in part because it was possible to connect Echelon bikes, treadmills,
+          and rowing machines to free or cheap third-party apps
+      - url: https://www.404media.co/developer-unlocks-newly-enshittified-echelon-exercise-bikes-but-cant-legally-release-his-software/
+        publisher: 404 Media
+        kind: press
+        published: 2025-08-27
+        archive: https://web.archive.org/web/20250827204836/https://www.404media.co/developer-unlocks-newly-enshittified-echelon-exercise-bikes-but-cant-legally-release-his-software/
+        quote: >-
+          With the new firmware update, the machines work only with constant internet access and
+          getting anything beyond extremely basic functionality requires an Echelon subscription
+      - url: https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        publisher: Athletech News
+        kind: press
+        published: 2025-07-29
+        archive: https://web.archive.org/web/20250730153140/https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        quote: >-
+          Echelon Fitness is rolling out new firmware-level security measures across its equipment
+          line, including jailbreak detection technology aimed at preventing unauthorized app usage
+          and protecting both its users and intellectual property.
+      - url: https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        publisher: Athletech News
+        kind: press
+        published: 2025-07-29
+        archive: https://web.archive.org/web/20250730153140/https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        quote: >-
+          According to Echelon, the app enables users to link their equipment to an unofficial
+          platform for a fee, raising concerns over device integrity, user safety and licensing
+          violations.
+      - url: https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        publisher: Athletech News
+        kind: press
+        published: 2025-07-29
+        archive: https://web.archive.org/web/20250730153140/https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        quote: >-
+          In response, Echelon is actively exploring legal action under the DMCA and warns that
+          continued use of unauthorized third-party apps will void product warranties.
+      - url: https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        publisher: Athletech News
+        kind: press
+        published: 2025-07-29
+        archive: https://web.archive.org/web/20250730153140/https://athletechnews.com/echelon-fitness-adds-jailbreak-detection/
+        quote: >-
+          Core functionality through “Freestyle Mode” remains free
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
