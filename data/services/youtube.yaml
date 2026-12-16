@@ -110,6 +110,81 @@ changes:
     sources_checked: 2026-11-18
     status_checked: 2026-11-23
 
+  - id: community-contributions-end
+    date: 2020-09-28
+    date_kind: effective
+    category: removed-feature
+    title: YouTube ends Community Contributions, which let viewers add captions to videos
+    what_changed: >-
+      YouTube switched off Community Contributions across all channels after 28 September 2020. It
+      let anyone contribute translated titles, descriptions, closed captions and subtitles, published by
+      the creator or after enough community reviews. Captions already contributed stayed up.
+    user_impact: >-
+      Viewers could no longer add captions or translations to other people's videos, a tool used to
+      make them accessible to deaf and hard of hearing viewers. Creators had to write their own
+      subtitles or pay for a service, or leave viewers with automatic captions.
+    company_said: >-
+      YouTube said the feature was rarely used, with less than 0.001% of channels publishing community
+      captions in the last month, and that people kept reporting spam and abuse.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://support.google.com/youtube/thread/61967856
+        publisher: YouTube Help Community
+        kind: primary
+        published: 2020-07-30
+        archive: https://web.archive.org/web/20200803211036/https://support.google.com/youtube/thread/61967856
+        quote: >-
+          discontinue the Community Contributions feature across all channels after September 28, 2020
+      - url: https://support.google.com/youtube/thread/61967856
+        publisher: YouTube Help Community
+        kind: primary
+        published: 2020-07-30
+        archive: https://web.archive.org/web/20200803211036/https://support.google.com/youtube/thread/61967856
+        quote: >-
+          Community Contributions lets anyone contribute translated video titles, descriptions, closed
+          captions and subtitles.
+      - url: https://support.google.com/youtube/thread/61967856
+        publisher: YouTube Help Community
+        kind: primary
+        published: 2020-07-30
+        archive: https://web.archive.org/web/20200803211036/https://support.google.com/youtube/thread/61967856
+        quote: >-
+          the feature is rarely used with less than 0.001% of channels having published community
+          captions (showing on less than 0.2% of watch time) in the last month
+      - url: https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        publisher: Tubefilter
+        kind: press
+        published: 2020-09-28
+        archive: https://web.archive.org/web/20201014001548/https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        quote: YouTube has shuttered its Community Contributions feature.
+      - url: https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        publisher: Tubefilter
+        kind: press
+        published: 2020-09-28
+        archive: https://web.archive.org/web/20201014001548/https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        quote: >-
+          the tool was commonly used to translate video contents into other languages, and to add
+          accessibility for Deaf and hard of hearing viewers
+      - url: https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        publisher: Tubefilter
+        kind: press
+        published: 2020-09-28
+        archive: https://web.archive.org/web/20201014001548/https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        quote: >-
+          Without Community Contributions, YouTubers would have to write their own subtitles or pay for
+          subtitling services
+      - url: https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        publisher: Tubefilter
+        kind: press
+        published: 2020-09-28
+        archive: https://web.archive.org/web/20201014001548/https://www.tubefilter.com/2020/09/28/youtube-community-contributions-caption-creator-tools/
+        quote: The platform also clarified it wouldn’t delete already-contributed captions
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
+
   - id: ads-on-non-partner-videos
     date: 2020-11-18
     date_kind: announced
