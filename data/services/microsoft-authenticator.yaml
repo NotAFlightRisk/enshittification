@@ -1,0 +1,71 @@
+service: microsoft-authenticator
+name: Microsoft Authenticator
+company: microsoft
+url: https://www.microsoft.com/en-us/security/mobile-authenticator-app
+wikipedia: https://en.wikipedia.org/wiki/Microsoft_Authenticator
+
+changes:
+  - id: password-autofill-ends
+    date: 2025-05
+    date_kind: announced
+    effective: 2025-08
+    category: removed-feature
+    title: Microsoft Authenticator ends password storage and autofill, moving saved passwords to Edge
+    what_changed: >-
+      Microsoft started telling Authenticator users in May 2025 that the app would stop storing and
+      autofilling passwords. Adding new passwords stopped in June and autofill in July, and by mid-August
+      2025 saved passwords and addresses had left Authenticator for Microsoft Edge, which can export
+      them. Saved payment info was deleted.
+    before: Passwords and addresses saved and autofilled in Authenticator
+    after: Passwords and addresses in Edge, payment info deleted
+    user_impact: >-
+      People who used Authenticator as their password manager had to switch autofill to Edge or export
+      their passwords to another manager, and the payment info they'd saved there was deleted.
+    company_said: Microsoft said it was part of its efforts to streamline autofill.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-06-28
+        archive: https://web.archive.org/web/20260628101310/https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        quote: >-
+          Autofill on Microsoft Authenticator was discontinued in mid-August 2025 as part of
+          Microsoft's efforts to streamline autofill.
+      - url: https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-06-28
+        archive: https://web.archive.org/web/20260628101310/https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        quote: >-
+          In May 2025, app notifications were shown, informing users of the change. In June 2025, the
+          ability to Add or Import new passwords in the Authenticator App stopped. In July 2025, the
+          ability to autofill with Authenticator stopped.
+      - url: https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-06-28
+        archive: https://web.archive.org/web/20260628101310/https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        quote: >-
+          These are securely synced to your Microsoft account and remain accessible via Microsoft Edge.
+      - url: https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-06-28
+        archive: https://web.archive.org/web/20260628101310/https://support.microsoft.com/en-us/authenticator/changes-to-microsoft-authenticator-autofill
+        quote: >-
+          For security reasons, payment info stored in Authenticator has been deleted and is no longer
+          accessible.
+      - url: https://www.bleepingcomputer.com/news/security/microsoft-ends-authenticator-password-autofill-moves-users-to-edge/
+        publisher: BleepingComputer
+        kind: press
+        published: 2025-05-03
+        archive: https://web.archive.org/web/20260516034851/https://www.bleepingcomputer.com/news/security/microsoft-ends-authenticator-password-autofill-moves-users-to-edge/
+        quote: >-
+          Microsoft has announced that it will discontinue the password storage and autofill feature
+          in the Authenticator app starting in July and will complete the deprecation in August 2025.
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
