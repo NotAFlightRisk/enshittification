@@ -381,3 +381,8 @@
 - id: storj
   name: Storj
   url: https://www.storj.io
+
+- id: walmart
+  name: Walmart
+  url: https://corporate.walmart.com
+  wikipedia: https://en.wikipedia.org/wiki/Walmart

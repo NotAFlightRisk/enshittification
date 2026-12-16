@@ -1,0 +1,88 @@
+service: vizio
+name: Vizio
+company: walmart
+url: https://www.vizio.com
+wikipedia: https://en.wikipedia.org/wiki/Vizio
+
+changes:
+  - id: viewing-data-on-by-default
+    date: 2015-11-09
+    date_kind: reported
+    category: tracking
+    title: Vizio smart TVs track what people watch by default and share it with advertisers
+    what_changed: >-
+      ProPublica reported on 9 November 2015 that Vizio's smart TVs track what people watch and share
+      it with advertisers. The tracking, which Vizio called Smart Interactivity, was on by default on
+      the TVs it had already sold, and owners had to opt out. The FTC's 2017 complaint said the TVs had
+      captured second-by-second viewing data since February 2014.
+    user_impact: >-
+      Vizio smart TV owners who hadn't opted out had what they watched tied to their home IP address
+      and passed on, so advertisers could find them on their phones and other devices.
+    company_said: >-
+      Vizio said customers' non-personal identifiable information may be shared with select partners,
+      to help them make better-informed decisions on content production, programming and advertising.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2017-02-06
+      what: >-
+        Vizio settled with the FTC and New Jersey, and had to get owners' express consent before
+        collecting and sharing viewing data, and delete what it had collected before 1 March 2016.
+      sources:
+        - url: https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million
+          publisher: US Federal Trade Commission
+          kind: press
+          published: 2017-02-06
+          archive: https://web.archive.org/web/20261204061904/https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million
+          quote: >-
+            The stipulated federal court order requires VIZIO to prominently disclose and obtain
+            affirmative express consent for its data collection and sharing practices
+        - url: https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million
+          publisher: US Federal Trade Commission
+          kind: press
+          published: 2017-02-06
+          archive: https://web.archive.org/web/20261204061904/https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million
+          quote: It also requires the company to delete data collected before March 1, 2016
+    regions: [US]
+    sources:
+      - url: https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        publisher: ProPublica
+        kind: press
+        published: 2015-11-09
+        archive: https://web.archive.org/web/20261111021210/https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        quote: >-
+          Vizio’s Smart TVs track your viewing habits and share it with advertisers, who can then find
+          you on your phone and other devices.
+      - url: https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        publisher: ProPublica
+        kind: press
+        published: 2015-11-09
+        archive: https://web.archive.org/web/20261111021210/https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        quote: >-
+          is turned on by default for the more than 10 million Smart TVs that the company has sold
+      - url: https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        publisher: ProPublica
+        kind: press
+        published: 2015-11-09
+        archive: https://web.archive.org/web/20261111021210/https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        quote: The viewing patterns are then connected your IP address
+      - url: https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        publisher: ProPublica
+        kind: press
+        published: 2015-11-09
+        archive: https://web.archive.org/web/20261111021210/https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you
+        quote: >-
+          may be shared with select partners … to permit these companies to make, for example,
+          better-informed decisions regarding content production, programming and advertising.
+      - url: https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million
+        publisher: US Federal Trade Commission
+        kind: press
+        published: 2017-02-06
+        archive: https://web.archive.org/web/20261204061904/https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million
+        quote: >-
+          starting in February 2014, VIZIO, Inc. and an affiliated company have manufactured VIZIO
+          smart TVs that capture second-by-second information about video displayed on the smart TV
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
