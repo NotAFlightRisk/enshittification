@@ -1,0 +1,91 @@
+service: dashlane
+name: Dashlane
+company: dashlane
+url: https://www.dashlane.com
+wikipedia: https://en.wikipedia.org/wiki/Dashlane
+
+changes:
+  - id: free-plan-ends
+    date: 2025-09-16
+    date_kind: effective
+    category: paywall
+    title: Dashlane ends its free plan
+    question: When did Dashlane end its free plan?
+    what_changed: >-
+      Dashlane ended its free plan on 16 September 2025, having announced it on 5 August. Free users
+      were moved onto a trial of Premium features, and once it ended they could no longer add to,
+      edit, copy or view their data in Dashlane, only export it, unless they bought Premium or
+      Friends & Family. They had until 16 September 2026 to upgrade or export.
+    before: Free for up to 25 passwords on a single device
+    after: Premium or Friends & Family, or export by 16 September 2026
+    user_impact: >-
+      Free users had to pay for Premium or Friends & Family or move their passwords to another
+      password manager, while paid plans were unchanged.
+    company_said: >-
+      Dashlane said it was streamlining its consumer plans to focus on developing advanced security
+      features against threats like breaches and AI-powered phishing.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.dashlane.com/blog/dashlane-free-ending
+        publisher: Dashlane
+        kind: primary
+        published: 2025-08-05
+        archive: https://web.archive.org/web/20250805155856/https://www.dashlane.com/blog/dashlane-free-ending
+        quote: >-
+          Dashlane is streamlining our consumer plans and discontinuing the Free plan on September
+          16, 2025.
+      - url: https://www.dashlane.com/blog/dashlane-free-ending
+        publisher: Dashlane
+        kind: primary
+        published: 2025-08-05
+        archive: https://web.archive.org/web/20250805155856/https://www.dashlane.com/blog/dashlane-free-ending
+        quote: >-
+          On September 16th, 2025, your free trial of Premium features ends. You will no longer be
+          able to add to, edit, copy, or view your data in Dashlane, just export it. By September
+          16th, 2026, to maintain access to your data, make sure to upgrade to a Premium or Friends
+          & Family plan or export your data.
+      - url: https://www.dashlane.com/blog/dashlane-free-ending
+        publisher: Dashlane
+        kind: primary
+        published: 2025-08-05
+        archive: https://web.archive.org/web/20250805155856/https://www.dashlane.com/blog/dashlane-free-ending
+        quote: >-
+          Say goodbye to the 25-password limit and start saving every password and passkey in your
+          encrypted vault.
+      - url: https://www.dashlane.com/blog/dashlane-free-ending
+        publisher: Dashlane
+        kind: primary
+        published: 2025-08-05
+        archive: https://web.archive.org/web/20250805155856/https://www.dashlane.com/blog/dashlane-free-ending
+        quote: >-
+          Move beyond single-device access and seamlessly sync and access your vault on any device,
+          browser, or operating system.
+      - url: https://www.dashlane.com/blog/dashlane-free-ending
+        publisher: Dashlane
+        kind: primary
+        published: 2025-08-05
+        archive: https://web.archive.org/web/20250805155856/https://www.dashlane.com/blog/dashlane-free-ending
+        quote: >-
+          This enables us to focus on developing advanced security features to defend customers’
+          data from threats like breaches and AI-powered phishing.
+      - url: https://support.dashlane.com/hc/en-us/articles/360001166969-Compare-Dashlane-personal-plans
+        publisher: Dashlane Help Center
+        kind: primary
+        published: 2025-10-09
+        archive: https://web.archive.org/web/20251009211057/https://support.dashlane.com/hc/en-us/articles/360001166969-Compare-Dashlane-personal-plans
+        quote: >-
+          Dashlane no longer offers or sells these plans: Dashlane Free, Premium Plus, Premium Plus
+          Family, Essentials, and Advanced.
+      - url: https://www.techradar.com/pro/security/dashlane-password-manager-to-remove-free-plan-in-september-what-we-know-and-what-to-do-next
+        publisher: TechRadar
+        kind: press
+        published: 2025-08-07
+        archive: https://web.archive.org/web/20250807095314/https://www.techradar.com/pro/security/dashlane-password-manager-to-remove-free-plan-in-september-what-we-know-and-what-to-do-next
+        quote: >-
+          Users will have to upgrade to a Dashlane paid plan, or switch over to a different free
+          password manager
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16

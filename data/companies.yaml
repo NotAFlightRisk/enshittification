@@ -396,3 +396,8 @@
   name: EchoStar
   url: https://www.echostar.com
   wikipedia: https://en.wikipedia.org/wiki/EchoStar
+
+- id: dashlane
+  name: Dashlane
+  url: https://www.dashlane.com
+  wikipedia: https://en.wikipedia.org/wiki/Dashlane
