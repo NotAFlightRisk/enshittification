@@ -1,14 +1,15 @@
 import { appendFileSync } from 'node:fs';
 import { relative } from 'node:path';
 import { check, type Problem } from '#lib/data/check.ts';
-import { loadCompanies, loadRedirects, loadServices } from '#lib/data/load.ts';
+import { loadCompanies, loadLogos, loadRedirects, loadServices } from '#lib/data/load.ts';
 import { plural } from '#lib/format.ts';
 
 const services = loadServices();
 const problems = check({
   companies: loadCompanies(),
   services,
-  redirects: loadRedirects()
+  redirects: loadRedirects(),
+  logos: loadLogos()
 }).map((problem) => ({ ...problem, file: relative(process.cwd(), problem.file) }));
 
 const describe = ({ path, message }: Problem) => `${path ? `${path} ` : ''}${message}`;

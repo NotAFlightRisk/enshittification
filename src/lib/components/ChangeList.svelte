@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
   import Pictogram from '#lib/components/Pictogram.svelte';
   import { shortDate } from '#lib/dates.ts';
   import { categories, isSerious, levelOf, levels, statuses, type Line } from '#lib/data/types.ts';
@@ -36,8 +37,11 @@
       </span>
       <time datetime={when}>{shortDate(when)}</time>
       <a href={change.path}>
-        {#if !named(change)}<b>{change.serviceName}</b>{/if}
-        <span>{change.title}</span>
+        {#if showService}<Logo src={change.logo} name={change.serviceName} />{/if}
+        <span class="what">
+          {#if !named(change)}<b>{change.serviceName}</b>{/if}
+          <span>{change.title}</span>
+        </span>
       </a>
       <p class="tags">
         {#if serious}<em>{level}</em>{/if}
@@ -82,21 +86,32 @@
 
   a {
     display: flex;
-    flex-wrap: wrap;
-    column-gap: var(--space-2);
+    align-items: start;
+    gap: var(--space-2);
     line-height: 1.35;
     text-decoration: none;
 
-    &:hover span {
+    & > :global(.logo) {
+      margin-top: calc((1lh - 1.25em) / 2);
+    }
+
+    &:hover .what > span {
       text-decoration: underline;
     }
+  }
+
+  .what {
+    align-self: baseline;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--space-2);
   }
 
   b {
     font-weight: 700;
   }
 
-  .loud a span {
+  .loud .what > span {
     font-weight: 600;
   }
 

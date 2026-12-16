@@ -5,6 +5,7 @@
   import Crumbs from '#lib/components/Crumbs.svelte';
   import Facts from '#lib/components/Facts.svelte';
   import Legend from '#lib/components/Legend.svelte';
+  import Logo from '#lib/components/Logo.svelte';
   import Pictogram from '#lib/components/Pictogram.svelte';
   import Seo from '#lib/components/Seo.svelte';
   import Track from '#lib/components/Track.svelte';
@@ -38,7 +39,10 @@
 
 <header class="page-head">
   <Crumbs {crumbs} />
-  <h1>{service.name}</h1>
+  <h1>
+    {#if service.logo}<Logo src={service.logo} name={service.name} />{/if}
+    {service.name}
+  </h1>
   <p>
     Owned by <a href="/company/{data.company.id}">{data.company.name}</a>.
     {plural(service.changes.length, 'change')} since {data.from}.
@@ -110,6 +114,13 @@
 </aside>
 
 <style>
+  h1 {
+    --logo-size: 0.8em;
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
   .worst {
     max-width: 56rem;
     margin-top: var(--space-6);

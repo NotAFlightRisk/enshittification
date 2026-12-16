@@ -1,5 +1,6 @@
 <script lang="ts">
   import Crumbs from '#lib/components/Crumbs.svelte';
+  import Logo from '#lib/components/Logo.svelte';
   import RiseBar from '#lib/components/prices/RiseBar.svelte';
   import Seo from '#lib/components/Seo.svelte';
   import { formatDate, shortDate } from '#lib/dates.ts';
@@ -57,7 +58,8 @@
         {#each rows as row, index (row.key)}
           <tr>
             {#if ranked}<td class="rank">{index + 1}</td>{/if}
-            <th scope="row">
+            <th scope="row" class="plan">
+              <Logo src={row.logo} name={row.serviceName} />
               <a href="/{row.service}/price-history">{row.serviceName}</a>
               {#if row.variant !== row.serviceName}{row.variant}{/if}
               <span>{row.region}, {perBilling[row.billing]}</span>
@@ -141,6 +143,15 @@
 
   .rank {
     color: var(--ink-soft);
+  }
+
+  .plan {
+    --logo-size: 1.25rem;
+    padding-left: calc(var(--logo-size) + var(--space-3));
+
+    & :global(.logo) {
+      margin-inline: calc(-1 * var(--logo-size) - var(--space-3)) var(--space-3);
+    }
   }
 
   thead th {

@@ -11,10 +11,10 @@ export const GET = () => {
     licence: 'CC BY 4.0, https://creativecommons.org/licenses/by/4.0/',
     built,
     companies,
-    services: services.map(({ changes, plans, companyName, ...service }) => ({
+    services: services.map(({ changes, plans, companyName, logo, ...service }) => ({
       ...service,
-      plans: plans.map(({ service: _, serviceName, key, ...plan }) => plan),
-      changes: changes.map(({ service: _, serviceName, key, ...change }) => change)
+      plans: plans.map(({ service: _, serviceName, logo: __, key, ...plan }) => plan),
+      changes: changes.map(({ service: _, serviceName, logo: __, key, ...change }) => change)
     }))
   });
 };

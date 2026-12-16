@@ -1,5 +1,6 @@
 <script lang="ts">
   import ChangeList from '#lib/components/ChangeList.svelte';
+  import Logo from '#lib/components/Logo.svelte';
   import Track from '#lib/components/Track.svelte';
   import { shortDate } from '#lib/dates.ts';
   import { layered, type Shown } from '#lib/wall.ts';
@@ -24,6 +25,7 @@
       aria-controls={opened ? drawer : undefined}
       onclick={flip}
     >
+      <Logo src={row.logo} name={row.name} />
       {row.name}
       <span class="owner">{row.owner}</span>
     </button>
@@ -69,7 +71,10 @@
   }
 
   button {
-    display: block;
+    display: grid;
+    grid-template-columns: 1rem auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: var(--space-2);
     width: 100%;
     padding: 0;
     border: 0;
@@ -81,9 +86,12 @@
 
     &::before {
       content: '+';
-      display: inline-block;
-      width: 1rem;
+      grid-row: span 2;
       color: var(--ink-soft);
+    }
+
+    & :global(.logo) {
+      grid-row: span 2;
     }
 
     &::after {
@@ -98,11 +106,24 @@
   }
 
   .owner {
-    display: block;
-    padding-left: 1rem;
+    grid-column: 3;
     font-size: var(--text-xs);
     font-weight: 400;
     color: var(--ink-soft);
+  }
+
+  @container wall (width < 32rem) {
+    button {
+      grid-template-columns: 1rem minmax(0, 1fr);
+
+      & :global(.logo) {
+        display: none;
+      }
+    }
+
+    .owner {
+      grid-column: 2;
+    }
   }
 
   .level b {

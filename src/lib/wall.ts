@@ -6,6 +6,7 @@ import { yearsBetween } from '#lib/strip.ts';
 export interface Row {
   id: string;
   name: string;
+  logo?: string;
   company: string;
   owner: string;
   changes: Line[];

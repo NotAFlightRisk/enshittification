@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
   import { money, perBilling } from '#lib/format.ts';
   import { planVariant } from '#lib/prices.ts';
   import { perShort, type Row } from '#lib/bill.ts';
@@ -20,7 +21,9 @@
     <ul>
       {#each group.rows as row (row.id)}
         <li>
-          <a class="service" id="service-{row.id}" href="/{row.id}">{row.name}</a>
+          <a class="service" id="service-{row.id}" href="/{row.id}">
+            <Logo src={row.logo} name={row.name} />{row.name}
+          </a>
           <div class="cells" role="group" aria-labelledby="service-{row.id}">
             {#each row.plans as plan (plan.key)}
               <label class="cell">
@@ -74,6 +77,9 @@
 
   .service {
     align-self: center;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
     padding: var(--space-2) var(--space-4);
     font-family: var(--font-sign);
     font-size: var(--text-md);

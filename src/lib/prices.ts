@@ -81,6 +81,7 @@ export const leagueRow = ({ plan, ...rest }: Rise) => ({
   key: plan.key,
   service: plan.service,
   serviceName: plan.serviceName,
+  logo: plan.logo,
   variant: planVariant(plan),
   region: plan.region,
   billing: plan.billing,

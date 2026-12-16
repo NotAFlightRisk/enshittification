@@ -1,5 +1,5 @@
 import { isFullDate, isPartialDate, startOf, yearOf } from '#lib/dates.ts';
-import type { YamlFile } from '#lib/data/load.ts';
+import type { Logos, YamlFile } from '#lib/data/load.ts';
 import {
   billings,
   categories,
@@ -342,9 +342,10 @@ export interface Files {
   companies: YamlFile;
   services: YamlFile[];
   redirects?: YamlFile;
+  logos?: Logos;
 }
 
-export function check({ companies, services, redirects }: Files): Problem[] {
+export function check({ companies, services, redirects, logos }: Files): Problem[] {
   const problems: Problem[] = [];
   const flagger =
     (source: YamlFile): Flag =>
@@ -444,6 +445,19 @@ export function check({ companies, services, redirects }: Files): Problem[] {
 
   for (const { from, path, key } of related)
     if (!keysSeen.has(key)) flagger(from)(path, `"${key}" isn't a change - use service/change`);
+
+  if (logos) {
+    const owners = { services: new Set(services.map(({ id }) => id)), companies: companyIds };
+    for (const kind of ['services', 'companies'] as const)
+      for (const id of logos[kind])
+        if (!owners[kind].has(id))
+          problems.push({
+            file: `${logos.dir}/${kind}/${id}.svg`,
+            line: 1,
+            path: '',
+            message: `is named after no ${kind === 'services' ? 'service' : 'company'} - use its id`
+          });
+  }
 
   if (redirects && !broken(redirects)) {
     const flag = flagger(redirects);

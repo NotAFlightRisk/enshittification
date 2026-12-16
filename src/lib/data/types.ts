@@ -150,6 +150,7 @@ export interface Company {
 export interface Entry extends Change {
   service: string;
   serviceName: string;
+  logo?: string;
   key: string;
   path: string;
 }
@@ -157,6 +158,7 @@ export interface Entry extends Change {
 const lineFields = [
   'path',
   'serviceName',
+  'logo',
   'date',
   'effective',
   'category',
@@ -184,12 +186,14 @@ export interface Step {
 export interface PlanHistory extends Plan {
   service: string;
   serviceName: string;
+  logo?: string;
   key: string;
   steps: Step[];
 }
 
 export interface Service extends Omit<ServiceFile, 'changes' | 'plans'> {
   companyName: string;
+  logo?: string;
   changes: Entry[];
   plans: PlanHistory[];
 }

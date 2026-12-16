@@ -12,6 +12,7 @@ export interface Plan {
   key: string;
   serviceId: string;
   serviceName: string;
+  logo?: string;
   name: string;
   region: Region;
   currency: string;
@@ -23,6 +24,7 @@ export interface Plan {
 export interface Row {
   id: string;
   name: string;
+  logo?: string;
   plans: Plan[];
 }
 
@@ -76,6 +78,7 @@ export function sections(plans: Plan[], year: number, search = '') {
   const rows = [...Map.groupBy(hits, ({ serviceId }) => serviceId)].map(([id, list]): Row => ({
     id,
     name: list[0].serviceName,
+    logo: list[0].logo,
     plans: list
   }));
   const rank = (id: string) => popular.indexOf(id);

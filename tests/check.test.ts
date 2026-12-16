@@ -98,6 +98,15 @@ describe('check', () => {
     expect(found).toEqual([expect.stringContaining('publisher should be some words')]);
   });
 
+  it('catches a logo named after no service or company', () => {
+    const logos = { dir: 'logos', services: ['tubely', 'tubley'], companies: ['nobody'] };
+    const found = check({ companies, services: [parseYaml(service, 'tubely.yaml')], logos });
+    expect(found.map(({ file, message }) => `${file} ${message}`)).toEqual([
+      'logos/services/tubley.svg is named after no service - use its id',
+      'logos/companies/nobody.svg is named after no company - use its id'
+    ]);
+  });
+
   it('catches a related link to nowhere', () => {
     const found = problems((text) => text.replace('[tubely/dislikes-hidden]', '[tubely/nope]'));
     expect(found).toEqual([expect.stringContaining('"tubely/nope" isn\'t a change')]);

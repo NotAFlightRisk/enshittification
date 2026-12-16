@@ -1,4 +1,11 @@
-import { loadCompanies, loadCpi, loadRedirects, loadServices } from '#lib/data/load.ts';
+import {
+  loadCompanies,
+  loadCpi,
+  loadLogos,
+  loadRedirects,
+  loadServices,
+  type Logos
+} from '#lib/data/load.ts';
 import { effectiveOf } from '#lib/data/check.ts';
 import { startOf, today } from '#lib/dates.ts';
 import type {
@@ -17,7 +24,7 @@ import type {
 export const newestFirst = (a: { date: string }, b: { date: string }) =>
   startOf(b.date).localeCompare(startOf(a.date)) || b.date.length - a.date.length;
 
-export function history(file: ServiceFile, plan: Plan): PlanHistory {
+export function history(file: ServiceFile & Pick<PlanHistory, 'logo'>, plan: Plan): PlanHistory {
   const moves = file.changes
     .flatMap((change) =>
       (change.prices ?? [])
@@ -29,15 +36,23 @@ export function history(file: ServiceFile, plan: Plan): PlanHistory {
     ...plan,
     service: file.service,
     serviceName: file.name,
+    logo: file.logo,
     key: `${file.service}/${plan.id}`,
     steps: [{ date: startOf(plan.since), price: plan.price }, ...moves]
   };
 }
 
-const entryOf = (file: ServiceFile, change: Change): Entry => ({
+/** The service's own logo, or its company's if it hasn't got one */
+function logoOf({ service, company }: Pick<ServiceFile, 'service' | 'company'>, logos: Logos) {
+  if (logos.services.includes(service)) return `/logos/services/${service}.svg`;
+  if (logos.companies.includes(company)) return `/logos/companies/${company}.svg`;
+}
+
+const entryOf = (file: ServiceFile & Pick<Entry, 'logo'>, change: Change): Entry => ({
   ...change,
   service: file.service,
   serviceName: file.name,
+  logo: file.logo,
   key: `${file.service}/${change.id}`,
   path: `/${file.service}/${change.id}`
 });
@@ -45,13 +60,20 @@ const entryOf = (file: ServiceFile, change: Change): Entry => ({
 export function dataset(): Dataset {
   const companies = loadCompanies().raw as Company[];
   const files = loadServices().map(({ raw }) => raw as ServiceFile);
+  const logos = loadLogos();
   const services: Service[] = files
-    .map(({ changes, plans = [], ...file }) => ({
-      ...file,
-      companyName: companies.find(({ id }) => id === file.company)?.name ?? file.company,
-      changes: changes.map((change) => entryOf({ ...file, changes }, change)).sort(newestFirst),
-      plans: plans.map((plan) => history({ ...file, changes, plans }, plan))
-    }))
+    .map(({ changes, plans = [], ...file }) => {
+      const logo = logoOf(file, logos);
+      return {
+        ...file,
+        logo,
+        companyName: companies.find(({ id }) => id === file.company)?.name ?? file.company,
+        changes: changes
+          .map((change) => entryOf({ ...file, logo, changes }, change))
+          .sort(newestFirst),
+        plans: plans.map((plan) => history({ ...file, logo, changes, plans }, plan))
+      };
+    })
     .sort((a, b) => a.name.localeCompare(b.name));
 
   return {

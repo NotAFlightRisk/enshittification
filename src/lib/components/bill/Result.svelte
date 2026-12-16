@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
   import { formatDate } from '#lib/dates.ts';
   import { planVariant } from '#lib/prices.ts';
   import { cash, signed, whole, yearly, type Plan, type Totals } from '#lib/bill.ts';
@@ -51,7 +52,11 @@
       <ul>
         {#each sums.fresh as plan (plan.key)}
           <li>
-            <span><a href="/{plan.serviceId}">{plan.serviceName}</a> {planVariant(plan)}</span>
+            <span>
+              <Logo src={plan.logo} name={plan.serviceName} />
+              <a href="/{plan.serviceId}">{plan.serviceName}</a>
+              {planVariant(plan)}
+            </span>
             <span>{cash(yearly(plan, plan.now), currency)}</span>
           </li>
         {/each}

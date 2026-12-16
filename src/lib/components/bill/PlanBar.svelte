@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
   import { planVariant } from '#lib/prices.ts';
   import { cash, type Part, type Plan } from '#lib/bill.ts';
 
@@ -13,7 +14,11 @@
 </script>
 
 <li>
-  <p class="name"><a href="/{plan.serviceId}">{plan.serviceName}</a> {planVariant(plan)}</p>
+  <p class="name">
+    <Logo src={plan.logo} name={plan.serviceName} />
+    <a href="/{plan.serviceId}">{plan.serviceName}</a>
+    {planVariant(plan)}
+  </p>
   <b class="now">{price(part.now)}</b>
   <div class="bar" role="img" aria-label={label}>
     <span class="old" style:width={width(part.base)}></span>

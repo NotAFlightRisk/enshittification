@@ -112,7 +112,7 @@ Or build the container with `docker build -t enshittification .`
 
 ## Credits
 
-"Enshittification" is [Cory Doctorow's word](https://en.wikipedia.org/wiki/Enshittification). Inflation figures are from the [US Bureau of Labor Statistics](https://www.bls.gov/cpi/) (public domain) and the [Office for National Statistics](https://www.ons.gov.uk/economy/inflationandpriceindices) (Open Government Licence). Snapshots are kept by the [Internet Archive](https://archive.org), which is worth a donation.
+"Enshittification" is [Cory Doctorow's word](https://en.wikipedia.org/wiki/Enshittification). Inflation figures are from the [US Bureau of Labor Statistics](https://www.bls.gov/cpi/) (public domain) and the [Office for National Statistics](https://www.ons.gov.uk/economy/inflationandpriceindices) (Open Government Licence). Snapshots are kept by the [Internet Archive](https://archive.org), which is worth a donation. Most logos are from [Simple Icons](https://simpleicons.org), [CoreUI](https://coreui.io/icons/) and [gilbarbara/logos](https://github.com/gilbarbara/logos) (all CC0) and [Tabler](https://tabler.io/icons) (MIT), and each one's a trademark of its owner.
 
 ##### Contributors
 

@@ -18,6 +18,8 @@ New entries, corrections and site fixes are all welcome. By joining in, you agre
 
 Every service is one YAML file in [`data/services/`](../data/services), and every company is in [`data/companies.yaml`](../data/companies.yaml). Copy an entry that's like yours and change it. The fields are checked by `npm run validate`, which tells you what's missing and on which line.
 
+Logos are one-colour SVGs in [`static/logos/`](../static/logos), named after the service's id in `services/` or the company's in `companies/`. A service without its own shows its company's, so only add one when it's different. [Simple Icons](https://simpleicons.org) has most of them.
+
 A wrong fact is worse than a missing one, so:
 
 1. **Find the primary source first.** The company's own post, help page or filing. Decent press only when there isn't one. Never a forum post on its own, a "best of" list or another tracker. `npm run cdx -- <url-prefix> <word>` searches the Wayback Machine's index for real URLs, so you never have to type one from memory.

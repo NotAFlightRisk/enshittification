@@ -4,9 +4,10 @@ import type { Row } from '#lib/wall.ts';
 
 export const load = () => {
   const { services, built } = data();
-  const rows: Row[] = services.map(({ service, name, company, companyName, changes }) => ({
+  const rows: Row[] = services.map(({ service, name, logo, company, companyName, changes }) => ({
     id: service,
     name,
+    logo,
     company,
     owner: companyName,
     changes: changes.map(line)

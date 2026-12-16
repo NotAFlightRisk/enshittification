@@ -15,6 +15,7 @@ export const load = () => {
       key: plan.key,
       serviceId: plan.service,
       serviceName: plan.serviceName,
+      logo: plan.logo,
       name: plan.name,
       region: plan.region,
       currency: plan.currency,
