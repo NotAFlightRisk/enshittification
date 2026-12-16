@@ -1,0 +1,118 @@
+service: crashplan-for-home
+name: CrashPlan for Home
+company: code42
+url: https://www.crashplan.com
+wikipedia: https://en.wikipedia.org/wiki/CrashPlan
+
+changes:
+  - id: shut-down
+    date: 2018-10-23
+    date_kind: effective
+    category: removed-feature
+    title: Code42 shuts down CrashPlan for Home, its cloud backup for home computers
+    question: When did CrashPlan for Home shut down?
+    what_changed: >-
+      Code42 shut down CrashPlan for Home, its cloud backup service for home computers, on 23
+      October 2018. It stopped selling and renewing home subscriptions on 22 August 2017, saying it
+      would focus on enterprise and small business. Subscribers got 60 extra days at no cost but no
+      refunds, and were offered CrashPlan for Small Business at $10 a month per device, free for the
+      rest of their subscription and then 75% off for 12 months, or a discounted move to Carbonite.
+      Subscriptions running past 22 October 2018 were moved to Small Business automatically.
+    before: Cloud backup for home computers
+    after: Gone, with CrashPlan for Small Business or Carbonite offered instead
+    user_impact: >-
+      Home users had to find another backup service by the time their subscriptions ran out, and
+      backups left in CrashPlan for Home could no longer be restored or migrated after the shutdown.
+    company_said: >-
+      Code42 said it was shifting its business strategy to focus exclusively on enterprise and small
+      business segments.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          CrashPlan for Home will no longer be available for use starting October 23, 2018.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          As we shift our business strategy to focus exclusively on enterprise and small business
+          segments, you have two great options to continue getting the best backup solution.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          CrashPlan for Home subscriptions cannot be purchased, renewed, or canceled as of the
+          end-of-sale date: August 22, 2017.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          at an affordable monthly price of just $10 per month, per device.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          we’ve extended your subscription (at no cost to you) by 60 days.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          No. CrashPlan for Home subscriptions are non-refundable.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          quickly move your data to CrashPlan for Small Business for the remainder of your current
+          subscription for free. After that, enjoy 75% off for the next 12 months.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          Carbonite is offering discounted prices exclusive to CrashPlan for Home users.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822160008/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          If you have a subscription that extends beyond October 22, 2018, we will automatically
+          upgrade your account to CrashPlan for Small Business before the end-of-support date.
+      - url: https://www.crashplan.com/en-us/consumer/nextsteps/
+        publisher: CrashPlan
+        kind: primary
+        published: 2018-10-31
+        archive: https://web.archive.org/web/20181031061522/https://www.crashplan.com/en-us/consumer/nextsteps/
+        quote: >-
+          As of October 23, 2018, CrashPlan for Home is no longer available for use. Data previously
+          stored in CrashPlan for Home is no longer available for restore or migration.
+      - url: https://techcrunch.com/2017/08/22/crashplan-shuts-down-its-popular-cloud-backup-service-to-focus-on-business-customers/
+        publisher: TechCrunch
+        kind: press
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170822204627/https://techcrunch.com/2017/08/22/crashplan-shuts-down-its-popular-cloud-backup-service-to-focus-on-business-customers/
+        quote: >-
+          Code42, the company behind CrashPlan, just announced that it would stop selling home
+          subscriptions in order to focus on business and education clients.
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16

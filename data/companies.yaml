@@ -405,3 +405,8 @@
 - id: echelon
   name: Echelon Fitness
   url: https://echelonfit.com
+
+- id: code42
+  name: Code42
+  url: https://www.code42.com
+  wikipedia: https://en.wikipedia.org/wiki/Code42
