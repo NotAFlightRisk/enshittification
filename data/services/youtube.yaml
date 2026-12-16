@@ -110,6 +110,80 @@ changes:
     sources_checked: 2026-11-18
     status_checked: 2026-11-23
 
+  - id: ads-on-non-partner-videos
+    date: 2020-11-18
+    date_kind: announced
+    category: ads
+    title: YouTube starts putting ads on some videos from channels outside its Partner Program
+    what_changed: >-
+      YouTube said on 18 November 2020 that ads can now appear on videos from channels outside its
+      Partner Program, starting with a limited set of brand-safe videos. Creators outside the program
+      get no share of those ads. The new terms took effect in the US in November 2020 and outside it on
+      1 June 2021.
+    user_impact: >-
+      Videos from channels outside the Partner Program could now carry ads, and the people who made
+      them got no share until their channel was in the program and met its higher criteria.
+    company_said: >-
+      YouTube said it was part of its investments in new solutions, like Home Feed ads, that help
+      advertisers responsibly tap into the full scale of YouTube.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.youtube/news-and-events/updates-to-youtubes-terms-of-service/
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2020-11-18
+        archive: https://web.archive.org/web/20260109014047/https://blog.youtube/news-and-events/updates-to-youtubes-terms-of-service/
+        quote: >-
+          Second, ads can now appear on videos from channels not in the YouTube Partner Program (YPP),
+          and we will begin gradually placing ads on brand safe videos.
+      - url: https://blog.youtube/news-and-events/updates-to-youtubes-terms-of-service/
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2020-11-18
+        archive: https://web.archive.org/web/20260109014047/https://blog.youtube/news-and-events/updates-to-youtubes-terms-of-service/
+        quote: >-
+          This is part of our ongoing investments in new solutions, like Home Feed ads, that help
+          advertisers responsibly tap into the full scale of YouTube
+      - url: https://support.google.com/youtube/answer/10090902
+        publisher: YouTube Help
+        kind: primary
+        published: 2026-11-12
+        archive: https://web.archive.org/web/20261112035020/https://support.google.com/youtube/answer/10090902
+        quote: >-
+          We’re gradually starting to serve ads on a limited set of brand-safe videos on channels who
+          have not reached the higher eligibility criteria for the YouTube Partner Program
+      - url: https://support.google.com/youtube/answer/10090902
+        publisher: YouTube Help
+        kind: primary
+        published: 2026-11-12
+        archive: https://web.archive.org/web/20261112035020/https://support.google.com/youtube/answer/10090902
+        quote: >-
+          There won’t be revenue share from ads served on your content until you are in the YouTube
+          Partner Program and reach the higher eligibility criteria.
+      - url: https://support.google.com/youtube/answer/10090902
+        publisher: YouTube Help
+        kind: primary
+        published: 2026-11-12
+        archive: https://web.archive.org/web/20261112035020/https://support.google.com/youtube/answer/10090902
+        quote: >-
+          These Terms are effective in the United States starting November 2020, and outside the U.S.
+          starting June 1, 2021.
+      - url: https://9to5google.com/2020/11/20/youtube-to-begin-putting-ads-on-non-monetized-channels-but-wont-pay-creators/
+        publisher: 9to5Google
+        kind: press
+        published: 2020-11-20
+        archive: https://web.archive.org/web/20201121205225/https://9to5google.com/2020/11/20/youtube-to-begin-putting-ads-on-non-monetized-channels-but-wont-pay-creators/
+        quote: >-
+          Unless you are eligible, no ads will be shown on your video content. However, this change to
+          the YouTube terms of service means that the Alphabet-owned streaming platform will now be able
+          to place ads before, during or after any unmonetized content, without giving the creator a
+          share of the revenue.
+    added: 2026-12-16
+    updated: 2026-12-16
+    sources_checked: 2026-12-16
+    status_checked: 2026-12-16
+
   - id: dislike-count-hidden
     date: 2021-11-10
     date_kind: announced
