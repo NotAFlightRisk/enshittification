@@ -13,6 +13,7 @@ import type {
   Company,
   Dataset,
   Entry,
+  Logo,
   Plan,
   PlanHistory,
   Redirect,
@@ -43,9 +44,15 @@ export function history(file: ServiceFile & Pick<PlanHistory, 'logo'>, plan: Pla
 }
 
 /** The service's own logo, or its company's if it hasn't got one */
-function logoOf({ service, company }: Pick<ServiceFile, 'service' | 'company'>, logos: Logos) {
-  if (logos.services.includes(service)) return `/logos/services/${service}.svg`;
-  if (logos.companies.includes(company)) return `/logos/companies/${company}.svg`;
+function logoOf(
+  { service, company }: Pick<ServiceFile, 'service' | 'company'>,
+  logos: Logos
+): Logo | undefined {
+  const own = logos.services.find(({ id }) => id === service);
+  const file = own ?? logos.companies.find(({ id }) => id === company);
+  if (!file) return;
+  const src = `/logos/${own ? 'services' : 'companies'}/${file.id}.svg`;
+  return file.fill?.startsWith('#') ? { src, colour: file.fill } : { src };
 }
 
 const entryOf = (file: ServiceFile & Pick<Entry, 'logo'>, change: Change): Entry => ({

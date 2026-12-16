@@ -147,10 +147,16 @@ export interface Company {
 }
 
 /** A change with where it lives, as the site shows it */
+/** A logo's path, and its brand colour unless it's black and white */
+export interface Logo {
+  src: string;
+  colour?: string;
+}
+
 export interface Entry extends Change {
   service: string;
   serviceName: string;
-  logo?: string;
+  logo?: Logo;
   key: string;
   path: string;
 }
@@ -186,14 +192,14 @@ export interface Step {
 export interface PlanHistory extends Plan {
   service: string;
   serviceName: string;
-  logo?: string;
+  logo?: Logo;
   key: string;
   steps: Step[];
 }
 
 export interface Service extends Omit<ServiceFile, 'changes' | 'plans'> {
   companyName: string;
-  logo?: string;
+  logo?: Logo;
   changes: Entry[];
   plans: PlanHistory[];
 }

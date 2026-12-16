@@ -25,7 +25,7 @@
       aria-controls={opened ? drawer : undefined}
       onclick={flip}
     >
-      <Logo src={row.logo} name={row.name} />
+      <Logo logo={row.logo} name={row.name} />
       {row.name}
       <span class="owner">{row.owner}</span>
     </button>

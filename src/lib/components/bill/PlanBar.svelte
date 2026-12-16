@@ -15,7 +15,7 @@
 
 <li>
   <p class="name">
-    <Logo src={plan.logo} name={plan.serviceName} />
+    <Logo logo={plan.logo} name={plan.serviceName} />
     <a href="/{plan.serviceId}">{plan.serviceName}</a>
     {planVariant(plan)}
   </p>

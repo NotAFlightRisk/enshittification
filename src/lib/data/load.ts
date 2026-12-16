@@ -61,24 +61,32 @@ export function loadRedirects(dir = dataDir) {
   return existsSync(file) ? readYaml(file) : undefined;
 }
 
-/** The ids the logos in static/logos are named after, as a service's own or its company's */
+/** A logo in static/logos, named after the id it's for, with its brand colour as its fill */
+export interface LogoFile {
+  id: string;
+  fill?: string;
+}
+
 export interface Logos {
   dir: string;
-  services: string[];
-  companies: string[];
+  services: LogoFile[];
+  companies: LogoFile[];
 }
 
 export const logosDir = resolve('static/logos');
 
-const svgNames = (dir: string) =>
+const logoFiles = (dir: string): LogoFile[] =>
   readdirSync(dir)
     .filter((name) => name.endsWith('.svg'))
-    .map((name) => basename(name, '.svg'));
+    .map((name) => ({
+      id: basename(name, '.svg'),
+      fill: readFileSync(join(dir, name), 'utf8').match(/^<svg[^>]*\sfill="([^"]*)"/)?.[1]
+    }));
 
 export const loadLogos = (dir = logosDir): Logos => ({
   dir,
-  services: svgNames(join(dir, 'services')),
-  companies: svgNames(join(dir, 'companies'))
+  services: logoFiles(join(dir, 'services')),
+  companies: logoFiles(join(dir, 'companies'))
 });
 
 export const loadCpi = (region: Region, dir = dataDir): Cpi =>

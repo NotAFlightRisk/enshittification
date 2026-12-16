@@ -58,8 +58,8 @@
         {#each rows as row, index (row.key)}
           <tr>
             {#if ranked}<td class="rank">{index + 1}</td>{/if}
-            <th scope="row" class="plan">
-              <Logo src={row.logo} name={row.serviceName} />
+            <th scope="row">
+              <Logo logo={row.logo} name={row.serviceName} />
               <a href="/{row.service}/price-history">{row.serviceName}</a>
               {#if row.variant !== row.serviceName}{row.variant}{/if}
               <span>{row.region}, {perBilling[row.billing]}</span>
@@ -134,6 +134,10 @@
         font-size: var(--text-sm);
         color: var(--ink-soft);
       }
+
+      & :global(.logo) {
+        margin-right: var(--space-1);
+      }
     }
 
     & td span {
@@ -143,15 +147,6 @@
 
   .rank {
     color: var(--ink-soft);
-  }
-
-  .plan {
-    --logo-size: 1.25rem;
-    padding-left: calc(var(--logo-size) + var(--space-3));
-
-    & :global(.logo) {
-      margin-inline: calc(-1 * var(--logo-size) - var(--space-3)) var(--space-3);
-    }
   }
 
   thead th {

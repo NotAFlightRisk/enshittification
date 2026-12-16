@@ -449,14 +449,14 @@ export function check({ companies, services, redirects, logos }: Files): Problem
   if (logos) {
     const owners = { services: new Set(services.map(({ id }) => id)), companies: companyIds };
     for (const kind of ['services', 'companies'] as const)
-      for (const id of logos[kind])
+      for (const { id, fill } of logos[kind]) {
+        const flag = (message: string) =>
+          problems.push({ file: `${logos.dir}/${kind}/${id}.svg`, line: 1, path: '', message });
         if (!owners[kind].has(id))
-          problems.push({
-            file: `${logos.dir}/${kind}/${id}.svg`,
-            line: 1,
-            path: '',
-            message: `is named after no ${kind === 'services' ? 'service' : 'company'} - use its id`
-          });
+          flag(`is named after no ${kind === 'services' ? 'service' : 'company'} - use its id`);
+        if (!fill || !/^(#[0-9a-f]{6}|currentColor)$/i.test(fill))
+          flag('needs its brand colour as fill="#RRGGBB", or "currentColor" if it\'s black and white');
+      }
   }
 
   if (redirects && !broken(redirects)) {

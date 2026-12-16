@@ -1,7 +1,7 @@
 import { yearOf } from '#lib/dates.ts';
 import { money } from '#lib/format.ts';
 import { baseline } from '#lib/prices.ts';
-import { currencies, type Region } from '#lib/data/types.ts';
+import { currencies, type Logo, type Region } from '#lib/data/types.ts';
 
 export interface Then {
   price: number;
@@ -12,7 +12,7 @@ export interface Plan {
   key: string;
   serviceId: string;
   serviceName: string;
-  logo?: string;
+  logo?: Logo;
   name: string;
   region: Region;
   currency: string;
@@ -24,7 +24,7 @@ export interface Plan {
 export interface Row {
   id: string;
   name: string;
-  logo?: string;
+  logo?: Logo;
   plans: Plan[];
 }
 

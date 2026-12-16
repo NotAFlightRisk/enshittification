@@ -1,4 +1,12 @@
-import { categories, levelOf, levels, statuses, type Level, type Line } from '#lib/data/types.ts';
+import {
+  categories,
+  levelOf,
+  levels,
+  statuses,
+  type Level,
+  type Line,
+  type Logo
+} from '#lib/data/types.ts';
 import { yearOf } from '#lib/dates.ts';
 import { latestOf, record } from '#lib/seo.ts';
 import { yearsBetween } from '#lib/strip.ts';
@@ -6,7 +14,7 @@ import { yearsBetween } from '#lib/strip.ts';
 export interface Row {
   id: string;
   name: string;
-  logo?: string;
+  logo?: Logo;
   company: string;
   owner: string;
   changes: Line[];

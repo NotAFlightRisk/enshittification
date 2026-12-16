@@ -40,7 +40,7 @@
 <header class="page-head">
   <Crumbs {crumbs} />
   <h1>
-    {#if service.logo}<Logo src={service.logo} name={service.name} />{/if}
+    {#if service.logo}<Logo logo={service.logo} name={service.name} />{/if}
     {service.name}
   </h1>
   <p>

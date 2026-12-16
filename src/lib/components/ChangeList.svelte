@@ -37,11 +37,9 @@
       </span>
       <time datetime={when}>{shortDate(when)}</time>
       <a href={change.path}>
-        {#if showService}<Logo src={change.logo} name={change.serviceName} />{/if}
-        <span class="what">
-          {#if !named(change)}<b>{change.serviceName}</b>{/if}
-          <span>{change.title}</span>
-        </span>
+        {#if showService}<Logo logo={change.logo} name={change.serviceName} />{/if}
+        {#if !named(change)}<b>{change.serviceName}</b>{/if}
+        <span>{change.title}</span>
       </a>
       <p class="tags">
         {#if serious}<em>{level}</em>{/if}
@@ -85,33 +83,24 @@
   }
 
   a {
-    display: flex;
-    align-items: start;
-    gap: var(--space-2);
     line-height: 1.35;
     text-decoration: none;
 
-    & > :global(.logo) {
-      margin-top: calc((1lh - 1.25em) / 2);
+    & > :global(.logo),
+    & b {
+      margin-right: var(--space-1);
     }
 
-    &:hover .what > span {
+    &:hover span {
       text-decoration: underline;
     }
-  }
-
-  .what {
-    align-self: baseline;
-    display: flex;
-    flex-wrap: wrap;
-    column-gap: var(--space-2);
   }
 
   b {
     font-weight: 700;
   }
 
-  .loud .what > span {
+  .loud a span {
     font-weight: 600;
   }
 

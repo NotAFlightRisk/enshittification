@@ -98,12 +98,20 @@ describe('check', () => {
     expect(found).toEqual([expect.stringContaining('publisher should be some words')]);
   });
 
-  it('catches a logo named after no service or company', () => {
-    const logos = { dir: 'logos', services: ['tubely', 'tubley'], companies: ['nobody'] };
+  it('catches a logo named after no service or company, or with no brand colour', () => {
+    const logos = {
+      dir: 'logos',
+      services: [
+        { id: 'tubely', fill: '#FF0000' },
+        { id: 'tubley', fill: 'currentColor' }
+      ],
+      companies: [{ id: 'nobody', fill: 'red' }]
+    };
     const found = check({ companies, services: [parseYaml(service, 'tubely.yaml')], logos });
     expect(found.map(({ file, message }) => `${file} ${message}`)).toEqual([
       'logos/services/tubley.svg is named after no service - use its id',
-      'logos/companies/nobody.svg is named after no company - use its id'
+      'logos/companies/nobody.svg is named after no company - use its id',
+      'logos/companies/nobody.svg needs its brand colour as fill="#RRGGBB", or "currentColor" if it\'s black and white'
     ]);
   });
 

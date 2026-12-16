@@ -22,7 +22,7 @@
       {#each group.rows as row (row.id)}
         <li>
           <a class="service" id="service-{row.id}" href="/{row.id}">
-            <Logo src={row.logo} name={row.name} />{row.name}
+            <Logo logo={row.logo} name={row.name} />{row.name}
           </a>
           <div class="cells" role="group" aria-labelledby="service-{row.id}">
             {#each row.plans as plan (plan.key)}
