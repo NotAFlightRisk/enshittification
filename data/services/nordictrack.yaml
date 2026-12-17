@@ -1,0 +1,107 @@
+service: nordictrack
+name: NordicTrack
+company: ifit
+url: https://www.nordictrack.com
+wikipedia: https://en.wikipedia.org/wiki/NordicTrack
+
+changes:
+  - id: privilege-mode-blocked
+    date: '2021-10'
+    date_kind: effective
+    category: removed-feature
+    title: NordicTrack blocks the hidden mode owners used to run other apps on its screens
+    question: When did NordicTrack block privilege mode?
+    what_changed: >-
+      From October 2021, NordicTrack pushed automatic updates to its exercise machines that blocked
+      privilege mode. The hidden mode, which iFit's support pages explained how to open for
+      troubleshooting, let owners into the Android system underneath, where they could sideload apps
+      or use a browser to watch anything on the big screens. NordicTrack's screens don't otherwise
+      let you watch videos from other apps or sources.
+    before: Other apps through privilege mode
+    after: Privilege mode blocked
+    user_impact: >-
+      Owners who watched Netflix or YouTube on the screens while working out lost that, and many
+      said the update was forced on them.
+    company_said: >-
+      NordicTrack and iFit said they blocked privilege mode for security and safety on equipment
+      with moving parts, and that it was never designed as a feature for customers.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          Since October, NordicTrack has been automatically updating all of its exercise equipment
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          its bikes, ellipticals, and rowing machines all have big screens attached
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          He could sideload apps and, using a built-in browser, access anything and everything online.
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          watch videos from other apps or external sources
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          watching Netflix, YouTube, and English Premier League football highlights while they worked
+          out
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          the one to block privilege mode was forced upon them
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          The block on privilege mode was automatically installed because we believe it enhances
+          security and safety while using fitness equipment that has multiple moving parts
+      - url: https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        publisher: Wired
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211119120732/https://www.wired.com/story/nordictrack-ifit-treadmill-privilege-mode/
+        quote: >-
+          never designed as a consumer-facing functionality
+      - url: https://ifit.zendesk.com/hc/en-us/articles/360040713792-Spectrum-Network-Fix
+        publisher: iFit Support
+        kind: primary
+        published: 2021-02-16
+        archive: https://web.archive.org/web/20210216033705/https://ifit.zendesk.com/hc/en-us/articles/360040713792-Spectrum-Network-Fix
+        quote: >-
+          tap 10 times relatively fast, wait 7 seconds without touching the screen, then tap 10 more
+          times relatively fast
+      - url: https://ifit.zendesk.com/hc/en-us/articles/360040713792-Spectrum-Network-Fix
+        publisher: iFit Support
+        kind: primary
+        published: 2021-02-16
+        archive: https://web.archive.org/web/20210216033705/https://ifit.zendesk.com/hc/en-us/articles/360040713792-Spectrum-Network-Fix
+        quote: >-
+          You should now be on the android desktop.
+    added: 2026-12-17
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17
