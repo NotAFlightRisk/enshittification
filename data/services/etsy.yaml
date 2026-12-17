@@ -259,17 +259,64 @@ changes:
       Etsy published new Terms of Use on 26 October 2026 that name AI training as a use of what people
       post, from 16 December. Its licence to listing photos, descriptions, videos, reviews and
       community posts was already broad, and the new wording lets Etsy and its partners use them to
-      develop and train AI, subject to opt-out rights in its privacy policy.
+      develop and train AI. After sellers complained, a version published on 23 November promised not
+      to train AI designed to replace their creativity or make copycat versions of their items, and
+      dropped the mention of opt-out rights.
     user_impact: >-
-      Listings, photos, reviews and posts on Etsy can be used to train its AI, and the new policies
-      don't identify a general way for US sellers to keep their listings out while they carry on
-      selling.
+      Listings, photos, reviews and posts on Etsy can be used to train its AI, and its policies don't
+      give US sellers a specific way to keep their own work out while they carry on selling.
     company_said: >-
       Etsy said the change was meant to let it use what people post to improve AI tools for sellers,
       show buyers the most relevant items and help detect fraud.
     severity: 1
-    status: scheduled
+    status: in-force
     sources:
+      - url: https://www.etsy.com/legal/terms-of-use
+        publisher: Etsy
+        kind: primary
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261216054712/https://www.etsy.com/legal/terms-of-use
+        quote: >-
+          This policy is effective on December 16, 2026.
+      - url: https://www.etsy.com/legal/terms-of-use
+        publisher: Etsy
+        kind: primary
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261216054712/https://www.etsy.com/legal/terms-of-use
+        quote: >-
+          As part of this license we, and our partners and vendors, may use Your Content to develop,
+          train, test and improve artificial intelligence and machine learning technologies to help us
+          provide, operate and improve the Services
+      - url: https://www.etsy.com/legal/terms-of-use
+        publisher: Etsy
+        kind: primary
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261216054712/https://www.etsy.com/legal/terms-of-use
+        quote: >-
+          We won't use Your Content to train AI models designed to replace your creativity or to
+          create copycat versions of the items you sell on Etsy.
+      - url: https://www.valueaddedresource.net/etsy-revises-ai-training-terms/
+        publisher: Value Added Resource
+        kind: press
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261210060025/https://www.valueaddedresource.net/etsy-revises-ai-training-terms/
+        quote: >-
+          The revised Terms of Use , published November 23 and scheduled to take effect December 16,
+      - url: https://www.valueaddedresource.net/etsy-revises-ai-training-terms/
+        publisher: Value Added Resource
+        kind: press
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261210060025/https://www.valueaddedresource.net/etsy-revises-ai-training-terms/
+        quote: >-
+          That qualification no longer appears in the November 23 version
+      - url: https://www.valueaddedresource.net/etsy-revises-ai-training-terms/
+        publisher: Value Added Resource
+        kind: press
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261210060025/https://www.valueaddedresource.net/etsy-revises-ai-training-terms/
+        quote: >-
+          found no specific mechanism allowing US sellers to opt out of AI training on their original
+          creative work while continuing to operate their shops.
       - url: https://www.etsy.com/legal/terms-of-use
         publisher: Etsy
         kind: primary
@@ -280,13 +327,6 @@ changes:
           Content to develop, train, test and improve artificial intelligence and machine learning
           technologies, including to improve the Services and/or help keep them safe, subject to any
           applicable opt-out rights described in our Privacy Policy.
-      - url: https://www.etsy.com/legal/terms-of-use
-        publisher: Etsy
-        kind: primary
-        published: 2026-10-26
-        archive: https://web.archive.org/web/20261028012519/https://www.etsy.com/legal/terms-of-use
-        quote: >-
-          This policy is effective on December 16, 2026.
       - url: https://www.valueaddedresource.net/etsy-expands-ai-training-rights/
         publisher: Value Added Resource
         kind: press
@@ -322,7 +362,10 @@ changes:
         quote: >-
           like AI-powered tools that make running a shop easier for sellers, surfacing the most
           relevant items for buyers, and technology that helps detect fraud.
+    corrections:
+      - date: 2026-12-17
+        what: Added the wording Etsy revised on 23 November, before the terms took effect.
     added: 2026-12-13
-    updated: 2026-12-13
-    sources_checked: 2026-12-13
-    status_checked: 2026-12-13
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17

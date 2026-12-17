@@ -413,6 +413,7 @@ changes:
   - id: k12-search-needs-ai
     date: 2026-11-03
     date_kind: announced
+    effective: '2027'
     category: ai
     title: Google turns off Search for K-12 student accounts unless schools accept its AI features
     what_changed: >-
@@ -492,6 +493,6 @@ changes:
           two options will be available to schools in “early 2027,” one that has AI Overviews and
           other AI features turned on, the other with Guided Learning in their place
     added: 2026-12-15
-    updated: 2026-12-15
+    updated: 2026-12-17
     sources_checked: 2026-12-15
-    status_checked: 2026-12-15
+    status_checked: 2026-12-17

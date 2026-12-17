@@ -8,7 +8,7 @@ changes:
   - id: safety-signal-ends
     date: 2026-10-08
     date_kind: announced
-    effective: 2026-12-12
+    effective: 2027-01
     category: removed-feature
     title: LTE Pixel Watch 2 and 3 lose Safety Signal, their safety connection without a carrier plan
     what_changed: >-
@@ -92,7 +92,9 @@ changes:
     corrections:
       - date: 2026-12-15
         what: Added the 30-day transition Google's help page gives after 12 December.
+      - date: 2026-12-17
+        what: Moved the end to January 2027, when that 30-day transition runs out.
     added: 2026-12-13
-    updated: 2026-12-15
+    updated: 2026-12-17
     sources_checked: 2026-12-13
-    status_checked: 2026-12-15
+    status_checked: 2026-12-17

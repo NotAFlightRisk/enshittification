@@ -204,19 +204,36 @@ changes:
     date_kind: announced
     effective: 2026-11-28
     category: removed-feature
-    title: Fitbit Versa and Sense watches can't get new third-party apps or clock faces
+    title: Fitbit smartwatches can't get new third-party apps or clock faces
     what_changed: >-
       Google said on 9 November 2026 that from 28 November the Fitbit App Gallery would only offer
       apps and clock faces made by Fitbit and Google. That's on the Versa, Versa 2, Versa 3, Versa
-      4, Sense and Sense 2, and developers can't upload new apps or update the ones already there.
+      4, Versa Lite, Sense, Sense 2 and Ionic, and developers can't upload new apps or update the
+      ones already there.
     before: Third-party apps and clock faces in the Fitbit App Gallery
     after: Fitbit and Google's own only
     user_impact: >-
-      Versa and Sense owners keep the third-party apps and clock faces already on their watch, but
-      can't get new ones or updates, or reinstall one after deleting it or a factory reset.
+      Owners keep the third-party apps and clock faces already on their watch, but can't get new ones
+      or updates, or reinstall one after deleting it or a factory reset.
     severity: 2
-    status: scheduled
+    status: in-force
     sources:
+      - url: https://support.google.com/googlehealth/answer/14237121?hl=en
+        publisher: Google Health Help
+        kind: primary
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211021232/https://support.google.com/googlehealth/answer/14237121?hl=en
+        quote: >-
+          Starting on November 28, 2026, you can no longer install or update third-party apps and
+          clocks on Fitbit smartwatches.
+      - url: https://support.google.com/googlehealth/answer/14237121?hl=en
+        publisher: Google Health Help
+        kind: primary
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211021232/https://support.google.com/googlehealth/answer/14237121?hl=en
+        quote: >-
+          These changes affect the following Fitbit smartwatches: Fitbit Sense 2, Fitbit Sense Fitbit
+          Versa 4, Fitbit Versa 3, Fitbit Versa 2, Fitbit Versa Lite, Fitbit Versa Fitbit Ionic.
       - url: https://support.google.com/googlehealth/blog/477099339/important-update-to-the-fitbit-app-gallery
         publisher: Google Health Community
         kind: primary
@@ -242,6 +259,6 @@ changes:
           if you choose to delete an app or clock face, or factory reset your device, you will no
           longer be able to re-install it.
     added: 2026-11-30
-    updated: 2026-11-30
-    sources_checked: 2026-11-30
-    status_checked: 2026-11-30
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17
