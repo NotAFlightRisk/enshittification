@@ -1,0 +1,128 @@
+service: futurehome
+name: Futurehome
+company: fhsd-connect
+url: https://www.futurehome.io
+
+changes:
+  - id: subscription-required
+    date: '2025-07'
+    date_kind: effective
+    category: paywall
+    title: Futurehome puts app control of the smart home hubs people own behind a subscription
+    question: When did Futurehome start charging a subscription?
+    what_changed: >-
+      Futurehome locked its app for Smarthub owners who didn't pay for a new subscription in July
+      2025, after a 4-week free trial that started on 26 June. Futurehome AS had gone bankrupt on 20
+      May, and for years it had sold its products for a one-time fee that included the app and cloud
+      platform. The new operator, FHSD Connect, charged 99 NOK a month, billed as 1,188 NOK a year,
+      and without it owners lost access to controls, automations, modes, shortcuts and energy
+      services in the app.
+    before: App and cloud control included in the one-time price
+    after: 99 NOK a month, or no app control
+    user_impact: >-
+      Owners who didn't pay, in what Futurehome said were 38,000 households, lost app control and
+      automations for devices they'd bought, which mostly fell back to manual use, and support and
+      the local API went subscriber-only too.
+    company_said: >-
+      FHSD Connect, which bought the platform from the bankruptcy estate, said the subscription was
+      to secure stable operation, fund product development and provide support.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        publisher: Futurehome Support
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        quote: >-
+          Futurehome AS was declared bankrupt on 20 May 2025.
+      - url: https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        publisher: Futurehome Support
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        quote: >-
+          To secure stable operation, fund product development, and provide high-quality support, we
+          are introducing a new subscription model.
+      - url: https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        publisher: Futurehome Support
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        quote: >-
+          After the trial period: The app is locked and most paid features become unavailable. You
+          lose access to controls, automations, modes, shortcuts, and energy services. Local devices
+          still work manually, but without app control.
+      - url: https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        publisher: Futurehome Support
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        quote: >-
+          Price: 99 NOK per month
+      - url: https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20250728220212/https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        quote: >-
+          For years, the Norwegian company sold its products, which also include smart thermostats,
+          smart lighting, and smart fire and carbon monoxide alarms, for a one-time fee that included
+          access to its companion app and cloud platform for control and automation.
+      - url: https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20250728220212/https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        quote: >-
+          As of June 26, though, those core features require a 1,188 NOK (about $116.56) annual
+          subscription fee
+      - url: https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20250728220212/https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        quote: >-
+          After June 26, customers had four weeks to continue using their devices as normal without a
+          subscription. That grace period recently ended, and users now need a subscription for their
+          smart devices to work properly.
+      - url: https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20250728220212/https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        quote: >-
+          You also can’t get support from Futurehome without a subscription.
+      - url: https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20250728220212/https://arstechnica.com/gadgets/2025/07/bankrupt-futurehome-suddenly-makes-its-smart-home-hub-a-subscription-service/
+        quote: >-
+          which claims to be in 38,000 households
+      - url: https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        publisher: Futurehome Support
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        quote: >-
+          API access remains for a limited grace period but will be disabled without an active
+          subscription.
+      - url: https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        publisher: Futurehome Support
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        quote: >-
+          You receive a 4-week free trial
+      - url: https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        publisher: Futurehome Support
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
+        quote: >-
+          WHEN THE SUBSCRIPTION IS ACTIVATED ON JUNE 26
+    added: 2026-12-17
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17
