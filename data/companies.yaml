@@ -414,3 +414,7 @@
 - id: fhsd-connect
   name: FHSD Connect
   url: https://www.futurehome.io
+
+- id: planetscale
+  name: PlanetScale
+  url: https://planetscale.com

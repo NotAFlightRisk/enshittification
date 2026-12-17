@@ -1,0 +1,115 @@
+service: planetscale
+name: PlanetScale
+company: planetscale
+url: https://planetscale.com
+
+changes:
+  - id: hobby-plan-ends
+    date: 2024-04-08
+    date_kind: effective
+    category: paywall
+    title: PlanetScale ends its free Hobby plan
+    question: When did PlanetScale end its free tier?
+    what_changed: >-
+      PlanetScale ended its free Hobby plan on 8 April 2024, and said Hobby databases that hadn't
+      moved to a paid plan would be put to sleep. It announced the change on 6 March, when new Hobby
+      databases stopped, alongside layoffs mainly in sales and marketing. Slept databases weren't
+      deleted, but getting one back meant a paid plan, the smallest being Scaler Pro at an estimated
+      $39 a month, or asking support to wake it for 24 hours to export the data.
+    before: Free Hobby databases
+    after: From $39 a month, or export and leave
+    user_impact: >-
+      Developers on the free Hobby plan had to start paying or move their databases elsewhere, since
+      the ones that weren't upgraded were to be put to sleep.
+    company_said: >-
+      PlanetScale said it was prioritising profitability, and that it didn't need to give away
+      endless amounts of free resources to keep growing.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://planetscale.com/blog/planetscale-forever
+        publisher: PlanetScale
+        kind: primary
+        published: 2024-03-06
+        archive: https://web.archive.org/web/20240306182627/https://planetscale.com/blog/planetscale-forever
+        quote: >-
+          Our Hobby plan will be retired on April 8th, 2024.
+      - url: https://planetscale.com/blog/planetscale-forever
+        publisher: PlanetScale
+        kind: primary
+        published: 2024-03-06
+        archive: https://web.archive.org/web/20240306182627/https://planetscale.com/blog/planetscale-forever
+        quote: >-
+          to part ways with members of our team (primarily Sales and Marketing) and sunsetting our
+          Hobby plan.
+      - url: https://planetscale.com/blog/planetscale-forever
+        publisher: PlanetScale
+        kind: primary
+        published: 2024-03-06
+        archive: https://web.archive.org/web/20240306182627/https://planetscale.com/blog/planetscale-forever
+        quote: >-
+          We do not need to give away endless amounts of free resources in order to keep growing.
+      - url: https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        publisher: PlanetScale Docs
+        kind: primary
+        published: 2024-03-06
+        archive: https://web.archive.org/web/20240306203110/https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        quote: >-
+          All existing Hobby tier databases will need to upgrade their database to a paid plan by
+          April 8, 2024.
+      - url: https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        publisher: PlanetScale Docs
+        kind: primary
+        published: 2024-03-06
+        archive: https://web.archive.org/web/20240306203110/https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        quote: >-
+          On March 6th, it will no longer be possible to create new Hobby tier databases.
+      - url: https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        publisher: PlanetScale Docs
+        kind: primary
+        published: 2024-03-06
+        archive: https://web.archive.org/web/20240306203110/https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        quote: >-
+          Data will not be deleted, but a paid plan will be required to access data after April 8th.
+      - url: https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        publisher: PlanetScale Docs
+        kind: primary
+        published: 2024-04-23
+        archive: https://web.archive.org/web/20240423045851/https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        quote: >-
+          Databases which are not upgraded by April 8th will be put into sleep mode. If you need to
+          retrieve your data after April 8th, you will be able to temporarily wake your database for
+          24 hours.
+      - url: https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        publisher: PlanetScale Docs
+        kind: primary
+        published: 2024-04-23
+        archive: https://web.archive.org/web/20240423045851/https://planetscale.com/docs/concepts/hobby-plan-deprecation-faq
+        quote: >-
+          At this time, PlanetScale does not offer database plans that are smaller than Scaler Pro
+      - url: https://www.theregister.com/2024/03/11/planetscale_lays_off_staff_and/
+        publisher: The Register
+        kind: press
+        published: 2024-03-11
+        archive: https://web.archive.org/web/20240311175113/https://www.theregister.com/2024/03/11/planetscale_lays_off_staff_and/
+        quote: >-
+          PlanetScale said it was laying off jobs, primarily in sales and marketing, and sunsetting
+          the Hobby plan, its free-tier database service which is set to end on April 8.
+      - url: https://planetscale.com/pricing
+        publisher: PlanetScale
+        kind: pricing-page
+        published: 2024-04-16
+        archive: https://web.archive.org/web/20240416132540/https://planetscale.com/pricing
+        quote: >-
+          Estimated total : $39 /month Get started with Scaler Pro
+      - url: https://www.smashingmagazine.com/2024/04/end-of-free-tier/
+        publisher: Smashing Magazine
+        kind: press
+        published: 2024-04-26
+        archive: https://web.archive.org/web/20240426145852/https://www.smashingmagazine.com/2024/04/end-of-free-tier/
+        quote: >-
+          looking at PlanetScale and how it killed its free tier
+    added: 2026-12-17
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17
