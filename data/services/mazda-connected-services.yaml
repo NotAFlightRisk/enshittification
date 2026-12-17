@@ -1,0 +1,103 @@
+service: mazda-connected-services
+name: Mazda Connected Services
+company: mazda
+url: https://www.mazdausa.com
+
+changes:
+  - id: home-assistant-integration-removed
+    date: 2023-10-12
+    date_kind: effective
+    category: api-restriction
+    title: Mazda's legal notice gets its cars' Home Assistant integration removed
+    question: Why was the Mazda integration removed from Home Assistant?
+    what_changed: >-
+      In October 2023, Mazda sent a cease and desist letter to the developer of an open source
+      library that connected its cars to Home Assistant. It also sent GitHub a DMCA notice. He took the
+      library down, and Home Assistant removed its Mazda Connected Services integration in a patch
+      release on 12 October. Owners had used it for things like checking the fuel before a commute
+      or remotely starting the car in the cold, and Home Assistant's analytics showed 227 users
+      shortly before it went.
+    before: Mazda cars in Home Assistant
+    after: Mazda's own app, no Home Assistant
+    user_impact: >-
+      Owners who'd tied their Mazdas into Home Assistant lost the integration and the automations
+      they'd built on it.
+    company_said: >-
+      Mazda's DMCA notice said the integration's code violated its copyright, used its proprietary
+      API information and did the same things as its own apps.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://www.home-assistant.io/blog/2023/10/13/removal-of-mazda-connected-services-integration/
+        publisher: Home Assistant
+        kind: press
+        published: 2023-10-13
+        archive: https://web.archive.org/web/20231013160057/https://www.home-assistant.io/blog/2023/10/13/removal-of-mazda-connected-services-integration/
+        quote: >-
+          On October 11, 2023, we were informed that an open-source contributor received a cease and
+          desist letter from Mazda North American Operations (Mazda) regarding his library to connect
+          with Mazda services.
+      - url: https://www.home-assistant.io/blog/2023/10/13/removal-of-mazda-connected-services-integration/
+        publisher: Home Assistant
+        kind: press
+        published: 2023-10-13
+        archive: https://web.archive.org/web/20231013160057/https://www.home-assistant.io/blog/2023/10/13/removal-of-mazda-connected-services-integration/
+        quote: >-
+          A DMCA notice was sent to GitHub requesting the removal of all code and forked repositories
+          as well.
+      - url: https://www.home-assistant.io/blog/2023/10/13/removal-of-mazda-connected-services-integration/
+        publisher: Home Assistant
+        kind: press
+        published: 2023-10-13
+        archive: https://web.archive.org/web/20231013160057/https://www.home-assistant.io/blog/2023/10/13/removal-of-mazda-connected-services-integration/
+        quote: >-
+          The library is no longer available, and the Mazda Connected Services integration has been
+          removed from Home Assistant in the 2023.10.2 patch release of Home Assistant released on
+          October 12, 2023.
+      - url: https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-10-17
+        archive: https://web.archive.org/web/20231017195426/https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        quote: >-
+          using Home Assistant to check the gas before their morning commute
+      - url: https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-10-17
+        archive: https://web.archive.org/web/20231017195426/https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        quote: >-
+          remotely unlock and start the car in cold conditions
+      - url: https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-10-17
+        archive: https://web.archive.org/web/20231017195426/https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        quote: >-
+          Shortly before the Mazda integration's removal, Home Assistant's analytics showed 227 users
+      - url: https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-10-17
+        archive: https://web.archive.org/web/20231017195426/https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        quote: >-
+          contains code that "is violating [Mazda's] copyright ownership."
+      - url: https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-10-17
+        archive: https://web.archive.org/web/20231017195426/https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        quote: >-
+          used "certain Mazda information, including proprietary API information," to "create code and
+          information."
+      - url: https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-10-17
+        archive: https://web.archive.org/web/20231017195426/https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
+        quote: >-
+          contained code that "provides functionality same as what is currently" in Mazda's apps
+    added: 2026-12-17
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17
