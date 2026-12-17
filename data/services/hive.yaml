@@ -1,0 +1,104 @@
+service: hive
+name: Hive
+company: centrica
+url: https://www.hivehome.com
+
+changes:
+  - id: cameras-and-alarms-switched-off
+    date: 2022-07-11
+    date_kind: announced
+    effective: 2025-08-01
+    category: bricked
+    title: Hive switches off its Hive View cameras and HomeShield alarm systems
+    question: When did Hive cameras stop working?
+    what_changed: >-
+      Hive said in July 2022 that its Hive View cameras and HomeShield alarm systems would stop
+      working on 1 August 2025, at the end of their support period. Hive's page now says the
+      cameras and HomeShield no longer function, and the subscriptions for them were cancelled on
+      the day. Hive told MoneySavingExpert it would refund faulty devices bought within the past
+      year.
+    before: Working cameras and alarm systems
+    after: Devices that no longer function
+    user_impact: >-
+      Owners of Hive View cameras and HomeShield alarms were left with hardware that doesn't work,
+      and retailers were still selling it after the announcement.
+    company_said: >-
+      Hive said it was discontinuing its smart security and leak detection products to develop smart
+      home tech that would get it closer to Net Zero.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://www.hivehome.com/product-news
+        publisher: Hive
+        kind: primary
+        published: 2022-07-11
+        archive: https://web.archive.org/web/20220711114030/https://www.hivehome.com/product-news
+        quote: >-
+          Your Hive View camera will work as normal until the three-year support period ends on
+          01/08/2025.
+      - url: https://www.hivehome.com/product-news
+        publisher: Hive
+        kind: primary
+        published: 2022-07-11
+        archive: https://web.archive.org/web/20220711114030/https://www.hivehome.com/product-news
+        quote: >-
+          Your HomeShield system will work as normal until the three-year support period ends on
+          01/08/2025.
+      - url: https://www.hivehome.com/product-news
+        publisher: Hive
+        kind: primary
+        published: 2022-07-11
+        archive: https://web.archive.org/web/20220711114030/https://www.hivehome.com/product-news
+        quote: >-
+          discontinue our smart security and leak detection products
+      - url: https://www.hivehome.com/product-news
+        publisher: Hive
+        kind: primary
+        published: 2026-06-17
+        archive: https://web.archive.org/web/20260617135845/https://www.hivehome.com/product-news
+        quote: >-
+          No, the camera will no longer function following the three-year support period ending on
+          01/08/2025.
+      - url: https://www.hivehome.com/product-news
+        publisher: Hive
+        kind: primary
+        published: 2026-06-17
+        archive: https://web.archive.org/web/20260617135845/https://www.hivehome.com/product-news
+        quote: >-
+          No, your HomeShield system no longer function following the three-year support period ending
+          on 01/08/2025.
+      - url: https://www.hivehome.com/product-news
+        publisher: Hive
+        kind: primary
+        published: 2026-06-17
+        archive: https://web.archive.org/web/20260617135845/https://www.hivehome.com/product-news
+        quote: >-
+          All subscriptions related to discontinued products will have automatically cancellled on
+          01/08/2025.
+      - url: https://www.theregister.com/2022/07/12/hive_camera_support_end/
+        publisher: The Register
+        kind: press
+        published: 2022-07-12
+        archive: https://web.archive.org/web/20220712150302/https://www.theregister.com/2022/07/12/hive_camera_support_end/
+        quote: >-
+          Hive's discontinued products can still be purchased from a variety of retailers in the UK,
+          Nertherlands and North America.
+      - url: https://www.theregister.com/2022/07/12/hive_camera_support_end/
+        publisher: The Register
+        kind: press
+        published: 2022-07-12
+        archive: https://web.archive.org/web/20220712150302/https://www.theregister.com/2022/07/12/hive_camera_support_end/
+        quote: >-
+          will instead be developing smart home tech that'll help get us closer to achieving Net Zero
+      - url: https://www.moneysavingexpert.com/news/2023/08/hive-axe-cameras-smart-devices-consumer-rights/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2023-08-08
+        archive: https://web.archive.org/web/20230811003621/https://www.moneysavingexpert.com/news/2023/08/hive-axe-cameras-smart-devices-consumer-rights/
+        quote: >-
+          Hive told us it WILL provide refunds on faulty devices up until the date of discontinuation,
+          so long as the item was bought within the past year.
+    added: 2026-12-17
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17

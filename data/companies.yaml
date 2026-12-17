@@ -428,3 +428,8 @@
   name: Mazda
   url: https://www.mazda.com
   wikipedia: https://en.wikipedia.org/wiki/Mazda
+
+- id: centrica
+  name: Centrica
+  url: https://www.centrica.com
+  wikipedia: https://en.wikipedia.org/wiki/Centrica
