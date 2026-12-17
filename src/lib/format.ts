@@ -22,7 +22,7 @@ export function percent(ratio: number) {
 }
 
 export const plural = (count: number, word: string, many = `${word}s`) =>
-  `${count} ${count === 1 ? word : many}`;
+  `${count.toLocaleString('en-GB')} ${count === 1 ? word : many}`;
 
 /** Joins names the way you'd say them: "a, b and c" */
 export function listOf(items: string[]) {

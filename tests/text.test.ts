@@ -32,6 +32,10 @@ describe('missingNumbers', () => {
 });
 
 describe('htmlToText', () => {
+  it('leaves an entity past the end of Unicode alone', () => {
+    expect(htmlToText('<p>&#x110000;</p>')).toContain('&#x110000;');
+  });
+
   it('reads text out of tags, entities and script data', () => {
     const html = '<p>Price: &pound;12.99</p><script>{"price":"\\u002410.99"}</script>';
     expect(htmlToText(html)).toContain('£12.99');

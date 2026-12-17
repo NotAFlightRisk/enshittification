@@ -24,7 +24,7 @@ export const decodeEntities = (text: string) =>
     if (code[0] !== '#') return entities[code.toLowerCase()] ?? match;
     const point =
       code[1].toLowerCase() === 'x' ? parseInt(code.slice(2), 16) : Number(code.slice(1));
-    return Number.isFinite(point) ? String.fromCodePoint(point) : match;
+    return point <= 0x10ffff ? String.fromCodePoint(point) : match;
   });
 
 /** Everything readable in a page, script data included, since some sites keep the article there */

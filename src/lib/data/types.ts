@@ -146,13 +146,13 @@ export interface Company {
   wikipedia?: string;
 }
 
-/** A change with where it lives, as the site shows it */
 /** A logo's path, and its brand colour unless it's black and white */
 export interface Logo {
   src: string;
   colour?: string;
 }
 
+/** A change with where it lives, as the site shows it */
 export interface Entry extends Change {
   service: string;
   serviceName: string;

@@ -21,6 +21,3 @@ export function loadPlausible(src: string = import.meta.env.PUBLIC_PLAUSIBLE_SCR
   plausible.init({ endpoint: new URL('/api/event', src).href });
   document.head.append(Object.assign(document.createElement('script'), { src, async: true }));
 }
-
-/** Sends a Plausible event, or quietly doesn't when there's no script */
-export const track = (name: string, props?: Props) => window.plausible?.(name, { props });
