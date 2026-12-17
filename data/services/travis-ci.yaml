@@ -1,0 +1,108 @@
+service: travis-ci
+name: Travis CI
+company: idera
+url: https://www.travis-ci.com
+wikipedia: https://en.wikipedia.org/wiki/Travis_CI
+
+changes:
+  - id: open-source-builds-limited
+    date: 2020-11-02
+    date_kind: effective
+    category: paywall
+    title: Travis CI moves free open source builds onto a trial with a set allowance of credits
+    question: When did Travis CI stop free builds for open source?
+    what_changed: >-
+      From 2 November 2020, Travis CI began moving free public-repository builds onto a trial with a
+      10K credit allotment, about 1,000 minutes of Linux builds. The trial ends when the credits run
+      out or after a year. After that, open source projects could ask support for more credits,
+      which Travis CI said it would hand out case by case, or pay for a plan. When it had told them
+      to move from travis-ci.org to travis-ci.com, it said open source projects would stay free as
+      they always had.
+    before: Free public-repository builds on travis-ci.com
+    after: 10K trial credits, then ask for more or pay
+    user_impact: >-
+      Open source projects that built on Travis CI for free got a capped trial instead, and once it
+      ran out they had to ask for more credits, which weren't guaranteed, or pay.
+    company_said: >-
+      Travis CI said abusers had been tying up its build queues and causing performance reductions
+      for everyone.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        publisher: Travis CI
+        kind: primary
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102030228/https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        quote: >-
+          we will upgrade you to our trial (free) plan with a 10K credit allotment (which allows
+          around 1000 minutes in a Linux environment)
+      - url: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        publisher: Travis CI
+        kind: primary
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102030228/https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        quote: >-
+          Trial plans expire when you use all of our credits or after a year.
+      - url: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        publisher: Travis CI
+        kind: primary
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102030228/https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        quote: >-
+          We will be offering an allotment of OSS minutes that will be reviewed and allocated on a
+          case by case basis.
+      - url: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        publisher: Travis CI
+        kind: primary
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102030228/https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        quote: >-
+          Beginning on Monday the 2nd of November 2020
+      - url: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        publisher: Travis CI
+        kind: primary
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102030228/https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        quote: >-
+          Abusers have been tying up our build queues and causing performance reductions for everyone.
+      - url: https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        publisher: The Register
+        kind: press
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102194716/https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        quote: >-
+          open-source projects will be free as they always have
+      - url: https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        publisher: The Register
+        kind: press
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102194716/https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        quote: >-
+          Most significant though is the change for those building on public repositories with no paid
+          subscription.
+      - url: https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        publisher: The Register
+        kind: press
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102194716/https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        quote: >-
+          Travis CI was acquired by Idera in January 2019
+      - url: https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        publisher: The Register
+        kind: press
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102194716/https://www.theregister.com/2020/11/02/travis_ci_pricng/
+        quote: >-
+          but that migrating repositories from travis-ci.org to travis-ci.com is required
+      - url: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        publisher: Travis CI
+        kind: primary
+        published: 2020-11-02
+        archive: https://web.archive.org/web/20201102030228/https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
+        quote: >-
+          (on travis-ci.com, with no paid subscription)
+    added: 2026-12-17
+    updated: 2026-12-17
+    sources_checked: 2026-12-17
+    status_checked: 2026-12-17

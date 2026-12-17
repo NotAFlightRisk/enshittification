@@ -418,3 +418,8 @@
 - id: planetscale
   name: PlanetScale
   url: https://planetscale.com
+
+- id: idera
+  name: Idera
+  url: https://www.idera.com
+  wikipedia: https://en.wikipedia.org/wiki/Idera,_Inc.
