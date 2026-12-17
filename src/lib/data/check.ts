@@ -20,7 +20,6 @@ export interface Problem {
   line: number;
   path: string;
   message: string;
-  warning?: boolean;
 }
 
 type Path = (string | number)[];
@@ -252,6 +251,8 @@ function change(value: unknown, path: Path, flag: Flag, plans: Set<string>) {
       flag(at('question'), 'that one belongs to the price history page, not a single change');
   }
 
+  if (value.status === 'scheduled' && value.effective === undefined)
+    flag(at('status'), 'a scheduled change needs an "effective" for when it lands, even just the year');
   if (value.status === 'reversed' && value.reversed === undefined)
     flag(at('status'), 'a reversed change needs a "reversed" with date, what and sources');
   if (value.reversed !== undefined) {

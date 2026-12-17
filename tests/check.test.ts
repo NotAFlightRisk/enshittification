@@ -59,6 +59,11 @@ describe('check', () => {
     expect(found).toEqual([expect.stringContaining('with 2021 in it')]);
   });
 
+  it('wants to know when a scheduled change lands', () => {
+    const found = problems((text) => text.replace('    effective: 2027-06\n', ''));
+    expect(found).toEqual([expect.stringContaining('needs an "effective"')]);
+  });
+
   it('only takes real country codes', () => {
     const found = problems((text) => text.replace('regions: [US]', 'regions: [ZZ]'));
     expect(found).toEqual([expect.stringContaining('two-letter country codes')]);

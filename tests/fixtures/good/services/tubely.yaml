@@ -129,6 +129,7 @@ changes:
   - id: feeds-end
     date: 2027-03
     date_kind: announced
+    effective: 2027-06
     category: api-restriction
     title: Tubely ends its public feeds
     what_changed: Tubely said in March 2027 its public feeds would end.
