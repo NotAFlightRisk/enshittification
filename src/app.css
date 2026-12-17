@@ -178,7 +178,7 @@ a {
   }
 }
 
-.visually-hidden {
+.visually-hidden:not(:focus) {
   position: absolute;
   width: 1px;
   height: 1px;

@@ -94,6 +94,7 @@
   </div>
 
   <aside class="rail" aria-label="Filters">
+    <a class="visually-hidden" href="#results">Skip to results</a>
     <button
       class="button toggle"
       type="button"
@@ -108,7 +109,7 @@
     </div>
   </aside>
 
-  <section class="results" aria-label="Services">
+  <section class="results" id="results" aria-label="Services">
     <div class="status">
       <p aria-live="polite">{plural(shown.length, 'service')}, {plural(total, 'change')}</p>
       <Legend />
