@@ -1,0 +1,157 @@
+service: iwork
+name: iWork
+company: apple
+url: https://www.apple.com/apps/
+wikipedia: https://en.wikipedia.org/wiki/IWork
+
+changes:
+  - id: creator-studio-upsells
+    date: 2026-01-28
+    date_kind: effective
+    category: ads
+    title: Pages, Keynote and Numbers start promoting Apple's $129-a-year Creator Studio
+    question: Are Pages, Keynote and Numbers still free?
+    what_changed: >-
+      Pages, Keynote and Numbers stayed free, but the versions Apple put out on 28 January 2026 push
+      its $129-a-year Creator Studio subscription. Apple announced it on 13 January, and toolbar
+      buttons, menu items and a first-launch screen promote it, with its premium templates first in
+      the Template Chooser, which can't filter them out. The iPhone and iPad apps were updated in place,
+      while the Mac got separate new editions, and Apple stopped offering the old Mac versions for
+      download on 13 April 2026.
+    before: Free apps with no Creator Studio prompts
+    after: In-app promotion of a $12.99-a-month or $129-a-year subscription
+    user_impact: >-
+      People using the new apps get the prompts, and have to scroll past subscription-only templates
+      to reach the free ones when they start a document. Apple doesn't appear to have taken any
+      existing features away, and creating, editing and collaborating still need no subscription.
+    company_said: >-
+      Apple said Keynote, Pages, Numbers and Freeform would remain free for all users to create,
+      edit and collaborate with others.
+    severity: 1
+    status: in-force
+    related: [apple-maps/search-ads, windows/file-explorer-onedrive-ads]
+    sources:
+      - url: https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-01-13
+        archive: https://web.archive.org/web/20260113141436/https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+        quote: >-
+          Keynote, Pages, Numbers, and Freeform will remain free for all users to create, edit, and
+          collaborate with others, including Apple Creator Studio subscribers.
+      - url: https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-01-13
+        archive: https://web.archive.org/web/20260113141436/https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+        quote: >-
+          Apple Creator Studio will be available beginning Wednesday, January 28, for $12.99 (U.S.)
+          per month or $129 (U.S.) per year.
+      - url: https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-01-13
+        archive: https://web.archive.org/web/20260113141436/https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+        quote: A subscription also unlocks new premium templates and themes in Keynote, Pages, and Numbers.
+      - url: https://support.apple.com/en-us/125029
+        publisher: Apple Support
+        kind: primary
+        published: 2026-01-13
+        archive: https://web.archive.org/web/20260114073313/https://support.apple.com/en-us/125029
+        quote: >-
+          For Pages, Numbers, or Keynote, you can subscribe from within the app when you interact with
+          premium content or features.
+      - url: https://www.macrumors.com/2026/01/28/apple-updates-keynote-numbers-pages/
+        publisher: MacRumors
+        kind: press
+        published: 2026-01-28
+        archive: https://web.archive.org/web/20260128161006/https://www.macrumors.com/2026/01/28/apple-updates-keynote-numbers-pages/
+        quote: >-
+          Apple today updated its Keynote , Numbers , and Pages apps with many new features across the
+          iPhone, iPad, and Mac, but some of the additions are limited to users that are subscribed to
+          the new Apple Creator Studio bundle that launched today .
+      - url: https://www.macrumors.com/2026/01/28/apple-updates-keynote-numbers-pages/
+        publisher: MacRumors
+        kind: press
+        published: 2026-01-28
+        archive: https://web.archive.org/web/20260128161006/https://www.macrumors.com/2026/01/28/apple-updates-keynote-numbers-pages/
+        quote: >-
+          On the iPhone and iPad, existing Keynote, Numbers, and Pages users will see updates to the
+          apps in the App Store that contain both the free new features for everyone and paid new
+          features for Apple Creator Studio subscribers.
+      - url: https://www.macrumors.com/2026/01/28/apple-updates-keynote-numbers-pages/
+        publisher: MacRumors
+        kind: press
+        published: 2026-01-28
+        archive: https://web.archive.org/web/20260128161006/https://www.macrumors.com/2026/01/28/apple-updates-keynote-numbers-pages/
+        quote: >-
+          On the Mac, the existing Keynote, Numbers, and Pages apps were updated (to version 14.5), but
+          only to inform users that those existing apps will no longer be receiving new features of any
+          kind.
+      - url: https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        publisher: TidBITS
+        kind: press
+        published: 2026-02-06
+        archive: https://web.archive.org/web/20260216015539/https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        quote: >-
+          The new versions include toolbar buttons, menu items, and a first-launch screen promoting
+          Creator Studio.
+      - url: https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        publisher: TidBITS
+        kind: press
+        published: 2026-02-06
+        archive: https://web.archive.org/web/20260216015539/https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        quote: >-
+          Premium templates are mixed in with free ones in the Template Chooser (and shown first)
+      - url: https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        publisher: TidBITS
+        kind: press
+        published: 2026-02-06
+        archive: https://web.archive.org/web/20260216015539/https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        quote: >-
+          Users can't filter out Creator Studio templates from the Template Chooser, so they must
+          scroll past subscription-only items to find the free ones every time they want to create a
+          new document.
+      - url: https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        publisher: TidBITS
+        kind: press
+        published: 2026-02-06
+        archive: https://web.archive.org/web/20260216015539/https://tidbits.com/2026/02/06/pages-keynote-and-numbers-15-go-freemium/
+        quote: >-
+          Although Apple doesn't appear to have removed any features, so no one who upgraded is
+          functionally worse off than before
+      - url: https://www.theregister.com/2026/02/11/apple_ads_creator_studio/
+        publisher: The Register
+        kind: press
+        published: 2026-02-11
+        archive: https://web.archive.org/web/20260211125041/https://www.theregister.com/2026/02/11/apple_ads_creator_studio/
+        quote: >-
+          Apple is now pushing upgrade ads at users, prompting complaints in the company's own forums.
+      - url: https://appleinsider.com/articles/26/04/13/old-iwork-apps-are-now-gone-creator-studio-iwork-apps-are-still-free
+        publisher: AppleInsider
+        kind: press
+        published: 2026-04-13
+        archive: https://web.archive.org/web/20260413200206/https://appleinsider.com/articles/26/04/13/old-iwork-apps-are-now-gone-creator-studio-iwork-apps-are-still-free
+        quote: >-
+          On April 13, Apple stopped providing downloads for the previous versions of Pages, Keynote,
+          and Numbers.
+      - url: https://appleinsider.com/articles/26/04/13/old-iwork-apps-are-now-gone-creator-studio-iwork-apps-are-still-free
+        publisher: AppleInsider
+        kind: press
+        published: 2026-04-13
+        archive: https://web.archive.org/web/20260413200206/https://appleinsider.com/articles/26/04/13/old-iwork-apps-are-now-gone-creator-studio-iwork-apps-are-still-free
+        quote: >-
+          users attempting to acquire Pages, Keynote, or Numbers for macOS or iPadOS will not be able
+          to get the non-Creator Studio versions.
+      - url: https://sixcolors.com/post/2026/01/apples-pro-bundle-makes-sense-but-making-iwork-freemium-doesnt/
+        publisher: Six Colors
+        kind: press
+        published: 2026-01-15
+        archive: https://web.archive.org/web/20260115173209/https://sixcolors.com/post/2026/01/apples-pro-bundle-makes-sense-but-making-iwork-freemium-doesnt/
+        quote: >-
+          it's also essentially converting them into "freemium" apps that have features that will
+          only be unlocked if you pay $129 a year for the Creator Studio.
+    added: 2026-12-18
+    updated: 2026-12-18
+    sources_checked: 2026-12-18
+    status_checked: 2026-12-18
