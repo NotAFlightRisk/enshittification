@@ -1,6 +1,7 @@
 <script lang="ts">
   import Pictogram from '#lib/components/Pictogram.svelte';
   import { money, perBilling, percent } from '#lib/format.ts';
+  import { groupBy } from '#lib/group.ts';
   import {
     categories,
     levelKeys,
@@ -31,9 +32,9 @@
     history?: string;
   } = $props();
 
-  const byLevel = $derived(Map.groupBy(changes, ({ severity }) => levelOf(severity)));
+  const byLevel = $derived(groupBy(changes, ({ severity }) => levelOf(severity)));
   const kinds = $derived(
-    [...Map.groupBy(changes, ({ category }) => category)].sort((a, b) => b[1].length - a[1].length)
+    [...groupBy(changes, ({ category }) => category)].sort((a, b) => b[1].length - a[1].length)
   );
 </script>
 

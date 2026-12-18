@@ -1,6 +1,7 @@
 import { effectiveOf, firstSentence } from '#lib/data/check.ts';
 import { formatDate, shortDate, yearOf } from '#lib/dates.ts';
 import { listOf, plural } from '#lib/format.ts';
+import { groupBy } from '#lib/group.ts';
 import {
   isHollow,
   type Category,
@@ -24,7 +25,7 @@ export const nouns: Record<Category, [string, string]> = {
 
 /** The kinds of change a list has most of, as you'd say them */
 export function topKinds(changes: Entry[], count = 3) {
-  const tally = Map.groupBy(changes, ({ category }) => category);
+  const tally = groupBy(changes, ({ category }) => category);
   return [...tally.entries()]
     .sort((a, b) => b[1].length - a[1].length)
     .slice(0, count)

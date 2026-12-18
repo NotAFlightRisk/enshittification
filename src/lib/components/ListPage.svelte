@@ -4,6 +4,7 @@
   import Crumbs from '#lib/components/Crumbs.svelte';
   import Seo, { type Crumb } from '#lib/components/Seo.svelte';
   import { formatDate, shortMonth } from '#lib/dates.ts';
+  import { groupBy } from '#lib/group.ts';
   import type { Line } from '#lib/data/types.ts';
 
   let {
@@ -31,7 +32,7 @@
   } = $props();
 
   const size = $derived(by === 'year' ? 4 : 7);
-  const groups = $derived([...Map.groupBy(changes, ({ date }) => date.slice(0, size))]);
+  const groups = $derived([...groupBy(changes, ({ date }) => date.slice(0, size))]);
   const label = (key: string) =>
     key.length === 4 && by === 'month' ? `Sometime in ${key}` : formatDate(key);
 </script>

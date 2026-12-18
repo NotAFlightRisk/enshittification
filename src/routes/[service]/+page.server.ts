@@ -1,6 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { data, service } from '#lib/server/data.ts';
 import { yearOf } from '#lib/dates.ts';
+import { groupBy } from '#lib/group.ts';
 import { launched, onSale, stepsBy } from '#lib/prices.ts';
 import { firstYear, serviceDescription, serviceTitle, worstOf } from '#lib/seo.ts';
 
@@ -29,6 +30,6 @@ export const load = ({ params }) => {
     plans,
     from: firstYear(found.changes),
     to: Math.max(yearOf(found.changes[0].date), yearOf(built)),
-    years: [...Map.groupBy(found.changes, ({ date }) => yearOf(date))]
+    years: [...groupBy(found.changes, ({ date }) => yearOf(date))]
   };
 };

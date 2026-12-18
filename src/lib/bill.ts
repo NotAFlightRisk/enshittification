@@ -1,5 +1,6 @@
 import { yearOf } from '#lib/dates.ts';
 import { money } from '#lib/format.ts';
+import { groupBy } from '#lib/group.ts';
 import { baseline } from '#lib/prices.ts';
 import { currencies, type Logo, type Region } from '#lib/data/types.ts';
 
@@ -75,7 +76,7 @@ export function sections(plans: Plan[], year: number, search = '') {
   const hits = plans.filter(({ serviceName, name }) =>
     `${serviceName} ${name}`.toLowerCase().includes(needle)
   );
-  const rows = [...Map.groupBy(hits, ({ serviceId }) => serviceId)].map(([id, list]): Row => ({
+  const rows = [...groupBy(hits, ({ serviceId }) => serviceId)].map(([id, list]): Row => ({
     id,
     name: list[0].serviceName,
     logo: list[0].logo,

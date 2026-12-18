@@ -20,6 +20,17 @@ const acme = plan('acme/pro-us', 100, { 2020: { price: 90, kept: 120 } }, { bill
 const brit = plan('netflix/standard-uk', 11, { 2020: null }, { region: 'UK', currency: 'GBP' });
 
 describe('bill', () => {
+  it('groups without Map.groupBy, for Safari before 17.4', () => {
+    const native = Object.getOwnPropertyDescriptor(Map, 'groupBy')!;
+    Reflect.deleteProperty(Map, 'groupBy');
+    try {
+      const ids = sections([zed, flix], 2020).flatMap(({ rows }) => rows.map(({ id }) => id));
+      expect(ids).toEqual(['netflix', 'zed']);
+    } finally {
+      Object.defineProperty(Map, 'groupBy', native);
+    }
+  });
+
   it('puts popular services first and the rest A-Z', () => {
     const [top, rest] = sections([zed, acme, flix], 2020);
     expect(top).toMatchObject({ name: 'Popular', rows: [{ id: 'netflix' }] });
