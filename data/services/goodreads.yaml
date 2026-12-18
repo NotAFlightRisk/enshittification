@@ -122,3 +122,38 @@ changes:
     updated: 2026-12-04
     sources_checked: 2026-12-04
     status_checked: 2026-12-04
+
+  - id: rss-feeds-end
+    date: 2026-10
+    date_kind: effective
+    category: removed-feature
+    title: Goodreads ends its RSS feeds
+    question: When did Goodreads get rid of RSS feeds?
+    what_changed: >-
+      Goodreads discontinued its RSS feeds in October 2026. It said so in a note added to the top of
+      its old blog post introducing shelf feeds, which says they're already gone and points people to
+      My Books Import & Export instead.
+    before: RSS feeds of members' shelves
+    after: No RSS feeds
+    user_impact: >-
+      People could no longer follow a member's shelf in a feed reader, and blogs and tools that used
+      the feeds to show what someone was reading stopped getting updates.
+    company_said: >-
+      Goodreads said RSS was a low-usage feature, and that it was retired to keep people's data
+      secure.
+    severity: 4
+    status: in-force
+    related: [goodreads/api-keys-ended, reddit/rss-and-public-api-end]
+    sources:
+      - url: https://www.goodreads.com/blog/show/20-more-rss-feeds
+        publisher: Goodreads Blog
+        kind: primary
+        published: 2026-10
+        archive: https://web.archive.org/web/20261117124823/https://www.goodreads.com/blog/show/20-more-rss-feeds
+        quote: >-
+          As of October 2026, RSS feeds have been discontinued. To keep your data secure, we retired
+          this low-usage feature.
+    added: 2026-12-18
+    updated: 2026-12-18
+    sources_checked: 2026-12-18
+    status_checked: 2026-12-18
