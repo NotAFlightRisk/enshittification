@@ -429,7 +429,49 @@ changes:
       Google said its goal was to give school leaders the control and confidence to use AI products
       in classrooms as they see fit.
     severity: 2
-    status: scheduled
+    status: reversed
+    reversed:
+      date: 2026-12-16
+      what: >-
+        Google said on 16 December 2026, after an agreement with the FTC, that K-12 school
+        administrators would be able to choose a version of Search without AI Overviews, AI Mode or
+        Lens in the coming months, and parents the same through Family Link. Google agreed to pay a
+        $1 billion penalty to settle the FTC's charges over Gemini and children's privacy, and the
+        proposed order requires a version of Search without its chatbot modes for users under 13.
+      sources:
+        - url: https://blog.google/products-and-platforms/products/education/ai-products-controls/
+          publisher: Google
+          kind: primary
+          published: 2026-12-16
+          archive: https://web.archive.org/web/20261216180009/https://blog.google/products-and-platforms/products/education/ai-products-controls/
+          quote: >-
+            In the coming months, K-12 school administrators globally can choose a version of Search
+            that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images,
+            Videos, News, and Books tabs.
+        - url: https://blog.google/products-and-platforms/products/education/ai-products-controls/
+          publisher: Google
+          kind: primary
+          published: 2026-12-16
+          archive: https://web.archive.org/web/20261216180009/https://blog.google/products-and-platforms/products/education/ai-products-controls/
+          quote: >-
+            Parents will also be able to do the same at home for their kids’ accounts through Family
+            Link.
+        - url: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+          publisher: US Federal Trade Commission
+          kind: press
+          published: 2026-12-16
+          archive: https://web.archive.org/web/20261216182839/https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+          quote: >-
+            The $1 billion penalty is the largest amount ever obtained for a violation of the
+            Children’s Online Privacy Protection Rule
+        - url: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+          publisher: US Federal Trade Commission
+          kind: press
+          published: 2026-12-16
+          archive: https://web.archive.org/web/20261216182839/https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+          quote: >-
+            the proposed order also requires Google to provide a version of its search service that
+            does not include any SI-powered chatbot modes to users under the age of 13
     related: [google-search/ai-overviews]
     sources:
       - url: https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/
@@ -493,6 +535,6 @@ changes:
           two options will be available to schools in “early 2027,” one that has AI Overviews and
           other AI features turned on, the other with Guided Learning in their place
     added: 2026-12-15
-    updated: 2026-12-17
+    updated: 2026-12-19
     sources_checked: 2026-12-15
-    status_checked: 2026-12-17
+    status_checked: 2026-12-19
