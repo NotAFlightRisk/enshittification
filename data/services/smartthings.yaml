@@ -204,3 +204,115 @@ changes:
     updated: 2026-11-23
     sources_checked: 2026-11-23
     status_checked: 2026-11-23
+
+  - id: api-paid-plans
+    date: 2026-06-23
+    date_kind: announced
+    effective: 2026-12-15
+    category: api-restriction
+    title: SmartThings ends free access to its cloud API, including for Home Assistant
+    what_changed: >-
+      SmartThings said on 23 June 2026 that free access to its cloud API would give way to paid
+      plans, including $4.99 a month for individual developers. Free access ran through 3 November
+      2026, and apps without a paid plan by 15 December 2026 could be limited, paused or cut off, the
+      Home Assistant integration included. The Developer Plan was only on sale in some countries at
+      launch, but the cutoff applied in the rest too.
+    before: Free cloud API access
+    after: $4.99 a month Developer Plan, up to 100,000 calls
+    user_impact: >-
+      People who linked SmartThings to Home Assistant had to buy the $4.99 a month Developer Plan to
+      keep it working, and in countries where that plan wasn't on sale the integration stopped all
+      the same.
+    company_said: >-
+      SmartThings said it was making the change so its API stayed capable, reliable and secure at its
+      scale.
+    severity: 3
+    status: in-force
+    related: [smartthings/groovy-shutdown]
+    sources:
+      - url: https://blog.smartthings.com/smartthings-updates/a-new-enhanced-smartthings-api-experience/
+        publisher: SmartThings Blog
+        kind: primary
+        published: 2026-06-23
+        archive: https://web.archive.org/web/20260625173301/https://blog.smartthings.com/smartthings-updates/a-new-enhanced-smartthings-api-experience/
+        quote: >-
+          In the upcoming months, we will introduce dedicated, paid commercial API tiers as well as a
+          $4.99 a month plan for non-commercial, individual developers.
+      - url: https://blog.smartthings.com/smartthings-updates/a-new-enhanced-smartthings-api-experience/
+        publisher: SmartThings Blog
+        kind: primary
+        published: 2026-06-23
+        archive: https://web.archive.org/web/20260625173301/https://blog.smartthings.com/smartthings-updates/a-new-enhanced-smartthings-api-experience/
+        quote: >-
+          To ensure the SmartThings API remains capable, reliable, and secure at this scale, we are
+          evolving our infrastructure.
+      - url: https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        publisher: SmartThings Blog
+        kind: primary
+        published: 2026-10-30
+        archive: https://web.archive.org/web/20261106023441/https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        quote: >-
+          Free Access through November 3, 2026: Free API access remains available through this date.
+      - url: https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        publisher: SmartThings Blog
+        kind: primary
+        published: 2026-10-30
+        archive: https://web.archive.org/web/20261106023441/https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        quote: >-
+          If an API Access App owner does not select a paid plan by December 15, 2026, access to
+          their API integrations may be limited, paused, or discontinued. Active API keys will be
+          deactivated
+      - url: https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        publisher: SmartThings Blog
+        kind: primary
+        published: 2026-10-30
+        archive: https://web.archive.org/web/20261106023441/https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        quote: >-
+          These dates apply to all API Access Apps, including those owned by developers in countries
+          where the Developer Plan is not available.
+      - url: https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        publisher: SmartThings Blog
+        kind: primary
+        published: 2026-10-30
+        archive: https://web.archive.org/web/20261106023441/https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/
+        quote: >-
+          The quota is up to 100,000 cloud API calls per month and up to 10 active app installs
+          across locations.
+      - url: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+        publisher: SmartThings Community
+        kind: primary
+        published: 2026-11-04
+        archive: https://web.archive.org/web/20261106075748/https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+        quote: >-
+          After December 15, 2026, the current integration will no longer work, so you'll need a Plan
+          to keep your devices connected.
+      - url: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+        publisher: SmartThings Community
+        kind: primary
+        published: 2026-11-04
+        archive: https://web.archive.org/web/20261106075748/https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+        quote: >-
+          The December 15, 2026 date applies to all Home Assistant users including users in countries
+          where the Developer Plan is not available.
+      - url: https://www.theverge.com/tech/957597/samsung-smartthings-api-charges
+        publisher: The Verge
+        kind: press
+        published: 2026-06-26
+        archive: https://web.archive.org/web/20260626142604/https://www.theverge.com/tech/957597/samsung-smartthings-api-charges
+        quote: >-
+          Some more advanced smart home users are likely to fall afoul of the rule change if they
+          directly access the SmartThings API for more flexible smart home controls, or use
+          third-party tools that do the same.
+      - url: https://www.home-assistant.io/integrations/smartthings/
+        publisher: Home Assistant
+        kind: press
+        published: 2026-12-19
+        archive: https://web.archive.org/web/20261219141446/https://www.home-assistant.io/integrations/smartthings/
+        quote: >-
+          Access to the SmartThings API requires a paid SmartThings API plan. Without an active plan,
+          or once its API usage quota is used up, the integration cannot set up or communicate with
+          SmartThings.
+    added: 2026-12-19
+    updated: 2026-12-19
+    sources_checked: 2026-12-19
+    status_checked: 2026-12-19
