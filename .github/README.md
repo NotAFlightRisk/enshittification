@@ -25,12 +25,12 @@
 
 <details>
   <summary>Screenshot</summary>
-  
+
   <p align="center">
   <a href="https://enshittification.peng.ly/"><img src="screenshot.png" width="540" alt="The home page, with the days since big tech last made something worse, the longest streak in five years, and the worst changes lately" /></a>
   <a href="https://enshittification.peng.ly/"><img src="screenshot-phone.png" width="246" alt="The same page on a phone" /></a>
   </p>
-  
+
 </details>
 
 ## About
