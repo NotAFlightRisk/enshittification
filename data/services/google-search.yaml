@@ -538,3 +538,91 @@ changes:
     updated: 2026-12-19
     sources_checked: 2026-12-15
     status_checked: 2026-12-19
+
+  - id: sign-in-past-page-3
+    date: 2026-12-16
+    date_kind: reported
+    category: lock-out
+    title: Google Search makes signed-out desktop users sign in to see results past page 3
+    what_changed: >-
+      Google Search started asking signed-out desktop users to sign in before showing results past
+      page 3 on 16 December 2026. The first 3 pages, about 30 results, still load without an
+      account, and reports only saw it in desktop browsers, not on mobile. Google confirmed it to
+      Android Authority and CNET on 17 December.
+    before: Results past page 3 without signing in
+    after: 3 pages of results, then a sign-in for page 4
+    user_impact: >-
+      People searching on a desktop while signed out, like in a private window, have to sign in to a
+      Google account to see past page 3, and tools that read results signed out now stop at the top
+      30.
+    company_said: >-
+      Google said it regularly takes steps to protect its services from spam and abuse, including
+      large-scale automated scraping, and that most people find what they want on the first page.
+    severity: 1
+    status: in-force
+    related: [reddit/old-reddit-login]
+    sources:
+      - url: https://www.androidauthority.com/google-search-account-comment-3747661/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-17
+        archive: https://web.archive.org/web/20261217195131/https://www.androidauthority.com/google-search-account-comment-3747661/
+        quote: >-
+          Google has confirmed that it now asks users to sign in after the third page of search
+          results.
+      - url: https://www.androidauthority.com/google-search-account-comment-3747661/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-17
+        archive: https://web.archive.org/web/20261217195131/https://www.androidauthority.com/google-search-account-comment-3747661/
+        quote: We regularly take steps to protect our services from spam and abuse.
+      - url: https://www.androidauthority.com/google-search-account-comment-3747661/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-17
+        archive: https://web.archive.org/web/20261217195131/https://www.androidauthority.com/google-search-account-comment-3747661/
+        quote: >-
+          The company explained that it needed to combat large-scale automated scraping. It claims
+          that people can still use Google Search without an account, as most users will find their
+          desired search results on the first page.
+      - url: https://www.seroundtable.com/google-search-login-30-results-42783.html
+        publisher: Search Engine Roundtable
+        kind: press
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216222252/https://www.seroundtable.com/google-search-login-30-results-42783.html
+        quote: >-
+          Google Search now requires users to sign in to their Google accounts to view results
+          beyond page three of the search results.
+      - url: https://www.seroundtable.com/google-search-login-30-results-42783.html
+        publisher: Search Engine Roundtable
+        kind: press
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216222252/https://www.seroundtable.com/google-search-login-30-results-42783.html
+        quote: >-
+          Since December 16, 2026, Google shows a sign-in page to signed-out searchers who open
+          results page 4 or later. Pages 1 to 3 still load, so a tool that reads Google signed out
+          now sees the top 30 results and nothing past them.
+      - url: https://www.cnet.com/tech/services-and-software/google-search-restricted-login/
+        publisher: CNET
+        kind: press
+        published: 2026-12-17
+        archive: https://web.archive.org/web/20261217220658/https://www.cnet.com/tech/services-and-software/google-search-restricted-login/
+        quote: Only people searching on desktop will see this restriction, not on mobile.
+      - url: https://www.cnet.com/tech/services-and-software/google-search-restricted-login/
+        publisher: CNET
+        kind: press
+        published: 2026-12-17
+        archive: https://web.archive.org/web/20261217220658/https://www.cnet.com/tech/services-and-software/google-search-restricted-login/
+        quote: The first three pages typically account for 30 search results.
+      - url: https://www.androidauthority.com/google-search-require-login-3747502/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-17
+        archive: https://web.archive.org/web/20261217201421/https://www.androidauthority.com/google-search-require-login-3747502/
+        quote: >-
+          We confirmed this behavior by opening Google Search in an incognito browser window on both
+          Windows and Googlebook OS.
+    added: 2026-12-19
+    updated: 2026-12-19
+    sources_checked: 2026-12-19
+    status_checked: 2026-12-19
