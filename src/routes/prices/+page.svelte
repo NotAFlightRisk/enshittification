@@ -105,9 +105,9 @@
 
 <p class="note">
   Prices are as each company lists them: US before sales tax, UK including VAT. Inflation is the US
-  CPI-U from the Bureau of Labor Statistics and the UK CPI from the ONS, to {formatDate(
-    data.cpiTo
-  )}. A renamed plan only counts as the same one when a source says so. Want your own total?
+  CPI-U from the Bureau of Labor Statistics, to {formatDate(data.cpiTo.US)}, and the UK CPI from the
+  ONS, to {formatDate(data.cpiTo.UK)}. A renamed plan only counts as the same one when a source says
+  so. Want your own total?
   <a href="/bill">Work out your bill</a>.
 </p>
 

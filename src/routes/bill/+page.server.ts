@@ -10,7 +10,7 @@ export const load = () => {
   const years = Array.from({ length: yearOf(built) - firstYear }, (_, index) => firstYear + index);
   return {
     years,
-    cpiTo: latestMonth(cpi.US),
+    cpiTo: { US: latestMonth(cpi.US), UK: latestMonth(cpi.UK) },
     plans: onSale(plans, built).map((plan): Plan => ({
       key: plan.key,
       serviceId: plan.service,

@@ -73,7 +73,7 @@
       <p class="none">Nobody's charging for "{search}". Yet.</p>
     {/if}
   </form>
-  <Result {chosen} {sums} {year} {currency} cpiTo={data.cpiTo} />
+  <Result {chosen} {sums} {year} {currency} cpiTo={data.cpiTo[region]} />
   {#if chosen.length}
     <Dock {sums} {year} {currency} />
   {/if}
