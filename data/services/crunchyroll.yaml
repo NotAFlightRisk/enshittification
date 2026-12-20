@@ -310,3 +310,31 @@ changes:
     updated: 2026-11-22
     sources_checked: 2026-11-22
     status_checked: 2026-11-22
+
+  - id: nintendo-switch-end
+    date: 2026-10-30
+    date_kind: effective
+    category: bricked
+    title: Crunchyroll ends its Nintendo Switch service
+    what_changed: >-
+      Crunchyroll's service on Nintendo Switch ended on 30 October 2026. Nintendo says the app is no
+      longer available for new users to download, or for existing users to use or redownload.
+    before: Watch Crunchyroll on Nintendo Switch
+    after: The Crunchyroll app is no longer available to download, use or redownload on Nintendo Switch
+    user_impact: People can no longer watch Crunchyroll on Nintendo Switch.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://en-americas-support.nintendo.com/app/answers/detail/a_id/57944/~/crunchyroll-on-nintendo-switch---faq
+        publisher: Nintendo Support
+        kind: primary
+        published: 2026-10-30
+        archive: https://web.archive.org/web/20261220125408/https://en-americas-support.nintendo.com/app/answers/detail/a_id/57944/~/crunchyroll-on-nintendo-switch---faq
+        quote: >-
+          Service for Crunchyroll on Nintendo Switch was discontinued on October 30, 2026. The
+          application is no longer available for new users to download from the Nintendo eShop, or
+          for existing users to utilize or redownload.
+    added: 2026-12-20
+    updated: 2026-12-20
+    sources_checked: 2026-12-20
+    status_checked: 2026-12-20
