@@ -314,7 +314,7 @@ changes:
   - id: nintendo-switch-end
     date: 2026-10-30
     date_kind: effective
-    category: bricked
+    category: removed-feature
     title: Crunchyroll ends its Nintendo Switch service
     what_changed: >-
       Crunchyroll's service on Nintendo Switch ended on 30 October 2026. Nintendo says the app is no
