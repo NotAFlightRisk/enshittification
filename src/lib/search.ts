@@ -1,5 +1,5 @@
 import { categories, type Category, type Severity, type Status } from '#lib/data/types.ts';
-import { normalise } from '#lib/text.ts';
+import { normalise, words } from '#lib/text.ts';
 
 export interface Index {
   services: { id: string; name: string; owner: string; count: number }[];
@@ -50,16 +50,22 @@ export interface Group {
 
 export const wallSearch = (query: string) => `/the-wall?q=${encodeURIComponent(query.trim())}`;
 
-/** How well some text matches: 3 at its start, 2 at a word start, 1 anywhere, 0 not at all */
-function score(text: string, query: string) {
-  const haystack = normalise(text);
-  const at = haystack.indexOf(query);
-  if (at < 0) return 0;
+/** How a match starts: 3 at the start, 2 at a word start, 1 anywhere */
+function place(haystack: string, at: number) {
   if (at === 0) return 3;
   return /[\s(+'-]/.test(haystack[at - 1]) ? 2 : 1;
 }
 
-function best<T>(items: T[], text: (item: T) => string, query: string) {
+/** 0 unless every word's there, and the whole phrase beats the words spread about */
+function score(text: string, query: string[]) {
+  const haystack = normalise(text);
+  if (!query.every((word) => haystack.includes(word))) return 0;
+  const phrase = haystack.indexOf(query.join(' '));
+  if (phrase >= 0) return 3 + place(haystack, phrase);
+  return place(haystack, haystack.indexOf(query[0]));
+}
+
+function best<T>(items: T[], text: (item: T) => string, query: string[]) {
   return items
     .map((item) => ({ item, rank: score(text(item), query) }))
     .filter(({ rank }) => rank)
@@ -75,8 +81,8 @@ const group = (name: string, hits: Hit[], limit: number): Group => ({
 
 /** Everything that matches a query, grouped and cut down for a dropdown */
 export function find(index: Index, raw: string): Group[] {
-  const query = normalise(raw);
-  if (!query) return [];
+  const query = words(raw);
+  if (!query.length) return [];
   const kinds = best(Object.entries(categories), ([, name]) => name, query);
   const groups = [
     group(

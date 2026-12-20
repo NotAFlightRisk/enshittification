@@ -46,6 +46,9 @@ export const normalise = (text: string) =>
     .trim()
     .toLowerCase();
 
+/** A query's words, normalised, so each one can match on its own */
+export const words = (text: string) => normalise(text).split(' ').filter(Boolean);
+
 export const quoteFound = (quote: string, text: string) =>
   normalise(text).includes(normalise(quote));
 
