@@ -9,10 +9,12 @@ export interface PricePoint {
   date: string;
   change?: string;
   below?: boolean;
+  minor?: boolean;
 }
 
-// labels closer than this (as a share of the width) to the one before go under their step
-const crowded = 7;
+// labels closer than this (as a share of the width) to the one before go under their step,
+// or hide in between on narrow screens
+const crowded = { wide: 7, narrow: 18 };
 
 /** A step chart of a plan's price, with its launch price kept up with inflation behind it */
 export function priceChart(plan: PlanHistory, cpi: Cpi, today: string) {
@@ -37,8 +39,18 @@ export function priceChart(plan: PlanHistory, cpi: Cpi, today: string) {
   const points: PricePoint[] = [];
   for (const step of steps) {
     const before = points.at(-1);
-    const near = before !== undefined && x(step.date) - before.x < crowded;
+    const near = before !== undefined && x(step.date) - before.x < crowded.wide;
     points.push({ ...step, x: x(step.date), y: y(step.price), below: near && !before.below });
+  }
+  const endX = points.at(-1)?.x ?? 0;
+  let shownX = points[0]?.x ?? 0;
+  for (let index = 1; index < points.length - 1; index++) {
+    const point = points[index];
+    if (point.x - shownX < crowded.narrow || endX - point.x < crowded.narrow) {
+      point.minor = true;
+    } else {
+      shownX = point.x;
+    }
   }
   const line = points
     .map((point, index) => (index ? `H ${point.x} V ${point.y}` : `M ${point.x} ${point.y}`))

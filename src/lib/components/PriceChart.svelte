@@ -35,6 +35,7 @@
         class:start={point.x < 8}
         class:below={point.below}
         class:end={point.x > 80}
+        class:minor={point.minor}
         style:left="{point.x}%"
         style:top="{point.y}%"
       >

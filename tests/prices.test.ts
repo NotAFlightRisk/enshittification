@@ -1,6 +1,8 @@
 import { render } from 'svelte/server';
+import PriceChart from '../src/lib/components/PriceChart.svelte';
 import PriceLeague from '../src/routes/prices/+page.svelte';
 import { describe, expect, it } from 'vitest';
+import { priceChart } from '#lib/chart.ts';
 import { inflate, league, leagueRow, onSale, priceOn } from '#lib/prices.ts';
 import type { Cpi, PlanHistory } from '#lib/data/types.ts';
 
@@ -107,4 +109,31 @@ it('gives the newer plans section and its scrollable table distinct accessible n
   // Each country's CPI is labelled with its own latest month, not the US one.
   expect(body).toContain('November 2026');
   expect(body).toContain('October 2026');
+});
+
+it('marks crowded in-between price labels as minor for narrow screens', () => {
+  const crowdedPlan = plan('standard', [
+    ['2018-01-01', 7.99],
+    ['2018-07-01', 8.99],
+    ['2019-01-01', 9.99],
+    ['2021-06-01', 12.99],
+    ['2026-06-01', 15.99],
+    ['2026-10-01', 17.99]
+  ]);
+  const chart = priceChart(crowdedPlan, us, '2026-11-18');
+  expect(chart.points.map((point) => Boolean(point.minor))).toEqual([
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+  ]);
+  expect(chart.points[1].below).toBe(true);
+
+  const { body } = render(PriceChart, {
+    props: { chart, currency: 'USD', service: 'tubely', label: 'Standard plan' }
+  });
+  const minorMatches = body.match(/class="point[^"]*\bminor\b/g);
+  expect(minorMatches).toHaveLength(3);
 });
