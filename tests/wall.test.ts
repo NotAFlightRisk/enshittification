@@ -31,7 +31,7 @@ const rows: Row[] = [
     owner: 'Small Co',
     changes: [
       change('pod-soon', '2027-01-01', { severity: 5, status: 'scheduled' }),
-      change('pod-price', '2025-02', { category: 'price-rise', severity: 3 })
+      change('pod-price', '2025-02', { category: 'price-rise', severity: 3, title: "Pod's price" })
     ]
   }
 ];
@@ -71,7 +71,15 @@ describe('narrow', () => {
 
   it('matches every search word across name, owner and title', () => {
     expect(narrow(rows, blank(), 'small price', today).map(({ row }) => row.id)).toEqual(['pod']);
-    expect(narrow(rows, blank(), 'small ads', today)).toEqual([]);
+    expect(narrow(rows, blank(), 'small paywall', today)).toEqual([]);
+  });
+
+  it('matches the kind of change, and curly apostrophes as straight ones', () => {
+    const paths = (text: string) =>
+      narrow(rows, blank(), text, today).flatMap(({ changes }) => changes.map(({ path }) => path));
+    expect(paths('paywall')).toEqual(['/x/tube-wall']);
+    expect(paths('price rise')).toEqual(['/x/pod-price']);
+    expect(paths('pod’s')).toEqual(['/x/pod-price']);
   });
 
   it('leaves scheduled changes out of points and the latest date', () => {

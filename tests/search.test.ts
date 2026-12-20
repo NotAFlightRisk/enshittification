@@ -16,6 +16,14 @@ const index: Index = {
       severity: 3,
       status: 'in-force',
       title: 'YouTube blocks ad blockers'
+    },
+    {
+      path: '/tube/fares',
+      service: 'Tube',
+      kind: 'price-rise',
+      severity: 2,
+      status: 'in-force',
+      title: "Tube's fares go up"
     }
   ]
 };
@@ -35,6 +43,10 @@ describe('search', () => {
   it('matches a change by its service as well as its title', () => {
     expect(labels('google')).toContainEqual(['Owners', ['Google']]);
     expect(labels('youtube blocks')).toContainEqual(['Changes', ['YouTube blocks ad blockers']]);
+  });
+
+  it('reads a curly apostrophe as a straight one', () => {
+    expect(labels('tube’s fares')).toContainEqual(['Changes', ["Tube's fares go up"]]);
   });
 
   it('always ends with a search of the wall, even when nothing else matches', () => {

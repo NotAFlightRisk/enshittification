@@ -1,4 +1,5 @@
 import { categories, type Category, type Severity, type Status } from '#lib/data/types.ts';
+import { normalise } from '#lib/text.ts';
 
 export interface Index {
   services: { id: string; name: string; owner: string; count: number }[];
@@ -51,10 +52,11 @@ export const wallSearch = (query: string) => `/the-wall?q=${encodeURIComponent(q
 
 /** How well some text matches: 3 at its start, 2 at a word start, 1 anywhere, 0 not at all */
 function score(text: string, query: string) {
-  const at = text.toLowerCase().indexOf(query);
+  const haystack = normalise(text);
+  const at = haystack.indexOf(query);
   if (at < 0) return 0;
   if (at === 0) return 3;
-  return /[\s(+'-]/.test(text[at - 1]) ? 2 : 1;
+  return /[\s(+'-]/.test(haystack[at - 1]) ? 2 : 1;
 }
 
 function best<T>(items: T[], text: (item: T) => string, query: string) {
@@ -73,7 +75,7 @@ const group = (name: string, hits: Hit[], limit: number): Group => ({
 
 /** Everything that matches a query, grouped and cut down for a dropdown */
 export function find(index: Index, raw: string): Group[] {
-  const query = raw.trim().toLowerCase();
+  const query = normalise(raw);
   if (!query) return [];
   const kinds = best(Object.entries(categories), ([, name]) => name, query);
   const groups = [

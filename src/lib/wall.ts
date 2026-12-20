@@ -10,6 +10,7 @@ import {
 import { yearOf } from '#lib/dates.ts';
 import { latestOf, record } from '#lib/seo.ts';
 import { yearsBetween } from '#lib/strip.ts';
+import { normalise } from '#lib/text.ts';
 
 export interface Row {
   id: string;
@@ -59,10 +60,11 @@ function valueOf(facet: Facet, change: Line, row: Row) {
   return row.company;
 }
 
-const words = (text: string) => text.toLowerCase().split(/\s+/).filter(Boolean);
+const words = (text: string) => normalise(text).split(' ').filter(Boolean);
 
 const says = (row: Row, change: Line, query: string[]) => {
-  const haystack = `${row.name} ${row.owner} ${change.title}`.toLowerCase();
+  const kind = categories[change.category];
+  const haystack = normalise(`${row.name} ${row.owner} ${change.title} ${kind}`);
   return query.every((word) => haystack.includes(word));
 };
 
