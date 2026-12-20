@@ -62,8 +62,17 @@ export const cash = (amount: number, currency: string) =>
 export const whole = (amount: number, currency: string) =>
   money(Math.round(Math.abs(amount)), currency);
 
-export const signed = (amount: number, currency: string) =>
+const signed = (amount: number, currency: string) =>
   `${amount < 0 ? '−' : '+'}${whole(amount, currency)}`;
+
+/** The headline figure and the words after it, or "Same" when it rounds to nothing */
+export const verdict = (rise: number, currency: string, year: number) =>
+  Math.round(Math.abs(rise))
+    ? {
+        figure: signed(rise, currency),
+        words: `a year ${rise < 0 ? 'less' : 'more'} than in ${year}`
+      }
+    : { figure: 'Same', words: `as in ${year}` };
 
 export const usualYear = yearOf(baseline);
 
