@@ -93,10 +93,11 @@ export async function snapshotText(archive: string) {
   return htmlToText(unpack(Buffer.from(await response.arrayBuffer())).toString('utf8'));
 }
 
-/** The newest capture of a URL that answered 200, or nothing */
-export async function latestCapture(url: string) {
+/** The newest capture of a URL that answered 200, taken on or after `since`, or nothing */
+export async function latestCapture(url: string, since: string) {
   const query = new URLSearchParams({
     url,
+    from: since.replaceAll('-', ''),
     output: 'json',
     fl: 'timestamp',
     filter: 'statuscode:200',
