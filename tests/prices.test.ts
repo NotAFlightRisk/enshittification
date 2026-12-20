@@ -117,6 +117,7 @@ it('marks crowded in-between price labels as minor for narrow screens', () => {
     ['2018-07-01', 8.99],
     ['2019-01-01', 9.99],
     ['2021-06-01', 12.99],
+    ['2025-01-01', 13.99],
     ['2026-06-01', 15.99],
     ['2026-10-01', 17.99]
   ]);
@@ -127,6 +128,7 @@ it('marks crowded in-between price labels as minor for narrow screens', () => {
     true,
     false,
     true,
+    true,
     false
   ]);
   expect(chart.points[1].below).toBe(true);
@@ -135,5 +137,5 @@ it('marks crowded in-between price labels as minor for narrow screens', () => {
     props: { chart, currency: 'USD', service: 'tubely', label: 'Standard plan' }
   });
   const minorMatches = body.match(/class="point[^"]*\bminor\b/g);
-  expect(minorMatches).toHaveLength(3);
+  expect(minorMatches).toHaveLength(4);
 });
