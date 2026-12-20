@@ -6,7 +6,7 @@ import { formatDate, yearOf } from '#lib/dates.ts';
 import { money, percent, plural } from '#lib/format.ts';
 import { glyphSvg } from '#lib/icons.ts';
 import { fit, height as stackHeight, marks } from '#lib/strip.ts';
-import { baseline, launched, league, stepsBy } from '#lib/prices.ts';
+import { baseline, launched, league, planVariant, stepsBy } from '#lib/prices.ts';
 import { firstYear, productName, worstOf } from '#lib/seo.ts';
 import {
   categories,
@@ -289,7 +289,7 @@ function leagueImage() {
           div(
             { gap: 18 },
             div({ color: colour.soft, width: 30 }, String(index + 1)),
-            `${rise.plan.serviceName} ${rise.plan.name} (${rise.plan.region})`
+            `${rise.plan.serviceName} ${planVariant(rise.plan)} (${rise.plan.region})`
           ),
           div({ ...condensed, fontSize: 36 }, percent(rise.rise))
         )
