@@ -24,6 +24,22 @@ const index: Index = {
       severity: 2,
       status: 'in-force',
       title: "Tube's fares go up"
+    },
+    {
+      path: '/youtube/tv-ads',
+      service: 'YouTube',
+      kind: 'ads',
+      severity: 2,
+      status: 'in-force',
+      title: 'YouTube shows more ads on TVs'
+    },
+    {
+      path: '/youtube-tv/price',
+      service: 'YouTube TV',
+      kind: 'price-rise',
+      severity: 2,
+      status: 'in-force',
+      title: 'YouTube TV goes up'
     }
   ]
 };
@@ -43,6 +59,18 @@ describe('search', () => {
   it('matches a change by its service as well as its title', () => {
     expect(labels('google')).toContainEqual(['Owners', ['Google']]);
     expect(labels('youtube blocks')).toContainEqual(['Changes', ['YouTube blocks ad blockers']]);
+  });
+
+  it('matches each word on its own, in any order', () => {
+    expect(labels('fares tube')).toContainEqual(['Changes', ["Tube's fares go up"]]);
+    expect(labels('youtube blockers')).toContainEqual(['Changes', ['YouTube blocks ad blockers']]);
+  });
+
+  it('puts the whole phrase above the same words spread about', () => {
+    expect(labels('youtube tv')).toContainEqual([
+      'Changes',
+      ['YouTube TV goes up', 'YouTube shows more ads on TVs']
+    ]);
   });
 
   it('reads a curly apostrophe as a straight one', () => {

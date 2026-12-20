@@ -10,7 +10,7 @@ import {
 import { yearOf } from '#lib/dates.ts';
 import { latestOf, record } from '#lib/seo.ts';
 import { yearsBetween } from '#lib/strip.ts';
-import { normalise } from '#lib/text.ts';
+import { normalise, words } from '#lib/text.ts';
 
 export interface Row {
   id: string;
@@ -59,8 +59,6 @@ function valueOf(facet: Facet, change: Line, row: Row) {
   if (facet === 'year') return bucketOf(change.date);
   return row.company;
 }
-
-const words = (text: string) => normalise(text).split(' ').filter(Boolean);
 
 const says = (row: Row, change: Line, query: string[]) => {
   const kind = categories[change.category];
