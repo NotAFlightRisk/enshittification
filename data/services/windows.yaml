@@ -659,8 +659,8 @@ changes:
       Microsoft said on 23 April 2024 that the Recommended section of the Windows 11 Start menu
       would show some Microsoft Store apps. They come from a small set of curated developers, and
       they show unless you turn off "Show recommendations for tips, app promotions, and more" in
-      Settings > Personalization > Start. It came in an optional update first, then in the May
-      2024 security update.
+      Settings > Personalization > Start. It came in an optional update first, then in the May 2024
+      security update. By September 2026 you could also hide the whole section.
     user_impact: >-
       Windows 11 users on versions 22H2 and 23H2 started getting app promotions in the Start menu as
       the change rolled out, unless they turned the setting off.
@@ -699,10 +699,17 @@ changes:
         quote: >-
           While KB5036980 is optional right now, Microsoft will push this to all Windows 11
           machines in the coming weeks.
+      - url: https://www.slashgear.com/2245420/ways-windows-11-is-being-fixed-by-microsoft/
+        publisher: SlashGear
+        kind: press
+        published: 2026-09-01
+        archive: https://web.archive.org/web/20260906052941/https://www.slashgear.com/2245420/ways-windows-11-is-being-fixed-by-microsoft/
+        quote: >-
+          For example, you can completely disable the Recommended section in the Start menu.
     added: 2026-11-19
-    updated: 2026-11-19
-    sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
 
   - id: onedrive-backup-at-setup
     date: 2024-06-24
@@ -715,7 +722,8 @@ changes:
       without asking when you sign in with a Microsoft account. People reached the desktop with
       folders like Desktop, Documents and Pictures already syncing to OneDrive, where before you had
       to turn backup on yourself. It can be turned off afterwards, and isn't turned on for local
-      accounts or existing installs.
+      accounts or existing installs. In August 2026 PCWorld said Windows 11 backs up personal
+      folders to OneDrive by default.
     user_impact: >-
       People setting up a new Windows 11 PC with a Microsoft account could find their folders
       syncing to OneDrive without being asked, and anyone who filled its free 5GB was prompted to
@@ -763,10 +771,17 @@ changes:
         quote: >-
           will get to their desktops with OneDrive already syncing stuff from folders like Desktop
           Pictures, Documents, Music, and Videos.
+      - url: https://www.pcworld.com/article/3215054/windows-11-quietly-backs-up-your-files-to-onedrive-heres-how-to-turn-it-off.html
+        publisher: PCWorld
+        kind: press
+        published: 2026-08-19
+        archive: https://web.archive.org/web/20261022035027/https://www.pcworld.com/article/3215054/windows-11-quietly-backs-up-your-files-to-onedrive-heres-how-to-turn-it-off.html
+        quote: >-
+          By default, Windows 11 automatically backs up your personal folders to OneDrive.
     added: 2026-11-19
-    updated: 2026-11-19
-    sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
 
   - id: settings-game-pass-ad
     date: 2024-06-25
