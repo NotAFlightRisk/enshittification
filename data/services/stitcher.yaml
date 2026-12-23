@@ -1,0 +1,99 @@
+service: stitcher
+name: Stitcher
+company: siriusxm
+url: https://www.stitcher.com
+wikipedia: https://en.wikipedia.org/wiki/Stitcher
+
+changes:
+  - id: shutdown
+    date: 2023-08-29
+    date_kind: effective
+    category: removed-feature
+    title: SiriusXM shuts down the Stitcher podcast app
+    question: When did Stitcher shut down?
+    what_changed: >-
+      SiriusXM shut down Stitcher, the podcast app it had bought in 2020, on 29 August 2023. It
+      announced the closure on 27 June 2023 and stopped Stitcher Premium renewing the same day.
+      People could export the list of shows they followed to another app. SiriusXM said it expected
+      to keep Stitcher Studios and Earwolf going.
+    user_impact: >-
+      Stitcher users had to move to another podcast app, or to the SiriusXM app, which needed a
+      subscription.
+    company_said: >-
+      SiriusXM said it was focused on bringing podcasts into its main SiriusXM subscription
+      business.
+    severity: 3
+    status: in-force
+    related: [pocket/shutdown, tv-time/shutdown]
+    sources:
+      - url: https://www.stitcher.com/
+        publisher: Stitcher
+        kind: primary
+        published: 2023-08-30
+        archive: https://web.archive.org/web/20230830235930/https://www.stitcher.com/
+        quote: >-
+          The Stitcher app and web listening are no longer available.
+      - url: https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        publisher: Stitcher
+        kind: primary
+        published: 2023-07-17
+        archive: https://web.archive.org/web/20230717064309/https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        quote: >-
+          The Stitcher apps and web listening service will be shutting down on August 29, 2023.
+      - url: https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        publisher: Stitcher
+        kind: primary
+        published: 2023-07-17
+        archive: https://web.archive.org/web/20230717064309/https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        quote: >-
+          SiriusXM, the owner of Stitcher, is focused on incorporating podcasts into its flagship
+          SiriusXM subscription business.
+      - url: https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        publisher: Stitcher
+        kind: primary
+        published: 2023-07-17
+        archive: https://web.archive.org/web/20230717064309/https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        quote: >-
+          On June 27, 2023, we will be turning off the automatic renewal of all Premium subscription
+          plans.
+      - url: https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        publisher: Stitcher
+        kind: primary
+        published: 2023-07-17
+        archive: https://web.archive.org/web/20230717064309/https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        quote: >-
+          To export your shows from Stitcher, follow these steps
+      - url: https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        publisher: Stitcher
+        kind: primary
+        published: 2023-07-17
+        archive: https://web.archive.org/web/20230717064309/https://stitcher.helpshift.com/hc/en/1-stitcher/section/151-stitcher-farewell-1687885657/
+        quote: >-
+          We expect to continue to operate our Stitcher Studios and Earwolf networks.
+      - url: https://knowtechie.com/podcast-stitcher-shutting-down-august/
+        publisher: KnowTechie
+        kind: press
+        published: 2023-06-27
+        archive: https://web.archive.org/web/20230629000252/https://knowtechie.com/podcast-stitcher-shutting-down-august/
+        quote: >-
+          In 2020, SiriusXM acquired Stitcher for $325 million
+      - url: https://knowtechie.com/podcast-stitcher-shutting-down-august/
+        publisher: KnowTechie
+        kind: press
+        published: 2023-06-27
+        archive: https://web.archive.org/web/20230629000252/https://knowtechie.com/podcast-stitcher-shutting-down-august/
+        quote: >-
+          podcast listeners will need to move over to SiriusXM — which requires a subscription — or
+          stream and download podcasts on alternative platforms
+      - url: https://www.cbsnews.com/news/podcasting-app-stitcher-shuts-down-sirius-xm/
+        publisher: CBS News
+        kind: press
+        published: 2023-06-27
+        archive: https://web.archive.org/web/20230831224232/https://www.cbsnews.com/news/podcasting-app-stitcher-shuts-down-sirius-xm/
+        quote: >-
+          "The Stitcher app and website will discontinue operations on August 29, 2023," the company
+          tweeted
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
