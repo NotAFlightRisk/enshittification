@@ -4,6 +4,26 @@ company: strava
 url: https://www.strava.com
 wikipedia: https://en.wikipedia.org/wiki/Strava
 
+plans:
+  - id: annual-us
+    name: Annual
+    region: US
+    currency: USD
+    billing: year
+    since: 2020-05-18
+    price: 59.99
+    incomplete: >-
+      Strava's subscription was on sale before May 2020, and we haven't traced when it launched, so
+      it's listed, not charted.
+    source:
+      url: https://www.bikeradar.com/news/strava-leaderboards-routes-subscription/
+      publisher: BikeRadar
+      kind: press
+      published: 2020-05-18
+      archive: https://web.archive.org/web/20200524091019/https://www.bikeradar.com/news/strava-leaderboards-routes-subscription/
+      quote: >-
+        £47.99 / $59.99 for a 12-month subscription
+
 changes:
   - id: leaderboards-routes-paywall
     date: 2020-05-18
@@ -71,6 +91,91 @@ changes:
     updated: 2026-11-22
     sources_checked: 2026-11-22
     status_checked: 2026-11-22
+
+  - id: subscription-price-2023
+    date: 2023-01-06
+    date_kind: reported
+    effective: 2023-02-02
+    category: price-rise
+    title: Strava's subscription goes from $7.99 to $11.99 a month in the US
+    what_changed: >-
+      Strava's US subscription went from $7.99 to $11.99 a month and from $59.99 to $79.99 a year,
+      as cycling press reported in January 2023. The UK's went from £6.99 to £8.99 and from £47.99
+      to £54.99. People who had subscribed before 23 November 2022 were due to pay it from 2
+      February 2023 or later, when they next renewed. Some heard from an automated Apple email
+      first, and Strava apologised for the confusion.
+    before: $7.99 a month or $59.99 a year
+    after: $11.99 a month or $79.99 a year
+    user_impact: >-
+      US subscribers who paid monthly paid 50% more, and those who paid yearly about a third more.
+    company_said: >-
+      Strava said its prices "may change to better reflect new features and market conditions".
+    severity: 2
+    status: in-force
+    regions: [US, GB, AU, BR, CA, DE, ES, FR, ID]
+    prices:
+      - { plan: annual-us, from: 59.99, to: 79.99 }
+    sources:
+      - url: https://www.bikeperfect.com/news/strava-faces-backlash-as-platform-increases-monthly-subscription-price-by-25-percent
+        publisher: BikePerfect
+        kind: press
+        published: 2023-01-10
+        archive: https://web.archive.org/web/20230111045558/https://www.bikeperfect.com/news/strava-faces-backlash-as-platform-increases-monthly-subscription-price-by-25-percent
+        quote: >-
+          The cost of Strava's subscription service has gone up from $7.99 to $11.99 in the US and
+          £6.99 to £8.99 in the UK for monthly users. With annual subscribers facing increases from
+          $59.99 to $79.99 and £47.99 to £54.99.
+      - url: https://www.bikeradar.com/news/strava-price-remains-unclear/
+        publisher: BikeRadar
+        kind: press
+        published: 2023-01-13
+        archive: https://web.archive.org/web/20230123170440/https://www.bikeradar.com/news/strava-price-remains-unclear/
+        quote: >-
+          users in Australia, Brazil, Canada, France, Germany, Indonesia, Spain, the United Kingdom
+          and the United States, who subscribed before 23 November 2022, will see their subscription
+          price change on 2 February 2023 “or later”
+      - url: https://www.bikeradar.com/news/strava-price-remains-unclear/
+        publisher: BikeRadar
+        kind: press
+        published: 2023-01-13
+        archive: https://web.archive.org/web/20230123170440/https://www.bikeradar.com/news/strava-price-remains-unclear/
+        quote: >-
+          our prices may change to better reflect new features and market conditions
+      - url: https://www.cyclingweekly.com/news/strava-apologises-for-confusing-subscription-pricing-hike
+        publisher: Cycling Weekly
+        kind: press
+        published: 2023-01-24
+        archive: https://web.archive.org/web/20230124105118/https://www.cyclingweekly.com/news/strava-apologises-for-confusing-subscription-pricing-hike
+        quote: >-
+          Strava has issued an apology over its handling of subscription increases after initially
+          issuing “very confusing” messaging
+      - url: https://www.cyclingweekly.com/news/strava-apologises-for-confusing-subscription-pricing-hike
+        publisher: Cycling Weekly
+        kind: press
+        published: 2023-01-24
+        archive: https://web.archive.org/web/20230124105118/https://www.cyclingweekly.com/news/strava-apologises-for-confusing-subscription-pricing-hike
+        quote: >-
+          not allowing our subscribers to receive an automated email about changing subscription
+          costs
+      - url: https://www.bikeradar.com/news/strava-hikes-monthly-subscription-cost-by-more-than-25-per-cent/
+        publisher: BikeRadar
+        kind: press
+        published: 2023-01-06
+        archive: https://web.archive.org/web/20230113175121/https://www.bikeradar.com/news/strava-hikes-monthly-subscription-cost-by-more-than-25-per-cent/
+        quote: >-
+          Strava has increased the price of its subscription service from £6.99 to £8.99 for monthly
+          subscribers
+      - url: https://www.strava.com/pricing
+        publisher: Strava
+        kind: pricing-page
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216123618/https://www.strava.com/pricing
+        quote: >-
+          United States Subscribers pay $11.99/month or $79.99/year plus applicable taxes.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
 
   - id: api-data-sharing-limits
     date: 2024-11-15
@@ -152,6 +257,88 @@ changes:
     updated: 2026-11-23
     sources_checked: 2026-11-23
     status_checked: 2026-11-23
+
+  - id: year-in-sport-paywall
+    date: 2025-12
+    date_kind: effective
+    category: paywall
+    title: Strava puts its Year in Sport recap behind the subscription
+    question: Is Strava's Year in Sport free?
+    what_changed: >-
+      Strava made Year in Sport, its yearly recap of your activities, subscriber-only in December
+      2025. It had been free to everyone since it started in 2016. Monthly stat cards moved to the
+      subscription as well, and the 2026 recap is subscriber-only again.
+    before: Year in Sport free for everyone
+    after: >-
+      Year in Sport needs the subscription, about $80 a year in the US
+    user_impact: >-
+      Free Strava users can no longer see the recap of their own year without subscribing.
+    company_said: >-
+      Strava said it "wanted to clarify the core benefits of Strava", such as uploading activities
+      and giving kudos, and that those "remain as accessible as possible".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.strava.com/hc/en-us/articles/22067973274509-Your-Year-in-Sport
+        publisher: Strava Support
+        kind: primary
+        published: 2025-12-09
+        archive: https://web.archive.org/web/20251220020809/https://support.strava.com/hc/en-us/articles/22067973274509-Your-Year-in-Sport
+        quote: >-
+          You need to have the latest version of the Strava app installed and an active subscription
+          to view your Year In Sport.
+      - url: https://support.strava.com/hc/en-us/articles/22067973274509-Your-Year-in-Sport
+        publisher: Strava Support
+        kind: primary
+        published: 2025-12-09
+        archive: https://web.archive.org/web/20251220020809/https://support.strava.com/hc/en-us/articles/22067973274509-Your-Year-in-Sport
+        quote: >-
+          The added layer of insights and storytelling, including Year in Sport and monthly stat
+          cards for example, are now unlocked via subscription.
+      - url: https://support.strava.com/hc/en-us/articles/22067973274509-Your-Year-in-Sport
+        publisher: Strava Support
+        kind: primary
+        published: 2024-12-06
+        archive: https://web.archive.org/web/20241214163649/https://support.strava.com/hc/en-us/articles/22067973274509-Your-Year-in-Sport
+        quote: >-
+          You need to have the latest version of the Strava app installed to view your Year In
+          Sport.
+      - url: https://arstechnica.com/culture/2025/12/strava-puts-popular-year-in-sport-recap-behind-an-80-paywall/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-12-19
+        archive: https://web.archive.org/web/20251219175558/https://arstechnica.com/culture/2025/12/strava-puts-popular-year-in-sport-recap-behind-an-80-paywall/
+        quote: >-
+          Strava made this feature available only to users with subscriptions ($80 per year), rather
+          than making it free to everyone, as it had been historically since the review’s debut in
+          2016
+      - url: https://road.cc/content/news/strava-year-sport-now-only-subscribers-317425
+        publisher: road.cc
+        kind: press
+        published: 2025-12-23
+        archive: https://web.archive.org/web/20251223154859/https://road.cc/content/news/strava-year-sport-now-only-subscribers-317425
+        quote: >-
+          Strava has put its Year in Sport behind a paywall as a paid feature
+      - url: https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport
+        publisher: Strava Support
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221063135/https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport
+        quote: >-
+          Year In Sport is a personalized recap of your year on Strava. It is only available to
+          subscribers.
+      - url: https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport
+        publisher: Strava Support
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221063135/https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport
+        quote: >-
+          If you are eligible (have 3+ uploads in 2026), your Year In Sport is on the top of this
+          page.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
 
   - id: api-subscription
     date: 2026-06-30
