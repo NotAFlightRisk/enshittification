@@ -96,9 +96,9 @@ changes:
     title: ChatGPT and Codex move to one shared usage allowance on paid plans
     question: When did ChatGPT and Codex start sharing usage limits?
     what_changed: >-
-      OpenAI started moving ChatGPT and Codex onto one shared usage allowance on 14 December 2026,
-      for Plus, Pro and Business subscribers. It had told users in an email reported on 2 November,
-      and had started with a small group of Pro subscribers by 25 November. Text chats on the
+      OpenAI began rolling out one shared usage allowance for ChatGPT and Codex to Plus, Pro and
+      Business subscribers on 14 December 2026. A small group of Pro subscribers already had it by
+      25 November, and OpenAI had told users in an email reported on 2 November. Text chats on the
       Instant model stay unlimited and don't count against it.
     before: Separate usage for ChatGPT and Codex
     after: One allowance for both, with Instant text chats unlimited
