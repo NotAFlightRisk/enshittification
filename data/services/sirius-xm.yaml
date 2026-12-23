@@ -1,0 +1,547 @@
+service: sirius-xm
+name: SiriusXM
+company: siriusxm
+url: https://www.siriusxm.com
+wikipedia: https://en.wikipedia.org/wiki/SiriusXM
+
+changes:
+  - id: music-royalty-fee
+    date: 2009-07-29
+    date_kind: effective
+    category: price-rise
+    title: Sirius XM adds a $1.98 a month music royalty fee to subscriptions
+    question: When did SiriusXM start charging a music royalty fee?
+    what_changed: >-
+      Sirius XM's music royalty fee of $1.98 a month took effect on 29 July 2009, and it started
+      charging it in August. A second radio on the same account cost another 97 cents a month.
+      People with lifetime subscriptions, or on news, sports and talk plans with little music,
+      didn't have to pay it. The FCC had barred the company from raising prices for 3 years when it
+      approved the merger of Sirius and XM, but let it pass on royalty costs.
+    before: $12.95 a month for the base plan
+    after: $12.95 a month for the base plan, plus a $1.98 fee
+    user_impact: >-
+      Subscribers on music plans paid the fee on top of their plan price, and those with annual or
+      multi-year contracts paid it once they renewed.
+    company_said: >-
+      Sirius XM told subscribers that royalties had gone up dramatically, mainly because of a
+      decision by the Copyright Royalty Board.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.radioworld.com/news-and-business/sirius-xm-passes-on-royalty-fee-hikes-to-subscribers
+        publisher: Radio World
+        kind: press
+        published: 2009-06-18
+        archive: https://web.archive.org/web/20201027063803/https://www.radioworld.com/news-and-business/sirius-xm-passes-on-royalty-fee-hikes-to-subscribers
+        quote: >-
+          On July 29, an extra royalty fee of $1.98 will be tacked onto basic subscriptions. For
+          multi-receiver subscriptions, an extra 97 cents a month will go into effect.
+      - url: https://www.radioworld.com/news-and-business/sirius-xm-passes-on-royalty-fee-hikes-to-subscribers
+        publisher: Radio World
+        kind: press
+        published: 2009-06-18
+        archive: https://web.archive.org/web/20201027063803/https://www.radioworld.com/news-and-business/sirius-xm-passes-on-royalty-fee-hikes-to-subscribers
+        quote: >-
+          royalties have increased dramatically, principally as a result of a decision “made by the
+          Copyright Royalty Board
+      - url: https://phys.org/news/2009-09-sirius-xm-royalty-fees-subscribers.html
+        publisher: Associated Press via Phys.org
+        kind: press
+        published: 2009-09-30
+        archive: https://web.archive.org/web/20190922065723/https://phys.org/news/2009-09-sirius-xm-royalty-fees-subscribers.html
+        quote: >-
+          Subscribers of the base $12.95 a month package will see $1.98 a month added to their
+          bills.
+      - url: https://phys.org/news/2009-09-sirius-xm-royalty-fees-subscribers.html
+        publisher: Associated Press via Phys.org
+        kind: press
+        published: 2009-09-30
+        archive: https://web.archive.org/web/20190922065723/https://phys.org/news/2009-09-sirius-xm-royalty-fees-subscribers.html
+        quote: >-
+          the Federal Communications Commission barred the combined company from raising prices for
+          three years. That means Sirius could only collect the royalty fees through a separate
+          surcharge, which the FCC allowed the company to start charging after a year, or July 29,
+          2009.
+      - url: https://phys.org/news/2009-09-sirius-xm-royalty-fees-subscribers.html
+        publisher: Associated Press via Phys.org
+        kind: press
+        published: 2009-09-30
+        archive: https://web.archive.org/web/20190922065723/https://phys.org/news/2009-09-sirius-xm-royalty-fees-subscribers.html
+        quote: >-
+          customers with lifetime subscriptions, or who subscribe to news, sports and talk radio
+          packages with little music, will not have to pay the fee. Those with annual or multiyear
+          contracts will pay the fee upon renewal of their subscriptions.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: select-price-2012
+    date: 2012-01-01
+    date_kind: effective
+    category: price-rise
+    title: Sirius XM raises its Select plan from $12.95 to $14.49 a month
+    what_changed: >-
+      Sirius XM raised the base price of Sirius Select and XM Select from $12.95 to $14.49 a month
+      on 1 January 2012, having announced it in September 2011. It said it would adjust the prices
+      of many of its other plans too.
+    before: $12.95 a month
+    after: $14.49 a month
+    user_impact: >-
+      Select subscribers paid more for the same plan.
+    company_said: >-
+      Sirius XM said it was the first rise on its basic plans since it added the NFL, NASCAR, Howard
+      Stern, Martha Stewart and many college sports.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://investor.siriusxm.com/news-events/press-releases/detail/357/siriusxm-provides-2012-financial-guidance
+        publisher: SiriusXM
+        kind: primary
+        published: 2011-09-14
+        archive: https://web.archive.org/web/20251108060033/https://investor.siriusxm.com/news-events/press-releases/detail/357/siriusxm-provides-2012-financial-guidance
+        quote: >-
+          On January 1, 2012 , we will increase the base price of Sirius and XM Select from $12.95
+          to $14.49 per month and will adjust prices on many of our other programming packages.
+      - url: https://investor.siriusxm.com/news-events/press-releases/detail/357/siriusxm-provides-2012-financial-guidance
+        publisher: SiriusXM
+        kind: primary
+        published: 2011-09-14
+        archive: https://web.archive.org/web/20251108060033/https://investor.siriusxm.com/news-events/press-releases/detail/357/siriusxm-provides-2012-financial-guidance
+        quote: >-
+          This is the first price increase on our basic service packages since the addition of the
+          NFL, NASCAR, Howard Stern , Martha Stewart and many college sports to our programming
+          line-up.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: royalty-fee-2015
+    date: 2015-01-05
+    date_kind: effective
+    category: price-rise
+    title: SiriusXM raises its music royalty fee and starts charging it on internet-only plans
+    what_changed: >-
+      SiriusXM put its music royalty fee up on 5 January 2015, and charged it to internet-only
+      subscribers for the first time. The fee on All Access, its top plan, went from $1.87 to $2.64
+      a month. Internet-only customers, who had paid $14.99 a month with no fee, got one of $2.08.
+    before: $1.87 a month on All Access, and no fee on internet-only plans
+    after: $2.64 a month on All Access, and $2.08 on internet-only plans
+    user_impact: >-
+      Internet-only subscribers went from $14.99 a month to a little over $17.
+    company_said: >-
+      SiriusXM said the fee goes to artists and composers who hold the rights to the music it plays.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        publisher: The Desk
+        kind: press
+        published: 2014-11-22
+        archive: https://web.archive.org/web/20220814224345/https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        quote: >-
+          Starting January 5, subscribers of SiriusXM’s top package, known as “All Access” will pay
+          an additional $2.64 in music royalty fees on top of the base subscriber cost of $18.99 a
+          month, an increase from the current rate of $1.87 a month.
+      - url: https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        publisher: The Desk
+        kind: press
+        published: 2014-11-22
+        archive: https://web.archive.org/web/20220814224345/https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        quote: >-
+          For the first time, the music royalty fee will also be passed along to standalone SiriusXM
+          Internet Radio subscribers. Currently, internet-only customers pay $14.99 per month
+      - url: https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        publisher: The Desk
+        kind: press
+        published: 2014-11-22
+        archive: https://web.archive.org/web/20220814224345/https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        quote: >-
+          an additional fee of $2.08 will be tacked on to the monthly bills of internet-only
+          customers, bringing the total cost to a little over $17 per month
+      - url: https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        publisher: The Desk
+        kind: press
+        published: 2014-11-22
+        archive: https://web.archive.org/web/20220814224345/https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        quote: >-
+          SiriusXM explains the royalty fee is used to fund artists and composers who hold the
+          rights to various musical works that are broadcast by the service.
+      - url: https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        publisher: The Desk
+        kind: press
+        published: 2014-11-22
+        archive: https://web.archive.org/web/20220814224345/https://thedesk.net/2014/11/siriusxm-increase-subscriber-rates-music-royalty-fee/
+        quote: >-
+          Royalty Fee after January 5, 2015
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: select-price-2016
+    date: 2016-04-27
+    date_kind: effective
+    category: price-rise
+    title: SiriusXM raises its Select plans and Premier Streaming by $1 a month
+    what_changed: >-
+      SiriusXM raised its Select and Select Family Friendly plans by $1 a month on 27 April 2016,
+      and its internet-only plan, Premier Streaming, by the same.
+    before: Select and Premier Streaming at the old monthly rate
+    after: $1 a month more for each
+    user_impact: >-
+      Select and internet-only subscribers paid $1 more a month.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.siriusxm.com/rates/2016
+        publisher: SiriusXM
+        kind: primary
+        published: 2022-04-20
+        archive: https://web.archive.org/web/20220420150940/https://www.siriusxm.com/rates/2016
+        quote: >-
+          Effective April 27, 2016, the price of SiriusXM Select and Select Family Friendly plans
+          increased by $1 per month. Effective this same date Premier Streaming (standalone Internet
+          Radio) increased by $1 per month.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: price-2021
+    date: 2021-11-02
+    date_kind: effective
+    category: price-rise
+    title: SiriusXM raises Music & Entertainment and Platinum by $1 a month
+    what_changed: >-
+      SiriusXM raised its Music & Entertainment, Platinum and A La Carte plans by $1 a month on 2
+      November 2021. Its Advantage Music & Entertainment plan went up by 49 cents. The music royalty
+      fee is worked out from the plan price, so that changed as well.
+    before: The old monthly rate, plus the music royalty fee
+    after: $1 a month more, plus the fee on the new price
+    user_impact: >-
+      Subscribers on Music & Entertainment, Platinum and A La Carte paid $1 more a month from their
+      next renewal, plus any change in the fee. Trials and lifetime plans stayed the same.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.siriusxm.com/rates/2021/nov
+        publisher: SiriusXM
+        kind: primary
+        published: 2021-11-30
+        archive: https://web.archive.org/web/20211130015943/https://www.siriusxm.com/rates/2021/nov
+        quote: >-
+          The standard monthly rates for the Music & Entertainment and the Platinum Plan including
+          the Family Friendly versions, and the A La Carte package increased by $1 per month. The
+          standard monthly rates for the Advantage Music & Entertainment plan increased by 49 cents
+          per month.
+      - url: https://www.siriusxm.com/rates/2021/nov
+        publisher: SiriusXM
+        kind: primary
+        published: 2021-11-30
+        archive: https://web.archive.org/web/20211130015943/https://www.siriusxm.com/rates/2021/nov
+        quote: >-
+          You will be billed the new rate the next time your plan renews on and after November 2,
+          2021.
+      - url: https://www.siriusxm.com/rates/2021/nov
+        publisher: SiriusXM
+        kind: primary
+        published: 2021-11-30
+        archive: https://web.archive.org/web/20211130015943/https://www.siriusxm.com/rates/2021/nov
+        quote: >-
+          The U.S. Music Royalty Fee is calculated based upon the price of your subscription package
+          and changes accordingly.
+      - url: https://www.siriusxm.com/rates/2021/nov
+        publisher: SiriusXM
+        kind: primary
+        published: 2021-11-30
+        archive: https://web.archive.org/web/20211130015943/https://www.siriusxm.com/rates/2021/nov
+        quote: >-
+          Lifetime plans will not be impacted by the rate adjustment.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: price-2023
+    date: 2023-03-14
+    date_kind: effective
+    category: price-rise
+    title: SiriusXM raises Platinum, Music & Entertainment and other satellite plans by $1 a month
+    what_changed: >-
+      SiriusXM raised Platinum, Music & Entertainment and several other satellite plans by $1 a
+      month on 14 March 2023. To the nearest dollar, Music & Entertainment went from $18 to $19 and
+      Platinum from $23 to $24. With the music royalty fee on top they came to $23.05 and $29.12.
+    before: About $18 a month for Music & Entertainment, $23 for Platinum, plus the fee
+    after: About $19 a month for Music & Entertainment, $24 for Platinum, plus the fee
+    user_impact: >-
+      Subscribers on those plans paid at least $1 more a month from their next renewal, unless they
+      were on a promotional rate.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.siriusxm.com/rates/2023/mar
+        publisher: SiriusXM
+        kind: primary
+        published: 2023-03-20
+        archive: https://web.archive.org/web/20230320235224/https://www.siriusxm.com/rates/2023/mar
+        quote: >-
+          The standard monthly rates for the impacted plans increased by $1 per month.
+      - url: https://www.siriusxm.com/rates/2023/mar
+        publisher: SiriusXM
+        kind: primary
+        published: 2023-03-20
+        archive: https://web.archive.org/web/20230320235224/https://www.siriusxm.com/rates/2023/mar
+        quote: >-
+          the new subscription rates were effective as of March 14, 2023
+      - url: https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        publisher: The Desk
+        kind: press
+        published: 2023-02-03
+        archive: https://web.archive.org/web/20230323005534/https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        quote: >-
+          SiriusXM Platinum: $24 a month (previously $23 a month)
+      - url: https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        publisher: The Desk
+        kind: press
+        published: 2023-02-03
+        archive: https://web.archive.org/web/20230323005534/https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        quote: >-
+          SiriusXM Music & Entertainment: $19 a month (previously $18 a month)
+      - url: https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        publisher: The Desk
+        kind: press
+        published: 2023-02-03
+        archive: https://web.archive.org/web/20230323005534/https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        quote: >-
+          SiriusXM Platinum: $29.12 a month
+      - url: https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        publisher: The Desk
+        kind: press
+        published: 2023-02-03
+        archive: https://web.archive.org/web/20230323005534/https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        quote: >-
+          SiriusXM Music & Entertainment: $23.05 a month
+      - url: https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        publisher: The Desk
+        kind: press
+        published: 2023-02-03
+        archive: https://web.archive.org/web/20230323005534/https://thedesk.net/2023/02/siriusxm-march-2023-price-increase-satellite-streaming/
+        quote: >-
+          Customers who are receiving promotional rates — including those who are on extended free
+          trials — will not see a price increase until their plan moves to a non-promotion
+          subscription.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: price-2025
+    date: 2025-03-04
+    date_kind: effective
+    category: price-rise
+    title: SiriusXM raises Platinum, Music & Entertainment and other plans without listing the prices
+    what_changed: >-
+      SiriusXM raised the standard rates of its Platinum, Music & Entertainment, Music Showcase and
+      Advantage plans on 4 March 2025. Streaming Music & Entertainment went up as well. SiriusXM's
+      page about the rise gave no amounts, and said only that they varied by plan and that
+      subscribers should check their own notice.
+    before: The old standard rates
+    after: Higher standard rates, by an amount that depends on the plan
+    user_impact: >-
+      Subscribers on those plans paid more from their next renewal, including those with a military
+      or family discount.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.siriusxm.com/rates/2025/mar
+        publisher: SiriusXM
+        kind: primary
+        published: 2025-03-09
+        archive: https://web.archive.org/web/20250309000030/https://www.siriusxm.com/rates/2025/mar
+        quote: >-
+          Our Platinum VIP, Platinum, Music & Entertainment, Music Showcase, Streaming Music &
+          Entertainment and Advantage plans’ standard rates will increase, including the Family
+          Friendly versions of these plans.
+      - url: https://www.siriusxm.com/rates/2025/mar
+        publisher: SiriusXM
+        kind: primary
+        published: 2025-03-09
+        archive: https://web.archive.org/web/20250309000030/https://www.siriusxm.com/rates/2025/mar
+        quote: >-
+          the new subscription rates are effective as of March 4, 2025
+      - url: https://www.siriusxm.com/rates/2025/mar
+        publisher: SiriusXM
+        kind: primary
+        published: 2025-03-09
+        archive: https://web.archive.org/web/20250309000030/https://www.siriusxm.com/rates/2025/mar
+        quote: >-
+          Due to our wide range of offerings, rate increases vary across our different plans.
+      - url: https://www.siriusxm.com/rates/2025/mar
+        publisher: SiriusXM
+        kind: primary
+        published: 2025-03-09
+        archive: https://web.archive.org/web/20250309000030/https://www.siriusxm.com/rates/2025/mar
+        quote: >-
+          Please see your notification for your specific plan rate changes.
+      - url: https://www.siriusxm.com/rates/2025/mar
+        publisher: SiriusXM
+        kind: primary
+        published: 2025-03-09
+        archive: https://web.archive.org/web/20250309000030/https://www.siriusxm.com/rates/2025/mar
+        quote: >-
+          Subscribers receiving a military or family (multi-radio) discount on these standard rates
+          will also see an increase to their current subscription charges.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: price-2026
+    date: 2026-02-24
+    date_kind: effective
+    category: price-rise
+    title: SiriusXM raises many of its plans, with app-only All Access up to $11.99
+    what_changed: >-
+      SiriusXM raised many of its satellite and streaming plans on 24 February 2026. The app-only
+      version of All Access went from $9.99 to $11.99 a month. SiriusXM's page about the rise didn't
+      list new prices for its audio plans. The Music Plan and a few others went down.
+    before: $9.99 a month for app-only All Access
+    after: $11.99 a month for app-only All Access
+    user_impact: >-
+      App-only All Access subscribers paid $2 more a month, and subscribers on the other plans that
+      went up paid more from their next full-price renewal.
+    severity: 1
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.siriusxm.com/rates/2026/feb
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-02-18
+        archive: https://web.archive.org/web/20260218014719/https://www.siriusxm.com/rates/2026/feb
+        quote: >-
+          the new full price subscription rates are effective as of February 24, 2026
+      - url: https://www.siriusxm.com/rates/2026/feb
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-02-18
+        archive: https://web.archive.org/web/20260218014719/https://www.siriusxm.com/rates/2026/feb
+        quote: >-
+          The Music Plan, Platinum Forward and Platinum Next (single vehicle monthly billed) and
+          Family Friendly Advantage Platinum (non-EV) plans will see a decrease in the billed rates.
+      - url: https://www.siriusxm.com/rates/2026/feb
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-02-18
+        archive: https://web.archive.org/web/20260218014719/https://www.siriusxm.com/rates/2026/feb
+        quote: >-
+          rates vary across our different plans
+      - url: https://www.siriusxm.com/rates/2026/feb
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-02-18
+        archive: https://web.archive.org/web/20260218014719/https://www.siriusxm.com/rates/2026/feb
+        quote: >-
+          You will be billed the new rate the next time your plan renews on and after February 24,
+          2026.
+      - url: https://www.t-mobile.com/support/plans-features/siriusxm
+        publisher: T-Mobile
+        kind: primary
+        published: 2026-06-17
+        archive: https://web.archive.org/web/20260617010229/https://www.t-mobile.com/support/plans-features/siriusxm
+        quote: >-
+          Starting February 24, 2026 , the monthly price for SiriusXM All Access (app-only) will
+          change from $9.99 to $11.99, plus applicable taxes.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: price-2027
+    date: 2026-12
+    date_kind: announced
+    effective: 2027-01-12
+    category: price-rise
+    title: SiriusXM says All Access, Platinum and other plans go up in January 2027
+    question: Is SiriusXM raising its prices in 2027?
+    what_changed: >-
+      SiriusXM said in December 2026 that it will raise All Access, Platinum, Music & Entertainment
+      and other plans on 12 January 2027. All Access is due to go from $25.99 to $26.99 a month, and
+      the rises are between $1 and $3. Lifetime subscriptions aren't affected, and a few of its All
+      Music plans get cheaper.
+    before: $25.99 a month for All Access
+    after: $26.99 a month for All Access
+    user_impact: >-
+      Subscribers on those plans will pay more from their next full-price renewal on or after 12
+      January 2027, or the billing period after for some people coming off a trial or promotion.
+    company_said: >-
+      SiriusXM said it reviews its prices from time to time, and pointed to new channels,
+      subscriber-only live shows and more podcasts.
+    severity: 1
+    status: scheduled
+    regions: [US]
+    sources:
+      - url: https://www.siriusxm.com/rates/2027/jan
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222144723/https://www.siriusxm.com/rates/2027/jan
+        quote: >-
+          SiriusXM is updating subscription rates for select plans effective January 12, 2027.
+      - url: https://www.siriusxm.com/rates/2027/jan
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222144723/https://www.siriusxm.com/rates/2027/jan
+        quote: >-
+          we periodically review and adjust our subscription plans and pricing
+      - url: https://www.siriusxm.com/rates/2027/jan
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222144723/https://www.siriusxm.com/rates/2027/jan
+        quote: >-
+          All Music + Sports, All Music + News + Sports, and All Music + Talk + Sports plans will
+          see a decrease in their subscription rates.
+      - url: https://www.siriusxm.com/rates/2027/jan
+        publisher: SiriusXM
+        kind: primary
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222144723/https://www.siriusxm.com/rates/2027/jan
+        quote: >-
+          the updated rate will apply when your plan next renews at the full-price rate on or after
+          January 12, 2027
+      - url: https://www.advanced-television.com/2026/12/16/siriusxm-ups-subscription-fees/
+        publisher: Advanced Television
+        kind: press
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261219070945/https://www.advanced-television.com/2026/12/16/siriusxm-ups-subscription-fees/
+        quote: >-
+          the monthly price is set to increase from $25.99 to $26.99
+      - url: https://www.advanced-television.com/2026/12/16/siriusxm-ups-subscription-fees/
+        publisher: Advanced Television
+        kind: press
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261219070945/https://www.advanced-television.com/2026/12/16/siriusxm-ups-subscription-fees/
+        quote: >-
+          The price rises are between $1 and $3 per month depending on the service.
+      - url: https://www.advanced-television.com/2026/12/16/siriusxm-ups-subscription-fees/
+        publisher: Advanced Television
+        kind: press
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261219070945/https://www.advanced-television.com/2026/12/16/siriusxm-ups-subscription-fees/
+        quote: >-
+          Those with Lifetime subscriptions will be spared the upcoming price increases.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23

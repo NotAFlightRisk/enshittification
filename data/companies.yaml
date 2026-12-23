@@ -392,6 +392,11 @@
   url: https://corporate.walmart.com
   wikipedia: https://en.wikipedia.org/wiki/Walmart
 
+- id: siriusxm
+  name: SiriusXM
+  url: https://www.siriusxm.com
+  wikipedia: https://en.wikipedia.org/wiki/SiriusXM
+
 - id: echostar
   name: EchoStar
   url: https://www.echostar.com
