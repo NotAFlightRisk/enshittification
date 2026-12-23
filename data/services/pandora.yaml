@@ -1,0 +1,380 @@
+service: pandora
+name: Pandora
+company: siriusxm
+url: https://www.pandora.com
+wikipedia: https://en.wikipedia.org/wiki/Pandora_(service)
+
+plans:
+  - id: plus-us
+    name: Plus
+    region: US
+    currency: USD
+    billing: month
+    since: 2016-10-12
+    price: 4.99
+    source:
+      url: https://techcrunch.com/2016/10/12/ad-free-pandora-plus-launches-to-all-along-with-a-new-company-logo/
+      publisher: TechCrunch
+      kind: press
+      published: 2016-10-12
+      archive: https://web.archive.org/web/20161013135951/https://techcrunch.com/2016/10/12/ad-free-pandora-plus-launches-to-all-along-with-a-new-company-logo/
+      quote: >-
+        the ad-free Pandora Plus allows listeners to pay $4.99 per month for a wider set of features
+
+  - id: premium-us
+    name: Premium
+    region: US
+    currency: USD
+    billing: month
+    since: 2017-03
+    price: 9.99
+    source:
+      url: https://techcrunch.com/2017/03/13/pandoras-on-demand-music-service-finally-arrives/
+      publisher: TechCrunch
+      kind: press
+      published: 2017-03-13
+      archive: https://web.archive.org/web/20170321183100/https://techcrunch.com/2017/03/13/pandoras-on-demand-music-service-finally-arrives/
+      quote: >-
+        Priced competitively with the other on-demand music services on the market, the new service
+        is $9.99 per month.
+
+  - id: family-us
+    name: Premium Family
+    region: US
+    currency: USD
+    billing: month
+    since: 2018-05
+    price: 14.99
+    source:
+      url: https://www.foxnews.com/tech/pandora-launches-15-monthly-family-plan
+      publisher: PCMag via Fox News
+      kind: press
+      published: 2018-05-29
+      archive: https://web.archive.org/web/20201130084659/https://www.foxnews.com/tech/pandora-launches-15-monthly-family-plan
+      quote: >-
+        Pandora has quietly launched a new Premium Family plan. Priced at $14.99 a month or $164.89
+        annually
+
+changes:
+  - id: free-mobile-cap
+    date: 2013-02-27
+    date_kind: announced
+    effective: 2013-03
+    category: paywall
+    title: Pandora limits free mobile listening to 40 hours a month
+    question: Does Pandora have a 40-hour limit?
+    what_changed: >-
+      Pandora said on 27 February 2013 that it would limit free listening on mobile devices to 40
+      hours a month, and the limit came in that March. After that you could pay $0.99 for the rest
+      of the month, or subscribe to Pandora One. Listening on a computer stayed unlimited.
+    before: Unlimited free listening on mobile
+    after: 40 hours a month free on mobile, then $0.99 or a Pandora One subscription
+    user_impact: >-
+      Free listeners who went over 40 hours in a month on mobile had to pay, or listen on a
+      computer. Pandora said it would affect fewer than 4% of its monthly listeners.
+    company_said: >-
+      Pandora said its royalty rates per track had gone up more than 25% in 3 years, and that
+      limiting listening was very contrary to its mission.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2013-09-01
+      what: >-
+        Pandora removed the limit from 1 September 2013, crediting the rapid progress of its mobile
+        advertising.
+      sources:
+        - url: https://www.macrumors.com/2013/08/22/pandora-to-remove-40-hour-free-listening-limit-ahead-of-itunes-radio-launch/
+          publisher: MacRumors
+          kind: press
+          published: 2013-08-22
+          archive: https://web.archive.org/web/20130824173229/http://www.macrumors.com/2013/08/22/pandora-to-remove-40-hour-free-listening-limit-ahead-of-itunes-radio-launch/
+          quote: >-
+            Pandora plans to eliminate the blanket 40-hour-per-month limit on free mobile listening
+            effective September 1st.
+        - url: https://thenextweb.com/news/pandora-will-remove-its-40-hour-per-month-mobile-listening-cap-on-september-1st
+          publisher: The Next Web
+          kind: press
+          published: 2013-08-22
+          archive: https://web.archive.org/web/20210516103951/https://thenextweb.com/news/pandora-will-remove-its-40-hour-per-month-mobile-listening-cap-on-september-1st
+          quote: >-
+            The company says it can now return to the unlimited option because of the “rapid
+            progress of its mobile advertising”.
+    regions: [US]
+    sources:
+      - url: https://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        publisher: MacRumors
+        kind: press
+        published: 2013-02-27
+        archive: https://web.archive.org/web/20130301054650/http://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        quote: >-
+          Pandora will begin limiting mobile listeners to 40 hours of free listening per month, the
+          company revealed in a blog post today
+      - url: https://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        publisher: MacRumors
+        kind: press
+        published: 2013-02-27
+        archive: https://web.archive.org/web/20130301054650/http://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        quote: >-
+          pay a one-time $0.99 fee to listen as long as they like for the rest of the month. Desktop
+          users can continue to listen to unlimited music.
+      - url: https://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        publisher: MacRumors
+        kind: press
+        published: 2013-02-27
+        archive: https://web.archive.org/web/20130301054650/http://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        quote: >-
+          it will affect less than 4% of our total monthly active listeners
+      - url: https://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        publisher: MacRumors
+        kind: press
+        published: 2013-02-27
+        archive: https://web.archive.org/web/20130301054650/http://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        quote: >-
+          Pandora's per-track royalty rates have increased more than 25% over the last 3 years
+      - url: https://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        publisher: MacRumors
+        kind: press
+        published: 2013-02-27
+        archive: https://web.archive.org/web/20130301054650/http://www.macrumors.com/2013/02/27/pandora-limits-mobile-listening-to-40-hours-per-month/
+        quote: >-
+          limiting listening is a very unusual thing to do, and very contrary to our mission
+      - url: https://thenextweb.com/news/pandora-will-remove-its-40-hour-per-month-mobile-listening-cap-on-september-1st
+        publisher: The Next Web
+        kind: press
+        published: 2013-08-22
+        archive: https://web.archive.org/web/20210516103951/https://thenextweb.com/news/pandora-will-remove-its-40-hour-per-month-mobile-listening-cap-on-september-1st
+        quote: >-
+          Pandora first added the limitation in March due to increased licensing costs
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: annual-plan-ends
+    date: 2014-03-18
+    date_kind: announced
+    effective: 2014-05
+    category: price-rise
+    title: Pandora ends its $36 yearly plan and raises Pandora One to $4.99 a month
+    what_changed: >-
+      Pandora said on 18 March 2014 that it would end the $36 yearly plan for Pandora One, its
+      ad-free subscription. From May, new subscribers paid $4.99 a month instead of $3.99. People
+      already paying yearly were to move to $3.99 a month when they next renewed, which comes to
+      about $48 a year. People already paying monthly kept their $3.99 price for the time being.
+    before: $36 a year, or $3.99 a month
+    after: $4.99 a month for new subscribers, $3.99 a month for existing ones
+    user_impact: >-
+      Yearly subscribers went from $36 to about $48 a year, and new subscribers paid $1 a month more
+      than the people already there.
+    company_said: >-
+      Pandora said the cost of running the service had grown considerably over 5 years, with royalty
+      rates for subscription listening up 53%.
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        publisher: The Next Web
+        kind: press
+        published: 2014-03-18
+        archive: https://web.archive.org/web/20210725115510/https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        quote: >-
+          For new subscribers, the subscription price will change to $4.99 per month starting in
+          May. Existing annual subscribers that remain active will migrate to a discounted loyalty
+          price of $3.99 per month at their next renewal period. Pandora is ending the annual
+          subscription option.
+      - url: https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        publisher: The Next Web
+        kind: press
+        published: 2014-03-18
+        archive: https://web.archive.org/web/20210725115510/https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        quote: >-
+          Existing Pandora One monthly subscribers that remain active will not experience a price
+          increase “at this time” and will continue to pay $3.99 per month.
+      - url: https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        publisher: The Next Web
+        kind: press
+        published: 2014-03-18
+        archive: https://web.archive.org/web/20210725115510/https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        quote: >-
+          It was offered for $36 per year as well as $3.99 per month (which comes out to $48 per
+          year).
+      - url: https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        publisher: The Next Web
+        kind: press
+        published: 2014-03-18
+        archive: https://web.archive.org/web/20210725115510/https://thenextweb.com/news/pandora-raises-one-price-4-99-per-month-scraps-annual-option-new-subscribers-blames-royalty-rates
+        quote: >-
+          Pandora says that over the last five years, the costs of delivering its service have grown
+          “considerably.” Royalty rates the company pays to performers via SoundExchange, for
+          example, have increased by 53 percent.
+      - url: https://money.cnn.com/2014/03/19/technology/innovation/pandora-fees
+        publisher: CNNMoney
+        kind: press
+        published: 2014-03-19
+        archive: https://web.archive.org/web/20140322103353/http://money.cnn.com/2014/03/19/technology/innovation/pandora-fees
+        quote: >-
+          It is also doing away with its $36 annual subscription.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: price-2024
+    date: 2024-05-24
+    date_kind: effective
+    category: price-rise
+    title: Pandora Premium goes from $9.99 to $10.99 a month, and Family from $14.99 to $17.99
+    what_changed: >-
+      Pandora raised Premium from $9.99 to $10.99 a month on 24 May 2024, and Premium Family from
+      $14.99 to $17.99. The yearly plans went up too, from $109.89 to $120.89 and from $164.89 to
+      $197.89. Plus appeared to stay at $4.99, though it had gone to $5.99 through Apple and Google
+      the year before.
+    before: Premium $9.99 a month, Premium Family $14.99
+    after: Premium $10.99 a month, Premium Family $17.99
+    user_impact: >-
+      US Premium subscribers paid $1 more a month, and families $3 more.
+    company_said: >-
+      Pandora said the rise showed how significant music licensing costs had become.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: premium-us, from: 9.99, to: 10.99 }
+      - { plan: family-us, from: 14.99, to: 17.99 }
+    sources:
+      - url: https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2024-05-28
+        archive: https://web.archive.org/web/20240528125251/https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        quote: >-
+          The music service’s US Premium individual subscription has increased from $9.99 a month to
+          $10.99 a month, matching that of Spotify, as of Friday (May 24)
+      - url: https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2024-05-28
+        archive: https://web.archive.org/web/20240528125251/https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        quote: >-
+          The Premium individual annual subscription rose from $109.89 to $120.89 . The Premium
+          Family plan has risen from $14.99 a month to $17.99 , while the annual Family subscription
+          rose from $164.89 to $197.89 .
+      - url: https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2024-05-28
+        archive: https://web.archive.org/web/20240528125251/https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        quote: >-
+          the current increase in our fees indicates how significant those licensing costs are
+      - url: https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2024-05-28
+        archive: https://web.archive.org/web/20240528125251/https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        quote: >-
+          The Plus service appears to have remained at $4.99 a month; however, those subscribing via
+          the Apple and Google Play stores saw prices rise to $5.99 a month last year.
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
+
+  - id: price-2026
+    date: 2026-10-22
+    date_kind: effective
+    category: price-rise
+    title: Pandora raises Plus to $5.99, Premium to $11.99 and Premium Family to $19.99
+    what_changed: >-
+      Pandora put up the price of all its US plans, when you pay it directly, on 22 October 2026 for
+      existing subscribers. New ones had paid the higher price since 22 September. Plus went from
+      $4.99 to $5.99 a month, Premium from $10.99 to $11.99 and Premium Family from $17.99 to
+      $19.99. App stores set different prices, such as $14.99 for Premium through Apple, and Plus
+      stayed at $4.99 through Amazon.
+    before: Plus $4.99 a month, Premium $10.99, Premium Family $17.99
+    after: Plus $5.99 a month, Premium $11.99, Premium Family $19.99
+    user_impact: >-
+      US subscribers who pay Pandora directly paid $1 or $2 more a month from their next bill.
+    company_said: >-
+      Pandora said the money would go into better recommendations, reliability, and access to music
+      and podcasts.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: plus-us, from: 4.99, to: 5.99 }
+      - { plan: premium-us, from: 10.99, to: 11.99 }
+      - { plan: family-us, from: 17.99, to: 19.99 }
+    sources:
+      - url: https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        publisher: Engadget
+        kind: press
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001220924/https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        quote: >-
+          New subscribers began paying the higher prices as of September 22, 2026 . Current
+          subscribers, on the other hand, will be charged the newest rates on their next bill,
+          starting October 22, 2026.
+      - url: https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        publisher: Engadget
+        kind: press
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001220924/https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        quote: >-
+          The first, Pandora Plus, now costs $5.99 per month, or $65.89 per year.
+      - url: https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        publisher: Engadget
+        kind: press
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001220924/https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        quote: >-
+          Now costing $11.99 per month or $131.89 per year
+      - url: https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        publisher: Engadget
+        kind: press
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001220924/https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        quote: >-
+          will now fork up $19.99/month or $219.89/annually
+      - url: https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        publisher: Engadget
+        kind: press
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001220924/https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        quote: >-
+          Pandora Plus and Premium users who subscribe via Apple, for instance, will see their
+          monthly music streaming bill rise to $6.99 and $14.99, respectively.
+      - url: https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        publisher: Engadget
+        kind: press
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001220924/https://www.engadget.com/2274733/pandora-stream-music-service-raise-prices/
+        quote: >-
+          We're making this update so we can continue investing in the personalized listening
+          experience Pandora is known for, including better recommendations, improved reliability,
+          and access to the music and podcasts you love.
+      - url: https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2024-05-28
+        archive: https://web.archive.org/web/20240528125251/https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        quote: >-
+          US Premium individual subscription has increased from $9.99 a month to $10.99 a month
+      - url: https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2024-05-28
+        archive: https://web.archive.org/web/20240528125251/https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        quote: >-
+          The Premium Family plan has risen from $14.99 a month to $17.99
+      - url: https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2024-05-28
+        archive: https://web.archive.org/web/20240528125251/https://www.musicbusinessworldwide.com/pandora-quietly-raises-prices-amid-continuing-decline-in-paying-subscribers/
+        quote: >-
+          The Plus service appears to have remained at $4.99 a month
+    added: 2026-12-23
+    updated: 2026-12-23
+    sources_checked: 2026-12-23
+    status_checked: 2026-12-23
