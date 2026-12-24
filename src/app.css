@@ -4,6 +4,29 @@
 @import '@fontsource/libre-franklin/600.css';
 @import '@fontsource/libre-franklin/700.css';
 
+/* As wide as the real fonts, so nothing jumps when those turn up */
+@font-face {
+  font-family: 'Libre Franklin Fallback';
+  font-weight: 400 700;
+  src: local('Arial'), local('Liberation Sans'), local('Roboto-Regular');
+  size-adjust: 107%;
+}
+
+@font-face {
+  font-family: 'Barlow Condensed Fallback';
+  font-weight: 600 700;
+  src: local('Arial'), local('Liberation Sans'), local('Roboto-Regular');
+  size-adjust: 82%;
+}
+
+@font-face {
+  font-family: 'Barlow Condensed Fallback';
+  font-weight: 600 700;
+  src: local('Arial'), local('Liberation Sans'), local('Roboto-Regular');
+  size-adjust: 89%;
+  unicode-range: U+30-39;
+}
+
 :root {
   color-scheme: light dark;
 
@@ -24,8 +47,8 @@
   --highlight: color-mix(in srgb, var(--caution) 20%, var(--paper));
   --tape: repeating-linear-gradient(-45deg, var(--caution) 0 0.5rem, var(--edge) 0 1rem);
 
-  --font-body: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;
-  --font-sign: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Libre Franklin', 'Libre Franklin Fallback', sans-serif;
+  --font-sign: 'Barlow Condensed', 'Barlow Condensed Fallback', sans-serif;
 
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
