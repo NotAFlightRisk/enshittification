@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { browser } from '$app/env';
   import ChangeList from '#lib/components/ChangeList.svelte';
   import Logo from '#lib/components/Logo.svelte';
   import Track from '#lib/components/Track.svelte';
@@ -15,20 +16,30 @@
 
   const { row, changes, levels, early, last } = $derived(item);
   const drawer = $derived(`more-${row.id}`);
+
+  function toggle(event: MouseEvent | KeyboardEvent) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    flip();
+  }
 </script>
 
 <tr class="row" class:opened>
   <th scope="row" class="service">
-    <button
-      type="button"
-      aria-expanded={opened}
+    <!-- A plain link until there's JavaScript to open the row with -->
+    <a
+      href="/{row.id}"
+      role={browser ? 'button' : undefined}
+      aria-expanded={browser ? opened : undefined}
       aria-controls={opened ? drawer : undefined}
-      onclick={flip}
+      data-sveltekit-preload-data="off"
+      onclick={toggle}
+      onkeydown={(event) => event.key === ' ' && toggle(event)}
     >
       <Logo logo={row.logo} name={row.name} />
       {row.name}
       <span class="owner">{row.owner}</span>
-    </button>
+    </a>
   </th>
   <td class="num total">{changes.length}</td>
   {#each ['brutal', 'shitty'] as const as level (level)}
@@ -70,19 +81,15 @@
     }
   }
 
-  button {
+  .service a {
     display: grid;
     grid-template-columns: 1rem auto minmax(0, 1fr);
     align-items: center;
     column-gap: var(--space-2);
-    width: 100%;
-    padding: 0;
-    border: 0;
-    background: none;
     font-weight: 700;
     line-height: 1.2;
     text-align: left;
-    cursor: pointer;
+    text-decoration: none;
 
     &::before {
       content: '+';
@@ -113,7 +120,7 @@
   }
 
   @container wall (width < 32rem) {
-    button {
+    .service a {
       grid-template-columns: 1rem minmax(0, 1fr);
 
       & :global(.logo) {
