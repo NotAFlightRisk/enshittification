@@ -95,7 +95,7 @@ changes:
     title: Synology's 2025 Plus NAS models only fully work with Synology or certified drives
     question: When did Synology stop supporting other hard drives?
     what_changed: >-
-      Synology said on 16 April 2025 that Plus NAS models from 2025 on would only fully work
+      Synology said in April 2025 that Plus NAS models from 2025 on would only fully work
       with its own hard drives and ones certified to its specifications. With any other drive,
       creating storage pools and getting support would be restricted. Volume-wide deduplication,
       lifespan analysis and automatic firmware updates would be for Synology drives only. Plus
