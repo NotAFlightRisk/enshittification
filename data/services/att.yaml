@@ -1,0 +1,246 @@
+service: att
+name: AT&T
+company: att
+url: https://www.att.com
+wikipedia: https://en.wikipedia.org/wiki/AT%26T_Mobility
+
+changes:
+  - id: unlimited-data-throttled
+    date: 2011-10-01
+    date_kind: effective
+    category: removed-feature
+    title: AT&T starts slowing down people on its unlimited data plans
+    question: Why did AT&T slow down unlimited data?
+    what_changed: >-
+      AT&T started slowing down the people who used the most on its unlimited data plans on 1
+      October 2011. By February 2012 it was happening to some after 2GB in a month, when others
+      paid the same $30 for 3GB. The FTC sued over it in 2014. In September 2015 AT&T raised the
+      limit to 22GB, and only slowed people down in busy areas.
+    before: Unlimited data
+    after: Slow data for the people who used the most
+    user_impact: >-
+      People who paid for unlimited data could end up with too little speed to browse the web or
+      watch videos until their next bill.
+    company_said: >-
+      AT&T blamed a serious wireless spectrum crunch, and said that it only affected a very
+      small minority of people.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [att/price-2024]
+    sources:
+      - url: https://thenextweb.com/news/att-will-throttle-top-5-of-unlimited-data-users-starting-october-1st
+        publisher: The Next Web
+        kind: press
+        published: 2011-07-29
+        archive: https://web.archive.org/web/20210516023953/https://thenextweb.com/news/att-will-throttle-top-5-of-unlimited-data-users-starting-october-1st
+        quote: >-
+          it will begin throttling the data speeds of subscribers in the top 5% of usage
+      - url: https://www.macrumors.com/2012/02/09/att-says-throttling-of-unlimited-data-users-done-on-case-by-case-basis/
+        publisher: MacRumors
+        kind: press
+        published: 2012-02-09
+        archive: https://web.archive.org/web/20120210225545/https://www.macrumors.com/2012/02/09/att-says-throttling-of-unlimited-data-users-done-on-case-by-case-basis/
+        quote: >-
+          users on grandfathered unlimited data plans seeing their data speeds throttled after
+          burning through as little as 2 GB in a month.
+      - url: https://www.macrumors.com/2012/02/09/att-says-throttling-of-unlimited-data-users-done-on-case-by-case-basis/
+        publisher: MacRumors
+        kind: press
+        published: 2012-02-09
+        archive: https://web.archive.org/web/20120210225545/https://www.macrumors.com/2012/02/09/att-says-throttling-of-unlimited-data-users-done-on-case-by-case-basis/
+        quote: >-
+          "unlimited" data plan that is throttled after 2 GB
+      - url: https://www.ftc.gov/news-events/news/press-releases/2019/11/att-pay-60-million-resolve-ftc-allegations-it-misled-consumers-unlimited-data-promises
+        publisher: FTC
+        kind: primary
+        published: 2019-11-05
+        archive: https://web.archive.org/web/20220313051259/https://www.ftc.gov/news-events/news/press-releases/2019/11/att-pay-60-million-resolve-ftc-allegations-it-misled-consumers-unlimited-data-promises
+        quote: >-
+          it began throttling data speeds in 2011 for its unlimited data plan customers after
+          they used as little as 2 gigabytes of data in a billing period.
+      - url: https://www.ftc.gov/news-events/news/press-releases/2019/11/att-pay-60-million-resolve-ftc-allegations-it-misled-consumers-unlimited-data-promises
+        publisher: FTC
+        kind: primary
+        published: 2019-11-05
+        archive: https://web.archive.org/web/20220313051259/https://www.ftc.gov/news-events/news/press-releases/2019/11/att-pay-60-million-resolve-ftc-allegations-it-misled-consumers-unlimited-data-promises
+        quote: >-
+          many common mobile phone applications, such as web browsing and video streaming,
+          became difficult or nearly impossible to use.
+      - url: https://www.engadget.com/2015/09/16/att-unlimited-data-increase/
+        publisher: Engadget
+        kind: press
+        published: 2015-09-16
+        archive: https://web.archive.org/web/20150916224247/https://www.engadget.com/2015/09/16/att-unlimited-data-increase/
+        quote: >-
+          it won't throttle down their data speeds until they consume 22 gigabytes worth of data
+          in one billing cycle and also happen to be in a congested part of AT&T's network.
+      - url: https://www.engadget.com/2015/09/16/att-unlimited-data-increase/
+        publisher: Engadget
+        kind: press
+        published: 2015-09-16
+        archive: https://web.archive.org/web/20150916224247/https://www.engadget.com/2015/09/16/att-unlimited-data-increase/
+        quote: >-
+          AT&T won't slow down unlimited data users until they hit 22GB
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2022
+    date: 2022-05-03
+    date_kind: announced
+    effective: 2022-06
+    category: price-rise
+    title: AT&T puts older plans up by $6 for 1 line and $12 for a family
+    what_changed: >-
+      AT&T said in May 2022 that its older plans were going up from June, by $6 a month for 1
+      line and $12 for a family. That included its Mobile Share plans, where it went by how much
+      data you had. Its newer Unlimited ones stayed the same.
+    before: The price they signed up at
+    after: $6 or $12 more each month
+    user_impact: >-
+      People who had kept an older plan paid more to stay on it.
+    company_said: >-
+      AT&T said its newer plans had more features, and that they were cheaper in many cases.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [att/price-2024]
+    sources:
+      - url: https://9to5mac.com/2022/05/03/att-price-increase/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-05-03
+        archive: https://web.archive.org/web/20220503181505/https://9to5mac.com/2022/05/03/att-price-increase/
+        quote: >-
+          the pricing for single-line individual plans will increase by $6 per month, while the
+          prices for family plans will increase to $12 per month.
+      - url: https://9to5mac.com/2022/05/03/att-price-increase/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-05-03
+        archive: https://web.archive.org/web/20220503181505/https://9to5mac.com/2022/05/03/att-price-increase/
+        quote: >-
+          We are encouraging our customers to explore our newer plans which offer many
+          additional features, more flexibility for each line on their account and, in many
+          cases, a lower monthly cost
+      - url: https://www.att.com/support/article/wireless/KM1489218/
+        publisher: AT&T
+        kind: primary
+        published: 2022-06
+        archive: https://web.archive.org/web/20221127104100/https://www.att.com/support/article/wireless/KM1489218/
+        quote: >-
+          Starting in June 2022, you'll see the relevant price change reflected for your June
+          bill. If you have less than 6GB of data, your price will increase by $6 a month.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2024
+    date: 2024-06-18
+    date_kind: announced
+    effective: 2024-08
+    category: price-rise
+    title: AT&T puts its old unlimited plans up by $10 for 1 line and $20 for more
+    what_changed: >-
+      AT&T said in June 2024 that most of its old unlimited plans were going up from August. It
+      was $10 a month for 1 line and $20 for more than 1, on 10 plans that it had stopped
+      selling. They got more high-speed and hotspot data with it.
+    before: The price they signed up at
+    after: $10 or $20 more each month
+    user_impact: >-
+      People on the old plans paid up to $20 a month more, with more data in return.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [att/price-2022, att/price-2026, t-mobile/price-2024]
+    sources:
+      - url: https://9to5mac.com/2024/06/18/att-price-increase-unlimited-plans/
+        publisher: 9to5Mac
+        kind: press
+        published: 2024-06-18
+        archive: https://web.archive.org/web/20240618220338/https://9to5mac.com/2024/06/18/att-price-increase-unlimited-plans/
+        quote: >-
+          if you have a single line of service on your plan, your monthly payment will increase
+          by $10. If you have multiple lines, your monthly payment will increase by a total of
+          $20.
+      - url: https://www.androidauthority.com/att-price-hike-3452423/
+        publisher: Android Authority
+        kind: press
+        published: 2024-06-18
+        archive: https://web.archive.org/web/20240618171305/https://www.androidauthority.com/att-price-hike-3452423/
+        quote: >-
+          AT&T is raising prices on older unlimited plans by $10 for single lines and $20 for
+          multiple lines, starting with August 2024 bills.
+      - url: https://9to5mac.com/2024/06/18/att-price-increase-unlimited-plans/
+        publisher: 9to5Mac
+        kind: press
+        published: 2024-06-18
+        archive: https://web.archive.org/web/20240618220338/https://9to5mac.com/2024/06/18/att-price-increase-unlimited-plans/
+        quote: >-
+          AT&T is attempting to offset the pain of this price increase by offering affected
+          customers additional high-speed data.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2026
+    date: 2026-04
+    date_kind: effective
+    category: price-rise
+    title: AT&T puts its older plans up again, by up to $20 a month
+    what_changed: >-
+      AT&T put its older plans up again in April 2026. Its retired unlimited plans went up by
+      $10 a month for 1 line and $20 for more than 1, and the Unlimited Your Way ones by $5 a
+      line. Mobile Share plans went up by $5 or $10. It was for plans that were active before 24
+      July 2025.
+    before: The price they paid before
+    after: $5 to $20 more each month
+    user_impact: >-
+      People who had stayed on an older plan paid more for it, under 2 years after the last
+      rise.
+    company_said: >-
+      AT&T said it helped it to keep providing a reliable network, quality products and a great
+      customer experience.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [att/price-2024, t-mobile/old-plans-closed]
+    sources:
+      - url: https://www.att.com/support/article/wireless/000118790/
+        publisher: AT&T
+        kind: primary
+        published: 2026-03-17
+        archive: https://web.archive.org/web/20260319064143/https://www.att.com/support/article/wireless/000118790/
+        quote: >-
+          Starting in April 2026, wireless plans active prior to July 24, 2025 will see the
+          relevant price change reflected on your bill.
+      - url: https://www.att.com/support/article/wireless/000118790/
+        publisher: AT&T
+        kind: primary
+        published: 2026-03-17
+        archive: https://web.archive.org/web/20260319064143/https://www.att.com/support/article/wireless/000118790/
+        quote: >-
+          A single line of service on your plan, your price will increase by $10 a month.
+      - url: https://www.att.com/support/article/wireless/000118792/
+        publisher: AT&T
+        kind: primary
+        published: 2026-03
+        archive: https://web.archive.org/web/20260323075046/https://www.att.com/support/article/wireless/000118792/
+        quote: >-
+          The monthly plan charge for smartphones on unlimited plans with AT&T Unlimited Your
+          Way® is increasing by $5 per line.
+      - url: https://www.att.com/support/article/wireless/000118791/
+        publisher: AT&T
+        kind: primary
+        published: 2026-03
+        archive: https://web.archive.org/web/20260319222050/https://www.att.com/support/article/wireless/000118791/
+        quote: >-
+          Less than 6GB of data, your price will increase by $5 a month.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25

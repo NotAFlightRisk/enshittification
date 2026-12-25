@@ -472,3 +472,8 @@
   name: Verizon
   url: https://www.verizon.com
   wikipedia: https://en.wikipedia.org/wiki/Verizon
+
+- id: att
+  name: AT&T
+  url: https://www.att.com
+  wikipedia: https://en.wikipedia.org/wiki/AT%26T
