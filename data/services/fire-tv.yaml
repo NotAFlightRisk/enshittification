@@ -1,0 +1,280 @@
+service: fire-tv
+name: Fire TV
+company: amazon
+url: https://www.amazon.com/firetv
+wikipedia: https://en.wikipedia.org/wiki/Amazon_Fire_TV
+
+changes:
+  - id: custom-launchers-blocked
+    date: 2022-02-21
+    date_kind: reported
+    category: lock-out
+    title: Fire TV update blocks the workaround for replacing Amazon's home screen
+    question: Why did custom launchers stop working on Fire TV?
+    what_changed: >-
+      Fire TV updates in February 2022 broke the workaround people used to replace Amazon's home
+      screen with a custom launcher. For more than a year, an app called Launcher Manager had
+      let them do it. The updates went to several Fire TV Sticks and Cubes.
+    before: A workaround let you replace Amazon's home screen
+    after: The workaround stopped working
+    user_impact: >-
+      People using another launcher were back on Amazon's home screen once their Fire TV
+      updated.
+    severity: 1
+    status: in-force
+    related: [fire-tv/startup-video-ads, fire-tv/vega-os-no-sideloading]
+    sources:
+      - url: https://www.aftvnews.com/amazon-blocks-custom-home-launchers-with-latest-fire-tv-software-update/
+        publisher: AFTVnews
+        kind: press
+        published: 2022-02-21
+        archive: https://web.archive.org/web/20220221173934/https://www.aftvnews.com/amazon-blocks-custom-home-launchers-with-latest-fire-tv-software-update/
+        quote: >-
+          appears to break the ability to circumvent Amazon's own Fire TV interface and use
+          custom launcher home screens
+      - url: https://www.aftvnews.com/amazon-blocks-custom-home-launchers-with-latest-fire-tv-software-update/
+        publisher: AFTVnews
+        kind: press
+        published: 2022-02-21
+        archive: https://web.archive.org/web/20220221173934/https://www.aftvnews.com/amazon-blocks-custom-home-launchers-with-latest-fire-tv-software-update/
+        quote: >-
+          the workaround used by the launcher utility no longer works in the latest software
+          updates for the Fire TV Cube, Fire TV Stick 4K, Fire TV Stick 4K Max, and other Fire
+          TV models.
+      - url: https://9to5google.com/2022/02/23/amazon-seemingly-blocks-third-party-android-launchers-with-latest-fire-tv-updates/
+        publisher: 9to5Google
+        kind: press
+        published: 2022-02-23
+        archive: https://web.archive.org/web/20220223200541/https://9to5google.com/2022/02/23/amazon-seemingly-blocks-third-party-android-launchers-with-latest-fire-tv-updates/
+        quote: >-
+          some users have noticed that the latest updates to Fire TV OS have blocked third-party
+          custom launchers from functioning.
+      - url: https://9to5google.com/2022/02/23/amazon-seemingly-blocks-third-party-android-launchers-with-latest-fire-tv-updates/
+        publisher: 9to5Google
+        kind: press
+        published: 2022-02-23
+        archive: https://web.archive.org/web/20220223200541/https://9to5google.com/2022/02/23/amazon-seemingly-blocks-third-party-android-launchers-with-latest-fire-tv-updates/
+        quote: >-
+          Fire TV owners have been able to install lauchers with relative ease for more than a
+          year thanks to a utility known as
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: startup-video-ads
+    date: 2023-11-23
+    date_kind: reported
+    category: ads
+    title: Fire TV plays full-screen video ads by itself when you turn it on
+    question: When did Fire TV start showing ads at startup?
+    what_changed: >-
+      Amazon started playing full-screen video ads on Fire TVs and Fire TV Sticks as soon as
+      they're turned on in November 2023. Turning autoplay off only swapped the video for a
+      full-screen still. In June 2024 Amazon added a couple of seconds' delay, and left a thin
+      line of apps in view under the ad.
+    before: Ads on the home screen, but none taking it over at startup
+    after: A full-screen ad if you do nothing after turning it on
+    user_impact: >-
+      Owners who turned their TV on and waited got an ad taking up the screen, on a TV or stick
+      they'd already paid for.
+    company_said: >-
+      Amazon said it had updated one of the prominent spots on the home screen to play a short
+      content preview if the viewer does nothing after turning on their Fire TV.
+    severity: 2
+    status: in-force
+    related: [fire-tv/screensaver-ads, roku/autoplay-video-ads-test, alexa/echo-show-full-screen-ads]
+    sources:
+      - url: https://9to5google.com/2023/12/01/amazon-fire-tv-fullscreen-video-ads-autoplay/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-12-01
+        archive: https://web.archive.org/web/20231201214812/https://9to5google.com/2023/12/01/amazon-fire-tv-fullscreen-video-ads-autoplay/
+        quote: >-
+          Amazon's new fullscreen video ads have widely rolled out to Fire TV owners, whether
+          that's on a smart TV built on Amazon's platform or a Fire TV streaming device (like
+          the Fire TV Stick).
+      - url: https://9to5google.com/2023/12/01/amazon-fire-tv-fullscreen-video-ads-autoplay/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-12-01
+        archive: https://web.archive.org/web/20231201214812/https://9to5google.com/2023/12/01/amazon-fire-tv-fullscreen-video-ads-autoplay/
+        quote: >-
+          there is no way to avoid it, as turning off autoplay ads doesn't remove the new
+          fullscreen behavior, but rather replaces the video with a static image
+      - url: https://9to5google.com/2023/12/01/amazon-fire-tv-fullscreen-video-ads-autoplay/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-12-01
+        archive: https://web.archive.org/web/20231201214812/https://9to5google.com/2023/12/01/amazon-fire-tv-fullscreen-video-ads-autoplay/
+        quote: >-
+          have updated one of the prominent placements in the UI to play a short content preview
+          if no other action is taken by a customer upon turning on their Fire TV.
+      - url: https://www.androidauthority.com/amazon-fire-tv-auto-play-fullscreen-ads-startup-3388636/
+        publisher: Android Authority
+        kind: press
+        published: 2023-11-24
+        archive: https://web.archive.org/web/20231124151248/https://www.androidauthority.com/amazon-fire-tv-auto-play-fullscreen-ads-startup-3388636/
+        quote: >-
+          These ads begin playing without any user interaction beyond booting the TV.
+      - url: https://9to5google.com/2024/06/09/amazon-fire-tv-video-ads-update/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-06-09
+        archive: https://web.archive.org/web/20240609231008/https://9to5google.com/2024/06/09/amazon-fire-tv-video-ads-update/
+        quote: >-
+          It apparently takes a couple more seconds for the video to take over the screen and
+          start playing
+      - url: https://www.aftvnews.com/full-overview-of-the-new-2026-fire-tv-interface-redesign-everything-that-has-changed-and-more/
+        publisher: AFTVnews
+        kind: press
+        published: 2026-02-26
+        archive: https://web.archive.org/web/20260226162650/https://www.aftvnews.com/full-overview-of-the-new-2026-fire-tv-interface-redesign-everything-that-has-changed-and-more/
+        quote: >-
+          if you press the Power button and wait for your TV to turn on without pressing
+          anything else, the ad banner will expand to take up nearly the entire screen.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: screensaver-ads
+    date: 2024-07-02
+    date_kind: reported
+    category: ads
+    title: Fire TV shows full-screen ads before its screensaver starts
+    question: Why does Fire TV show ads before the screensaver?
+    what_changed: >-
+      Amazon started showing a full-screen ad before the screensaver on Fire TVs in the US that
+      had been left idle in July 2024. Cord Cutters News, which spotted them, said each one ran
+      for about 30 seconds to a minute, on devices made in 2016 or later. Android Central said
+      it wasn't clear how many people were getting them.
+    before: The screensaver just started
+    after: A full-screen ad first, on some Fire TVs
+    user_impact: >-
+      A Fire TV left idle could show an ad before it got to the owner's screensaver.
+    severity: 1
+    status: in-force
+    related: [fire-tv/startup-video-ads]
+    sources:
+      - url: https://cordcuttersnews.com/amazon-adds-full-screen-ads-on-the-fire-tv-replacing-your-screensaver/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2024-07-02
+        archive: https://web.archive.org/web/20240702200016/https://cordcuttersnews.com/amazon-adds-full-screen-ads-on-the-fire-tv-replacing-your-screensaver/
+        quote: >-
+          If you leave your Fire TV for too long, a full-screen ad will play for about 30
+          seconds to a minute before your screensaver starts.
+      - url: https://cordcuttersnews.com/amazon-adds-full-screen-ads-on-the-fire-tv-replacing-your-screensaver/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2024-07-02
+        archive: https://web.archive.org/web/20240702200016/https://cordcuttersnews.com/amazon-adds-full-screen-ads-on-the-fire-tv-replacing-your-screensaver/
+        quote: >-
+          This new update seems to be rolling out to all Fire TVs made in 2016 or newer.
+      - url: https://www.thurrott.com/amazon/305088/fire-tv-users-full-screen-ads-before-screensavers-starts
+        publisher: Thurrott
+        kind: press
+        published: 2024-07-05
+        archive: https://web.archive.org/web/20240705181714/https://www.thurrott.com/amazon/305088/fire-tv-users-full-screen-ads-before-screensavers-starts
+        quote: >-
+          Amazon has confirmed to the the publication that this new type of ads has recently
+          started rolling out
+      - url: https://www.androidcentral.com/streaming-tv/amazon-fire-tv-now-hits-you-with-ads-before-the-screensaver-kicks-in
+        publisher: Android Central
+        kind: press
+        published: 2024-07-05
+        archive: https://web.archive.org/web/20240705152526/https://www.androidcentral.com/streaming-tv/amazon-fire-tv-now-hits-you-with-ads-before-the-screensaver-kicks-in
+        quote: >-
+          Currently, this seems to be targeting US users with Fire TV models from 2016 onwards.
+      - url: https://www.androidcentral.com/streaming-tv/amazon-fire-tv-now-hits-you-with-ads-before-the-screensaver-kicks-in
+        publisher: Android Central
+        kind: press
+        published: 2024-07-05
+        archive: https://web.archive.org/web/20240705152526/https://www.androidcentral.com/streaming-tv/amazon-fire-tv-now-hits-you-with-ads-before-the-screensaver-kicks-in
+        quote: >-
+          it's still uncertain how widespread this rollout is.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: vega-os-no-sideloading
+    date: 2025-09-30
+    date_kind: effective
+    category: lock-out
+    title: New Fire TV Sticks only install apps from Amazon's own store
+    question: Can you still sideload on a Fire TV Stick?
+    what_changed: >-
+      Amazon launched the Fire TV Stick 4K Select on 30 September 2025 with Vega OS in place of
+      Android, and it only installs apps from the Amazon Appstore. The only way round it needs a
+      computer, a USB cable and an Amazon developer account. A new Fire TV Stick HD with the
+      same limit followed in April 2026.
+    before: Apps from other places could be installed on a Fire TV Stick
+    after: Only apps from the Amazon Appstore on the new ones
+    user_impact: >-
+      People buying one of the new sticks couldn't easily add anything that Amazon's store
+      doesn't carry, like custom launchers and media streaming tools.
+    company_said: >-
+      Amazon said the limit was for enhanced security.
+    severity: 2
+    status: in-force
+    related: [fire-tv/custom-launchers-blocked, android/developer-verification]
+    sources:
+      - url: https://9to5google.com/2025/09/30/amazon-fire-tv-android-vega-os-switch/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-09-30
+        archive: https://web.archive.org/web/20250930223435/https://9to5google.com/2025/09/30/amazon-fire-tv-android-vega-os-switch/
+        quote: >-
+          For enhanced security, only apps from the Amazon Appstore are available for download.
+      - url: https://9to5google.com/2025/09/30/amazon-fire-tv-android-vega-os-switch/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-09-30
+        archive: https://web.archive.org/web/20250930223435/https://9to5google.com/2025/09/30/amazon-fire-tv-android-vega-os-switch/
+        quote: >-
+          the company knows that it was widely used by many users.
+      - url: https://www.androidauthority.com/amazon-vega-os-fire-tv-stick-3602647/
+        publisher: Android Authority
+        kind: press
+        published: 2025-09-30
+        archive: https://web.archive.org/web/20250930233839/https://www.androidauthority.com/amazon-vega-os-fire-tv-stick-3602647/
+        quote: >-
+          Since the 4K Select uses Vega instead of a forked version of Android
+      - url: https://www.aftvnews.com/sideloading-is-truly-dead-on-the-fire-tv-stick-4k-select-with-vega-os/
+        publisher: AFTVnews
+        kind: press
+        published: 2025-10-16
+        archive: https://web.archive.org/web/20251017112355/https://www.aftvnews.com/sideloading-is-truly-dead-on-the-fire-tv-stick-4k-select-with-vega-os/
+        quote: >-
+          you can't download and install apps from alternate sources on Amazon's Vega OS
+          streamer, like you can on every Fire TV before it
+      - url: https://www.aftvnews.com/sideloading-is-truly-dead-on-the-fire-tv-stick-4k-select-with-vega-os/
+        publisher: AFTVnews
+        kind: press
+        published: 2025-10-16
+        archive: https://web.archive.org/web/20251017112355/https://www.aftvnews.com/sideloading-is-truly-dead-on-the-fire-tv-stick-4k-select-with-vega-os/
+        quote: >-
+          to even just reveal developer options on the Fire TV Stick 4K Select, which is
+          required for sideloading apps, you have to register the device as a developer device
+          under your Amazon developer account.
+      - url: https://www.techradar.com/televisions/streaming-devices/this-device-prevents-sideloading-amazon-warns-fire-tv-stick-hd-buyers-that-it-cant-be-turned-into-an-illegal-fire-stick-for-free-streaming
+        publisher: TechRadar
+        kind: press
+        published: 2026-04-18
+        archive: https://web.archive.org/web/20260419033948/https://www.techradar.com/televisions/streaming-devices/this-device-prevents-sideloading-amazon-warns-fire-tv-stick-hd-buyers-that-it-cant-be-turned-into-an-illegal-fire-stick-for-free-streaming
+        quote: >-
+          it's now been confirmed that sideloading won't be allowed on the new device.
+      - url: https://www.techradar.com/televisions/streaming-devices/this-device-prevents-sideloading-amazon-warns-fire-tv-stick-hd-buyers-that-it-cant-be-turned-into-an-illegal-fire-stick-for-free-streaming
+        publisher: TechRadar
+        kind: press
+        published: 2026-04-18
+        archive: https://web.archive.org/web/20260419033948/https://www.techradar.com/televisions/streaming-devices/this-device-prevents-sideloading-amazon-warns-fire-tv-stick-hd-buyers-that-it-cant-be-turned-into-an-illegal-fire-stick-for-free-streaming
+        quote: >-
+          devices in a variety of other, perfectly legal ways: think custom launchers, local
+          media streaming, and smart home tools, for example.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
