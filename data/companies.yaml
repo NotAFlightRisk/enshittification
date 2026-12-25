@@ -462,3 +462,8 @@
   name: GoTo
   url: https://www.goto.com
   wikipedia: https://en.wikipedia.org/wiki/GoTo_(US_company)
+
+- id: t-mobile-us
+  name: T-Mobile US
+  url: https://www.t-mobile.com
+  wikipedia: https://en.wikipedia.org/wiki/T-Mobile_US
