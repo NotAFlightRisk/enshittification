@@ -1,0 +1,207 @@
+service: zwift
+name: Zwift
+company: zwift
+url: https://www.zwift.com
+wikipedia: https://en.wikipedia.org/wiki/Zwift
+
+plans:
+  - id: standard-us
+    name: Standard
+    region: US
+    currency: USD
+    billing: month
+    since: 2015-10-29
+    price: 9.99
+    source:
+      url: https://www.dcrainmaker.com/2024/05/increases-prices-hardware.html
+      publisher: DC Rainmaker
+      kind: press
+      published: 2024-05-07
+      archive: https://web.archive.org/web/20240526144643/https://www.dcrainmaker.com/2024/05/increases-prices-hardware.html
+      quote: >-
+        The last increase was in November 2017, from $9.99 to $14.99
+
+  - id: standard-annual-us
+    name: Standard (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2023-11-20
+    price: 149.99
+    source:
+      url: https://news.zwift.com/en-WW/232068-new-annual-memberships-make-it-more-affordable-to-zwift-all-year
+      publisher: Zwift
+      kind: primary
+      published: 2023-11-20
+      archive: https://web.archive.org/web/20231205162358/https://news.zwift.com/en-WW/232068-new-annual-memberships-make-it-more-affordable-to-zwift-all-year
+      quote: >-
+        The annual membership costs $149.99 + tax in the United States, £129.99 in the United
+        Kingdom, and €149.99 in the European Union.
+
+  - id: plus-us
+    name: Plus
+    region: US
+    currency: USD
+    billing: month
+    since: 2026-10-29
+    price: 29.99
+    source:
+      url: https://www.cyclingnews.com/cycling-culture/training/zwift-plus-subscription-tier-ai-coach-adaptive-training-plans-real-world-video/
+      publisher: Cyclingnews
+      kind: press
+      published: 2026-10-29
+      archive: https://web.archive.org/web/20261102145617/https://www.cyclingnews.com/cycling-culture/training/zwift-plus-subscription-tier-ai-coach-adaptive-training-plans-real-world-video/
+      quote: >-
+        meaning a monthly subscription will be £26.99 / €29.99 / $29.99 / AU$44.99.
+
+  - id: plus-annual-us
+    name: Plus (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2026-10-29
+    price: 299.99
+    source:
+      url: https://www.cyclingnews.com/cycling-culture/training/zwift-plus-subscription-tier-ai-coach-adaptive-training-plans-real-world-video/
+      publisher: Cyclingnews
+      kind: press
+      published: 2026-10-29
+      archive: https://web.archive.org/web/20261102145617/https://www.cyclingnews.com/cycling-culture/training/zwift-plus-subscription-tier-ai-coach-adaptive-training-plans-real-world-video/
+      quote: >-
+        These are charged at £269.99 / $299.99 / €299.99 / $449.99.
+
+changes:
+  - id: price-2017
+    date: 2017-11-16
+    date_kind: effective
+    category: price-rise
+    title: Zwift goes from $9.99 to $14.99 a month, its first price rise
+    what_changed: >-
+      Zwift went from $9.99 to $14.99 a month for new members on 16 November 2017. Existing
+      members kept their old price for a year. It was the first rise since it started charging,
+      at about $10 a month, in October 2015.
+    before: $9.99 a month
+    after: $14.99 a month
+    user_impact: >-
+      New members paid 50% more straight away, while existing ones had a year before theirs went
+      up.
+    company_said: >-
+      Zwift said the money would help it keep making Zwift bigger and better, and that the year
+      at the old price was a thank you to its members.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: standard-us, from: 9.99, to: 14.99 }
+    related: [zwift/price-2024]
+    sources:
+      - url: https://zwiftinsider.com/price-increase/
+        publisher: Zwift Insider
+        kind: press
+        published: 2017-11-16
+        archive: https://web.archive.org/web/20190820004552/https://zwiftinsider.com/price-increase/
+        quote: >-
+          we are updating our membership price to $14.99 per month, effective today. As a way of
+          saying thank you, however, to the awesome Zwifters who helped us get here, your
+          pricing will not change for one year.
+      - url: https://www.dcrainmaker.com/2024/05/increases-prices-hardware.html
+        publisher: DC Rainmaker
+        kind: press
+        published: 2024-05-07
+        archive: https://web.archive.org/web/20240526144643/https://www.dcrainmaker.com/2024/05/increases-prices-hardware.html
+        quote: >-
+          The last increase was in November 2017, from $9.99 to $14.99
+      - url: https://www.dcrainmaker.com/2017/11/thoughts-infamous-increase.html
+        publisher: DC Rainmaker
+        kind: press
+        published: 2017-11-17
+        archive: https://web.archive.org/web/20240920024949/https://www.dcrainmaker.com/2017/11/thoughts-infamous-increase.html
+        quote: >-
+          Zwift announces first ever price increase
+      - url: https://www.bikerumor.com/2015/10/24/zwift-virtual-training-turns-on-the-paywall-adds-workout-mode-in-beta/
+        publisher: Bikerumor
+        kind: press
+        published: 2015-10-24
+        archive: https://web.archive.org/web/20151025140737/https://www.bikerumor.com/2015/10/24/zwift-virtual-training-turns-on-the-paywall-adds-workout-mode-in-beta/
+        quote: >-
+          Starting October 29th, 2015, it switches to paid mode, setting you back $10/month
+          everywhere
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2024
+    date: 2024-05-07
+    date_kind: announced
+    effective: 2024-06-06
+    category: price-rise
+    title: Zwift goes from $14.99 to $19.99 a month and $149.99 to $199.99 a year
+    what_changed: >-
+      Zwift said on 7 May 2024 that it was going from $14.99 to $19.99 a month and from $149.99
+      to $199.99 a year. New members paid it straight away, and existing ones from their first
+      bill after 6 June. The yearly plan was less than 6 months old.
+    before: $14.99 a month, $149.99 a year
+    after: $19.99 a month, $199.99 a year
+    user_impact: >-
+      Members pay a third more, which is $5 a month or $50 a year.
+    company_said: >-
+      Zwift said it had worked hard to keep prices locked since 2017, and that it was responding
+      to rising costs and inflation.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: standard-us, from: 14.99, to: 19.99 }
+      - { plan: standard-annual-us, from: 149.99, to: 199.99 }
+    related: [zwift/price-2017]
+    sources:
+      - url: https://www.cyclingnews.com/news/zwift-hikes-subscription-price-by-over-a-third/
+        publisher: Cyclingnews
+        kind: press
+        published: 2024-05-07
+        archive: https://web.archive.org/web/20240507163658/https://www.cyclingnews.com/news/zwift-hikes-subscription-price-by-over-a-third/
+        quote: >-
+          the brand confirmed a new price of $19.99, which sees a rise of $5.00 per month from
+          $14.99.
+      - url: https://www.cyclingnews.com/news/zwift-hikes-subscription-price-by-over-a-third/
+        publisher: Cyclingnews
+        kind: press
+        published: 2024-05-07
+        archive: https://web.archive.org/web/20240507163658/https://www.cyclingnews.com/news/zwift-hikes-subscription-price-by-over-a-third/
+        quote: >-
+          the new prices will come into force "on your first billing date after June 6th."
+      - url: https://zwiftinsider.com/price-increase-2024/
+        publisher: Zwift Insider
+        kind: press
+        published: 2024-05-07
+        archive: https://web.archive.org/web/20240520102729/https://zwiftinsider.com/price-increase-2024/
+        quote: >-
+          Existing monthly subscribers will pay the new price on their next billing date after
+          6th June
+      - url: https://zwiftinsider.com/price-increase-2024/
+        publisher: Zwift Insider
+        kind: press
+        published: 2024-05-07
+        archive: https://web.archive.org/web/20240520102729/https://zwiftinsider.com/price-increase-2024/
+        quote: >-
+          increasing by approximately 33% for all users , effective immediately
+      - url: https://zwiftinsider.com/price-increase-2024/
+        publisher: Zwift Insider
+        kind: press
+        published: 2024-05-07
+        archive: https://web.archive.org/web/20240520102729/https://zwiftinsider.com/price-increase-2024/
+        quote: >-
+          We have worked hard to keep prices locked since 2017. In response to rising costs and
+          inflation
+      - url: https://news.zwift.com/en-WW/232068-new-annual-memberships-make-it-more-affordable-to-zwift-all-year
+        publisher: Zwift
+        kind: primary
+        published: 2023-11-20
+        archive: https://web.archive.org/web/20231205162358/https://news.zwift.com/en-WW/232068-new-annual-memberships-make-it-more-affordable-to-zwift-all-year
+        quote: >-
+          The annual membership costs $149.99 + tax in the United States
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
