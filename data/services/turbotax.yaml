@@ -1,0 +1,221 @@
+service: turbotax
+name: TurboTax
+company: intuit
+url: https://turbotax.intuit.com
+wikipedia: https://en.wikipedia.org/wiki/TurboTax
+
+changes:
+  - id: deluxe-forms-cut
+    date: 2015-01-23
+    date_kind: reported
+    category: paywall
+    title: TurboTax takes 4 forms out of Deluxe for desktop, and charges $30 to $40 to get them
+    question: Why did TurboTax Deluxe remove Schedule C and D?
+    what_changed: >-
+      TurboTax took Schedules C, D, E and F out of its Deluxe desktop software for the tax
+      season that started in January 2015. People need those forms for income from
+      self-employment, investments, renting out property and farming. It cost another $30 to $40
+      to move to a version that had them, and some only found out halfway through their return.
+    before: Schedules C, D, E and F in Deluxe
+    after: Pay for Premier or Home & Business
+    user_impact: >-
+      People who had bought Deluxe for years had to pay for a dearer version to file the same
+      return.
+    company_said: >-
+      Intuit said it was making its products consistent, but that it had messed up by not
+      telling people properly. It gave $25 back to people who had to upgrade.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2015-11-18
+      what: >-
+        Intuit put all of the forms back in the desktop software for the next tax season.
+      sources:
+        - url: https://blog.turbotax.intuit.com/turbotax-news/turbotax-restores-forms-to-desktop-software-20552/
+          publisher: Intuit
+          kind: primary
+          published: 2015-11-18
+          archive: https://web.archive.org/web/20160101122458/https://blog.turbotax.intuit.com/turbotax-news/turbotax-restores-forms-to-desktop-software-20552/
+          quote: >-
+            TurboTax desktop software products for 2015 will once again include all the forms
+            that customers expect
+    regions: [US]
+    related: [turbotax/free-file-hidden, mint/shutdown]
+    sources:
+      - url: https://www.nbcnews.com/business/taxes/intuit-apologizes-offers-rebate-downsized-turbotax-deluxe-n292041
+        publisher: NBC News
+        kind: press
+        published: 2015-01-23
+        archive: https://web.archive.org/web/20150123222427/https://www.nbcnews.com/business/taxes/intuit-apologizes-offers-rebate-downsized-turbotax-deluxe-n292041
+        quote: >-
+          The company removed Schedules C, D, E and F - the forms needed to report income from
+          investments, self-employment and rental property income. To get that full
+          functionality, customers must spend an additional $30 to $40 to upgrade to other
+          versions of TurboTax.
+      - url: https://blog.turbotax.intuit.com/uncategorized/an-apology-to-our-turbotax-desktop-customers-18817
+        publisher: Intuit
+        kind: primary
+        published: 2015-01-22
+        archive: https://web.archive.org/web/20151006011705/https://blog.turbotax.intuit.com/uncategorized/an-apology-to-our-turbotax-desktop-customers-18817
+        quote: >-
+          you may now be required to upgrade the version of TurboTax you use even though your
+          tax situation hasn't changed from last year.
+      - url: https://www.computerworld.com/article/2878295/intuit-backpedals-from-turbotax-changes-after-upgrade-uproar.html
+        publisher: Computerworld
+        kind: press
+        published: 2015-01-30
+        archive: https://web.archive.org/web/20150131191154/https://www.computerworld.com/article/2878295/intuit-backpedals-from-turbotax-changes-after-upgrade-uproar.html
+        quote: >-
+          After buying Deluxe, as they had for years, users were told mid-way through the tax
+          preparation process that they needed to pay more
+      - url: https://consumerist.com/2015/01/23/changes-to-turbotax-lead-to-consumer-revolt-opportunity-for-competitors
+        publisher: The Consumerist
+        kind: press
+        published: 2015-01-23
+        archive: https://web.archive.org/web/20150125213324/https://consumerist.com/2015/01/23/changes-to-turbotax-lead-to-consumer-revolt-opportunity-for-competitors
+        quote: >-
+          Schedule F (farm income)
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: free-file-hidden
+    date: 2019-04-26
+    date_kind: reported
+    category: paywall
+    title: TurboTax hides its free version from Google while the paid ones show up
+    question: Did TurboTax hide its free version?
+    what_changed: >-
+      TurboTax was found in April 2019 to be telling Google and other search engines not to list
+      TurboTax Free File. That was the free version it had agreed with the IRS to offer to
+      people on lower incomes. The page that puts many people on track to pay was set to show up
+      as normal.
+    before: A free version for people on lower incomes
+    after: The same, but left out of search results
+    user_impact: >-
+      People who could have filed for free had trouble finding it, and could end up on the paid
+      version instead.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2019-12-30
+      what: >-
+        The IRS changed its deal with the tax companies, and barred them from hiding their free
+        versions from search engines.
+      sources:
+        - url: https://www.propublica.org/article/irs-reforms-free-file-program-drops-agreement-not-to-compete-with-turbotax
+          publisher: ProPublica
+          kind: press
+          published: 2019-12-31
+          archive: https://web.archive.org/web/20200101010012/https://www.propublica.org/article/irs-reforms-free-file-program-drops-agreement-not-to-compete-with-turbotax
+          quote: >-
+            Now companies are barred from hiding their free products from search engines such as
+            Google
+    regions: [US]
+    related: [turbotax/leaves-free-file, turbotax/deluxe-forms-cut]
+    sources:
+      - url: https://www.propublica.org/article/turbotax-deliberately-hides-its-free-file-page-from-search-engines
+        publisher: ProPublica
+        kind: press
+        published: 2019-04-26
+        archive: https://web.archive.org/web/20190426150019/https://www.propublica.org/article/turbotax-deliberately-hides-its-free-file-page-from-search-engines
+        quote: >-
+          Intuit has done that by adding code on its site telling Google and other search
+          engines not to list TurboTax Free File in search results.
+      - url: https://www.propublica.org/article/turbotax-deliberately-hides-its-free-file-page-from-search-engines
+        publisher: ProPublica
+        kind: press
+        published: 2019-04-26
+        archive: https://web.archive.org/web/20190426150019/https://www.propublica.org/article/turbotax-deliberately-hides-its-free-file-page-from-search-engines
+        quote: >-
+          In contrast, the TurboTax page that puts many users on track to pay signals to Google
+          that it should be listed in search results.
+      - url: https://techcrunch.com/2019/04/26/turbotax-hid-free-file-service/
+        publisher: TechCrunch
+        kind: press
+        published: 2019-04-26
+        archive: https://web.archive.org/web/20190427132400/https://techcrunch.com/2019/04/26/turbotax-hid-free-file-service/
+        quote: >-
+          TurboTax Free File is much more difficult to find.
+      - url: https://www.alternet.org/2019/10/irs-funded-review-confirms-turbotax-hid-free-filing-from-search-engines-but-says-theres-no-need-for-major-changes/
+        publisher: AlterNet
+        kind: press
+        published: 2019-10-10
+        archive: https://web.archive.org/web/20191218190024/https://www.alternet.org/2019/10/irs-funded-review-confirms-turbotax-hid-free-filing-from-search-engines-but-says-theres-no-need-for-major-changes/
+        quote: >-
+          had hidden the free option from search engines.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: leaves-free-file
+    date: 2021-07-15
+    date_kind: announced
+    effective: 2021-10
+    category: removed-feature
+    title: TurboTax leaves the IRS programme that let people on lower incomes file for free
+    question: Is TurboTax still part of IRS Free File?
+    what_changed: >-
+      TurboTax's owner, Intuit, said in July 2021 that it was leaving the IRS Free File
+      programme after nearly 20 years. It stopped offering TurboTax Free File once that tax
+      season ended in October. Anybody who earned under $72,000 could file for free through the
+      programme.
+    before: TurboTax Free File
+    after: Another company in the programme, or a TurboTax version outside it
+    user_impact: >-
+      People who filed for free with TurboTax through the IRS had to move to another company in
+      the programme, or to one of TurboTax's other versions.
+    company_said: >-
+      Intuit said it couldn't carry on because of the programme's limits and conflicting demands
+      from outside it, and that it was still committed to free tax filing.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [turbotax/free-file-hidden]
+    sources:
+      - url: https://www.cnbc.com/2021/07/16/intuit-will-no-longer-participate-in-an-irs-free-tax-filing-program-.html
+        publisher: CNBC
+        kind: press
+        published: 2021-07-16
+        archive: https://web.archive.org/web/20210716164142/https://www.cnbc.com/2021/07/16/intuit-will-no-longer-participate-in-an-irs-free-tax-filing-program-.html
+        quote: >-
+          announced on Thursday that it will no longer participate in the IRS Free File program,
+          which helps millions of Americans submit tax returns at no cost.
+      - url: https://www.cnbc.com/2021/07/16/intuit-will-no-longer-participate-in-an-irs-free-tax-filing-program-.html
+        publisher: CNBC
+        kind: press
+        published: 2021-07-16
+        archive: https://web.archive.org/web/20210716164142/https://www.cnbc.com/2021/07/16/intuit-will-no-longer-participate-in-an-irs-free-tax-filing-program-.html
+        quote: >-
+          Americans with adjusted gross income of less than $72,000 are eligible to use the
+          program to file federal taxes with no cost. Intuit has been a part of the program for
+          nearly 20 years.
+      - url: https://www.cnbc.com/2021/07/16/intuit-will-no-longer-participate-in-an-irs-free-tax-filing-program-.html
+        publisher: CNBC
+        kind: press
+        published: 2021-07-16
+        archive: https://web.archive.org/web/20210716164142/https://www.cnbc.com/2021/07/16/intuit-will-no-longer-participate-in-an-irs-free-tax-filing-program-.html
+        quote: >-
+          can continue to select Intuit's software through October, when the tax season ends.
+          The company will not offer services with Free File next year.
+      - url: https://www.propublica.org/article/what-to-know-about-turbotax-before-you-file-taxes
+        publisher: ProPublica
+        kind: press
+        published: 2023-01-26
+        archive: https://web.archive.org/web/20230126100350/https://www.propublica.org/article/what-to-know-about-turbotax-before-you-file-taxes
+        quote: >-
+          Intuit left the Free File program in October 2021, citing a desire to innovate beyond
+          what the agreement would allow.
+      - url: https://www.engadget.com/intuit-turbotax-leaves-irs-free-file-program-181309443.html
+        publisher: Engadget
+        kind: press
+        published: 2021-07-17
+        archive: https://web.archive.org/web/20210717182903/https://www.engadget.com/intuit-turbotax-leaves-irs-free-file-program-181309443.html
+        quote: >-
+          The company maintained that it was still "committed" to free tax filing
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
