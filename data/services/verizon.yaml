@@ -1,0 +1,406 @@
+service: verizon
+name: Verizon
+company: verizon
+url: https://www.verizon.com
+wikipedia: https://en.wikipedia.org/wiki/Verizon_(mobile_network)
+
+changes:
+  - id: supercookie
+    date: 2014-10-27
+    date_kind: reported
+    category: tracking
+    title: Verizon adds a tracking number to people's web traffic that they can't turn off
+    question: What was the Verizon supercookie?
+    what_changed: >-
+      Verizon Wireless was found in October 2014 to be adding an ID number to its customers' web
+      traffic, and had been for 2 years. Every website they visited without encryption could see
+      it. Clearing cookies or browsing privately didn't get rid of it, and there was no way to
+      turn it off.
+    before: Web traffic left alone
+    after: A tracking number on every unencrypted page
+    user_impact: >-
+      Any website or advertiser could use the number to recognise people and build up a history
+      of what they looked at.
+    company_said: >-
+      Verizon said it didn't use the number to build profiles of customers, and wouldn't use it
+      for targeted ads if they opted out of its ad programme.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2016-03-07
+      what: >-
+        Verizon let people opt out of the number from late March 2015. In a settlement with the
+        FCC in 2016 it agreed to pay a fine, and to only share the number with other companies
+        if people opted in. Its own ad company, AOL, could still use it unless they opted out.
+      sources:
+        - url: https://www.pcworld.com/article/426709/verizon-subscribers-can-now-opt-out-of-supercookies.html
+          publisher: PCWorld
+          kind: press
+          published: 2015-04-01
+          archive: https://web.archive.org/web/20211026190207/https://www.pcworld.com/article/426709/verizon-subscribers-can-now-opt-out-of-supercookies.html
+          quote: >-
+            On Tuesday, it said the identifier won't be inserted for customers who opt out of
+            its mobile advertising program.
+        - url: https://www.propublica.org/article/verizon-to-pay-1.35-million-to-settle-zombie-cookie-privacy-charges
+          publisher: ProPublica
+          kind: press
+          published: 2016-03-07
+          archive: https://web.archive.org/web/20160308082254/https://www.propublica.org/article/verizon-to-pay-1.35-million-to-settle-zombie-cookie-privacy-charges
+          quote: >-
+            Verizon agreed to pay $1.35 million to settle Federal Communications Commission
+            charges that it violated customers' privacy when it used a hidden undeletable number
+            to track cellphone users.
+        - url: https://www.engadget.com/2016/03/07/verizon-fcc-supercookies-settlement/
+          publisher: Engadget
+          kind: press
+          published: 2016-03-07
+          archive: https://web.archive.org/web/20160307213837/https://www.engadget.com/2016/03/07/verizon-fcc-supercookies-settlement/
+          quote: >-
+            late March 2015
+        - url: https://www.propublica.org/article/verizon-to-pay-1.35-million-to-settle-zombie-cookie-privacy-charges
+          publisher: ProPublica
+          kind: press
+          published: 2016-03-07
+          archive: https://web.archive.org/web/20160308082254/https://www.propublica.org/article/verizon-to-pay-1.35-million-to-settle-zombie-cookie-privacy-charges
+          quote: >-
+            Verizon owns AOL, and therefore it is not considered a third party that requires
+            opt-in.
+    regions: [US]
+    related: [verizon/custom-experience, t-mobile/web-data-for-ads]
+    sources:
+      - url: https://www.wired.com/2014/10/verizons-perma-cookie/
+        publisher: Wired
+        kind: press
+        published: 2014-10-27
+        archive: https://web.archive.org/web/20141027125556/https://www.wired.com/2014/10/verizons-perma-cookie/
+        quote: >-
+          Verizon Wireless has been subtly altering the web traffic of its wireless customers
+          for the past two years
+      - url: https://www.wired.com/2014/10/verizons-perma-cookie/
+        publisher: Wired
+        kind: press
+        published: 2014-10-27
+        archive: https://web.archive.org/web/20141027125556/https://www.wired.com/2014/10/verizons-perma-cookie/
+        quote: >-
+          there's no way to turn it off.
+      - url: https://www.eff.org/deeplinks/2014/11/verizon-x-uidh
+        publisher: EFF
+        kind: press
+        published: 2014-11-03
+        archive: https://web.archive.org/web/20141103220405/https://www.eff.org/deeplinks/2014/11/verizon-x-uidh
+        quote: >-
+          is sent to every unencrypted website a Verizon customer visits from a mobile device.
+      - url: https://www.eff.org/deeplinks/2014/11/verizon-x-uidh
+        publisher: EFF
+        kind: press
+        published: 2014-11-03
+        archive: https://web.archive.org/web/20141103220405/https://www.eff.org/deeplinks/2014/11/verizon-x-uidh
+        quote: >-
+          it functions even if you use a private browsing mode or clear your cookies.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: custom-experience
+    date: 2021-12-08
+    date_kind: reported
+    category: tracking
+    title: Verizon signs people up to have their browsing tracked, even if they'd opted out
+    question: What is Verizon Custom Experience?
+    what_changed: >-
+      Verizon was signing its customers up to its Custom Experience programs in December 2021,
+      which use the websites they visit and the apps they use for marketing. It even did it to
+      people who had opted out of the one before it. The Plus version adds where they are and
+      the numbers they call.
+    before: Opted out, if you had said no before
+    after: Opted in until you say no again
+    user_impact: >-
+      People who had already said no had to do it all over again, or have their browsing kept
+      for up to 6 months.
+    company_said: >-
+      Verizon said it doesn't sell the information, and only shares it with companies that work
+      for it.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [verizon/supercookie, t-mobile/web-data-for-ads]
+    sources:
+      - url: https://www.engadget.com/verizon-custom-experience-054918415.html
+        publisher: Engadget
+        kind: press
+        published: 2021-12-08
+        archive: https://web.archive.org/web/20211208060153/https://www.engadget.com/verizon-custom-experience-054918415.html
+        quote: >-
+          users have been receiving emails to tell them that they'd been automatically enrolled.
+      - url: https://www.engadget.com/verizon-custom-experience-054918415.html
+        publisher: Engadget
+        kind: press
+        published: 2021-12-08
+        archive: https://web.archive.org/web/20211208060153/https://www.engadget.com/verizon-custom-experience-054918415.html
+        quote: >-
+          which means their data will be collected, even if they previously opted out of
+          participating in Selects.
+      - url: https://www.engadget.com/verizon-custom-experience-054918415.html
+        publisher: Engadget
+        kind: press
+        published: 2021-12-08
+        archive: https://web.archive.org/web/20211208060153/https://www.engadget.com/verizon-custom-experience-054918415.html
+        quote: >-
+          Custom Experience only collects browsing and app usage history, while the Plus version
+          also collects location information and data about the numbers that users call and call
+          them.
+      - url: https://tidbits.com/2021/12/20/verizon-collecting-browsing-data-on-users/
+        publisher: TidBITS
+        kind: press
+        published: 2021-12-20
+        archive: https://web.archive.org/web/20211220211114/https://tidbits.com/2021/12/20/verizon-collecting-browsing-data-on-users/
+        quote: >-
+          the company has likely already enrolled you in its new “Custom Experience”
+          data-collection scheme, but you can turn it off and delete the collected data.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-april-2023
+    date: 2023-04-10
+    date_kind: effective
+    category: price-rise
+    title: Verizon puts its older unlimited plans up by $2 a month
+    what_changed: >-
+      Verizon put some of its older unlimited plans up by $2 a month on 10 April 2023. That was
+      Go Unlimited, Beyond Unlimited, Beyond Unlimited 55+ and Verizon Unlimited.
+    before: The price they signed up at
+    after: $2 more each month
+    user_impact: >-
+      People who kept a plan from years ago paid more to stay on it.
+    company_said: >-
+      Verizon said it was for the added cost of keeping the older plans going.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [verizon/price-august-2023]
+    sources:
+      - url: https://www.cbsnews.com/boston/news/verizon-raising-prices-older-phone-plans-5g/
+        publisher: CBS News
+        kind: press
+        published: 2023-03-07
+        archive: https://web.archive.org/web/20230311045545/https://www.cbsnews.com/boston/news/verizon-raising-prices-older-phone-plans-5g/
+        quote: >-
+          Customers who decide to stay on one of Verizon's older Unlimited plans will be charged
+          an additional $2 a month. The change will take effect on April 10.
+      - url: https://www.cbsnews.com/boston/news/verizon-raising-prices-older-phone-plans-5g/
+        publisher: CBS News
+        kind: press
+        published: 2023-03-07
+        archive: https://web.archive.org/web/20230311045545/https://www.cbsnews.com/boston/news/verizon-raising-prices-older-phone-plans-5g/
+        quote: >-
+          Plans facing a rate change include Beyond Unlimited, Beyond Unlimited 55+, Go
+          Unlimited and Verizon Unlimited.
+      - url: https://www.cbsnews.com/boston/news/verizon-raising-prices-older-phone-plans-5g/
+        publisher: CBS News
+        kind: press
+        published: 2023-03-07
+        archive: https://web.archive.org/web/20230311045545/https://www.cbsnews.com/boston/news/verizon-raising-prices-older-phone-plans-5g/
+        quote: >-
+          to account for the added cost of maintaining these legacy plans
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-august-2023
+    date: 2023-08-29
+    date_kind: effective
+    category: price-rise
+    title: Verizon puts 4 more unlimited plans up by $3 a line
+    what_changed: >-
+      Verizon put 4 more of its older unlimited plans up by $3 a line each month on 29 August
+      2023. That was Go Unlimited 2.0, Beyond Unlimited 2.0, Above Unlimited and 5G Start. Its
+      Single Basic Phone plan went up by $5.
+    before: The price they signed up at
+    after: $3 a line more each month
+    user_impact: >-
+      People on those plans paid $3 a line more to stay on them.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [verizon/price-april-2023, verizon/price-2024]
+    sources:
+      - url: https://www.droid-life.com/2023/08/10/verizon-confirms-price-increases-for-select-legacy-unlimited-plans/
+        publisher: Droid Life
+        kind: press
+        published: 2023-08-10
+        archive: https://web.archive.org/web/20230810164306/https://www.droid-life.com/2023/08/10/verizon-confirms-price-increases-for-select-legacy-unlimited-plans/
+        quote: >-
+          For anyone with a Go Unlimited 2.0, Beyond Unlimited 2.0, Above Unlimited, 5G Start
+          plan, your price is getting bumped up by $3/month starting August 29.
+      - url: https://www.droid-life.com/2023/08/10/verizon-confirms-price-increases-for-select-legacy-unlimited-plans/
+        publisher: Droid Life
+        kind: press
+        published: 2023-08-10
+        archive: https://web.archive.org/web/20230810164306/https://www.droid-life.com/2023/08/10/verizon-confirms-price-increases-for-select-legacy-unlimited-plans/
+        quote: >-
+          Starting 8/29/23, this plan will see an added charge of $5/month per mobile phone line
+          per month: Single Basic Phone.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2024
+    date: 2024-03
+    date_kind: effective
+    category: price-rise
+    title: Verizon puts more of its unlimited plans up by $4 a line
+    what_changed: >-
+      Verizon put more of its unlimited plans up by $4 a line each month from March 2024. That
+      included Play More, Do More and Get More Unlimited, and the 5G versions of them.
+    before: The price they signed up at
+    after: $4 a line more each month
+    user_impact: >-
+      People on those plans paid $4 a line more to stay on them.
+    company_said: >-
+      Verizon said it would help with improving its network and services.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [verizon/autopay-discount-halved, verizon/price-2027]
+    sources:
+      - url: https://9to5mac.com/2024/01/25/new-verizon-price-increase-4-per-line/
+        publisher: 9to5Mac
+        kind: press
+        published: 2024-01-25
+        archive: https://web.archive.org/web/20240125175440/https://9to5mac.com/2024/01/25/new-verizon-price-increase-4-per-line/
+        quote: >-
+          “No sooner than 3.1.24, you’ll see an increased rate of $4/mo per phone line.”
+      - url: https://9to5mac.com/2024/01/25/new-verizon-price-increase-4-per-line/
+        publisher: 9to5Mac
+        kind: press
+        published: 2024-01-25
+        archive: https://web.archive.org/web/20240125175440/https://9to5mac.com/2024/01/25/new-verizon-price-increase-4-per-line/
+        quote: >-
+          Play More Unlimited, Do More Unlimited, Get More Unlimited
+      - url: https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222125048/https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        quote: >-
+          In March 2024, the carrier raised prices by $4 per line on select legacy unlimited
+          plans.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: autopay-discount-halved
+    date: 2024-10-10
+    date_kind: effective
+    category: price-rise
+    title: Verizon cuts the AutoPay discount on older plans from $10 to $5 a line
+    what_changed: >-
+      Verizon halved the AutoPay discount on its older plans in October 2024, from $10 to $5 a
+      line each month. The newer myPlan ones kept the $10.
+    before: $10 off a line
+    after: $5 off a line
+    user_impact: >-
+      People on older plans paid $5 a line more each month for doing nothing different, or moved
+      to a newer plan.
+    company_said: >-
+      Verizon said that it sometimes needed to make adjustments to give people premium
+      experiences and offers.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [verizon/price-2024, t-mobile/autopay-cards]
+    sources:
+      - url: https://www.droid-life.com/2024/09/04/verizon-reduces-autopay-discount-by-50-on-older-plans-to-get-you-to-switch/
+        publisher: Droid Life
+        kind: press
+        published: 2024-09-04
+        archive: https://web.archive.org/web/20240904213555/https://www.droid-life.com/2024/09/04/verizon-reduces-autopay-discount-by-50-on-older-plans-to-get-you-to-switch/
+        quote: >-
+          Verizon states that our bill will increase on or after October 10 because of the 50%
+          reduction in autopay discount.
+      - url: https://www.droid-life.com/2024/09/04/verizon-reduces-autopay-discount-by-50-on-older-plans-to-get-you-to-switch/
+        publisher: Droid Life
+        kind: press
+        published: 2024-09-04
+        archive: https://web.archive.org/web/20240904213555/https://www.droid-life.com/2024/09/04/verizon-reduces-autopay-discount-by-50-on-older-plans-to-get-you-to-switch/
+        quote: >-
+          To ensure we deliver premium experiences and offers, sometimes we need to make
+          adjustments.
+      - url: https://www.androidauthority.com/verizon-legacy-plans-autopay-3478720/
+        publisher: Android Authority
+        kind: press
+        published: 2024-09-05
+        archive: https://web.archive.org/web/20240905200820/https://www.androidauthority.com/verizon-legacy-plans-autopay-3478720/
+        quote: >-
+          Verizon has informed legacy customers that it will be reducing its $10 per line
+          Autopay discount to just $5.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2027
+    date: 2026-12-22
+    date_kind: announced
+    effective: 2027-01-07
+    category: price-rise
+    title: Verizon says older unlimited plans will go up by $1 to $5 a line
+    what_changed: >-
+      Verizon said in December 2026 that more of its older unlimited plans will go up from 7
+      January 2027. Get More and Play More Unlimited 3.0 and 4.0, and One Unlimited for iPhone,
+      go up by $5 a line each month. The others on its list go up by $1, including Beyond
+      Unlimited and Above Unlimited.
+    before: The price they pay now
+    after: $1 to $5 a line more each month
+    user_impact: >-
+      People on the plans with the biggest rise will pay $60 more a year for each line. They get
+      100GB of hotspot data with it, and the ones going up by $1 get 50GB.
+    company_said: >-
+      Verizon said it was down to improving its network, and what Disney and Apple charge for
+      the extras in its plans.
+    severity: 1
+    status: scheduled
+    regions: [US]
+    related: [verizon/price-2024, verizon/autopay-discount-halved]
+    sources:
+      - url: https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222125048/https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        quote: >-
+          Verizon is raising prices on several grandfathered unlimited plans starting January 7,
+          2027, by as much as $5 per line each month.
+      - url: https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222125048/https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        quote: >-
+          some customers set to pay an additional $60 per line annually, before taxes and fees.
+      - url: https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222125048/https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        quote: >-
+          Verizon attributes the increases to ongoing network improvements and rising
+          entertainment costs from partners such as Disney and Apple.
+      - url: https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        publisher: Android Authority
+        kind: press
+        published: 2026-12-22
+        archive: https://web.archive.org/web/20261222125048/https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+        quote: >-
+          customers facing the $1 increase will get 50GB of high-speed mobile hotspot data,
+          while those paying an extra $5 will get 100GB.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
