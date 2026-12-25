@@ -1,0 +1,478 @@
+service: espn-plus
+name: ESPN+
+company: disney
+url: https://plus.espn.com
+wikipedia: https://en.wikipedia.org/wiki/ESPN%2B
+
+plans:
+  - id: select-us
+    name: Select, was ESPN+
+    region: US
+    currency: USD
+    billing: month
+    since: 2018-04-12
+    price: 4.99
+    source:
+      url: https://espnpressroom.com/us/press-releases/2018/04/new-re-imagined-espn-app-with-espn-direct-to-consumer-streaming-service-launches-to-sports-fans-today/
+      publisher: ESPN Press Room
+      kind: primary
+      published: 2018-04-12
+      archive: https://web.archive.org/web/20190413211537/https://espnpressroom.com/us/press-releases/2018/04/new-re-imagined-espn-app-with-espn-direct-to-consumer-streaming-service-launches-to-sports-fans-today/
+      quote: >-
+        a subscription fee of just $4.99 a month or $49.99 a year
+
+  - id: select-annual-us
+    name: Select (annual), was ESPN+
+    region: US
+    currency: USD
+    billing: year
+    since: 2018-04-12
+    price: 49.99
+    source:
+      url: https://espnpressroom.com/us/press-releases/2018/04/new-re-imagined-espn-app-with-espn-direct-to-consumer-streaming-service-launches-to-sports-fans-today/
+      publisher: ESPN Press Room
+      kind: primary
+      published: 2018-04-12
+      archive: https://web.archive.org/web/20190413211537/https://espnpressroom.com/us/press-releases/2018/04/new-re-imagined-espn-app-with-espn-direct-to-consumer-streaming-service-launches-to-sports-fans-today/
+      quote: >-
+        a subscription fee of just $4.99 a month or $49.99 a year
+
+  - id: unlimited-us
+    name: Unlimited
+    region: US
+    currency: USD
+    billing: month
+    since: 2025-08-21
+    price: 29.99
+    source:
+      url: https://variety.com/2025/shopping/news/espn-unlimited-streaming-service-sign-up-online-1236494286/
+      publisher: Variety
+      kind: press
+      published: 2025-08-21
+      archive: https://web.archive.org/web/20250821131800/https://variety.com/2025/shopping/news/espn-unlimited-streaming-service-sign-up-online-1236494286/
+      quote: >-
+        The ambitious offering under the Unlimited tier is priced competitively at $29.99 per
+        month
+
+  - id: unlimited-annual-us
+    name: Unlimited (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2025-08-21
+    price: 299.99
+    source:
+      url: https://thewaltdisneycompany.com/news/new-espn-streaming-service/
+      publisher: Disney
+      kind: primary
+      published: 2025-05-13
+      archive: https://web.archive.org/web/20260208050934/https://thewaltdisneycompany.com/news/new-espn-streaming-service/
+      quote: >-
+        Monthly subscription: $29.99 Annual subscription: $299.99
+
+changes:
+  - id: price-2020
+    date: 2020-08-07
+    date_kind: announced
+    effective: 2020-08-12
+    category: price-rise
+    title: ESPN+ goes from $4.99 to $5.99 a month for new subscribers, its first rise
+    what_changed: >-
+      ESPN+ went from $4.99 to $5.99 a month for new subscribers on 12 August 2020. Existing
+      ones kept the old price for at least a year, and the yearly plan stayed at $49.99.
+    before: $4.99 a month
+    after: $5.99 a month
+    user_impact: >-
+      New monthly subscribers paid $1 more a month, and existing ones were only promised the old
+      price for a year.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-us, from: 4.99, to: 5.99 }
+    sources:
+      - url: https://awfulannouncing.com/espn/espn-confirms-espn-price-increase-to-5-99-month-effective-for-new-subscriptions-as-of-august-12th.html
+        publisher: Awful Announcing
+        kind: press
+        published: 2020-08-07
+        archive: https://web.archive.org/web/20200810052838/https://awfulannouncing.com/espn/espn-confirms-espn-price-increase-to-5-99-month-effective-for-new-subscriptions-as-of-august-12th.html
+        quote: >-
+          ESPN confirmed that the price of ESPN+ would be increasing to $5.99/month. The
+          increase is effective as of August 12th for new subscribers.
+      - url: https://awfulannouncing.com/espn/espn-confirms-espn-price-increase-to-5-99-month-effective-for-new-subscriptions-as-of-august-12th.html
+        publisher: Awful Announcing
+        kind: press
+        published: 2020-08-07
+        archive: https://web.archive.org/web/20200810052838/https://awfulannouncing.com/espn/espn-confirms-espn-price-increase-to-5-99-month-effective-for-new-subscriptions-as-of-august-12th.html
+        quote: >-
+          subscribers will be locked into the prior monthly price of $4.99 for at least a year,
+          and both the yearly package ($49.99/month)
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: annual-price-2021
+    date: 2020-12-30
+    date_kind: announced
+    effective: 2021-01-08
+    category: price-rise
+    title: ESPN+'s yearly plan goes from $49.99 to $59.99 for new subscribers
+    what_changed: >-
+      ESPN said in December 2020 that ESPN+'s yearly plan would go from $49.99 to $59.99 for new
+      subscribers on 8 January 2021. Existing yearly subscribers could renew at $49.99 until at
+      least 2 March, and the monthly price stayed at $5.99. UFC pay-per-views were going from
+      $64.99 to $69.99 too.
+    before: $49.99 a year
+    after: $59.99 a year
+    user_impact: >-
+      New yearly subscribers paid $10 more, months after the monthly price had gone up.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-annual-us, from: 49.99, to: 59.99 }
+    sources:
+      - url: https://variety.com/2020/digital/news/espn-plus-ufc-price-increase-annual-subscription-1234876797/
+        publisher: Variety
+        kind: press
+        published: 2020-12-30
+        archive: https://web.archive.org/web/20210101044742/https://variety.com/2020/digital/news/espn-plus-ufc-price-increase-annual-subscription-1234876797/
+        quote: >-
+          the price of an annual ESPN Plus subscription for new subscribers will go up 20%,
+          rising from $49.99 to $59.99 per year. According to ESPN, renewals of annual
+          subscriptions for existing subscribers will remain at $49.99 until at least March 2,
+          2021.
+      - url: https://variety.com/2020/digital/news/espn-plus-ufc-price-increase-annual-subscription-1234876797/
+        publisher: Variety
+        kind: press
+        published: 2020-12-30
+        archive: https://web.archive.org/web/20210101044742/https://variety.com/2020/digital/news/espn-plus-ufc-price-increase-annual-subscription-1234876797/
+        quote: >-
+          will increase by $5 apiece, from $64.99 to $69.99.
+      - url: https://variety.com/2020/digital/news/espn-plus-ufc-price-increase-annual-subscription-1234876797/
+        publisher: Variety
+        kind: press
+        published: 2020-12-30
+        archive: https://web.archive.org/web/20210101044742/https://variety.com/2020/digital/news/espn-plus-ufc-price-increase-annual-subscription-1234876797/
+        quote: >-
+          ESPN Plus will remain $5.99/month
+      - url: https://awfulannouncing.com/espn/the-yearly-cost-of-espn-for-new-subscribers-is-increasing-to-59-99-effective-january-8th.html
+        publisher: Awful Announcing
+        kind: press
+        published: 2020-12-30
+        archive: https://web.archive.org/web/20210101212918/https://awfulannouncing.com/espn/the-yearly-cost-of-espn-for-new-subscribers-is-increasing-to-59-99-effective-january-8th.html
+        quote: >-
+          The yearly cost of ESPN+ for new subscribers is increasing to $59.99, effective
+          January 8th
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2021
+    date: 2021-07-12
+    date_kind: announced
+    effective: 2021-08-13
+    category: price-rise
+    title: ESPN+ goes from $5.99 to $6.99 a month and $59.99 to $69.99 a year
+    what_changed: >-
+      Disney said on 12 July 2021 that ESPN+ would go from $5.99 to $6.99 a month and from
+      $59.99 to $69.99 a year on 13 August. The bundle with Disney+ and Hulu stayed at $13.99 a
+      month.
+    before: $5.99 a month, $59.99 a year
+    after: $6.99 a month, $69.99 a year
+    user_impact: >-
+      ESPN+ on its own cost $1 more a month or $10 more a year.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-us, from: 5.99, to: 6.99 }
+      - { plan: select-annual-us, from: 59.99, to: 69.99 }
+    sources:
+      - url: https://www.macrumors.com/2021/07/12/disney-espn-plus-price-hike/
+        publisher: MacRumors
+        kind: press
+        published: 2021-07-12
+        archive: https://web.archive.org/web/20210712212158/https://www.macrumors.com/2021/07/12/disney-espn-plus-price-hike/
+        quote: >-
+          Starting on August 13, the monthly price will increase from $5.99 to $6.99, and the
+          yearly price will increase from $59.99 per year to $69.99 per year.
+      - url: https://www.cnbc.com/2021/07/12/disney-raises-price-of-espn-by-a-dollar-to-6point99-per-month.html
+        publisher: CNBC
+        kind: press
+        published: 2021-07-12
+        archive: https://web.archive.org/web/20210712203215/https://www.cnbc.com/2021/07/12/disney-raises-price-of-espn-by-a-dollar-to-6point99-per-month.html
+        quote: >-
+          Disney isn't changing the price of its Hulu, Disney+, and ESPN+ bundle, which will
+          stay $13.99 per month.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2022
+    date: 2022-07-15
+    date_kind: reported
+    effective: 2022-08-23
+    category: price-rise
+    title: ESPN+ goes from $6.99 to $9.99 a month and $69.99 to $99.99 a year
+    question: When did ESPN+ go up to $9.99?
+    what_changed: >-
+      ESPN+ went from $6.99 to $9.99 a month and from $69.99 to $99.99 a year on 23 August 2022,
+      its biggest rise. The bundle with Disney+ and Hulu stayed at $13.99 a month with ads.
+    before: $6.99 a month, $69.99 a year
+    after: $9.99 a month, $99.99 a year
+    user_impact: >-
+      ESPN+ on its own cost $3 more a month or $30 more a year, a rise of 43%.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-us, from: 6.99, to: 9.99 }
+      - { plan: select-annual-us, from: 69.99, to: 99.99 }
+    sources:
+      - url: https://www.foxbusiness.com/lifestyle/disney-raise-espn-price-9-99-per-month-august
+        publisher: Fox Business
+        kind: press
+        published: 2022-07-15
+        archive: https://web.archive.org/web/20220715215718/https://www.foxbusiness.com/lifestyle/disney-raise-espn-price-9-99-per-month-august
+        quote: >-
+          FOX Business has confirmed The Walt Disney Company plans to increase the price of the
+          standalone service to $9.99 per month, or $99.99 per year, starting August 23.
+      - url: https://www.foxbusiness.com/lifestyle/disney-raise-espn-price-9-99-per-month-august
+        publisher: Fox Business
+        kind: press
+        published: 2022-07-15
+        archive: https://web.archive.org/web/20220715215718/https://www.foxbusiness.com/lifestyle/disney-raise-espn-price-9-99-per-month-august
+        quote: >-
+          ESPN+'s standalone service currently costs $6.99 per month, or $69.99 per year.
+      - url: https://www.axios.com/2022/07/17/espn-plus-price-disney
+        publisher: Axios
+        kind: press
+        published: 2022-07-17
+        archive: https://web.archive.org/web/20220717145641/https://www.axios.com/2022/07/17/espn-plus-price-disney
+        quote: >-
+          Disney is increasing the price of its sports streaming service ESPN+ from $6.99
+          monthly to $9.99 monthly, a 43% increase.
+      - url: https://www.axios.com/2022/07/17/espn-plus-price-disney
+        publisher: Axios
+        kind: press
+        published: 2022-07-17
+        archive: https://web.archive.org/web/20220717145641/https://www.axios.com/2022/07/17/espn-plus-price-disney
+        quote: >-
+          the price increase does not impact the cost of the Disney Bundle, which includes
+          Disney+, Hulu and ESPN+ for $13.99 monthly.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2023
+    date: 2023-10-12
+    date_kind: effective
+    category: price-rise
+    title: ESPN+ goes from $9.99 to $10.99 a month and $99.99 to $109.99 a year
+    what_changed: >-
+      ESPN+ went from $9.99 to $10.99 a month and from $99.99 to $109.99 a year on 12 October
+      2023. The Disney bundles with ESPN+ in them went up the same day.
+    before: $9.99 a month, $99.99 a year
+    after: $10.99 a month, $109.99 a year
+    user_impact: >-
+      ESPN+ on its own cost $1 more a month or $10 more a year.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-us, from: 9.99, to: 10.99 }
+      - { plan: select-annual-us, from: 99.99, to: 109.99 }
+    related: [disney-plus/premium-price-2023, hulu/no-ads-price-2023]
+    sources:
+      - url: https://www.droid-life.com/2023/09/26/espn-getting-price-increase-october-12/
+        publisher: Droid Life
+        kind: press
+        published: 2023-09-26
+        archive: https://web.archive.org/web/20230926175959/https://www.droid-life.com/2023/09/26/espn-getting-price-increase-october-12/
+        quote: >-
+          These changes are set to take effect October 12 and essentially every plan that gets
+          you ESPN+ is getting hit with higher prices. For those paying month to month, your
+          price is going up to $10.99/month (a $1/mo increase).
+      - url: https://www.droid-life.com/2023/09/26/espn-getting-price-increase-october-12/
+        publisher: Droid Life
+        kind: press
+        published: 2023-09-26
+        archive: https://web.archive.org/web/20230926175959/https://www.droid-life.com/2023/09/26/espn-getting-price-increase-october-12/
+        quote: >-
+          Annual subscribers are getting jacked up to $109.99/year
+      - url: https://www.droid-life.com/2023/09/26/espn-getting-price-increase-october-12/
+        publisher: Droid Life
+        kind: press
+        published: 2023-09-26
+        archive: https://web.archive.org/web/20230926175959/https://www.droid-life.com/2023/09/26/espn-getting-price-increase-october-12/
+        quote: >-
+          those using the Disney Basic Bundle are going up to $14.99/month ($2/mo increase) and
+          the Premium Bundle goes up to $24.99/month ($5/mo increase).
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2024
+    date: 2024-08-06
+    date_kind: announced
+    effective: 2024-10-17
+    category: price-rise
+    title: ESPN+ goes from $10.99 to $11.99 a month and $109.99 to $119.99 a year
+    what_changed: >-
+      Disney said on 6 August 2024 that ESPN+ would go from $10.99 to $11.99 a month on 17
+      October. The yearly plan went from $109.99 to $119.99, and Disney+ and Hulu went up the
+      same day.
+    before: $10.99 a month, $109.99 a year
+    after: $11.99 a month, $119.99 a year
+    user_impact: >-
+      ESPN+ on its own cost $1 more a month or $10 more a year.
+    company_said: >-
+      Disney said its subscription plans remained among the best values in streaming.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-us, from: 10.99, to: 11.99 }
+      - { plan: select-annual-us, from: 109.99, to: 119.99 }
+    related: [disney-plus/price-2024, hulu/price-2024]
+    sources:
+      - url: https://thewaltdisneycompany.com/disney-streaming-playlists/
+        publisher: Disney
+        kind: primary
+        published: 2024-08-06
+        archive: https://web.archive.org/web/20240806172440/https://thewaltdisneycompany.com/disney-streaming-playlists/
+        quote: >-
+          Disney subscription plans remain among the best values in streaming today. Beginning
+          October 17, 2024, the new pricing for Disney+, Hulu and ESPN+ ad-supported and ad-free
+          plans in the U.S. will be
+      - url: https://www.macrumors.com/2024/08/06/disney-raising-streaming-prices/
+        publisher: MacRumors
+        kind: press
+        published: 2024-08-06
+        archive: https://web.archive.org/web/20240806205149/https://www.macrumors.com/2024/08/06/disney-raising-streaming-prices/
+        quote: >-
+          ESPN+ - $11.99, up from $10.99
+      - url: https://www.whattowatch.com/news/hurry-disney-plus-hulu-and-espn-price-rise-strikes-in-one-day-sign-up-now-to-save
+        publisher: What to Watch
+        kind: press
+        published: 2024-10-16
+        archive: https://web.archive.org/web/20250723090935/https://www.whattowatch.com/news/hurry-disney-plus-hulu-and-espn-price-rise-strikes-in-one-day-sign-up-now-to-save
+        quote: >-
+          it's also reflected in the cost of an annual plan: once $109.99 annually, it'll soon
+          be $119.99.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2025
+    date: 2025-09-23
+    date_kind: announced
+    effective: 2025-10-21
+    category: price-rise
+    title: ESPN Select, formerly ESPN+, goes from $11.99 to $12.99 a month
+    what_changed: >-
+      Disney said on 23 September 2025 that ESPN Select, the new name for ESPN+, would go from
+      $11.99 to $12.99 a month on 21 October. The yearly plan went from $119.99 to $129.99. ESPN
+      Unlimited, the bigger plan with the ESPN channels in it, stayed the same.
+    before: $11.99 a month, $119.99 a year
+    after: $12.99 a month, $129.99 a year
+    user_impact: >-
+      ESPN Select on its own cost $1 more a month or $10 more a year.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-us, from: 11.99, to: 12.99 }
+      - { plan: select-annual-us, from: 119.99, to: 129.99 }
+    related: [disney-plus/price-2025, hulu/price-2025]
+    sources:
+      - url: https://variety.com/2025/tv/news/disney-plus-hulu-price-increases-october-2025-1236527241/
+        publisher: Variety
+        kind: press
+        published: 2025-09-23
+        archive: https://web.archive.org/web/20250923214411/https://variety.com/2025/tv/news/disney-plus-hulu-price-increases-october-2025-1236527241/
+        quote: >-
+          the price of ESPN Select (the service formerly known as ESPN+, which has a more
+          limited content lineup than the recently launched ESPN Unlimited all-in app ) will
+          increase from $11.99 to $12.99 per month on Oct. 21.
+      - url: https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/
+        publisher: TheWrap
+        kind: press
+        published: 2025-09-23
+        archive: https://web.archive.org/web/20250923214021/https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/
+        quote: >-
+          ESPN Select will increase by $1 to $12.99 per month and $10 to $129.99 per year
+      - url: https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/
+        publisher: TheWrap
+        kind: press
+        published: 2025-09-23
+        archive: https://web.archive.org/web/20250923214021/https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/
+        quote: >-
+          Pricing for Hulu Premium, ESPN Unlimited, the Disney+-Hulu Premium bundle will be
+          unaffected.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2026
+    date: 2026-08-24
+    date_kind: reported
+    effective: 2026-09-17
+    category: price-rise
+    title: ESPN Select goes to $13.99 a month and ESPN Unlimited to $31.99
+    what_changed: >-
+      ESPN Select went from $12.99 to $13.99 a month and ESPN Unlimited from $29.99 to $31.99 on
+      17 September 2026. By the year, Select went from $129.99 to $139.99 and Unlimited from
+      $299.99 to $319.99. It was Unlimited's first rise.
+    before: $12.99 a month for Select, $29.99 for Unlimited
+    after: $13.99 a month for Select, $31.99 for Unlimited
+    user_impact: >-
+      Select cost $1 more a month and Unlimited $2 more, and the bundles of Select with Disney+
+      and Hulu went up too.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: select-us, from: 12.99, to: 13.99 }
+      - { plan: select-annual-us, from: 129.99, to: 139.99 }
+      - { plan: unlimited-us, from: 29.99, to: 31.99 }
+      - { plan: unlimited-annual-us, from: 299.99, to: 319.99 }
+    related: [disney-plus/price-2026, hulu/price-2026]
+    sources:
+      - url: https://www.thewrap.com/industry-news/business/espn-select-unlimited-price-increase-september/
+        publisher: TheWrap
+        kind: press
+        published: 2026-08-24
+        archive: https://web.archive.org/web/20260825015343/https://www.thewrap.com/industry-news/business/espn-select-unlimited-price-increase-september/
+        quote: >-
+          the cost of ESPN Select will increase to $13.99 per month/139.99 per year, up from
+          $12.99 per month/129.99 per year. Meanwhile, ESPN Unlimited will charge $31.99 per
+          month/$319.99 per year, up from $29.99 per month/$299.99 per year. The changes, which
+          take effect starting Sept. 17
+      - url: https://www.thewrap.com/industry-news/business/espn-select-unlimited-price-increase-september/
+        publisher: TheWrap
+        kind: press
+        published: 2026-08-24
+        archive: https://web.archive.org/web/20260825015343/https://www.thewrap.com/industry-news/business/espn-select-unlimited-price-increase-september/
+        quote: >-
+          ESPN is hiking streaming prices for the first time since launching its new
+          direct-to-consumer service last year.
+      - url: https://9to5mac.com/2026/08/24/espn-streaming-prices-are-going-up-along-with-disney-and-hulu-bundles/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-08-24
+        archive: https://web.archive.org/web/20260824165822/https://9to5mac.com/2026/08/24/espn-streaming-prices-are-going-up-along-with-disney-and-hulu-bundles/
+        quote: >-
+          The increases take effect on September 17.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
