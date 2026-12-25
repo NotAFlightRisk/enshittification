@@ -442,3 +442,8 @@
 - id: ifit
   name: iFit
   url: https://www.ifit.com
+
+- id: backblaze
+  name: Backblaze
+  url: https://www.backblaze.com
+  wikipedia: https://en.wikipedia.org/wiki/Backblaze
