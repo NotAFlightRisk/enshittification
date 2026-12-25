@@ -1,0 +1,200 @@
+service: synology
+name: Synology
+company: synology
+url: https://www.synology.com
+wikipedia: https://en.wikipedia.org/wiki/Synology
+
+changes:
+  - id: video-station-removed
+    date: 2024-08-26
+    date_kind: effective
+    category: removed-feature
+    title: Synology drops its Video Station app with DSM 7.2.2
+    question: When did Synology remove Video Station?
+    what_changed: >-
+      Synology dropped Video Station, its app for streaming films and shows from a NAS, with the
+      DSM 7.2.2 update on 26 August 2024. The update only installs once Video Station is
+      uninstalled. With a few exceptions like Surveillance Station, the NAS also stopped
+      processing HEVC, AVC and VC-1 video itself, leaving that to the device playing it.
+    before: Video Station, with video processed on the NAS
+    after: No Video Station, and video processed by the device playing it
+    user_impact: >-
+      People who streamed their films with Video Station had to move them to another app like
+      Emby, Jellyfin or Plex, or put off DSM updates and the security fixes in them.
+    company_said: >-
+      Synology said these video codecs were widespread on end devices like phones and smart TVs,
+      so moving the work there cut unnecessary resource usage on the NAS.
+    severity: 2
+    status: in-force
+    related: [synology/third-party-drives-blocked]
+    sources:
+      - url: https://www.synology.com/en-global/releaseNote/DSM
+        publisher: Synology
+        kind: primary
+        published: 2024-09-20
+        archive: https://web.archive.org/web/20240920174825/https://www.synology.com/en-global/releaseNote/DSM
+        quote: >-
+          Starting from this version, the processing of media files using HEVC (H.265), AVC
+          (H.264), and VC-1 codecs will be transitioned from the server to end devices to reduce
+          unnecessary resource usage on the system and enhance system efficiency.
+      - url: https://www.synology.com/en-global/releaseNote/DSM
+        publisher: Synology
+        kind: primary
+        published: 2024-09-20
+        archive: https://web.archive.org/web/20240920174825/https://www.synology.com/en-global/releaseNote/DSM
+        quote: >-
+          Video Station is not available on DSM 7.2.2.
+      - url: https://www.synology.com/en-us/products/status/eol-video-codec-support
+        publisher: Synology
+        kind: primary
+        published: 2024-08-26
+        archive: https://web.archive.org/web/20260122105205/https://www.synology.com/en-us/products/status/eol-video-codec-support
+        quote: >-
+          As support for video codecs is widespread on end devices such as smartphones, tablets,
+          computers, and smart TVs, Synology is launching a strategic transition to offload
+          media processing to client devices
+      - url: https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        publisher: Heise
+        kind: press
+        published: 2024-09-16
+        archive: https://web.archive.org/web/20240917153330/https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        quote: >-
+          Since DSM version 7.2.2-72803 from August 26, 2024, Video Station is history.
+      - url: https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        publisher: Heise
+        kind: press
+        published: 2024-09-16
+        archive: https://web.archive.org/web/20240917153330/https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        quote: >-
+          Synology lists three alternative media server apps in a support article : Emby,
+          Jellyfin and Plex.
+      - url: https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        publisher: Heise
+        kind: press
+        published: 2024-09-16
+        archive: https://web.archive.org/web/20240917153330/https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        quote: >-
+          These updates can only be installed if the Video Station app is uninstalled first.
+      - url: https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        publisher: Heise
+        kind: press
+        published: 2024-09-16
+        archive: https://web.archive.org/web/20240917153330/https://www.heise.de/en/news/Synology-Video-Station-is-no-longer-available-9869607.html
+        quote: >-
+          Users should not postpone DSM updates because of Video Station, as the new versions
+          also close security gaps.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: third-party-drives-blocked
+    date: 2025-04-16
+    date_kind: announced
+    category: lock-out
+    title: Synology's 2025 Plus NAS models only fully work with Synology or certified drives
+    question: When did Synology stop supporting other hard drives?
+    what_changed: >-
+      Synology said in April 2025 that Plus NAS models from 2025 on would only fully work
+      with its own hard drives and ones certified to its specifications. With any other drive,
+      creating storage pools and getting support would be restricted. Volume-wide deduplication,
+      lifespan analysis and automatic firmware updates would be for Synology drives only. Plus
+      models up to 2024, apart from the XS Plus series, stayed as they were.
+    before: Third-party drives supported on Plus models
+    after: Synology or certified drives on 2025 Plus models
+    user_impact: >-
+      Buyers of a 2025 Plus model needed Synology or certified drives to get everything it could
+      do, and Ars Technica said Synology's own typically cost more than third-party ones with
+      similar specs.
+    company_said: >-
+      Synology said drives that go through a rigorous validation process are at less risk of
+      failure and ongoing compatibility issues.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2025-10-08
+      what: >-
+        Synology said DSM 7.3 would let its 2025 Plus, Value and J series models install
+        third-party drives and create storage pools with them. Storage pools and caches on M.2
+        drives still needed ones on its compatibility list.
+      sources:
+        - url: https://www.synology.com/en-global/company/news/article/dsm73
+          publisher: Synology
+          kind: primary
+          published: 2025-10-08
+          archive: https://web.archive.org/web/20251009010033/https://www.synology.com/en-global/company/news/article/dsm73
+          quote: >-
+            2025 model-year DiskStation Plus, Value, and J Series running DSM 7.3 will support
+            installation and storage pool creation with third-party drives
+        - url: https://www.synology.com/en-global/company/news/article/dsm73
+          publisher: Synology
+          kind: primary
+          published: 2025-10-08
+          archive: https://web.archive.org/web/20251009010033/https://www.synology.com/en-global/company/news/article/dsm73
+          quote: >-
+            Creation of M.2 based storage pool and cache still requires drives on the HCL.
+        - url: https://arstechnica.com/gadgets/2025/10/synology-caves-walks-back-some-drive-restrictions-on-upcoming-nas-models/
+          publisher: Ars Technica
+          kind: press
+          published: 2025-10-08
+          archive: https://web.archive.org/web/20251008170216/https://arstechnica.com/gadgets/2025/10/synology-caves-walks-back-some-drive-restrictions-on-upcoming-nas-models/
+          quote: >-
+            This unexpected move comes just a few months after Synology aggressively expanded
+            its "verified drive" policy down-market to the entire Plus line of DiskStations.
+    related: [synology/video-station-removed]
+    sources:
+      - url: https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        publisher: Synology
+        kind: primary
+        published: 2025-04-16
+        archive: https://web.archive.org/web/20250421174200/https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        quote: >-
+          starting with Plus Series models released in 2025, only Synology's own hard drives and
+          third-party hard drives certified to Synology's specifications will be compatible and
+          offer the full range of features and support.
+      - url: https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        publisher: Synology
+        kind: primary
+        published: 2025-04-16
+        archive: https://web.archive.org/web/20250421174200/https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        quote: >-
+          Plus models released up to and including 2024 (excluding XS Plus series and rack
+          models) will not change. In addition, the migration of hard disks from existing
+          Synology NAS to a new Plus model will continue to be possible without restrictions.
+      - url: https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        publisher: Synology
+        kind: primary
+        published: 2025-04-16
+        archive: https://web.archive.org/web/20250421174200/https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        quote: >-
+          The use of compatible and unlisted hard disks will be subject to certain restrictions
+          in the future, such as the creation of pools and support in the event of problems and
+          malfunctions caused by the use of incompatible storage media.
+      - url: https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        publisher: Synology
+        kind: primary
+        published: 2025-04-16
+        archive: https://web.archive.org/web/20250421174200/https://www.synology.com/en-eu/company/news/article/DACH_VL_plus
+        quote: >-
+          Volume-wide deduplication, lifespan analysis, and automatic firmware updates of hard
+          disks will only be available for Synology hard disks in the future.
+      - url: https://arstechnica.com/gadgets/2025/04/synology-confirms-need-for-synology-branded-drives-in-newer-plus-series-nas/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-04-18
+        archive: https://web.archive.org/web/20250418192849/https://arstechnica.com/gadgets/2025/04/synology-confirms-need-for-synology-branded-drives-in-newer-plus-series-nas/
+        quote: >-
+          drives that follow a rigorous validation process when paired with Synology systems are
+          at less risk of drive failure and ongoing compatibility issues.
+      - url: https://arstechnica.com/gadgets/2025/04/synology-confirms-need-for-synology-branded-drives-in-newer-plus-series-nas/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-04-18
+        archive: https://web.archive.org/web/20250418192849/https://arstechnica.com/gadgets/2025/04/synology-confirms-need-for-synology-branded-drives-in-newer-plus-series-nas/
+        quote: >-
+          Synology's drives are typically more expensive than third-party models with similar
+          specs.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25

@@ -447,3 +447,8 @@
   name: Backblaze
   url: https://www.backblaze.com
   wikipedia: https://en.wikipedia.org/wiki/Backblaze
+
+- id: synology
+  name: Synology
+  url: https://www.synology.com
+  wikipedia: https://en.wikipedia.org/wiki/Synology
