@@ -1,0 +1,83 @@
+service: logmein
+name: LogMeIn
+company: goto
+url: https://www.logmein.com
+wikipedia: https://en.wikipedia.org/wiki/GoTo_(US_company)
+
+changes:
+  - id: free-plan-ends
+    date: 2014-01-21
+    date_kind: effective
+    category: paywall
+    title: LogMeIn ends its free plan and gives people 7 days to pay
+    question: When did LogMeIn stop being free?
+    what_changed: >-
+      LogMeIn stopped offering LogMeIn Free on 21 January 2014, after 10 years of free remote
+      access to people's own computers. Anyone using it had 7 days from their next login to move
+      to a paid plan. Some were offered $49 for the first year, for 2 computers, and plans
+      normally started at $99 a year.
+    before: Free remote access
+    after: Paid plans from $99 a year, or $49 for the first year for some
+    user_impact: >-
+      People who used it to reach their computers from elsewhere had a week to pay or find
+      something else.
+    company_said: >-
+      LogMeIn said it was bringing its free and paid products together into a single paid one,
+      which it believed would be the best on the market.
+    severity: 3
+    status: in-force
+    related: [dashlane/free-plan-ends, lastpass/free-one-device-type]
+    sources:
+      - url: https://www.theregister.co.uk/2014/01/21/users_wail_as_logmein_drops_free_service/
+        publisher: The Register
+        kind: press
+        published: 2014-01-21
+        archive: https://web.archive.org/web/20140122053445/https://www.theregister.co.uk/2014/01/21/users_wail_as_logmein_drops_free_service/
+        quote: >-
+          After 10 years of providing a free service, LogMeIn today announced that it would
+          start charging people to use a new beefed-up version of its software.
+      - url: https://www.theregister.co.uk/2014/01/21/users_wail_as_logmein_drops_free_service/
+        publisher: The Register
+        kind: press
+        published: 2014-01-21
+        archive: https://web.archive.org/web/20140122053445/https://www.theregister.co.uk/2014/01/21/users_wail_as_logmein_drops_free_service/
+        quote: >-
+          LogMeIn customers will be told they have seven days from their next login to upgrade
+          to a paid version.
+      - url: https://techcrunch.com/2014/01/21/logmein-free/
+        publisher: TechCrunch
+        kind: press
+        published: 2014-01-21
+        archive: https://web.archive.org/web/20140122065243/https://techcrunch.com/2014/01/21/logmein-free/
+        quote: >-
+          existing users are being asked to sign up for a paid tier, which appears to begin at
+          $49/year for two computers
+      - url: https://www.engadget.com/2014/01/21/logmein-ignition-becomes-subscription-users-arent-happy
+        publisher: Engadget
+        kind: press
+        published: 2014-01-21
+        archive: https://web.archive.org/web/20150625230402/https://www.engadget.com/2014/01/21/logmein-ignition-becomes-subscription-users-arent-happy
+        quote: >-
+          The offer says $49/year, but the fine print says this is an introductory price that's
+          only good for the first year.
+      - url: https://thenextweb.com/news/logmein-discontinues-free-remote-access-product-gives-users-7-day-grace-period-upgrade
+        publisher: The Next Web
+        kind: press
+        published: 2014-01-21
+        archive: https://web.archive.org/web/20210622085343/https://thenextweb.com/news/logmein-discontinues-free-remote-access-product-gives-users-7-day-grace-period-upgrade
+        quote: >-
+          We will be unifying our portfolio of free and premium remote access products into a
+          single offering.
+      - url: https://thenextweb.com/news/logmein-discontinues-free-remote-access-product-gives-users-7-day-grace-period-upgrade
+        publisher: The Next Web
+        kind: press
+        published: 2014-01-21
+        archive: https://web.archive.org/web/20210622085343/https://thenextweb.com/news/logmein-discontinues-free-remote-access-product-gives-users-7-day-grace-period-upgrade
+        quote: >-
+          some users are being offered a $49-per-year introductory price for two computers,
+          everyone else will have to consider the current pricing scheme, which starts at $99
+          per year
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25

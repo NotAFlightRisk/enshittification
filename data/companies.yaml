@@ -457,3 +457,8 @@
   name: Zwift
   url: https://www.zwift.com
   wikipedia: https://en.wikipedia.org/wiki/Zwift
+
+- id: goto
+  name: GoTo
+  url: https://www.goto.com
+  wikipedia: https://en.wikipedia.org/wiki/GoTo_(US_company)
