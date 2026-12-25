@@ -1,0 +1,166 @@
+service: ccleaner
+name: CCleaner
+company: gen-digital
+url: https://www.ccleaner.com
+wikipedia: https://en.wikipedia.org/wiki/CCleaner
+
+changes:
+  - id: usage-tracking-2018
+    date: 2018-08-01
+    date_kind: reported
+    category: tracking
+    title: CCleaner 5.45 keeps reporting how you use it, and turns itself back on
+    question: What was wrong with CCleaner 5.45?
+    what_changed: >-
+      CCleaner 5.45 took the privacy settings out of the free version in 2018, and did more
+      tracking of how people used it. If you turned its Active Monitoring off, it came back on
+      at the next start. Closing the window only minimised it, so you had to end it in Task
+      Manager.
+    before: Privacy settings in the free version
+    after: No privacy settings, and monitoring that turns back on
+    user_impact: >-
+      People using the free version couldn't stop it reporting back without turning off its
+      startup item and ending it in Task Manager.
+    company_said: >-
+      Piriform, the Avast company behind CCleaner, said the data was completely anonymous, and
+      that it helped find bugs and see where to focus its time.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2018-08-05
+      what: >-
+        Piriform pulled version 5.45 and went back to 5.44. Version 5.46 brought the privacy
+        settings back on 30 August 2018, and let free users turn the usage data off.
+      sources:
+        - url: https://www.csoonline.com/article/3294784/avast-pulls-ccleaner-version-that-lacked-privacy-options-after-backlash.html
+          publisher: CSO
+          kind: press
+          published: 2018-08-05
+          archive: https://web.archive.org/web/20190725153254/https://www.csoonline.com/article/3294784/avast-pulls-ccleaner-version-that-lacked-privacy-options-after-backlash.html
+          quote: >-
+            went so far as to remove that version and revert back to the previous v5.44.
+        - url: https://www.ghacks.net/2018/08/30/ccleaner-5-46-ships-with-clearer-privacy-options/
+          publisher: Ghacks
+          kind: press
+          published: 2018-08-30
+          archive: https://web.archive.org/web/20190825122305/https://www.ghacks.net/2018/08/30/ccleaner-5-46-ships-with-clearer-privacy-options/
+          quote: >-
+            the Privacy options are once again included in the program. Even better, free users
+            can uncheck the option to send anonymous usage data.
+    related: [ccleaner/forced-update-2018, avast-antivirus/jumpshot-browsing-data]
+    sources:
+      - url: https://www.ghacks.net/2018/08/01/ccleaner-5-45-dont-install/
+        publisher: Ghacks
+        kind: press
+        published: 2018-08-01
+        archive: https://web.archive.org/web/20180801120153/https://www.ghacks.net/2018/08/01/ccleaner-5-45-dont-install/
+        quote: >-
+          It is nearly impossible to disable the monitoring part of CCleaner (Active
+          Monitoring), and there are not any privacy settings anymore in the free version of the
+          program.
+      - url: https://www.ghacks.net/2018/08/01/ccleaner-5-45-dont-install/
+        publisher: Ghacks
+        kind: press
+        published: 2018-08-01
+        archive: https://web.archive.org/web/20180801120153/https://www.ghacks.net/2018/08/01/ccleaner-5-45-dont-install/
+        quote: >-
+          you will notice that the monitoring turns itself on again on the next start.
+      - url: https://www.ghacks.net/2018/08/01/ccleaner-5-45-dont-install/
+        publisher: Ghacks
+        kind: press
+        published: 2018-08-01
+        archive: https://web.archive.org/web/20180801120153/https://www.ghacks.net/2018/08/01/ccleaner-5-45-dont-install/
+        quote: >-
+          since it is impossible to close CCleaner using interface controls, it reports back to
+          Piriform/Avast regularly.
+      - url: https://www.csoonline.com/article/3294784/avast-pulls-ccleaner-version-that-lacked-privacy-options-after-backlash.html
+        publisher: CSO
+        kind: press
+        published: 2018-08-05
+        archive: https://web.archive.org/web/20190725153254/https://www.csoonline.com/article/3294784/avast-pulls-ccleaner-version-that-lacked-privacy-options-after-backlash.html
+        quote: >-
+          clicking on the X to close the program would only minimize it; it required using Task
+          Manager to force the program to close.
+      - url: https://www.csoonline.com/article/3294784/avast-pulls-ccleaner-version-that-lacked-privacy-options-after-backlash.html
+        publisher: CSO
+        kind: press
+        published: 2018-08-05
+        archive: https://web.archive.org/web/20190725153254/https://www.csoonline.com/article/3294784/avast-pulls-ccleaner-version-that-lacked-privacy-options-after-backlash.html
+        quote: >-
+          "completely anonymous," and collecting it could help Piriform
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: forced-update-2018
+    date: 2018-09-17
+    date_kind: reported
+    category: tracking
+    title: CCleaner updates itself with updates turned off, and usage data goes back on
+    question: Why did CCleaner update itself?
+    what_changed: >-
+      CCleaner started updating some people to version 5.46 in September 2018, even if they'd
+      turned automatic updates off. The update also put their privacy settings back to the
+      default, which sent usage data to Piriform and Avast.
+    before: Your own update and privacy settings
+    after: Updated anyway, with usage data back on
+    user_impact: >-
+      People had to turn the usage data off again, and delete a scheduled task to stop CCleaner
+      updating itself.
+    company_said: >-
+      Piriform said it had updated some users to meet legal requirements and to give them more
+      control over their privacy settings.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2018-11-30
+      what: >-
+        Version 5.50 added an Updates menu, where people could turn the automatic installs off.
+        They were still on by default.
+      sources:
+        - url: https://www.ghacks.net/2018/11/30/ccleaner-5-50-with-new-options-to-control-program-updates/
+          publisher: Ghacks
+          kind: press
+          published: 2018-11-30
+          archive: https://web.archive.org/web/20181201122212/https://www.ghacks.net/2018/11/30/ccleaner-5-50-with-new-options-to-control-program-updates/
+          quote: >-
+            Options are provided to disable the notification or the automatic installation of
+            these updates.
+        - url: https://www.ghacks.net/2018/11/30/ccleaner-5-50-with-new-options-to-control-program-updates/
+          publisher: Ghacks
+          kind: press
+          published: 2018-11-30
+          archive: https://web.archive.org/web/20181201122212/https://www.ghacks.net/2018/11/30/ccleaner-5-50-with-new-options-to-control-program-updates/
+          quote: >-
+            Important updates are configured to download and install automatically.
+    related: [ccleaner/usage-tracking-2018]
+    sources:
+      - url: https://www.bleepingcomputer.com/news/software/ccleaner-disregarding-settings-and-forcing-update-to-latest-546-version/
+        publisher: Bleeping Computer
+        kind: press
+        published: 2018-09-17
+        archive: https://web.archive.org/web/20180918014608/https://www.bleepingcomputer.com/news/software/ccleaner-disregarding-settings-and-forcing-update-to-latest-546-version/
+        quote: >-
+          Piriform is forcing CCleaner to update to the latest 5.46 version even when users had
+          configured the program to not perform automatic updates.
+      - url: https://www.bleepingcomputer.com/news/software/ccleaner-disregarding-settings-and-forcing-update-to-latest-546-version/
+        publisher: Bleeping Computer
+        kind: press
+        published: 2018-09-17
+        archive: https://web.archive.org/web/20180918014608/https://www.bleepingcomputer.com/news/software/ccleaner-disregarding-settings-and-forcing-update-to-latest-546-version/
+        quote: >-
+          their privacy settings were reverted to default, which is to allow anonymous usage
+          data to be sent to Avast/Piriform.
+      - url: https://www.bleepingcomputer.com/news/software/ccleaner-disregarding-settings-and-forcing-update-to-latest-546-version/
+        publisher: Bleeping Computer
+        kind: press
+        published: 2018-09-17
+        archive: https://web.archive.org/web/20180918014608/https://www.bleepingcomputer.com/news/software/ccleaner-disregarding-settings-and-forcing-update-to-latest-546-version/
+        quote: >-
+          we have updated some users to this version to meet legal requirements and give users
+          more autonomy and transparency over their privacy settings.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
