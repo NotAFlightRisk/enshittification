@@ -1,0 +1,369 @@
+service: backblaze
+name: Backblaze
+company: backblaze
+url: https://www.backblaze.com
+wikipedia: https://en.wikipedia.org/wiki/Backblaze
+
+plans:
+  - id: computer-backup-us
+    name: Computer Backup
+    region: US
+    currency: USD
+    billing: month
+    since: '2008'
+    price: 5
+    source:
+      url: https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+      publisher: Backblaze
+      kind: primary
+      published: 2019-02-12
+      archive: https://web.archive.org/web/20210805093346/https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+      quote: >-
+        Since 2008, we have offered unlimited Computer Backup for $5 per month.
+
+  - id: computer-backup-annual-us
+    name: Computer Backup (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: '2008'
+    price: 50
+    source:
+      url: https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+      publisher: Backblaze
+      kind: primary
+      published: 2019-02-12
+      archive: https://web.archive.org/web/20210805093346/https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+      quote: >-
+        we are offering existing customers the ability to extend existing Computer Backup
+        licenses by one year for $50 per computer (the price of our original annual plan from
+        2008).
+
+changes:
+  - id: price-2019
+    date: 2019-02-12
+    date_kind: announced
+    effective: 2019-03-11
+    category: price-rise
+    title: Backblaze Computer Backup goes from $5 to $6 a month, its first rise
+    what_changed: >-
+      Backblaze said on 12 February 2019 that Computer Backup would go from $5 to $6 a month,
+      and from $50 to $60 a year. New purchases and renewals paid it from 11 March 2019, and
+      existing customers could buy one more year at $50 per computer first.
+    before: $5 a month, $50 a year
+    after: $6 a month, $60 a year
+    user_impact: >-
+      Computer Backup cost $1 more a month or $10 more a year, having stayed the same since
+      2008.
+    company_said: >-
+      Backblaze said it had enhanced the service in many ways and storage costs had gone up.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: computer-backup-us, from: 5, to: 6 }
+      - { plan: computer-backup-annual-us, from: 50, to: 60 }
+    sources:
+      - url: https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+        publisher: Backblaze
+        kind: primary
+        published: 2019-02-12
+        archive: https://web.archive.org/web/20210805093346/https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+        quote: >-
+          Effective for new purchases and renewals after March 11, 2019 at 5PM Pacific, our
+          prices will change to
+      - url: https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+        publisher: Backblaze
+        kind: primary
+        published: 2019-02-12
+        archive: https://web.archive.org/web/20210805093346/https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+        quote: >-
+          The short answer is that we have enhanced the service in many ways and storage costs
+          have gone up.
+      - url: https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+        publisher: Backblaze
+        kind: primary
+        published: 2019-02-12
+        archive: https://web.archive.org/web/20210805093346/https://www.backblaze.com/blog/backblaze-computer-backup-pricing-change/
+        quote: >-
+          we are offering existing customers the ability to extend existing Computer Backup
+          licenses by one year for $50 per computer
+      - url: https://9to5mac.com/2019/02/12/backblaze-backup-mac/
+        publisher: 9to5Mac
+        kind: press
+        published: 2019-02-12
+        archive: https://web.archive.org/web/20190213080716/https://9to5mac.com/2019/02/12/backblaze-backup-mac/
+        quote: >-
+          its month price will increase from $5 to $6, while its yearly price will go from $50
+          to $60
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2021
+    date: 2021-07-13
+    date_kind: announced
+    effective: 2021-08-16
+    category: price-rise
+    title: Backblaze Computer Backup goes from $6 to $7 a month and $60 to $70 a year
+    what_changed: >-
+      Backblaze said on 13 July 2021 that Computer Backup would go from $6 to $7 a month and
+      from $60 to $70 a year on 16 August. Customers could lock in the old price for one extra
+      year before then.
+    before: $6 a month, $60 a year
+    after: $7 a month, $70 a year
+    user_impact: >-
+      Computer Backup cost $1 more a month or $10 more a year.
+    company_said: >-
+      Backblaze put it down to a double digit growth in customer data storage, supply chain
+      costs and wanting to keep investing in the service.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: computer-backup-us, from: 6, to: 7 }
+      - { plan: computer-backup-annual-us, from: 60, to: 70 }
+    sources:
+      - url: https://www.backblaze.com/blog/subscription-changes-for-computer-backup/
+        publisher: Backblaze
+        kind: primary
+        published: 2021-07-13
+        archive: https://web.archive.org/web/20210713151707/https://www.backblaze.com/blog/subscription-changes-for-computer-backup/
+        quote: >-
+          effective August 16th, 2021 at 5 p.m. Pacific, the prices for the Backblaze Computer
+          Backup service are increasing.
+      - url: https://www.backblaze.com/blog/subscription-changes-for-computer-backup/
+        publisher: Backblaze
+        kind: primary
+        published: 2021-07-13
+        archive: https://web.archive.org/web/20210713151707/https://www.backblaze.com/blog/subscription-changes-for-computer-backup/
+        quote: >-
+          because of a double digit growth in customer data storage, significant increases in
+          supply chain costs, and our desire to continue investing in providing you with a great
+          service.
+      - url: https://www.backblaze.com/blog/subscription-changes-for-computer-backup/
+        publisher: Backblaze
+        kind: primary
+        published: 2021-07-13
+        archive: https://web.archive.org/web/20210713151707/https://www.backblaze.com/blog/subscription-changes-for-computer-backup/
+        quote: >-
+          lock in your existing Computer Backup pricing for one extra year beyond your current
+          subscription period.
+      - url: https://9to5mac.com/2021/07/13/backblaze-price-changes/
+        publisher: 9to5Mac
+        kind: press
+        published: 2021-07-13
+        archive: https://web.archive.org/web/20210713170035/https://9to5mac.com/2021/07/13/backblaze-price-changes/
+        quote: >-
+          The previous $6/month plan is increasing to $7/month, yearly is increasing from $60 to
+          $70
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2023
+    date: 2023-08-23
+    date_kind: announced
+    effective: 2023-10-03
+    category: price-rise
+    title: Backblaze Computer Backup goes from $7 to $9 a month and $70 to $99 a year
+    what_changed: >-
+      Backblaze said on 23 August 2023 that Computer Backup would go from $7 to $9 a month and
+      from $70 to $99 a year on 3 October. Keeping old and deleted files for a year, which had
+      cost $2 a month extra, became free if you turned it on. B2 storage went from $5 to $6 per
+      TB the same day.
+    before: $7 a month, $70 a year
+    after: $9 a month, $99 a year
+    user_impact: >-
+      Renewals cost $2 more a month or $29 more a year, less for anyone who'd already been
+      paying $2 a month for the longer version history.
+    company_said: >-
+      Backblaze said the average amount of data stored per user had grown tremendously, and it
+      needed to align its pricing with its costs.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: computer-backup-us, from: 7, to: 9 }
+      - { plan: computer-backup-annual-us, from: 70, to: 99 }
+    sources:
+      - url: https://www.backblaze.com/blog/2023-product-announcement/
+        publisher: Backblaze
+        kind: primary
+        published: 2023-08-23
+        archive: https://web.archive.org/web/20230823202517/https://www.backblaze.com/blog/2023-product-announcement/
+        quote: >-
+          Effective October 3, new purchases and renewals will be $9/month, $99/year, and $189
+          for two-year subscription plans
+      - url: https://www.backblaze.com/blog/2023-product-announcement/
+        publisher: Backblaze
+        kind: primary
+        published: 2023-08-23
+        archive: https://web.archive.org/web/20230823202517/https://www.backblaze.com/blog/2023-product-announcement/
+        quote: >-
+          all Computer Backup licenses may add One Year Extended Version History, previously a
+          $2 per month expense, for free.
+      - url: https://www.backblaze.com/blog/2023-product-announcement/
+        publisher: Backblaze
+        kind: primary
+        published: 2023-08-23
+        archive: https://web.archive.org/web/20230823202517/https://www.backblaze.com/blog/2023-product-announcement/
+        quote: >-
+          Effective October 3, 2023, we are increasing the monthly pay-as-you-go storage rate
+          from $5/TB to $6/TB.
+      - url: https://www.backblaze.com/blog/2023-product-announcement/
+        publisher: Backblaze
+        kind: primary
+        published: 2023-08-23
+        archive: https://web.archive.org/web/20230823202517/https://www.backblaze.com/blog/2023-product-announcement/
+        quote: >-
+          we need to align our pricing with our costs.
+      - url: https://tidbits.com/2023/08/25/backblaze-raises-prices-makes-extended-version-history-standard/
+        publisher: TidBITS
+        kind: press
+        published: 2023-08-25
+        archive: https://web.archive.org/web/20230905121940/https://tidbits.com/2023/08/25/backblaze-raises-prices-makes-extended-version-history-standard/
+        quote: >-
+          Today, Backblaze costs $7 per month, $70 per year, or $130 for a 2-year subscription.
+          As of 3 October 2023, prices for new purchases and renewals will increase to $9 per
+          month, $99 per year, or $189 for 2 years.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: synced-folders-dropped
+    date: 2025-09
+    date_kind: announced
+    category: removed-feature
+    title: Backblaze stops backing up Dropbox, OneDrive and other synced folders
+    question: When did Backblaze stop backing up Dropbox?
+    what_changed: >-
+      An update to Backblaze's backup app stopped it saving Dropbox, OneDrive and other
+      cloud-synced folders, in its release notes by September 2025. The change was only
+      published in the release notes, and Backblaze explained it in a blog post on 17 April
+      2026. By then it had added support for iCloud Drive and Google Drive, and said it was
+      exploring the same for others.
+    before: Local copies of synced files backed up
+    after: Dropbox, OneDrive and others left out
+    user_impact: >-
+      People who counted on Backblaze for a copy of their Dropbox or OneDrive folders could find
+      they no longer had one, and Tom's Hardware reported that some users had lost data.
+    company_said: >-
+      Backblaze said synced folders now hold placeholders that point to the cloud, and it left
+      them out rather than give customers a false sense of security.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.backblaze.com/computer-backup/docs/backup-client-release-notes-windows
+        publisher: Backblaze
+        kind: primary
+        published: 2025-09-17
+        archive: https://web.archive.org/web/20250917075403/https://www.backblaze.com/computer-backup/docs/backup-client-release-notes-windows
+        quote: >-
+          The Backup Client now excludes popular cloud storage providers from backup, including
+          both mount points and cache directories.
+      - url: https://www.backblaze.com/computer-backup/docs/backup-client-release-notes-mac
+        publisher: Backblaze
+        kind: primary
+        published: 2025-09-15
+        archive: https://web.archive.org/web/20250915091329/https://www.backblaze.com/computer-backup/docs/backup-client-release-notes-mac
+        quote: >-
+          These cloud-mounted folders are now detected and excluded to avoid performance issues,
+          excessive data usage, and restore complications.
+      - url: https://www.backblaze.com/blog/the-changing-landscape-of-cloud-sync-and-what-it-means-for-your-backup/
+        publisher: Backblaze
+        kind: primary
+        published: 2026-04-17
+        archive: https://web.archive.org/web/20261029155228/https://www.backblaze.com/blog/the-changing-landscape-of-cloud-sync-and-what-it-means-for-your-backup/
+        quote: >-
+          we made the decision to exclude folders managed this way rather than give customers a
+          false sense of security.
+      - url: https://www.backblaze.com/blog/the-changing-landscape-of-cloud-sync-and-what-it-means-for-your-backup/
+        publisher: Backblaze
+        kind: primary
+        published: 2026-04-17
+        archive: https://web.archive.org/web/20261029155228/https://www.backblaze.com/blog/the-changing-landscape-of-cloud-sync-and-what-it-means-for-your-backup/
+        quote: >-
+          We've successfully added support for iCloud Drive and Google Drive by working within
+          those platforms' models.
+      - url: https://www.backblaze.com/blog/the-changing-landscape-of-cloud-sync-and-what-it-means-for-your-backup/
+        publisher: Backblaze
+        kind: primary
+        published: 2026-04-17
+        archive: https://web.archive.org/web/20261029155228/https://www.backblaze.com/blog/the-changing-landscape-of-cloud-sync-and-what-it-means-for-your-backup/
+        quote: >-
+          Not long ago, when you installed Dropbox or OneDrive, those apps copied your files
+          directly onto your hard drive. They were real, local files. Backblaze would find them,
+          back them up
+      - url: https://www.tomshardware.com/software/cloud-storage/backblaze-redefines-unlimited-while-users-discover-its-not-backing-up-dropbox-and-onedrive-service-changes-could-signal-shift-away-from-home-backups
+        publisher: Tom's Hardware
+        kind: press
+        published: 2026-04-18
+        archive: https://web.archive.org/web/20260418110910/https://www.tomshardware.com/software/cloud-storage/backblaze-redefines-unlimited-while-users-discover-its-not-backing-up-dropbox-and-onedrive-service-changes-could-signal-shift-away-from-home-backups
+        quote: >-
+          The alteration was only published in the software's release notes , meaning that most
+          everyone was unaware of it. Some users were caught by surprise by tangible data loss
+      - url: https://mjtsai.com/blog/2025/12/19/backblaze-no-longer-backs-up-dropbox/
+        publisher: Michael Tsai
+        kind: press
+        published: 2025-12-19
+        archive: https://web.archive.org/web/20251223152831/https://mjtsai.com/blog/2025/12/19/backblaze-no-longer-backs-up-dropbox/
+        quote: >-
+          Working back through the Backblaze release notes, this change happened in 9.2.2.878.
+          The release notes page does not include release dates for software versions
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: b2-price-2026
+    date: 2026-03-17
+    date_kind: announced
+    effective: 2026-05-01
+    category: price-rise
+    title: Backblaze B2 storage goes from $6 to $6.95 per TB
+    what_changed: >-
+      Backblaze said on 17 March 2026 that B2 cloud storage would go from $6 to $6.95 per TB on
+      1 May. Standard API calls became free the same day, and committed contracts kept their
+      price until renewal.
+    before: $6 per TB
+    after: $6.95 per TB
+    user_impact: >-
+      Pay-as-you-go customers paid more for every TB they kept on B2, though API calls no longer
+      cost them anything.
+    company_said: >-
+      Backblaze said it continuously invests in capacity, durability, performance and security
+      to support demanding workloads, especially AI training.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/
+        publisher: Backblaze
+        kind: primary
+        published: 2026-03-17
+        archive: https://web.archive.org/web/20260317161115/https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/
+        quote: >-
+          Also effective May 1, we are updating pricing from $6/TB to $6.95/TB.
+      - url: https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/
+        publisher: Backblaze
+        kind: primary
+        published: 2026-03-17
+        archive: https://web.archive.org/web/20260317161115/https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/
+        quote: >-
+          Effective May 1, we’re making API calls free for all B2 Cloud Storage customers.
+      - url: https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/
+        publisher: Backblaze
+        kind: primary
+        published: 2026-03-17
+        archive: https://web.archive.org/web/20260317161115/https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/
+        quote: >-
+          we continuously invest in infrastructure capacity, durability, performance
+          improvements, security enhancements, and product innovation to support increasingly
+          demanding workloads, especially AI training
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
