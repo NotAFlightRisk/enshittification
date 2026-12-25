@@ -1,0 +1,319 @@
+service: t-mobile
+name: T-Mobile US
+company: t-mobile-us
+url: https://www.t-mobile.com
+wikipedia: https://en.wikipedia.org/wiki/T-Mobile_US
+
+changes:
+  - id: web-data-for-ads
+    date: 2021-04-26
+    date_kind: effective
+    category: tracking
+    title: T-Mobile shares people's web and app use with advertisers unless they opt out
+    question: Does T-Mobile sell my browsing data?
+    what_changed: >-
+      T-Mobile started using what people do on the web and in their apps for ads on 26 April
+      2021, and made it available to advertisers, unless they opted out. It was already the case
+      at Sprint, which T-Mobile owns, but only for people who had asked for it. Business
+      accounts and children's lines were left out.
+    before: Sprint customers could opt in
+    after: On by default, with an opt-out
+    user_impact: >-
+      People who missed the privacy policy update had their web and app use shared with
+      advertisers, though T-Mobile planned to hide who they were.
+    company_said: >-
+      T-Mobile said that many people had told it they preferred more relevant ads, so it was
+      making that the default.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [vizio/viewing-data-on-by-default, linkedin/microsoft-ad-data-sharing]
+    sources:
+      - url: https://www.macrumors.com/2021/03/09/t-mobile-ad-targeting-data-collection/
+        publisher: MacRumors
+        kind: press
+        published: 2021-03-09
+        archive: https://web.archive.org/web/20210309194036/https://www.macrumors.com/2021/03/09/t-mobile-ad-targeting-data-collection/
+        quote: >-
+          their web and mobile app data will be provided to advertisers starting on April 26
+          unless they specifically opt out.
+      - url: https://www.macrumors.com/2021/03/09/t-mobile-ad-targeting-data-collection/
+        publisher: MacRumors
+        kind: press
+        published: 2021-03-09
+        archive: https://web.archive.org/web/20210309194036/https://www.macrumors.com/2021/03/09/t-mobile-ad-targeting-data-collection/
+        quote: >-
+          Sprint previously had a similar data sharing partnership with advertisers, but it was
+          only for customers who specifically opted in. The new data sharing program will be the
+          default option, but it will not apply to business accounts or children's lines.
+      - url: https://www.howtogeek.com/717684/how-to-stop-t-mobile-from-selling-your-web-browsing-data-to-advertisers/
+        publisher: How-To Geek
+        kind: press
+        published: 2021-03-10
+        archive: https://web.archive.org/web/20210310140257/https://www.howtogeek.com/717684/how-to-stop-t-mobile-from-selling-your-web-browsing-data-to-advertisers/
+        quote: >-
+          T-Mobile will begin sharing your web browsing and mobile app data with advertisers
+          starting April 26, 2021.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: autopay-cards
+    date: 2023-07-25
+    date_kind: effective
+    category: price-rise
+    title: T-Mobile takes its $5 AutoPay discount off people who pay by credit card
+    question: Why did I lose T-Mobile's AutoPay discount?
+    what_changed: >-
+      T-Mobile stopped giving its AutoPay discount to people who pay by credit card, Apple Pay
+      or Google Pay on 25 July 2023. It's $5 a month for each line, and now needs a debit card
+      or a bank account. Some people set that up and then paid early by credit card, and in
+      October 2025 T-Mobile stopped that too.
+    before: $5 off a line with any card
+    after: $5 off a line with a debit card or bank account
+    user_impact: >-
+      People had to give T-Mobile a debit card or their bank details, or pay $5 more a line.
+      Some credit cards gave free phone insurance or money back for paying the bill with them,
+      so that went too.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [t-mobile/price-2024]
+    sources:
+      - url: https://9to5mac.com/2023/07/25/t-mobile-autopay-apple-pay-credit-cards/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-07-25
+        archive: https://web.archive.org/web/20230725203905/https://9to5mac.com/2023/07/25/t-mobile-autopay-apple-pay-credit-cards/
+        quote: >-
+          With this change, T-Mobile will no longer accept credit cards, Apple Pay, or Google
+          Pay for AutoPay.
+      - url: https://9to5mac.com/2023/07/25/t-mobile-autopay-apple-pay-credit-cards/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-07-25
+        archive: https://web.archive.org/web/20230725203905/https://9to5mac.com/2023/07/25/t-mobile-autopay-apple-pay-credit-cards/
+        quote: >-
+          if you want to secure the $5 per line discount for using AutoPay, you'll have to
+          update your payment method to use either a bank account transfer or a debit card.
+      - url: https://9to5mac.com/2023/07/25/t-mobile-autopay-apple-pay-credit-cards/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-07-25
+        archive: https://web.archive.org/web/20230725203905/https://9to5mac.com/2023/07/25/t-mobile-autopay-apple-pay-credit-cards/
+        quote: >-
+          Many credit cards offer phone insurance at no extra charge, so long as users pay their
+          phone bill every month with that credit card.
+      - url: https://www.androidauthority.com/t-mobile-autopay-credit-card-loophole-closed-3609886/
+        publisher: Android Authority
+        kind: press
+        published: 2025-10-24
+        archive: https://web.archive.org/web/20251024133257/https://www.androidauthority.com/t-mobile-autopay-credit-card-loophole-closed-3609886/
+        quote: >-
+          T-Mobile has closed an AutoPay loophole that allowed customers to claim discounts
+          while paying bills early using ineligible methods, such as credit cards.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2024
+    date: 2024-05-22
+    date_kind: announced
+    effective: 2024-06
+    category: price-rise
+    title: T-Mobile puts older plans up by $2 to $5 a line
+    what_changed: >-
+      T-Mobile said in May 2024 that it was putting some of its older plans up by $2 to $5 a
+      line each month from June. They seemed to include Simple Choice, ONE and Magenta plans.
+      People who joined on its first Price Lock deal, from 28 April 2022 to 17 January 2024,
+      were left alone.
+    before: The price they signed up at
+    after: $2 to $5 a line more each month
+    user_impact: >-
+      People who had kept the same plan for years paid more for it, unless they left.
+    company_said: >-
+      T-Mobile said it was responding to rising costs, and that it was the first time in nearly
+      a decade that it had changed some of these prices.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [t-mobile/price-2025, t-mobile/old-plans-closed]
+    sources:
+      - url: https://www.macrumors.com/2024/05/22/tmobile-raising-prices-of-some-older-plans/
+        publisher: MacRumors
+        kind: press
+        published: 2024-05-22
+        archive: https://web.archive.org/web/20240522180510/https://www.macrumors.com/2024/05/22/tmobile-raising-prices-of-some-older-plans/
+        quote: >-
+          it will be increasing the monthly prices of some of its older plans in the U.S. by $2
+          to $5 per line.
+      - url: https://www.macrumors.com/2024/05/22/tmobile-raising-prices-of-some-older-plans/
+        publisher: MacRumors
+        kind: press
+        published: 2024-05-22
+        archive: https://web.archive.org/web/20240522180510/https://www.macrumors.com/2024/05/22/tmobile-raising-prices-of-some-older-plans/
+        quote: >-
+          Affected plans appear to include certain T-Mobile ONE, Simple Choice, and Magenta
+          plans.
+      - url: https://www.macrumors.com/2024/05/22/tmobile-raising-prices-of-some-older-plans/
+        publisher: MacRumors
+        kind: press
+        published: 2024-05-22
+        archive: https://web.archive.org/web/20240522180510/https://www.macrumors.com/2024/05/22/tmobile-raising-prices-of-some-older-plans/
+        quote: >-
+          We're adjusting prices to respond to rising costs
+      - url: https://www.androidauthority.com/t-mobile-price-lock-response-3451281/
+        publisher: Android Authority
+        kind: press
+        published: 2024-06-13
+        archive: https://web.archive.org/web/20240613164729/https://www.androidauthority.com/t-mobile-price-lock-response-3451281/
+        quote: >-
+          Price Lock subscribers who activated a qualifying plan between April 28, 2022, and
+          January 17, 2024, will not be affected by the latest price increase.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: price-2025
+    date: 2025-04-02
+    date_kind: effective
+    category: price-rise
+    title: T-Mobile puts more of its older plans up by $5 a line
+    what_changed: >-
+      T-Mobile put more of its older plans up by $5 a line each month on 2 April 2025. It went
+      to people who had missed the 2024 rise, and some on Magenta and ONE plans were among them.
+      T-Mobile wouldn't list the plans, so people found out by text.
+    before: The price they signed up at
+    after: $5 a line more each month
+    user_impact: >-
+      People on older plans that had missed the first rise paid $5 more a line, or switched plan
+      or left.
+    company_said: >-
+      T-Mobile said it wasn't a new rise, but the end of the changes it had started the year
+      before.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [t-mobile/price-2024, t-mobile/old-plans-closed]
+    sources:
+      - url: https://www.androidauthority.com/t-mobile-price-hike-april-3534779/
+        publisher: Android Authority
+        kind: press
+        published: 2025-03-13
+        archive: https://web.archive.org/web/20250313183427/https://www.androidauthority.com/t-mobile-price-hike-april-3534779/
+        quote: >-
+          T-Mobile has updated its website with news of a $5 increase set to take effect on
+          April 2.
+      - url: https://www.androidauthority.com/t-mobile-price-hike-april-3534779/
+        publisher: Android Authority
+        kind: press
+        published: 2025-03-13
+        archive: https://web.archive.org/web/20250313183427/https://www.androidauthority.com/t-mobile-price-hike-april-3534779/
+        quote: >-
+          this isn't a new price increase but is essentially a wrap-up on adjustments that were
+          started last year on some of the older rate plans.
+      - url: https://9to5mac.com/2025/03/13/t-mobile-price-increases-legacy/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-03-13
+        archive: https://web.archive.org/web/20250313200622/https://9to5mac.com/2025/03/13/t-mobile-price-increases-legacy/
+        quote: >-
+          Starting on 4/2/2025, your phone plan will increase by $5 per line per month.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: old-plans-closed
+    date: 2026-07-13
+    date_kind: effective
+    category: price-rise
+    title: T-Mobile closes 1,100 older plans and moves people to ones that can cost more
+    question: Why did T-Mobile change my plan?
+    what_changed: >-
+      T-Mobile started moving people off its older plans in July 2026, including Simple Choice,
+      ONE and Magenta, and onto its newer Experience ones. It closed over 1,100 plan codes, and
+      nobody got to choose their new plan. Prices went up by as much as $6 a line, though
+      T-Mobile said nearly half of people wouldn't pay more.
+    before: Keep your old plan for as long as you like
+    after: A newer plan, for up to $6 a line more
+    user_impact: >-
+      People lost plans they'd kept for years. ONE's $10 off for lines that used under 2GB ended
+      too, and some people said their free lines had gone, which took bills of about $50 to over
+      $300.
+    company_said: >-
+      T-Mobile said that some of the plans were nearly 15 years old, and that people would keep
+      their benefits and get a 5-year price guarantee.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [t-mobile/price-2024, t-mobile/price-2025]
+    sources:
+      - url: https://9to5google.com/2026/06/29/t-mobile-legacy-plans-changes-price-hikes/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-06-29
+        archive: https://web.archive.org/web/20260630072027/https://9to5google.com/2026/06/29/t-mobile-legacy-plans-changes-price-hikes/
+        quote: >-
+          “nearly half” of customers won’t see a price hike, but “those who do” will see jumps
+          of up to $6 per line.
+      - url: https://9to5google.com/2026/06/29/t-mobile-legacy-plans-changes-price-hikes/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-06-29
+        archive: https://web.archive.org/web/20260630072027/https://9to5google.com/2026/06/29/t-mobile-legacy-plans-changes-price-hikes/
+        quote: >-
+          We're retiring our oldest plans, some of which were built nearly 15 years ago
+      - url: https://www.androidauthority.com/t-mobile-forced-plan-migration-details-3683209/
+        publisher: Android Authority
+        kind: press
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260701150919/https://www.androidauthority.com/t-mobile-forced-plan-migration-details-3683209/
+        quote: >-
+          Customers cannot voluntarily choose their new plan or pricing sub-tiers, and changes
+          will automatically appear on billing cycles starting mid-July.
+      - url: https://www.fierce-network.com/wireless/t-mobiles-5g-plan-refresh-triggers-customer-backlash
+        publisher: Fierce Network
+        kind: press
+        published: 2026-07-14
+        archive: https://web.archive.org/web/20260715233657/https://www.fierce-network.com/wireless/t-mobiles-5g-plan-refresh-triggers-customer-backlash
+        quote: >-
+          their monthly phone and home internet rates may be going up as much as $6 per line
+          starting on July 13.
+      - url: https://www.androidauthority.com/t-mobile-wiping-out-free-lines-3688216/
+        publisher: Android Authority
+        kind: press
+        published: 2026-07-16
+        archive: https://web.archive.org/web/20260716170906/https://www.androidauthority.com/t-mobile-wiping-out-free-lines-3688216/
+        quote: >-
+          Some customers paying about $50 a month for plans that included multiple free lines
+          were suddenly getting bills of more than $300
+      - url: https://www.androidauthority.com/t-mobile-retires-old-plans-forces-migration-3682298/
+        publisher: Android Authority
+        kind: press
+        published: 2026-06-29
+        archive: https://web.archive.org/web/20260701004824/https://www.androidauthority.com/t-mobile-retires-old-plans-forces-migration-3682298/
+        quote: >-
+          1,100 legacy billing codes
+      - url: https://www.androidauthority.com/t-mobile-forced-plan-migration-details-3683209/
+        publisher: Android Authority
+        kind: press
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260701150919/https://www.androidauthority.com/t-mobile-forced-plan-migration-details-3683209/
+        quote: >-
+          It even ended the KickBack program
+      - url: https://9to5google.com/2026/06/29/t-mobile-legacy-plans-changes-price-hikes/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-06-29
+        archive: https://web.archive.org/web/20260630072027/https://9to5google.com/2026/06/29/t-mobile-legacy-plans-changes-price-hikes/
+        quote: >-
+          a “Kickback” promo that would give customers a $10 refund if they used under 2GB of
+          data in a billing cycle.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
