@@ -467,3 +467,8 @@
   name: T-Mobile US
   url: https://www.t-mobile.com
   wikipedia: https://en.wikipedia.org/wiki/T-Mobile_US
+
+- id: verizon
+  name: Verizon
+  url: https://www.verizon.com
+  wikipedia: https://en.wikipedia.org/wiki/Verizon
