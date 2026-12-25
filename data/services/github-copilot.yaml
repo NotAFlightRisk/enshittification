@@ -1,0 +1,375 @@
+service: github-copilot
+name: GitHub Copilot
+company: microsoft
+url: https://github.com/features/copilot
+wikipedia: https://en.wikipedia.org/wiki/GitHub_Copilot
+
+changes:
+  - id: premium-request-caps
+    date: 2025-06-18
+    date_kind: effective
+    category: paywall
+    title: GitHub Copilot caps its premium AI models at 300 requests a month on Pro
+    question: When did GitHub Copilot add premium request limits?
+    what_changed: >-
+      GitHub started enforcing monthly caps on Copilot's premium AI models, like Claude and
+      Gemini, on 18 June 2025. Copilot Pro got 300 premium requests a month, and more cost from
+      $0.04 each. Until then paid plans could use those models without a cap. Chat with the base
+      models, GPT-4.1 and GPT-4o, stayed unlimited.
+    before: Unlimited use of premium models on paid plans
+    after: 300 premium requests a month on Pro, then from $0.04 each
+    user_impact: >-
+      Pro subscribers who used the premium models heavily had to pay per request, or fall back
+      to a base model once they ran out.
+    severity: 1
+    status: in-force
+    related: [github-copilot/usage-based-billing, claude/weekly-limits]
+    sources:
+      - url: https://github.blog/changelog/2025-06-18-update-to-github-copilot-consumptive-billing-experience/
+        publisher: GitHub
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250618205036/https://github.blog/changelog/2025-06-18-update-to-github-copilot-consumptive-billing-experience/
+        quote: >-
+          Monthly premium request allowances for paid GitHub Copilot users are now in effect.
+      - url: https://github.blog/changelog/2025-06-18-update-to-github-copilot-consumptive-billing-experience/
+        publisher: GitHub
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20250618205036/https://github.blog/changelog/2025-06-18-update-to-github-copilot-consumptive-billing-experience/
+        quote: >-
+          All paid plans include unlimited use of GPT-4.1 and GPT-4o for agent mode and chat
+          interactions
+      - url: https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        publisher: GitHub
+        kind: primary
+        published: 2025-04-04
+        archive: https://web.archive.org/web/20250404165414/https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        quote: >-
+          Customers with Copilot Pro will receive 300 monthly premium requests, beginning on May
+          5, 2025.
+      - url: https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        publisher: GitHub
+        kind: primary
+        published: 2025-04-04
+        archive: https://web.archive.org/web/20250404165414/https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        quote: >-
+          we're making Anthropic Claude 3.5, 3.7 Sonnet, 3.7 Sonnet Thinking, Google Gemini 2.0
+          Flash, and OpenAI o3-mini generally available via premium requests
+      - url: https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        publisher: GitHub
+        kind: primary
+        published: 2025-04-04
+        archive: https://web.archive.org/web/20250404165414/https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        quote: >-
+          Until then, use of these premium models is unlimited.
+      - url: https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        publisher: GitHub
+        kind: primary
+        published: 2025-04-04
+        archive: https://web.archive.org/web/20250404165414/https://github.blog/news-insights/product-news/github-copilot-agent-mode-activated/
+        quote: >-
+          Additional premium requests start at $0.04 per request.
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: student-models-cut
+    date: 2026-03-12
+    date_kind: effective
+    category: removed-feature
+    title: GitHub stops students picking Claude Opus, Sonnet and GPT-5.4 in Copilot's free plan
+    what_changed: >-
+      GitHub put students on a new Copilot Student plan on 12 March 2026, and they could no
+      longer pick GPT-5.4, Claude Opus or Claude Sonnet. Auto mode, which picks the model for
+      you, still used models from OpenAI, Anthropic and Google. Copilot stayed free for them,
+      with the same monthly premium request allowance.
+    before: Students could pick any of the models
+    after: No GPT-5.4, Claude Opus or Claude Sonnet to pick
+    user_impact: >-
+      Students who wanted to choose one of those models had to pay for Pro or Pro+.
+    company_said: >-
+      GitHub said it made the change to keep Copilot free and accessible for millions of
+      students.
+    severity: 1
+    status: in-force
+    related: [github-copilot/opus-leaves-pro]
+    sources:
+      - url: https://github.com/orgs/community/discussions/189268
+        publisher: GitHub
+        kind: primary
+        published: 2026-03-12
+        archive: https://web.archive.org/web/20260312162614/https://github.com/orgs/community/discussions/189268
+        quote: >-
+          some premium models, including GPT-5.4, and Claude Opus and Sonnet models, will no
+          longer be available for self-selection under the GitHub Copilot Student Plan.
+      - url: https://github.com/orgs/community/discussions/189268
+        publisher: GitHub
+        kind: primary
+        published: 2026-03-12
+        archive: https://web.archive.org/web/20260312162614/https://github.com/orgs/community/discussions/189268
+        quote: >-
+          through Auto mode, you'll continue to have access to a powerful set of models from
+          providers such as OpenAI, Anthropic, and Google.
+      - url: https://www.theregister.com/2026/03/13/microsoft_github_removes_models_student_plan/
+        publisher: The Register
+        kind: press
+        published: 2026-03-13
+        archive: https://web.archive.org/web/20260313193558/https://www.theregister.com/2026/03/13/microsoft_github_removes_models_student_plan/
+        quote: >-
+          GitHub is dialing back on expenses by removing several costly premium models from its
+          free GitHub Copilot Student plan.
+      - url: https://www.theregister.com/2026/03/13/microsoft_github_removes_models_student_plan/
+        publisher: The Register
+        kind: press
+        published: 2026-03-13
+        archive: https://web.archive.org/web/20260313193558/https://www.theregister.com/2026/03/13/microsoft_github_removes_models_student_plan/
+        quote: >-
+          We've now added the option so folks can upgrade from your GitHub Copilot Student plan
+          to a paid GitHub Copilot Pro or GitHub Copilot Pro+ plan
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: opus-leaves-pro
+    date: 2026-04-20
+    date_kind: effective
+    category: removed-feature
+    title: GitHub Copilot takes Claude Opus out of its Pro plan and tightens usage limits
+    question: Why is Claude Opus gone from GitHub Copilot Pro?
+    what_changed: >-
+      GitHub took Claude Opus out of Copilot Pro on 20 April 2026, leaving only Opus 4.7, on
+      Pro+ at $39 a month. It tightened the usage limits on both plans as well, and said Pro+
+      had more than 5 times the limits of Pro. New sign-ups for Pro, Pro+ and the Student plan
+      were paused too, and started reopening on 17 June.
+    before: Claude Opus models included in Pro at $10 a month
+    after: Opus 4.7 only in Pro+ at $39 a month
+    user_impact: >-
+      Pro subscribers lost Opus unless they paid nearly 4 times as much, though anyone who
+      cancelled could ask for a refund until 20 May.
+    company_said: >-
+      GitHub said that long-running agent sessions were using far more resources than its plans
+      were built for, and that the changes were needed to keep the service reliable for existing
+      customers.
+    severity: 2
+    status: in-force
+    related: [github-copilot/usage-based-billing, gemini/ai-plus-loses-pro]
+    sources:
+      - url: https://github.blog/changelog/2026-04-20-changes-to-github-copilot-plans-for-individuals/
+        publisher: GitHub
+        kind: primary
+        published: 2026-04-20
+        archive: https://web.archive.org/web/20260420183050/https://github.blog/changelog/2026-04-20-changes-to-github-copilot-plans-for-individuals/
+        quote: >-
+          Opus models are no longer available on Copilot Pro. Opus 4.7 remains available on
+          Pro+.
+      - url: https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/
+        publisher: GitHub
+        kind: primary
+        published: 2026-04-20
+        archive: https://web.archive.org/web/20260420183929/https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/
+        quote: >-
+          We are tightening usage limits for individual plans . Pro+ plans offer more than 5X
+          the limits of Pro.
+      - url: https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/
+        publisher: GitHub
+        kind: primary
+        published: 2026-04-20
+        archive: https://web.archive.org/web/20260420183929/https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/
+        quote: >-
+          Please reach out to GitHub support between April 20 and May 20 for a refund.
+      - url: https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/
+        publisher: GitHub
+        kind: primary
+        published: 2026-04-20
+        archive: https://web.archive.org/web/20260420183929/https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/
+        quote: >-
+          Long-running, parallelized sessions now regularly consume far more resources than the
+          original plan structure was built to support.
+      - url: https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+        publisher: GitHub
+        kind: primary
+        published: 2026-04-27
+        archive: https://web.archive.org/web/20260501003850/https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+        quote: >-
+          Copilot Pro remains $10/month, Pro+ remains $39/month
+      - url: https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/
+        publisher: GitHub
+        kind: primary
+        published: 2026-06-17
+        archive: https://web.archive.org/web/20260617201734/https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/
+        quote: >-
+          We're reopening sign-ups for GitHub Copilot Student, Pro, Pro+, and Max plans
+          gradually over the next couple of weeks
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: ai-training
+    date: 2026-04-24
+    date_kind: effective
+    category: ai
+    title: GitHub uses people's Copilot chats and code to train its AI unless they opt out
+    question: When did GitHub start training AI on Copilot data?
+    what_changed: >-
+      From 24 April 2026, GitHub uses Copilot Free, Pro and Pro+ users' prompts, code and
+      answers to train its AI unless they opt out. That can include code from private
+      repositories while Copilot's being used in them. Business, Enterprise and student accounts
+      were left out.
+    before: Not used to train its AI models
+    after: Used to train its AI models unless you opt out
+    user_impact: >-
+      Anyone on those plans who didn't want their code used had to turn the setting off, unless
+      they'd already opted out of GitHub collecting it.
+    company_said: >-
+      GitHub said that the data would help its models understand how developers work and make
+      suggestions that are more accurate and secure.
+    severity: 1
+    status: in-force
+    related: [linkedin/ai-training-default, twitch/ai-training-default]
+    sources:
+      - url: https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+        publisher: GitHub
+        kind: primary
+        published: 2026-03-25
+        archive: https://web.archive.org/web/20260325190751/https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+        quote: >-
+          From April 24 onward, interaction data-specifically inputs, outputs, code snippets,
+          and associated context-from Copilot Free, Pro, and Pro+ users will be used to train
+          and improve our AI models unless they opt out.
+      - url: https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+        publisher: GitHub
+        kind: primary
+        published: 2026-03-25
+        archive: https://web.archive.org/web/20260325190751/https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+        quote: >-
+          Copilot does process code from private repositories when you are actively using
+          Copilot. This interaction data is required to run the service and could be used for
+          model training unless you opt out.
+      - url: https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+        publisher: GitHub
+        kind: primary
+        published: 2026-03-25
+        archive: https://web.archive.org/web/20260325190751/https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+        quote: >-
+          If you previously opted out of the setting allowing GitHub to collect this data for
+          product improvements, your preference has been retained
+      - url: https://www.theregister.com/2026/03/26/github_ai_training_policy_changes/
+        publisher: The Register
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260326003236/https://www.theregister.com/2026/03/26/github_ai_training_policy_changes/
+        quote: >-
+          Copilot Business and Copilot Enterprise users are exempt thanks to the terms of their
+          contracts. Students and teachers who access Copilot will also be spared.
+      - url: https://www.theregister.com/2026/03/26/github_ai_training_policy_changes/
+        publisher: The Register
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260326003236/https://www.theregister.com/2026/03/26/github_ai_training_policy_changes/
+        quote: >-
+          GitHub hits CTRL-Z, decides it will train its AI with user data after all
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
+
+  - id: usage-based-billing
+    date: 2026-06-01
+    date_kind: effective
+    category: paywall
+    title: GitHub Copilot ends unlimited chat and charges by the token
+    question: When did GitHub Copilot switch to usage-based billing?
+    what_changed: >-
+      GitHub Copilot moved to usage-based billing on 1 June 2026, so chat and agents draw on a
+      monthly allowance of AI credits based on how many tokens they use. Paid plans had included
+      unlimited chat with a few base models, even after the month's premium requests had run
+      out. The prices stayed the same, with $15 of usage included in Pro at $10 a month. Code
+      completions stayed unlimited.
+    before: Unlimited chat with base models, 300 premium requests a month on Pro
+    after: $15 of usage a month on Pro, then pay for more or wait
+    user_impact: >-
+      Paid subscribers who used up their credits couldn't drop to a cheaper model for free
+      anymore. They had to pay for more or wait for the next month.
+    company_said: >-
+      GitHub said it had been absorbing much of the rising cost of long agent sessions, and that
+      charging the same for those as for a quick chat was no longer sustainable.
+    severity: 2
+    status: in-force
+    related: [github-copilot/premium-request-caps, github-copilot/opus-leaves-pro]
+    sources:
+      - url: https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+        publisher: GitHub
+        kind: primary
+        published: 2026-04-27
+        archive: https://web.archive.org/web/20260501003850/https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+        quote: >-
+          Fallback experiences will no longer be available. Today, users who exhaust PRUs may
+          fall back to a lower-cost model and continue working.
+      - url: https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+        publisher: GitHub
+        kind: primary
+        published: 2026-04-27
+        archive: https://web.archive.org/web/20260501003850/https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+        quote: >-
+          GitHub has absorbed much of the escalating inference cost behind that usage, but the
+          current premium request model is no longer sustainable.
+      - url: https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/
+        publisher: GitHub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20260602052813/https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/
+        quote: >-
+          As of June 1, all Copilot plans bill based on GitHub AI Credits consumed.
+      - url: https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals
+        publisher: GitHub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20260601021600/https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals
+        quote: >-
+          Copilot features that use AI models consume AI credits, such as: Copilot Chat Copilot
+          CLI Copilot cloud agent
+      - url: https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals
+        publisher: GitHub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20260601021600/https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals
+        quote: >-
+          Wait until the next monthly cycle when your included usage resets
+      - url: https://docs.github.com/en/copilot/concepts/billing/copilot-requests
+        publisher: GitHub
+        kind: primary
+        published: 2026-03-31
+        archive: https://web.archive.org/web/20260331231744/https://docs.github.com/en/copilot/concepts/billing/copilot-requests
+        quote: >-
+          you get unlimited inline suggestions and unlimited chat interactions using the
+          included models (GPT-5 mini, GPT-4.1 and GPT-4o).
+      - url: https://github.blog/news-insights/company-news/github-copilot-individual-plans-introducing-flex-allotments-in-pro-and-pro-and-a-new-max-plan/
+        publisher: GitHub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20260601110410/https://github.blog/news-insights/company-news/github-copilot-individual-plans-introducing-flex-allotments-in-pro-and-pro-and-a-new-max-plan/
+        quote: >-
+          Pro $10/month $10 $5 $15
+      - url: https://github.blog/news-insights/company-news/github-copilot-individual-plans-introducing-flex-allotments-in-pro-and-pro-and-a-new-max-plan/
+        publisher: GitHub
+        kind: primary
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20260601110410/https://github.blog/news-insights/company-news/github-copilot-individual-plans-introducing-flex-allotments-in-pro-and-pro-and-a-new-max-plan/
+        quote: >-
+          Code completions and next edit suggestions remain unlimited on paid plans and don't
+          consume credits.
+      - url: https://www.pcworld.com/article/3125621/github-copilots-price-shakeup-could-signal-the-end-of-cheap-ai-coding.html
+        publisher: PCWorld
+        kind: press
+        published: 2026-04-27
+        archive: https://web.archive.org/web/20260429030124/https://www.pcworld.com/article/3125621/github-copilots-price-shakeup-could-signal-the-end-of-cheap-ai-coding.html
+        quote: >-
+          the end of de facto flat-rate AI pricing for GitHub users
+    added: 2026-12-25
+    updated: 2026-12-25
+    sources_checked: 2026-12-25
+    status_checked: 2026-12-25
