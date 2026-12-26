@@ -87,9 +87,9 @@ changes:
     title: Yahoo Mail cuts free storage from 1TB to 20GB
     what_changed: >-
       Lowyat.NET reported on 30 June 2025 that Yahoo was cutting free Yahoo Mail storage from 1TB to
-      20GB. It rolled out at different times by region, Yahoo Mail Plus went from 5TB to 200GB, more
-      space cost $1.99 a month for 100 GB or $9.99 for 1 TB, and Fox News reported a user being
-      given a 27 August 2025 deadline.
+      20GB. It rolled out at different times by region, with 15 GB in the UK. Yahoo Mail Plus went from
+      5TB to 200GB, more space cost $1.99 a month for 100 GB or $9.99 for 1 TB, and Fox News reported
+      a user being given a 27 August 2025 deadline.
     before: 1TB of free storage
     after: 20 GB of free storage
     user_impact: >-
@@ -157,7 +157,115 @@ changes:
         quote: >-
           Yahoo Mail currently includes 20 GB of free storage with every account, perfect for everyday
           use. If you need more space, you can choose to upgrade your storage to one of the new plans
+      - url: https://uk.help.yahoo.com/kb/SLN37214.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2026-03-01
+        archive: https://web.archive.org/web/20260301105307/https://uk.help.yahoo.com/kb/SLN37214.html
+        quote: >-
+          The new storage for standard Yahoo Mail will be 15 GB of free storage with every account,
+          perfect for everyday use.
     added: 2026-11-22
-    updated: 2026-12-01
+    updated: 2026-12-26
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-26
+
+  - id: free-storage-3gb
+    date: 2026-11-18
+    date_kind: reported
+    category: paywall
+    title: Yahoo Mail cuts free storage from 20GB to 3GB in Malaysia and the Philippines
+    question: When did Yahoo Mail cut free storage to 3GB?
+    what_changed: >-
+      Lowyat.NET reported on 18 November 2026 that Yahoo was cutting free Yahoo Mail storage again,
+      from 20GB to 3GB, and rolling it out gradually. By December 2026 Yahoo's help pages for
+      Malaysia and the Philippines said 3 GB, and so did its Thai one, while the US one still said
+      20 GB. More space in the Philippines costs ₱69 a month for 50 GB, ₱150 for 100 GB or ₱269 for
+      500 GB.
+    before: 20 GB of free storage
+    after: 3 GB of free storage
+    user_impact: >-
+      Free users there with more than 3 GB of mail have to delete some or pay, and emails sent to them
+      while their mailbox is full are lost.
+    company_said: >-
+      Yahoo said 3 GB was "perfect for everyday use".
+    severity: 2
+    status: in-force
+    regions: [MY, PH]
+    related: [yahoo-mail/free-storage-cut]
+    sources:
+      - url: https://ph.help.yahoo.com/kb/SLN37214.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2026-12-26
+        archive: https://web.archive.org/web/20261226185024/https://ph.help.yahoo.com/kb/SLN37214.html
+        quote: >-
+          The new storage for standard Yahoo Mail will be 3 GB of free storage with every account,
+          perfect for everyday use.
+      - url: https://my.help.yahoo.com/kb/SLN37214.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2026-12-26
+        archive: https://web.archive.org/web/20261226185109/https://my.help.yahoo.com/kb/SLN37214.html
+        quote: >-
+          The new storage for standard Yahoo Mail will be 3 GB of free storage with every account,
+          perfect for everyday use.
+      - url: https://th.help.yahoo.com/kb/SLN37214.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2026-12-26
+        archive: https://web.archive.org/web/20261226185046/https://th.help.yahoo.com/kb/SLN37214.html
+        quote: >-
+          The new storage for standard Yahoo Mail will be 3 GB of free storage with every account,
+          perfect for everyday use.
+      - url: https://ph.help.yahoo.com/kb/SLN37214.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2026-12-26
+        archive: https://web.archive.org/web/20261226185024/https://ph.help.yahoo.com/kb/SLN37214.html
+        quote: >-
+          Emails sent to you while your mailbox is full are not stored and can't be recovered.
+      - url: https://www.lowyat.net/2026/409972/yahoo-mail-cut-free-storage-down-to-3gb/
+        publisher: Lowyat.NET
+        kind: press
+        published: 2026-11-18
+        archive: https://web.archive.org/web/20261118114708/https://www.lowyat.net/2026/409972/yahoo-mail-cut-free-storage-down-to-3gb/
+        quote: >-
+          the allowance will drop to just 3GB, a significant reduction from the previous 20GB limit.
+      - url: https://www.lowyat.net/2026/409972/yahoo-mail-cut-free-storage-down-to-3gb/
+        publisher: Lowyat.NET
+        kind: press
+        published: 2026-11-18
+        archive: https://web.archive.org/web/20261118114708/https://www.lowyat.net/2026/409972/yahoo-mail-cut-free-storage-down-to-3gb/
+        quote: >-
+          The latest change appears to be rolling out gradually, with only some users reporting that
+          their storage allowance has been reduced so far.
+      - url: https://radar.ph/yahoo-cuts-free-email-storage-to-3-gb/
+        publisher: Radar
+        kind: press
+        published: 2026-11-20
+        archive: https://web.archive.org/web/20261226185130/https://radar.ph/yahoo-cuts-free-email-storage-to-3-gb/
+        quote: >-
+          Yahoo Mail users in the Philippines are being given less room to keep their emails for free,
+          with the platform reducing its standard storage allowance to just 3 gigabytes (GB) from 20
+          GB.
+      - url: https://radar.ph/yahoo-cuts-free-email-storage-to-3-gb/
+        publisher: Radar
+        kind: press
+        published: 2026-11-20
+        archive: https://web.archive.org/web/20261226185130/https://radar.ph/yahoo-cuts-free-email-storage-to-3-gb/
+        quote: >-
+          Yahoo’s paid storage plans in the Philippines start at ₱69 per month for 50 GB, while a 100
+          GB plan costs ₱150 monthly and a 500 GB option is priced at ₱269 per month.
+      - url: https://help.yahoo.com/kb/SLN37064.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2026-12-26
+        archive: https://web.archive.org/web/20261226185239/https://help.yahoo.com/kb/SLN37064.html
+        quote: >-
+          Yahoo Mail currently includes 20 GB of free storage with every account, perfect for everyday
+          use.
+    added: 2026-12-26
+    updated: 2026-12-26
+    sources_checked: 2026-12-26
+    status_checked: 2026-12-26
