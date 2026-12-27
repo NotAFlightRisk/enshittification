@@ -1,0 +1,262 @@
+service: uber
+name: Uber
+company: uber
+url: https://www.uber.com
+wikipedia: https://en.wikipedia.org/wiki/Uber
+
+changes:
+  - id: after-trip-tracking
+    date: 2016-11-28
+    date_kind: reported
+    category: tracking
+    title: Uber asks to track riders for 5 minutes after a trip ends
+    question: Does Uber track you after your ride?
+    what_changed: >-
+      Uber's app update in November 2016 asked for riders' location all the time, and not only while
+      they had the app open. Uber said it would use it from the moment they asked for a ride until 5
+      minutes after they were dropped off.
+    before: Location only while the app was open
+    after: Location in the background, up to 5 minutes after drop-off
+    user_impact: >-
+      Riders had to pick between always and never. Picking never meant typing in each pick-up and
+      drop-off by hand.
+    company_said: >-
+      Uber said it needed the data to improve pick-ups and drop-offs, and to spot riders crossing
+      the street straight after one.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2017-08-29
+      what: >-
+        Uber said it was ending the tracking after trips. It said it had never started on iPhones,
+        and it had already suspended it on Android.
+      sources:
+        - url: https://techcrunch.com/2017/08/29/uber-to-end-controversial-post-trip-tracking-as-part-of-privacy-drive/
+          publisher: TechCrunch
+          kind: press
+          published: 2017-08-29
+          archive: https://web.archive.org/web/20170829113159/https://techcrunch.com/2017/08/29/uber-to-end-controversial-post-trip-tracking-as-part-of-privacy-drive/
+          quote: >-
+            According to Reuters, Uber said it never actually began post-trip tracking for iPhone
+            users, and suspended the feature for Android users.
+    sources:
+      - url: https://techcrunch.com/2016/11/28/uber-background-location-data-collection/
+        publisher: TechCrunch
+        kind: press
+        published: 2016-11-28
+        archive: https://web.archive.org/web/20161129113204/https://techcrunch.com/2016/11/28/uber-background-location-data-collection/
+        quote: >-
+          Specifically, Uber wants access to a rider’s location from the moment she requests a ride
+          until five minutes after the driver drops her off, even if the app is not in the
+          foreground of her phone.
+      - url: https://techcrunch.com/2017/08/29/uber-to-end-controversial-post-trip-tracking-as-part-of-privacy-drive/
+        publisher: TechCrunch
+        kind: press
+        published: 2017-08-29
+        archive: https://web.archive.org/web/20170829113159/https://techcrunch.com/2017/08/29/uber-to-end-controversial-post-trip-tracking-as-part-of-privacy-drive/
+        quote: >-
+          Uber claimed it would only track users for five minutes after a trip ended
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: ads
+    date: 2022-10-19
+    date_kind: announced
+    category: ads
+    title: Uber puts ads in its app while you wait and during the ride
+    question: Why does Uber have ads?
+    what_changed: >-
+      Uber launched its own advertising division on 19 October 2022, and with it Journey Ads. They
+      show in the ride app while people wait for their driver and during the trip.
+    before: Paid listings in Uber Eats and ads on top of cars
+    after: Ads in the ride app too, while waiting and during the trip
+    user_impact: >-
+      Uber said early results had riders seeing the ads for about 2 minutes a trip, and that it used
+      its own data on their rides and deliveries for them.
+    company_said: >-
+      Uber called it "an engaging way for brands to connect with consumers throughout the entire
+      ride process".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://investor.uber.com/news-events/news/press-release-details/2022/Uber-Launches-Dedicated-Advertising-Division-To-Serve-The-Worlds-Biggest-Brands/default.aspx
+        publisher: Uber
+        kind: primary
+        published: 2022-10-19
+        archive: https://web.archive.org/web/20221019160909/https://investor.uber.com/news-events/news/press-release-details/2022/Uber-Launches-Dedicated-Advertising-Division-To-Serve-The-Worlds-Biggest-Brands/default.aspx
+        quote: >-
+          Journey Ads place relevant brand content and offers in front of purchase-minded audiences
+          as they transact throughout their journey – while waiting for their driver and during
+          their trip.
+      - url: https://techcrunch.com/2022/10/19/dont-worry-uber-will-find-a-way-to-advertise-to-you/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-10-19
+        archive: https://web.archive.org/web/20221020034059/https://techcrunch.com/2022/10/19/dont-worry-uber-will-find-a-way-to-advertise-to-you/
+        quote: >-
+          Uber has officially launched its advertising division and unveiled its in-app ad
+          experience, Journey Ads, in an attempt to drive more revenue.
+      - url: https://techcrunch.com/2022/10/19/dont-worry-uber-will-find-a-way-to-advertise-to-you/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-10-19
+        archive: https://web.archive.org/web/20221020034059/https://techcrunch.com/2022/10/19/dont-worry-uber-will-find-a-way-to-advertise-to-you/
+        quote: >-
+          brands can also still purchase ad options like sponsored listings in Uber Eats, sponsored
+          emails, post-checkout ads, in-menu ads and car-top ads
+      - url: https://www.uber.com/us/en/advertising/ads-go/
+        publisher: Uber
+        kind: primary
+        published: 2026-10-20
+        archive: https://web.archive.org/web/20261020182758/https://www.uber.com/us/en/advertising/ads-go/
+        quote: >-
+          Every ride is a unique opportunity to capture your audience’s attention.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: rewards-ends
+    date: 2022-11-01
+    date_kind: effective
+    category: removed-feature
+    title: Uber shuts its free Rewards scheme and points people to paid Uber One
+    question: What happened to Uber Rewards?
+    what_changed: >-
+      Uber shut Uber Rewards on 1 November 2022. It had given people points for what they spent on
+      rides and Uber Eats since 2018. They stopped earning points at the end of August, and had
+      until 31 October to spend them.
+    before: Free points on rides and Uber Eats, for discounts and perks
+    after: Uber One, for $9.99 a month or $99.99 a year
+    user_impact: >-
+      Members lost the discounts and perks they'd got for free, and got a month of Uber One instead
+      before it charged them. Diamond members kept their phone support.
+    company_said: >-
+      Uber said it was ending Rewards "as we shift our focus to our new Uber One membership
+      program".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://techcrunch.com/2022/08/14/uber-to-sunset-free-loyalty-program-in-favor-of-subscription-membership/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-08-14
+        archive: https://web.archive.org/web/20220815021814/https://techcrunch.com/2022/08/14/uber-to-sunset-free-loyalty-program-in-favor-of-subscription-membership/
+        quote: >-
+          Uber Rewards will officially shut down on November 1, 2022, according to an update posted
+          by the company.
+      - url: https://techcrunch.com/2022/08/14/uber-to-sunset-free-loyalty-program-in-favor-of-subscription-membership/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-08-14
+        archive: https://web.archive.org/web/20220815021814/https://techcrunch.com/2022/08/14/uber-to-sunset-free-loyalty-program-in-favor-of-subscription-membership/
+        quote: >-
+          While phone support will continue for Diamond users, now the only way to get additional
+          perks with Uber will be to shell out for a subscription.
+      - url: https://www.engadget.com/uber-rewards-shutdown-october-31st-155207946.html
+        publisher: Engadget
+        kind: press
+        published: 2022-08-14
+        archive: https://web.archive.org/web/20220816184937/https://www.engadget.com/uber-rewards-shutdown-october-31st-155207946.html
+        quote: >-
+          It’s been a great ride, but we’ve decided to end Rewards soon, as we shift our focus to
+          our new Uber One membership program.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: video-ads
+    date: 2023-06
+    date_kind: reported
+    category: ads
+    title: Uber adds full-length video ads to its app
+    what_changed: >-
+      Uber started showing full-length video ads in its apps in June 2023, first in the US. They
+      play while riders wait for a driver and during the trip.
+    before: Ads in the app, but not full-length video
+    after: Full-length video ads as well
+    user_impact: >-
+      Riders can opt out of ads that use things like their gender and ride history, but not out of
+      ads.
+    severity: 1
+    status: in-force
+    related: [uber/ads]
+    sources:
+      - url: https://www.androidauthority.com/uber-ads-taxi-eats-app-3335907/
+        publisher: Android Authority
+        kind: press
+        published: 2023-06-16
+        archive: https://web.archive.org/web/20230617060534/https://www.androidauthority.com/uber-ads-taxi-eats-app-3335907/
+        quote: >-
+          Full-length video ads in Uber apps will debut in the US this week, before expanding to
+          other markets like the UK, France, Australia, and more countries later this year.
+      - url: https://www.androidauthority.com/uber-ads-taxi-eats-app-3335907/
+        publisher: Android Authority
+        kind: press
+        published: 2023-06-16
+        archive: https://web.archive.org/web/20230617060534/https://www.androidauthority.com/uber-ads-taxi-eats-app-3335907/
+        quote: >-
+          Users can opt out of receiving ads that draw on behavioral and demographic data such as
+          gender and ride history, but they cannot opt out of advertising altogether.
+      - url: https://9to5mac.com/2023/06/15/uber-video-ads/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-06-15
+        archive: https://web.archive.org/web/20230616200517/https://9to5mac.com/2023/06/15/uber-video-ads/
+        quote: >-
+          Uber will soon show video ads in all its apps while the user waits for the driver and
+          during a ride
+      - url: https://www.uber.com/us/en/advertising/ads-go/
+        publisher: Uber
+        kind: primary
+        published: 2026-10-20
+        archive: https://web.archive.org/web/20261020182758/https://www.uber.com/us/en/advertising/ads-go/
+        quote: >-
+          Use sequential storytelling to own the trip with on-screen video that travels with the
+          consumer.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: map-ads
+    date: 2026-01-06
+    date_kind: announced
+    category: ads
+    title: Uber lets brands take over the app's map during a trip
+    what_changed: >-
+      Uber announced Journey Takeovers on 6 January 2026, which put a brand on the app's map and
+      swap the moving icon for one of its own. They run from when a rider opens the app to when they
+      arrive, for a limited time in each country.
+    user_impact: >-
+      Riders have seen Coca-Cola delivery vehicles driving around the map. Uber's starting with 12
+      countries, including the US, UK, France, Spain, Australia, Mexico and Brazil.
+    company_said: >-
+      Uber said they "transform routine trips into immersive storytelling moments".
+    severity: 1
+    status: in-force
+    related: [uber/ads]
+    sources:
+      - url: https://www.uber.com/blog/introducing-journey-takeovers/
+        publisher: Uber
+        kind: primary
+        published: 2026-01-06
+        archive: https://web.archive.org/web/20260304043431/https://www.uber.com/blog/introducing-journey-takeovers/
+        quote: >-
+          The experience unfolds seamlessly, combining a branded map takeover with a moving icon and
+          Journey Ads to create a cohesive, full-trip story.
+      - url: https://www.uber.com/blog/introducing-journey-takeovers/
+        publisher: Uber
+        kind: primary
+        published: 2026-01-06
+        archive: https://web.archive.org/web/20260304043431/https://www.uber.com/blog/introducing-journey-takeovers/
+        quote: >-
+          Riders saw Coca-Cola delivery vehicles navigating Uber’s iconic map as custom creative
+          icons
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
