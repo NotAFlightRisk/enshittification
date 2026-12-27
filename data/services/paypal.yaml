@@ -1,0 +1,160 @@
+service: paypal
+name: PayPal
+company: paypal
+url: https://www.paypal.com
+wikipedia: https://en.wikipedia.org/wiki/PayPal
+
+changes:
+  - id: refund-fees
+    date: 2019-10-11
+    date_kind: effective
+    category: price-rise
+    title: PayPal starts keeping its fee when a seller refunds a buyer
+    question: Does PayPal refund fees when you refund a buyer?
+    what_changed: >-
+      PayPal stopped giving sellers their fee back on refunds from 11 October 2019. Sending a refund
+      is still free, but the fee they paid on the original sale is gone.
+    before: Sellers got the fee back on a refund
+    after: PayPal keeps the fee
+    user_impact: >-
+      Sellers pay for a sale that didn't happen. It doesn't apply to duplicate payments, voids and
+      most disputes.
+    company_said: >-
+      PayPal said it was "in line with industry practice".
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.ecommercebytes.com/2019/09/19/paypal-clarifies-new-refund-policy-when-it-comes-to-voids/
+        publisher: EcommerceBytes
+        kind: press
+        published: 2019-09-19
+        archive: https://web.archive.org/web/20191021024859/https://www.ecommercebytes.com/2019/09/19/paypal-clarifies-new-refund-policy-when-it-comes-to-voids/
+        quote: >-
+          we will not charge a fee to process refunds, but the fees from the original transaction
+          will not be returned.
+      - url: https://www.ecommercebytes.com/2019/09/19/paypal-clarifies-new-refund-policy-when-it-comes-to-voids/
+        publisher: EcommerceBytes
+        kind: press
+        published: 2019-09-19
+        archive: https://web.archive.org/web/20191021024859/https://www.ecommercebytes.com/2019/09/19/paypal-clarifies-new-refund-policy-when-it-comes-to-voids/
+        quote: >-
+          The new policy takes effect on October 11, 2019.
+      - url: https://www.paypal.com/us/business/paypal-business-fees
+        publisher: PayPal
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201103631/https://www.paypal.com/us/business/paypal-business-fees
+        quote: >-
+          there are no fees to make the refund, but the fees you originally paid to receive the
+          payment are not returned to you
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: merchant-fees
+    date: 2021-08-02
+    date_kind: effective
+    category: price-rise
+    title: PayPal's fee for many US sellers goes from 2.90% plus $0.30 to 3.49% plus $0.49
+    what_changed: >-
+      PayPal's fee went from 2.90% plus $0.30 to 3.49% plus $0.49 a sale for a portion of its US
+      sellers on 2 August 2021. That's for PayPal Checkout, Pay with Venmo and Pay in 4. Sellers
+      with their own negotiated rate kept it.
+    before: 2.90% plus $0.30, or $3.20 on a $100 sale
+    after: 3.49% plus $0.49, or $3.98 on a $100 sale
+    user_impact: >-
+      It mostly hit small and medium sellers, since bigger ones often negotiate. Plain card payments
+      online went to 2.59% plus $0.49, or 2.99% plus $0.49 with Chargeback Protection.
+    company_said: >-
+      PayPal said it was "to better align our pricing with the value that our products and services
+      provide".
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://newsroom.paypal-corp.com/2021-06-18-Upcoming-Changes-for-Some-US-Businesses
+        publisher: PayPal
+        kind: primary
+        published: 2021-06-18
+        archive: https://web.archive.org/web/20210620080132/https://newsroom.paypal-corp.com/2021-06-18-Upcoming-Changes-for-Some-US-Businesses
+        quote: >-
+          the rate for online transactions will be 3.49% + $0.49
+      - url: https://newsroom.paypal-corp.com/2021-06-18-Upcoming-Changes-for-Some-US-Businesses
+        publisher: PayPal
+        kind: primary
+        published: 2021-06-18
+        archive: https://web.archive.org/web/20210620080132/https://newsroom.paypal-corp.com/2021-06-18-Upcoming-Changes-for-Some-US-Businesses
+        quote: >-
+          These rates will apply to a portion of our merchant customers in the U.S. beginning August
+          2, 2021.
+      - url: https://www.emarketer.com/content/paypal-updates-merchant-fee-structure-sharpen-competitive-edge
+        publisher: eMarketer
+        kind: press
+        published: 2021-06
+        archive: https://web.archive.org/web/20210702224210/https://www.emarketer.com/content/paypal-updates-merchant-fee-structure-sharpen-competitive-edge
+        quote: >-
+          The rate for online transactions will increase to 3.49% plus $0.49 , up from 2.90% plus
+          $0.30 for PayPal payment products
+      - url: https://www.paypal.com/us/business/paypal-business-fees
+        publisher: PayPal
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201103631/https://www.paypal.com/us/business/paypal-business-fees
+        quote: >-
+          PayPal Checkout 3.49% + fixed fee
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: shopping-data
+    date: 2024-11-27
+    date_kind: effective
+    category: tracking
+    title: PayPal opts US users into sharing what they buy with other shops
+    question: Does PayPal share your data with merchants?
+    what_changed: >-
+      PayPal changed its US privacy policy on 27 November 2024, so it could share what it learns
+      about people after that with the shops they buy from. The sharing was due to start in early
+      summer 2025, and it's on by default in most states.
+    user_impact: >-
+      It covers things like products, sizes and styles PayPal thinks people will like. They can turn
+      it off in their Data and Privacy settings. In California, North Dakota and Vermont, PayPal
+      only shares it if people say yes.
+    company_said: >-
+      PayPal said it was "to help improve your shopping experience and make it more personalized for
+      you".
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.paypal.com/us/legalhub/upcoming-policies-full
+        publisher: PayPal
+        kind: primary
+        published: 2024-09-23
+        archive: https://web.archive.org/web/20241001224404/https://www.paypal.com/us/legalhub/upcoming-policies-full
+        quote: >-
+          Information gathered about you after the effective date of our updated Privacy Statement,
+          November 27, 2024, will be shared with participating stores where you shop, unless you
+          live in California, North Dakota, or Vermont.
+      - url: https://www.404media.co/paypal-personalized-shopping-opt-out/
+        publisher: 404 Media
+        kind: press
+        published: 2024-10-01
+        archive: https://web.archive.org/web/20241004005150/https://www.404media.co/paypal-personalized-shopping-opt-out/
+        quote: >-
+          PayPal quietly opted users into sharing data with third parties for “personalized shopping
+          experiences,” according to multiple complaints on social media and 404 Media’s own tests.
+      - url: https://www.paypal.com/us/legalhub/paypal/privacy-full
+        publisher: PayPal
+        kind: primary
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201214254/https://www.paypal.com/us/legalhub/paypal/privacy-full
+        quote: >-
+          we disclose Personal Information collected from you after November 27, 2024 (or from
+          earlier if you consent) for personalized shopping experiences in the United States
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
