@@ -1,0 +1,116 @@
+service: bravia
+name: Sony Bravia
+company: sony
+url: https://electronics.sony.com/tv-video/televisions/c/all-tvs
+wikipedia: https://en.wikipedia.org/wiki/Bravia_(brand)
+
+changes:
+  - id: tv-guide-cut-2023-2025-models
+    date: 2026-05
+    date_kind: effective
+    category: removed-feature
+    title: Sony takes channel logos and thumbnails out of the guide on newer Bravia TVs
+    what_changed: >-
+      Sony took features out of the TV guide on some 2023 to 2025 Bravia TVs in the US and Canada
+      from late May 2026. People watching with an antenna lost channel logos and thumbnails, some
+      channels may show no program information, and only recently watched ones may show what's on.
+      The Set Top Box menu was swapped for a Control menu.
+    before: Channel logos, thumbnails and program information in the guide
+    after: No logos or thumbnails, and gaps in the program information
+    user_impact: >-
+      Owners of the 2023 A95L, 2024 Bravia 7, 8 and 9 and 2025 Bravia 5 and 8 II who use an antenna
+      may have to tune in to a channel to see what's on it.
+    company_said: >-
+      Sony apologized "for any inconvenience this may cause" and didn't say why.
+    severity: 2
+    status: in-force
+    regions: [US, CA]
+    related: [bravia/tv-guide-cut-2020-2023-models]
+    sources:
+      - url: https://www.sony.com/electronics/support/articles/00380371
+        publisher: Sony Support
+        kind: primary
+        published: 2026-04-09
+        archive: https://web.archive.org/web/20260415220532/https://www.sony.com/electronics/support/articles/00380371
+        quote: >-
+          Starting in late May 2026, the availability of certain TV Guide (Program Guide) and display features will end on 2023-2025 BRAVIA TVs.
+      - url: https://www.sony.com/electronics/support/articles/00380371
+        publisher: Sony Support
+        kind: primary
+        published: 2026-04-09
+        archive: https://web.archive.org/web/20260415220532/https://www.sony.com/electronics/support/articles/00380371
+        quote: >-
+          Channel logos in the program guide will no longer be visible.
+      - url: https://cordcuttersnews.com/sony-makes-its-smart-tvs-less-cord-cutting-friendly-by-stripping-over-the-air-tv-guide-features-from-more-models/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2026-12-25
+        archive: https://web.archive.org/web/20261227124507/https://cordcuttersnews.com/sony-makes-its-smart-tvs-less-cord-cutting-friendly-by-stripping-over-the-air-tv-guide-features-from-more-models/
+        quote: >-
+          The first wave arrived in late May and targeted Sony’s newer flagships from 2023 to 2025
+      - url: https://cordcuttersnews.com/sony-makes-its-smart-tvs-less-cord-cutting-friendly-by-stripping-over-the-air-tv-guide-features-from-more-models/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2026-12-25
+        archive: https://web.archive.org/web/20261227124507/https://cordcuttersnews.com/sony-makes-its-smart-tvs-less-cord-cutting-friendly-by-stripping-over-the-air-tv-guide-features-from-more-models/
+        quote: >-
+          owners of 2020 through 2025 Sony televisions are left with a stripped-down channel guide that often fails to show what is airing until a viewer manually tunes into a station
+      - url: https://www.bgr.com/2153223/upcoming-sony-tv-changes-discontinued-feature-customers-upset/
+        publisher: BGR
+        kind: press
+        published: 2026-04-21
+        archive: https://web.archive.org/web/20260518041137/https://www.bgr.com/2153223/upcoming-sony-tv-changes-discontinued-feature-customers-upset/
+        quote: >-
+          While Sony did not explain why it was removing the aforementioned features
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: tv-guide-cut-2020-2023-models
+    date: 2026-10
+    date_kind: effective
+    category: removed-feature
+    title: Sony cuts back the TV guide on its 2020 to 2023 Bravia TVs too
+    question: When did Sony cut back the TV guide on older Bravia TVs?
+    what_changed: >-
+      Sony cut back the TV guide on 2020 to 2023 Bravia TVs in the US and Canada from late October
+      2026. The Genre tab went, and with an antenna, program information and channel logos may not
+      appear on some channels. The menu for a set-top box stopped showing program information too.
+    before: A guide with a Genre tab, logos and program information
+    after: No Genre tab, and gaps in the logos and program information
+    user_impact: >-
+      Owners of TVs like the X900H, A80J, X90K and X95L lost the Genre tab, and those with an
+      antenna may have to tune in to a channel to see what's on it.
+    company_said: >-
+      Sony apologized "for any inconvenience this may cause" and gave no reason in its notice.
+    severity: 2
+    status: in-force
+    regions: [US, CA]
+    related: [bravia/tv-guide-cut-2023-2025-models]
+    sources:
+      - url: https://www.sony.com/electronics/support/articles/00410929
+        publisher: Sony Support
+        kind: primary
+        published: 2026-09-10
+        archive: https://web.archive.org/web/20261227124443/https://www.sony.com/electronics/support/articles/00410929
+        quote: >-
+          the availability of certain on-screen Program Guide (electronic program guide) and TV menu features will end on 2020-2023 BRAVIA TVs
+      - url: https://www.sony.com/electronics/support/articles/00410929
+        publisher: Sony Support
+        kind: primary
+        published: 2026-09-10
+        archive: https://web.archive.org/web/20261227124443/https://www.sony.com/electronics/support/articles/00410929
+        quote: >-
+          The Genre tab will no longer appear.
+      - url: https://cordcuttersnews.com/sony-makes-its-smart-tvs-less-cord-cutting-friendly-by-stripping-over-the-air-tv-guide-features-from-more-models/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2026-12-25
+        archive: https://web.archive.org/web/20261227124507/https://cordcuttersnews.com/sony-makes-its-smart-tvs-less-cord-cutting-friendly-by-stripping-over-the-air-tv-guide-features-from-more-models/
+        quote: >-
+          Channel logos, program preview thumbnails, and genre sorting have also disappeared, along with integrated channel-browsing tabs for external set-top boxes.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
