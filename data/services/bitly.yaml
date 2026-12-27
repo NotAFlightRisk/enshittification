@@ -1,0 +1,128 @@
+service: bitly
+name: Bitly
+company: bitly
+url: https://bitly.com
+wikipedia: https://en.wikipedia.org/wiki/Bitly
+
+changes:
+  - id: free-plan-50-links
+    date: 2022-11
+    date_kind: announced
+    category: paywall
+    title: Bitly cuts its free plan to 50 links a month, then to 10
+    question: When did Bitly limit its free plan?
+    what_changed: >-
+      Bitly told long-time free users in November 2022 that their plan would be 50 links a month.
+      In April that year the free plan was up to 100. Accounts from before December 2018 had come
+      with 10,000 and their own domain, which Bitly only kept going for a transition period. By June
+      2023 it was 10 links a month, and the pricing page now says 5.
+    before: Up to 100 links a month, or 10,000 on accounts from before December 2018
+    after: 50 links a month, then 10, now 5
+    user_impact: >-
+      Free users could make far fewer new links each month without paying. The ones they'd already
+      made carried on working.
+    company_said: >-
+      Bitly said it had added things like Link-in-bio pages and customizable QR Codes, and was now
+      "rebalancing our account tiers".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://bitly.com/pages/free-plan-refresh-faqs
+        publisher: Bitly
+        kind: primary
+        published: 2022-11-09
+        archive: https://web.archive.org/web/20221112122908/https://bitly.com/pages/free-plan-refresh-faqs
+        quote: >-
+          The Free plan includes 50 links that can be used across shortened Bitly links, shortened custom back-half links, QR Codes, and Bitly Link-in-Bio.
+      - url: https://bitly.com/pages/free-plan-refresh-faqs
+        publisher: Bitly
+        kind: primary
+        published: 2022-11-09
+        archive: https://web.archive.org/web/20221112122908/https://bitly.com/pages/free-plan-refresh-faqs
+        quote: >-
+          any links you created previously will continue to work without disruption
+      - url: https://support.bitly.com/hc/en-us/articles/5543844458381-Why-did-my-link-limits-change-on-my-Free-plan
+        publisher: Bitly Support
+        kind: primary
+        published: 2024-01-23
+        archive: https://web.archive.org/web/20240302032324/https://support.bitly.com/hc/en-us/articles/5543844458381-Why-did-my-link-limits-change-on-my-Free-plan
+        quote: >-
+          If you created a Free plan prior to December 2018, you have what we refer to as a Legacy Free plan. This plan included 10,000 monthly links and the ability to add your own custom domain.
+      - url: https://bitly.com/pages/pricing
+        publisher: Bitly
+        kind: pricing-page
+        published: 2022-04-02
+        archive: https://web.archive.org/web/20220402021416/https://bitly.com/pages/pricing
+        quote: >-
+          Up to 100 bit.ly links / month
+      - url: https://bitly.com/pages/pricing
+        publisher: Bitly
+        kind: pricing-page
+        published: 2023-06-01
+        archive: https://web.archive.org/web/20230601162730/https://bitly.com/pages/pricing
+        quote: >-
+          10 bit.ly links/month
+      - url: https://bitly.com/pages/pricing
+        publisher: Bitly
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201160514/https://bitly.com/pages/pricing
+        quote: >-
+          Free forever, no credit card required. 5 links/month
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: ads-on-free-links
+    date: 2025-02
+    date_kind: effective
+    category: ads
+    title: Bitly starts showing a page with an ad before links from free accounts
+    question: When did Bitly start showing ads?
+    what_changed: >-
+      Bitly told free users that from February 2025 their links and QR Codes may open a preview page
+      with an ad before the real one. Links made without an account get the ads too, and keep them
+      unless they're made again on a paid plan.
+    before: Links from free accounts had no ads
+    after: A preview page that can have an ad on it, unless the link's owner pays
+    user_impact: >-
+      Anyone who clicks a free Bitly link can get an ad before the page they wanted, and whoever made
+      the link has to pay to take it off.
+    company_said: >-
+      Bitly said the ads were there "to continue delivering free plans at no cost to our users".
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://support.bitly.com/hc/en-us/articles/32874287800333-Why-are-there-ads-on-my-links
+        publisher: Bitly Support
+        kind: primary
+        published: 2025-01-03
+        archive: https://web.archive.org/web/20250125232417/https://support.bitly.com/hc/en-us/articles/32874287800333-Why-are-there-ads-on-my-links
+        quote: >-
+          Bitly is now using ads on free accounts to continue delivering free plans at no cost to our users. As a part of the update, we introduced Destination Preview, which is an interstitial page that includes a preview of the link destination and an ad.
+      - url: https://support.bitly.com/hc/en-us/articles/32500359495565-Free-Short-Link-Generator-Anonymous-Link-FAQ
+        publisher: Bitly Support
+        kind: primary
+        published: 2025-01-16
+        archive: https://web.archive.org/web/20250123161147/https://support.bitly.com/hc/en-us/articles/32500359495565-Free-Short-Link-Generator-Anonymous-Link-FAQ
+        quote: >-
+          Ads will remain on links of this type unless they are recreated in a paid Bitly account.
+      - url: https://www.coywolf.news/social/bitly-adds-interstitial-ads-to-shortened-urls-unlocking-new-revenue-stream
+        publisher: Coywolf News
+        kind: press
+        published: 2025-02-06
+        archive: https://web.archive.org/web/20250226101555/https://www.coywolf.news/social/bitly-adds-interstitial-ads-to-shortened-urls-unlocking-new-revenue-stream
+        quote: >-
+          Starting in February, your Bitly links and QR Codes may show a preview page before directing your audience to the destination URL. This page includes information about the link and may include advertising.
+      - url: https://tedium.co/2025/02/07/bitly-terms-of-service-change/
+        publisher: Tedium
+        kind: press
+        published: 2025-02-07
+        archive: https://web.archive.org/web/20250225140745/https://tedium.co/2025/02/07/bitly-terms-of-service-change/
+        quote: >-
+          Bitly, the link-shortening service used by millions, decides it’s going to drop an ad between you and your link.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
