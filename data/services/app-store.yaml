@@ -1,0 +1,200 @@
+service: app-store
+name: App Store
+company: apple
+url: https://www.apple.com/app-store/
+wikipedia: https://en.wikipedia.org/wiki/App_Store_(Apple)
+
+changes:
+  - id: search-ads
+    date: 2016-10-06
+    date_kind: effective
+    category: ads
+    title: The App Store starts putting an ad above its search results
+    question: When did the App Store start showing ads?
+    what_changed: >-
+      Apple started showing ads in App Store search on 6 October 2016, first in the US. Developers
+      bid on the words people search for, and the winner gets a banner above the real results.
+    before: No ads in search results
+    after: 1 ad above the results on each search
+    user_impact: >-
+      People in the US searching for something like "taxi" or "calendar" saw an app that had paid to
+      be there first.
+    company_said: >-
+      Apple's Phil Schiller said it had thought carefully about how to do search ads in a way that
+      "customers will be happy with".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.macrumors.com/2016/10/06/ads-appearing-app-store-search-results/
+        publisher: MacRumors
+        kind: press
+        published: 2016-10-06
+        archive: https://web.archive.org/web/20161008190829/https://www.macrumors.com/2016/10/06/ads-appearing-app-store-search-results/
+        quote: >-
+          As expected, Apple has begun showing developer ads in the iOS App Store today for U.S.
+          users
+      - url: https://www.macrumors.com/2016/10/06/ads-appearing-app-store-search-results/
+        publisher: MacRumors
+        kind: press
+        published: 2016-10-06
+        archive: https://web.archive.org/web/20161008190829/https://www.macrumors.com/2016/10/06/ads-appearing-app-store-search-results/
+        quote: >-
+          Ads are available through an auction system, with one ad displayed to customers per search
+          result page.
+      - url: https://ads.apple.com/app-store/help/ad-placements/0081-ad-placement-options
+        publisher: Apple
+        kind: primary
+        published: 2026-11-29
+        archive: https://web.archive.org/web/20261129030055/https://ads.apple.com/app-store/help/ad-placements/0081-ad-placement-options
+        quote: >-
+          Search results ads let you reach users when they search for something specific, with an ad
+          in relevant search results.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: search-tab-ads
+    date: 2021-05-04
+    date_kind: effective
+    category: ads
+    title: The App Store adds an ad to its Search tab, before you've searched
+    what_changed: >-
+      Apple opened a new ad slot in the App Store on 4 May 2021, at the top of the suggested apps on
+      the Search tab. It's there before anything's been typed.
+    before: Ads only showed once you searched
+    after: An ad at the top of the suggested apps on the Search tab
+    user_impact: >-
+      People opening the Search tab saw an app that had paid to be at the top of the suggestions.
+    company_said: >-
+      Apple told developers they could now "be seen before they search".
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://9to5mac.com/2021/05/04/apple-now-inviting-developers-to-appear-in-new-prominent-app-store-ad-slots/
+        publisher: 9to5Mac
+        kind: press
+        published: 2021-05-04
+        archive: https://web.archive.org/web/20210504205320/https://9to5mac.com/2021/05/04/apple-now-inviting-developers-to-appear-in-new-prominent-app-store-ad-slots/
+        quote: >-
+          The new ad campaign type allows apps to appear as the top promoted result in the prominent
+          Suggested section of the Search tab, which appears before the user actually types in a
+          search query.
+      - url: https://searchads.apple.com/news/
+        publisher: Apple
+        kind: primary
+        published: 2021-05-04
+        archive: https://web.archive.org/web/20230106231448/https://searchads.apple.com/news/
+        quote: >-
+          May 4, 2021 Be seen before they search.
+      - url: https://ads.apple.com/app-store/help/ad-placements/0081-ad-placement-options
+        publisher: Apple
+        kind: primary
+        published: 2026-11-29
+        archive: https://web.archive.org/web/20261129030055/https://ads.apple.com/app-store/help/ad-placements/0081-ad-placement-options
+        quote: >-
+          Search tab ads let you reach users before they search for something specific, with an ad
+          that appears prominently at the top of the suggested apps list on the Search tab.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: today-tab-ads
+    date: 2022-10-25
+    date_kind: effective
+    category: ads
+    title: The App Store puts ads on its front page and on other apps' pages
+    what_changed: >-
+      Apple started showing ads on the App Store's Today tab and on app pages on 25 October 2022.
+      The Today tab is the front page, and had been all editorial picks. The other slot is at the
+      bottom of an app's page, where the related apps go.
+    before: The front page was all editorial picks, and nobody paid to be in the related apps
+    after: Ads on the front page, and in the related apps on app pages
+    user_impact: >-
+      People saw apps that had paid to be on the front page and at the bottom of other apps' pages,
+      instead of only in search.
+    company_said: >-
+      Apple told developers they could "drive discovery of your app in more moments across the App
+      Store".
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://9to5mac.com/2022/10/25/apple-now-shows-you-app-store-search-ads-even-when-youre-not-searching-for-apps/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-25
+        archive: https://web.archive.org/web/20221025183909/https://9to5mac.com/2022/10/25/apple-now-shows-you-app-store-search-ads-even-when-youre-not-searching-for-apps/
+        quote: >-
+          Apple has enabled Search Ads to appear on the front page and related app pages on the App
+          Store.
+      - url: https://9to5mac.com/2022/10/25/apple-now-shows-you-app-store-search-ads-even-when-youre-not-searching-for-apps/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-25
+        archive: https://web.archive.org/web/20221025183909/https://9to5mac.com/2022/10/25/apple-now-shows-you-app-store-search-ads-even-when-youre-not-searching-for-apps/
+        quote: >-
+          Before today, the page has been dedicated to editorial recommendations. Now customers will
+          find Search Ads mixed in with the content presented on the Today tab.
+      - url: https://ads.apple.com/app-store/help/ad-placements/0081-ad-placement-options
+        publisher: Apple
+        kind: primary
+        published: 2026-11-29
+        archive: https://web.archive.org/web/20261129030055/https://ads.apple.com/app-store/help/ad-placements/0081-ad-placement-options
+        quote: >-
+          When interested users have scrolled to the bottom of product pages, ads appear at the top
+          of the You Might Also Like list.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: more-search-ads
+    date: 2026-03-03
+    date_kind: effective
+    category: ads
+    title: The App Store adds more ads further down its search results
+    what_changed: >-
+      Apple started putting extra ads further down App Store search results on 3 March 2026, first
+      in the UK and Japan. They'd reached every country it sells them in by the end of the month.
+      There had only been 1 slot, at the top, and the new ones show on iOS 26.2 and later.
+    before: 1 ad slot, at the top of the search results
+    after: More slots further down as well
+    user_impact: >-
+      People searching the App Store can now get an ad in among the results, and not only at the
+      top.
+    company_said: >-
+      Apple said the extra ads would "help more developers stand out".
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.mobileaction.co/report/state-of-additional-ads-in-app-store-search-results-2026/what-changed/
+        publisher: MobileAction
+        kind: press
+        published: 2026-12-27
+        archive: https://web.archive.org/web/20261227143012/https://www.mobileaction.co/report/state-of-additional-ads-in-app-store-search-results-2026/what-changed/
+        quote: >-
+          The additional ad placements began appearing in March 2026, starting in the United Kingdom
+          and Japan on 3 March and reaching all countries and regions by the end of March, according
+          to Apple Ads.
+      - url: https://www.macrumors.com/2026/01/23/more-app-store-ads-coming-soon/
+        publisher: MacRumors
+        kind: press
+        published: 2026-01-23
+        archive: https://web.archive.org/web/20260225100619/https://www.macrumors.com/2026/01/23/more-app-store-ads-coming-soon/
+        quote: >-
+          Currently, developers can only pay to have an app appear in a single slot at the top of
+          the search results, but Apple said there will now be multiple slots further down.
+      - url: https://ads.apple.com/news
+        publisher: Apple
+        kind: primary
+        published: 2025-12-17
+        archive: https://web.archive.org/web/20261217005142/https://ads.apple.com/news
+        quote: >-
+          Early next year, we’ll begin running additional ads in search results — where 65% of
+          downloads start — to help more developers stand out. The new ads will appear further down
+          in search results.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
