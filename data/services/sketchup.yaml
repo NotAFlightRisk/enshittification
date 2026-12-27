@@ -1,0 +1,289 @@
+service: sketchup
+name: SketchUp
+company: trimble
+url: https://www.sketchup.com
+wikipedia: https://en.wikipedia.org/wiki/SketchUp
+
+plans:
+  - id: pro-us
+    name: Pro
+    region: US
+    currency: USD
+    billing: year
+    since: '2019'
+    price: 299
+    source:
+      url: https://www.sketchup.com/plans-and-pricing
+      publisher: SketchUp
+      kind: pricing-page
+      published: 2019-06-16
+      archive: https://web.archive.org/web/20190616205905/https://www.sketchup.com/plans-and-pricing
+      quote: >-
+        SketchUp Pro Produce stunning 3D models for professional work $299/yr USD
+
+  - id: pro-monthly-us
+    name: Pro, paid monthly
+    region: US
+    currency: USD
+    billing: month
+    since: '2025'
+    price: 49.99
+    source:
+      url: https://www.sketchup.com/plans-and-pricing
+      publisher: SketchUp
+      kind: pricing-page
+      published: 2025-07-03
+      archive: https://web.archive.org/web/20250703124549/https://www.sketchup.com/plans-and-pricing
+      quote: >-
+        $ 49.99 /month Create professional work
+    incomplete: >-
+      It came after the yearly plan, but we haven't found what it cost when it launched, so it's
+      listed from 2025.
+
+  - id: go-us
+    name: Go
+    region: US
+    currency: USD
+    billing: year
+    since: '2023'
+    price: 119
+    source:
+      url: https://www.sketchup.com/plans-and-pricing
+      publisher: SketchUp
+      kind: pricing-page
+      published: 2023-08-21
+      archive: https://web.archive.org/web/20230821072403/https://www.sketchup.com/plans-and-pricing
+      quote: >-
+        SketchUp Go $ 119 /yr € 109 /yr £ 95 /yr Design & collaborate anywhere
+    incomplete: >-
+      We haven't found what it cost when it launched, so it's listed from 2023.
+
+  - id: go-monthly-us
+    name: Go, paid monthly
+    region: US
+    currency: USD
+    billing: month
+    since: '2025'
+    price: 17.99
+    source:
+      url: https://www.sketchup.com/plans-and-pricing
+      publisher: SketchUp
+      kind: pricing-page
+      published: 2025-07-03
+      archive: https://web.archive.org/web/20250703124549/https://www.sketchup.com/plans-and-pricing
+      quote: >-
+        $ 17.99 /month Design & collaborate anywhere
+    incomplete: >-
+      It came after the yearly plan, but we haven't found what it cost when it launched, so it's
+      listed from 2025.
+
+changes:
+  - id: permanent-licences-end
+    date: 2020-11-04
+    date_kind: effective
+    category: removed-feature
+    title: SketchUp stops selling permanent licences, leaving only subscriptions
+    question: When did SketchUp stop selling perpetual licenses?
+    what_changed: >-
+      SketchUp stopped selling its Classic Perpetual Licenses after 4 November 2020, along with
+      renewals of the support plans that came with upgrades. It moved to selling subscriptions only,
+      everywhere it's sold.
+    before: Buy it once, or subscribe
+    after: Subscriptions only
+    user_impact: >-
+      People with a permanent licence could keep using the version they had, but couldn't upgrade it
+      once their support plan ran out. The free version that runs on the web stayed.
+    company_said: >-
+      SketchUp said the change "challenges us to earn your business every single day".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.sketchup.com/home/same-sketchup-you-love-a-new-way-to-buy
+        publisher: SketchUp
+        kind: primary
+        published: 2020-06
+        archive: https://web.archive.org/web/20200620062959/https://blog.sketchup.com/home/same-sketchup-you-love-a-new-way-to-buy
+        quote: >-
+          we have made the decision to stop selling our Classic Perpetual Licenses and Maintenance &
+          Support renewal plans after November 4, 2020. This change challenges us to earn your
+          business every single day
+      - url: https://help.sketchup.com/en/end-of-classic-license-faq
+        publisher: SketchUp
+        kind: primary
+        published: 2020-11-24
+        archive: https://web.archive.org/web/20201124082927/https://help.sketchup.com/en/end-of-classic-license-faq
+        quote: >-
+          No, Classic Perpetual Licenses are no longer offered through SketchUp.
+      - url: https://help.sketchup.com/en/end-of-classic-license-faq
+        publisher: SketchUp
+        kind: primary
+        published: 2020-11-24
+        archive: https://web.archive.org/web/20201124082927/https://help.sketchup.com/en/end-of-classic-license-faq
+        quote: >-
+          Your classic license will continue to work after this date. You will continue to own and
+          have full usage of the license. Keep in mind that license plans expiring after November 4,
+          2020 cannot be renewed or extended
+      - url: https://help.sketchup.com/en/end-of-classic-license-faq
+        publisher: SketchUp
+        kind: primary
+        published: 2020-11-24
+        archive: https://web.archive.org/web/20201124082927/https://help.sketchup.com/en/end-of-classic-license-faq
+        quote: >-
+          Is the shift to a subscription-only model a global change? Yes, this change will be
+          reflected across all the regions where SketchUp is sold.
+      - url: https://www.sketchup.com/plans-and-pricing
+        publisher: SketchUp
+        kind: pricing-page
+        published: 2021-05-30
+        archive: https://web.archive.org/web/20210530215033/https://www.sketchup.com/plans-and-pricing
+        quote: >-
+          Everything you get with Free Web-based 3D modeler
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: price-2023
+    date: 2023-07-10
+    date_kind: effective
+    category: price-rise
+    title: SketchUp Pro goes from $299 to $349 a year
+    what_changed: >-
+      SketchUp put its Pro plan up from $299 to $349 a year on 10 July 2023. The price of its Studio
+      plan changed on the same day.
+    before: $299 a year
+    after: $349 a year
+    user_impact: >-
+      It was for new subscriptions, extra seats and renewals from that day on.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: pro-us, from: 299, to: 349 }
+    related: [sketchup/permanent-licences-end]
+    sources:
+      - url: https://help.sketchup.com/en/pricing-update
+        publisher: SketchUp
+        kind: primary
+        published: 2023-10-01
+        archive: https://web.archive.org/web/20231001231729/https://help.sketchup.com/en/pricing-update
+        quote: >-
+          The price of Pro and Studio subscription plans will change on July 10, 2023.
+      - url: https://help.sketchup.com/en/pricing-update
+        publisher: SketchUp
+        kind: primary
+        published: 2023-10-01
+        archive: https://web.archive.org/web/20231001231729/https://help.sketchup.com/en/pricing-update
+        quote: >-
+          The Pro and Studio annual subscription plans will now be offered at the following yearly
+          rates: Plan Name Pricing Pro $349/yr
+      - url: https://www.sketchup.com/plans-and-pricing
+        publisher: SketchUp
+        kind: pricing-page
+        published: 2021-05-30
+        archive: https://web.archive.org/web/20210530215033/https://www.sketchup.com/plans-and-pricing
+        quote: >-
+          SketchUp Pro Desktop and Web $ 299 USD/yr
+      - url: https://help.sketchup.com/en/pricing-update
+        publisher: SketchUp
+        kind: primary
+        published: 2023-10-01
+        archive: https://web.archive.org/web/20231001231729/https://help.sketchup.com/en/pricing-update
+        quote: >-
+          On or after that date, the new prices will be used for subscription renewals, adding
+          additional seats, or when buying new subscriptions.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: price-2025
+    date: 2025-07-02
+    date_kind: effective
+    category: price-rise
+    title: SketchUp doubles its monthly Pro price to $99.99, and yearly goes to $399
+    what_changed: >-
+      SketchUp put its prices up on 2 July 2025, and Pro went from $49.99 to $99.99 if you pay
+      monthly. The yearly price went from $349 to $399. Go went from $119 to $129 a year, or from
+      $17.99 to $19.99 a month.
+    before: Pro for $49.99 a month or $349 a year
+    after: Pro for $99.99 a month or $399 a year
+    user_impact: >-
+      It was for new subscriptions, extra seats and renewals from that day on. Studio's prices
+      changed on the same day.
+    company_said: >-
+      SketchUp said it was so that it could "continue to invest and innovate".
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: pro-us, from: 349, to: 399 }
+      - { plan: pro-monthly-us, from: 49.99, to: 99.99 }
+      - { plan: go-us, from: 119, to: 129 }
+      - { plan: go-monthly-us, from: 17.99, to: 19.99 }
+    related: [sketchup/price-2023]
+    sources:
+      - url: https://help.sketchup.com/en/pricing-update
+        publisher: SketchUp
+        kind: primary
+        published: 2025-09-15
+        archive: https://web.archive.org/web/20250915213836/https://help.sketchup.com/en/pricing-update
+        quote: >-
+          The monthly and annual prices for Go, Pro and Studio subscriptions have been updated. No
+          other subscription plans will be impacted at this time. The new subscription prices will
+          go into effect July 2, 2025.
+      - url: https://help.sketchup.com/en/pricing-update
+        publisher: SketchUp
+        kind: primary
+        published: 2025-09-15
+        archive: https://web.archive.org/web/20250915213836/https://help.sketchup.com/en/pricing-update
+        quote: >-
+          so that we can continue to invest and innovate on the capabilities that help you realize
+          your vision
+      - url: https://www.sketchup.com/en/plans-and-pricing
+        publisher: SketchUp
+        kind: pricing-page
+        published: 2025-09-29
+        archive: https://web.archive.org/web/20250929101310/https://www.sketchup.com/en/plans-and-pricing
+        quote: >-
+          Pro Monthly $99.99 USD per user / monthly
+      - url: https://www.sketchup.com/en/plans-and-pricing
+        publisher: SketchUp
+        kind: pricing-page
+        published: 2025-09-29
+        archive: https://web.archive.org/web/20250929101310/https://www.sketchup.com/en/plans-and-pricing
+        quote: >-
+          Go Monthly $19.99 USD per user / monthly
+      - url: https://www.g2.com/products/sketchup/pricing
+        publisher: G2
+        kind: press
+        published: 2025-07-04
+        archive: https://web.archive.org/web/20250704163806/https://www.g2.com/products/sketchup/pricing
+        quote: >-
+          Pro Subscription $399.00 1 Seats Per Year
+      - url: https://www.g2.com/products/sketchup/pricing
+        publisher: G2
+        kind: press
+        published: 2025-07-04
+        archive: https://web.archive.org/web/20250704163806/https://www.g2.com/products/sketchup/pricing
+        quote: >-
+          Go Subscription $129.00 1 Seats Per Year
+      - url: https://www.sketchup.com/plans-and-pricing
+        publisher: SketchUp
+        kind: pricing-page
+        published: 2025-07-03
+        archive: https://web.archive.org/web/20250703124549/https://www.sketchup.com/plans-and-pricing
+        quote: >-
+          $ 349 /year Create professional work
+      - url: https://help.sketchup.com/en/pricing-update
+        publisher: SketchUp
+        kind: primary
+        published: 2025-09-15
+        archive: https://web.archive.org/web/20250915213836/https://help.sketchup.com/en/pricing-update
+        quote: >-
+          On or after that date, the new prices will be used for subscription renewals, adding
+          additional seats, or when buying new subscriptions.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
