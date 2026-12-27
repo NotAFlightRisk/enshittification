@@ -1,0 +1,67 @@
+service: pushbullet
+name: Pushbullet
+company: pushbullet
+url: https://www.pushbullet.com
+wikipedia: https://en.wikipedia.org/wiki/Pushbullet
+
+changes:
+  - id: free-features-to-pro
+    date: 2015-12-01
+    date_kind: effective
+    category: paywall
+    title: Pushbullet moves copy and paste and unlimited texting to a $39.99-a-year plan
+    question: When did Pushbullet start charging?
+    what_changed: >-
+      Pushbullet made some of its free features Pro only on 1 December 2015, at $4.99 a month or
+      $39.99 a year. Free accounts lost universal copy and paste and the actions on mirrored
+      notifications, and could send 100 messages a month from their computer.
+    before: Universal copy and paste and unlimited texting for free
+    after: $4.99 a month or $39.99 a year, or 100 messages a month
+    user_impact: >-
+      People who copied between their phone and computer had to pay or go without, and so did anyone
+      who sent more than 100 messages a month from it.
+    company_said: >-
+      Pushbullet said it had to support itself, and didn't want to do it by showing ads or selling
+      people's data.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.pushbullet.com/2015/11/17/introducing-pushbullet-pro/
+        publisher: Pushbullet Blog
+        kind: primary
+        published: 2015-11-17
+        archive: https://web.archive.org/web/20151117145507/https://blog.pushbullet.com/2015/11/17/introducing-pushbullet-pro/
+        quote: >-
+          You can sign up for a Pro account right now, but accounts will not be charged until December 1st. At that time, features that require a Pro account will no longer be available to free users.
+      - url: https://blog.pushbullet.com/2015/11/17/introducing-pushbullet-pro/
+        publisher: Pushbullet Blog
+        kind: primary
+        published: 2015-11-17
+        archive: https://web.archive.org/web/20151117145507/https://blog.pushbullet.com/2015/11/17/introducing-pushbullet-pro/
+        quote: >-
+          Some previously free features do now require a Pro account.
+      - url: https://thenextweb.com/news/pushbullet-launches-a-5-pro-tier-but-thats-bad-news-for-free-users
+        publisher: The Next Web
+        kind: press
+        published: 2015-11-17
+        archive: https://web.archive.org/web/20210513214001/https://thenextweb.com/news/pushbullet-launches-a-5-pro-tier-but-thats-bad-news-for-free-users
+        quote: >-
+          you'll be limited to sending 100 texts per month via your PC
+      - url: https://www.androidauthority.com/pushbullet-pro-656157/
+        publisher: Android Authority
+        kind: press
+        published: 2015-11-17
+        archive: https://web.archive.org/web/20151118150351/https://www.androidauthority.com/pushbullet-pro-656157/
+        quote: >-
+          Priced at $39.99/year, or $4.99 if you decide to pay monthly
+      - url: https://www.pushbullet.com/pro
+        publisher: Pushbullet
+        kind: pricing-page
+        published: 2016-03-12
+        archive: https://web.archive.org/web/20160312071522/https://www.pushbullet.com/pro
+        quote: >-
+          Send messages (SMS, WhatsApp, Kik, etc) 100/month unlimited
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
