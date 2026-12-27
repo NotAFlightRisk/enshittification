@@ -296,6 +296,11 @@
   url: https://www.docker.com
   wikipedia: https://en.wikipedia.org/wiki/Docker,_Inc.
 
+- id: gitlab
+  name: GitLab
+  url: https://about.gitlab.com
+  wikipedia: https://en.wikipedia.org/wiki/GitLab_Inc.
+
 - id: discord
   name: Discord
   url: https://discord.com/company
