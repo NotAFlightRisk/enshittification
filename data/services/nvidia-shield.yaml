@@ -1,0 +1,154 @@
+service: nvidia-shield
+name: Nvidia Shield TV
+company: nvidia
+url: https://www.nvidia.com/en-us/shield/
+wikipedia: https://en.wikipedia.org/wiki/Nvidia_Shield_TV
+
+changes:
+  - id: home-screen-ads
+    date: 2021-06
+    date_kind: effective
+    category: ads
+    title: An update puts big banner ads on the Nvidia Shield TV home screen
+    what_changed: >-
+      In June 2021, Nvidia rolled out Android TV's new home screen to its Shield TV boxes, with big
+      rotating banners for shows and films at the top. Google picks them or content providers
+      sponsor them, and the home screen was ad-free before.
+    before: No ads on the home screen
+    after: Rotating banners at the top of the home screen
+    user_impact: >-
+      It was an update, so boxes that people already owned got it too, and most of the banners were
+      for services they didn't subscribe to. Uninstalling the update to the Android TV Home app was
+      one way out of it.
+    company_said: >-
+      Google calls the banners "recommendations".
+    severity: 2
+    status: in-force
+    related: [fire-tv/startup-video-ads, roku/autoplay-video-ads-test]
+    sources:
+      - url: https://9to5google.com/2021/06/28/shield-tv-ads-android-tv-reaction-poll/
+        publisher: 9to5Google
+        kind: press
+        published: 2021-06-28
+        archive: https://web.archive.org/web/20210701125122/https://9to5google.com/2021/06/28/shield-tv-ads-android-tv-reaction-poll/
+        quote: >-
+          row on the top of the homescreen that rotates through a few featured TV shows and movies
+          either picked by Google or sponsored by content providers
+      - url: https://gizmodo.com/nvidia-shield-tv-owners-are-pissed-about-the-banner-ads-1847185249
+        publisher: Gizmodo
+        kind: press
+        published: 2021-06-28
+        archive: https://web.archive.org/web/20210701114914/https://gizmodo.com/nvidia-shield-tv-owners-are-pissed-about-the-banner-ads-1847185249
+        quote: >-
+          The latest update to Android TV on Shield TV devices began rolling out earlier this month
+          and featured a small UI redesign that added large banner images to Android TV’s home
+          screen
+      - url: https://gizmodo.com/nvidia-shield-tv-owners-are-pissed-about-the-banner-ads-1847185249
+        publisher: Gizmodo
+        kind: press
+        published: 2021-06-28
+        archive: https://web.archive.org/web/20210701114914/https://gizmodo.com/nvidia-shield-tv-owners-are-pissed-about-the-banner-ads-1847185249
+        quote: >-
+          Now technically, Google calls these banner images “recommendations,” as they are regularly
+          updated and rotated to help users find new streaming content Google thinks they might
+          enjoy.
+      - url: https://www.androidauthority.com/nvidia-shield-tv-ads-poll-results-1637779/
+        publisher: Android Authority
+        kind: press
+        published: 2021-07-02
+        archive: https://web.archive.org/web/20260521022646/https://www.androidauthority.com/nvidia-shield-tv-ads-poll-results-1637779/
+        quote: >-
+          After an Android TV UI update was pushed to the streaming box, users reported seeing ads
+          on their previously ad-free home screen.
+      - url: https://www.androidauthority.com/nvidia-shield-tv-ads-1239563/
+        publisher: Android Authority
+        kind: press
+        published: 2021-06-28
+        archive: https://web.archive.org/web/20210703151331/https://www.androidauthority.com/nvidia-shield-tv-ads-1239563/
+        quote: >-
+          most of the ads are from unsubscribed services
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: gamestream-ends
+    date: 2023-03-29
+    date_kind: effective
+    category: removed-feature
+    title: Nvidia takes GameStream off the Shield TV, so it can't stream games from your PC
+    question: When did Nvidia remove GameStream from the Shield TV?
+    what_changed: >-
+      Nvidia took GameStream off the Shield TV in an update on 29 March 2023. It had said it would
+      start in the middle of February, and had shut GameStream down by the time the update came. It
+      was the built-in way to play games from your own PC on the TV, over your home network.
+    before: Built-in streaming from a PC with an Nvidia graphics card
+    after: Steam Link, or Nvidia's cloud service
+    user_impact: >-
+      Nvidia told people to use Steam Link, or to stream games from its GeForce Now cloud service.
+      The app that had GameStream in it was renamed after GeForce Now.
+    company_said: >-
+      Nvidia said that without the update, GameStream might work for a while, but "will no longer be
+      supported and eventually will stop working".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://9to5google.com/2023/03/29/shield-tv-gamestream-removal/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-03-29
+        archive: https://web.archive.org/web/20230331053224/https://9to5google.com/2023/03/29/shield-tv-gamestream-removal/
+        quote: >-
+          Starting today, an update to the Nvidia Games app will do two things. Firstly, it removes
+          Gamestream from the Shield TV.
+      - url: https://www.pocket-lint.com/nvidia-shield-tv-update-kills-off-one-feature-but-simplifies-the-experience/
+        publisher: Pocket-lint
+        kind: press
+        published: 2023-03-30
+        archive: https://web.archive.org/web/20230330105355/https://www.pocket-lint.com/nvidia-shield-tv-update-kills-off-one-feature-but-simplifies-the-experience/
+        quote: >-
+          Gamestream had already been made inoperable by Nvidia
+      - url: https://nvidia.custhelp.com/app/answers/detail/a_id/5436
+        publisher: Nvidia
+        kind: primary
+        published: 2023-01-11
+        archive: https://web.archive.org/web/20230228110102/https://nvidia.custhelp.com/app/answers/detail/a_id/5436
+        quote: >-
+          Gamestream may continue to work for a time, but will no longer be supported and eventually
+          will stop working.
+      - url: https://nvidia.custhelp.com/app/answers/detail/a_id/5436
+        publisher: Nvidia
+        kind: primary
+        published: 2023-01-11
+        archive: https://web.archive.org/web/20230228110102/https://nvidia.custhelp.com/app/answers/detail/a_id/5436
+        quote: >-
+          SHIELD owners can use Steam Link to stream games from their PC to SHIELD.
+      - url: https://9to5google.com/2022/12/16/shield-tv-gamestream/
+        publisher: 9to5Google
+        kind: press
+        published: 2022-12-16
+        archive: https://web.archive.org/web/20221218212058/https://9to5google.com/2022/12/16/shield-tv-gamestream/
+        quote: >-
+          GameStream is a feature Nvidia offers to users with a PC using an Nvidia GPU which allows
+          for the PC to stream games to another device over a local network.
+      - url: https://www.pocket-lint.com/nvidia-shield-tv-update-kills-off-one-feature-but-simplifies-the-experience/
+        publisher: Pocket-lint
+        kind: press
+        published: 2023-03-30
+        archive: https://web.archive.org/web/20230330105355/https://www.pocket-lint.com/nvidia-shield-tv-update-kills-off-one-feature-but-simplifies-the-experience/
+        quote: >-
+          Nvidia has killed Gamestream completely, which means you can no longer stream games to a
+          Shield TV from a PC connected to the same home network.
+      - url: https://nvidia.custhelp.com/app/answers/detail/a_id/5436
+        publisher: Nvidia
+        kind: primary
+        published: 2023-01-11
+        archive: https://web.archive.org/web/20230228110102/https://nvidia.custhelp.com/app/answers/detail/a_id/5436
+        quote: >-
+          Starting in mid-February, a planned update to the NVIDIA Games app will begin rolling out
+          to SHIELD owners. With this update, the GameStream feature will no longer be available in
+          app.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
