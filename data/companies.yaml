@@ -492,3 +492,8 @@
   name: AT&T
   url: https://www.att.com
   wikipedia: https://en.wikipedia.org/wiki/AT%26T
+
+- id: shopify
+  name: Shopify
+  url: https://www.shopify.com
+  wikipedia: https://en.wikipedia.org/wiki/Shopify

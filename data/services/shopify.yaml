@@ -1,0 +1,146 @@
+service: shopify
+name: Shopify
+company: shopify
+url: https://www.shopify.com
+wikipedia: https://en.wikipedia.org/wiki/Shopify
+
+plans:
+  - id: basic-us
+    name: Basic
+    region: US
+    currency: USD
+    billing: month
+    since: '2022'
+    price: 29
+    source:
+      url: https://www.shopify.com/pricing
+      publisher: Shopify
+      kind: pricing-page
+      published: 2022-01-03
+      archive: https://web.archive.org/web/20220103194721/https://www.shopify.com/pricing
+      quote: >-
+        Best for new ecommerce businesses with occasional in-person sales $29
+    incomplete: >-
+      Shopify says its prices barely moved for the 12 years before 2023, but we haven't found what
+      this plan cost when it launched, so it's listed from 2022.
+
+  - id: grow-us
+    name: Grow, was Shopify
+    region: US
+    currency: USD
+    billing: month
+    since: '2022'
+    price: 79
+    source:
+      url: https://www.shopify.com/pricing
+      publisher: Shopify
+      kind: pricing-page
+      published: 2022-01-03
+      archive: https://web.archive.org/web/20220103194721/https://www.shopify.com/pricing
+      quote: >-
+        Best for growing businesses selling online or in-store $79
+    incomplete: >-
+      Shopify says its prices barely moved for the 12 years before 2023, but we haven't found what
+      this plan cost when it launched, so it's listed from 2022.
+
+  - id: advanced-us
+    name: Advanced
+    region: US
+    currency: USD
+    billing: month
+    since: '2022'
+    price: 299
+    source:
+      url: https://www.shopify.com/pricing
+      publisher: Shopify
+      kind: pricing-page
+      published: 2022-01-03
+      archive: https://web.archive.org/web/20220103194721/https://www.shopify.com/pricing
+      quote: >-
+        Best for scaling businesses that require advanced reporting $299
+    incomplete: >-
+      Shopify says its prices barely moved for the 12 years before 2023, but we haven't found what
+      this plan cost when it launched, so it's listed from 2022.
+
+changes:
+  - id: price-2023
+    date: 2023-01-24
+    date_kind: effective
+    category: price-rise
+    title: Shopify's Basic plan goes from $29 to $39 a month, and Advanced from $299 to $399
+    what_changed: >-
+      Shopify put up its 3 main plans on 24 January 2023 for new merchants, and on 23 April for
+      existing ones. Paid monthly, Basic went from $29 to $39, Shopify (since renamed Grow) from $79
+      to $105 and Advanced from $299 to $399. Paying yearly went up too, as the saving for it was
+      cut from 50% to 25%.
+    before: $29 a month for Basic, $79 for Shopify, $299 for Advanced
+    after: $39 a month for Basic, $105 for Shopify, $399 for Advanced
+    user_impact: >-
+      Existing merchants paying monthly had 3 months before it hit their bill, and could keep their
+      monthly price by switching to yearly terms before 23 April.
+    company_said: >-
+      Shopify said that "in order to not change the value of Shopify, we've had to change the
+      price".
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: basic-us, from: 29, to: 39 }
+      - { plan: grow-us, from: 79, to: 105 }
+      - { plan: advanced-us, from: 299, to: 399 }
+    sources:
+      - url: https://www.shopify.com/blog/pricing-updates-2023
+        publisher: Shopify
+        kind: primary
+        published: 2023-01-24
+        archive: https://web.archive.org/web/20230130120557/https://www.shopify.com/blog/pricing-updates-2023
+        quote: >-
+          Existing merchants won't see a price change for three months. The updated pricing is now
+          in effect for new merchants
+      - url: https://www.shopify.com/blog/pricing-updates-2023
+        publisher: Shopify
+        kind: primary
+        published: 2023-01-24
+        archive: https://web.archive.org/web/20230130120557/https://www.shopify.com/blog/pricing-updates-2023
+        quote: >-
+          Switch from monthly to yearly terms to keep your current monthly price before new prices
+          take effect on April 23, 2023.
+      - url: https://www.fool.com/investing/2023/01/25/why-shopify-stock-soared-on-wednesday/
+        publisher: The Motley Fool
+        kind: press
+        published: 2023-01-25
+        archive: https://web.archive.org/web/20230125192939/https://www.fool.com/investing/2023/01/25/why-shopify-stock-soared-on-wednesday/
+        quote: >-
+          Basic plan: Increasing to $39 per month from $29 -- up 34%
+      - url: https://www.valueaddedresource.net/shopify-increases-plan-prices-across-the-board/
+        publisher: Value Added Resource
+        kind: press
+        published: 2023-01-24
+        archive: https://web.archive.org/web/20230125023806/https://www.valueaddedresource.net/shopify-increases-plan-prices-across-the-board/
+        quote: >-
+          Shopify - $79 increasing to $105
+      - url: https://www.valueaddedresource.net/shopify-increases-plan-prices-across-the-board/
+        publisher: Value Added Resource
+        kind: press
+        published: 2023-01-24
+        archive: https://web.archive.org/web/20230125023806/https://www.valueaddedresource.net/shopify-increases-plan-prices-across-the-board/
+        quote: >-
+          the yearly vs monthly savings have been cut from 50% to 25%
+      - url: https://shopify.dev/changelog/adding-publicdisplayname-field-on-shopplan
+        publisher: Shopify
+        kind: primary
+        published: 2025-04-17
+        archive: https://web.archive.org/web/20260419142031/https://shopify.dev/changelog/adding-publicdisplayname-field-on-shopplan
+        quote: >-
+          the plan previously known as Shopify has been renamed to Grow
+      - url: https://www.shopify.com/pricing
+        publisher: Shopify
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201000355/https://www.shopify.com/pricing
+        quote: >-
+          Pay monthly $39 USD/mo $105 USD/mo $399 USD/mo
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
