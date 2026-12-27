@@ -153,6 +153,11 @@
   url: https://www.sony.com
   wikipedia: https://en.wikipedia.org/wiki/Sony
 
+- id: pushbullet
+  name: Pushbullet
+  url: https://www.pushbullet.com
+  wikipedia: https://en.wikipedia.org/wiki/Pushbullet
+
 - id: nvidia
   name: Nvidia
   url: https://www.nvidia.com
