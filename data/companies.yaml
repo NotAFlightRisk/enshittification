@@ -73,6 +73,11 @@
   url: https://www.autodesk.com
   wikipedia: https://en.wikipedia.org/wiki/Autodesk
 
+- id: trimble
+  name: Trimble
+  url: https://www.trimble.com
+  wikipedia: https://en.wikipedia.org/wiki/Trimble_Inc.
+
 - id: bungie
   name: Bungie
   url: https://www.bungie.net
