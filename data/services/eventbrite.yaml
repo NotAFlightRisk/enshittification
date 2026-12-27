@@ -1,0 +1,122 @@
+service: eventbrite
+name: Eventbrite
+company: bending-spoons
+url: https://www.eventbrite.com
+wikipedia: https://en.wikipedia.org/wiki/Eventbrite
+
+changes:
+  - id: ticket-fees-2023
+    date: 2023-01
+    date_kind: effective
+    category: price-rise
+    title: Eventbrite raises its US ticket fees and drops the cheaper Essentials package
+    what_changed: >-
+      Eventbrite's US pricing page had 2 packages on 1 January 2023, Essentials at 2% + $0.79 a
+      ticket and Professional at 3.5% + $1.59. By 1 February it had one service fee of 3.7% + $1.79,
+      and Essentials was gone. It was the first time it had raised ticketing fees in 5 years.
+    before: 2% + $0.79 a ticket on Essentials, or 3.5% + $1.59 on Professional
+    after: 3.7% + $1.79 a ticket
+    user_impact: >-
+      Ticket buyers usually pay the fees, so paid tickets cost more unless the organizer covered
+      them. The lower rate for simple events was no longer on offer.
+    company_said: >-
+      Eventbrite told investors that the pricing increases were to reflect enhanced product features.
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.eventbrite.com/organizer/pricing/
+        publisher: Eventbrite
+        kind: pricing-page
+        published: 2023-01-01
+        archive: https://web.archive.org/web/20230101020457/https://www.eventbrite.com/organizer/pricing/
+        quote: >-
+          Essentials pricing is 2% + $0.79 per paid ticket and Professional pricing is 3.5% + $1.59 per paid ticket.
+      - url: https://www.eventbrite.com/organizer/pricing/
+        publisher: Eventbrite
+        kind: pricing-page
+        published: 2023-02-01
+        archive: https://web.archive.org/web/20230201032318/https://www.eventbrite.com/organizer/pricing/
+        quote: >-
+          3.7% + $1.79 Service Fee
+      - url: https://www.sec.gov/Archives/edgar/data/1475115/000147511524000042/eb-20231231.htm
+        publisher: Eventbrite 10-K (SEC)
+        kind: primary
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20250814182131/https://www.sec.gov/Archives/edgar/data/1475115/000147511524000042/eb-20231231.htm
+        quote: >-
+          In early 2023, we raised ticketing fees for the first time in five years
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: fee-to-publish-free-events
+    date: 2023-06
+    date_kind: effective
+    category: paywall
+    title: Eventbrite charges organizers to publish events with over 25 tickets, even free ones
+    question: When did Eventbrite start charging for free events?
+    what_changed: >-
+      Eventbrite started charging organizers a fee in June 2023 to publish any event with more than
+      25 tickets, including free ones. In the US it was $9.99 an event for up to 100 tickets, $24.99
+      for up to 250 and $49.99 for more, or a monthly Pro plan. It was extended to existing
+      organizers over the second half of the year.
+    before: Free to publish an event of any size
+    after: $9.99 to $49.99 for each event with more than 25 tickets, or a Pro plan
+    user_impact: >-
+      People running free events had to pay for each one with more than 25 tickets, or take a monthly
+      plan. An event that size on a repeating schedule needed the monthly plan.
+    company_said: >-
+      Eventbrite said that whichever plan you chose, you got all of its event management and marketing
+      tools.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2024-09
+      what: >-
+        Eventbrite went back to letting organizers publish events of any size for free in September
+        2024, and dropped the fee for each event. It told investors that it might not win back the
+        ones who had left.
+      sources:
+        - url: https://www.sec.gov/Archives/edgar/data/1475115/000147511525000026/eb-20241231.htm
+          publisher: Eventbrite 10-K (SEC)
+          kind: primary
+          published: 2025-02-27
+          archive: https://web.archive.org/web/20260103013614/https://www.sec.gov/Archives/edgar/data/1475115/000147511525000026/eb-20241231.htm
+          quote: >-
+            In September 2024, we reverted to our original pricing model, removing upfront fees, and enabling creators to publish unlimited events of any size on Eventbrite.
+        - url: https://www.sec.gov/Archives/edgar/data/1475115/000147511525000026/eb-20241231.htm
+          publisher: Eventbrite 10-K (SEC)
+          kind: primary
+          published: 2025-02-27
+          archive: https://web.archive.org/web/20260103013614/https://www.sec.gov/Archives/edgar/data/1475115/000147511525000026/eb-20241231.htm
+          quote: >-
+            we may be unable to win back the business of departed creators
+    regions: [AU, CA, GB, IE, NZ, US]
+    sources:
+      - url: https://www.eventbrite.com/help/en-us/articles/193833/eventbrites-new-pricing-plans/
+        publisher: Eventbrite Help Center
+        kind: primary
+        published: 2023-10-26
+        archive: https://web.archive.org/web/20231026153244/https://www.eventbrite.com/help/en-us/articles/193833/eventbrites-new-pricing-plans/
+        quote: >-
+          there will be an Organizer Fee to publish events with more than 25 tickets. The amount of the fee is based on the size of the event. This includes free events and events with paid tickets.
+      - url: https://www.sec.gov/Archives/edgar/data/1475115/000147511524000042/eb-20231231.htm
+        publisher: Eventbrite 10-K (SEC)
+        kind: primary
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20250814182131/https://www.sec.gov/Archives/edgar/data/1475115/000147511524000042/eb-20231231.htm
+        quote: >-
+          the launch of organizer fees in June 2023, with expansion to existing Eventbrite creators continuing throughout the six months ended December 31, 2023
+      - url: https://www.sec.gov/Archives/edgar/data/1475115/000147511525000026/eb-20241231.htm
+        publisher: Eventbrite 10-K (SEC)
+        kind: primary
+        published: 2025-02-27
+        archive: https://web.archive.org/web/20260103013614/https://www.sec.gov/Archives/edgar/data/1475115/000147511525000026/eb-20241231.htm
+        quote: >-
+          In September 2024, we reverted to our original pricing model, removing upfront fees
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
