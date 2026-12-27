@@ -502,3 +502,8 @@
   name: Uber
   url: https://www.uber.com
   wikipedia: https://en.wikipedia.org/wiki/Uber
+
+- id: paypal
+  name: PayPal
+  url: https://www.paypal.com
+  wikipedia: https://en.wikipedia.org/wiki/PayPal
