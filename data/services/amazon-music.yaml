@@ -189,7 +189,7 @@ changes:
     title: Amazon Music Unlimited's Family plan goes from $14.99 to $15.99 a month
     what_changed: >-
       Amazon Music Unlimited's Family plan went from $14.99 to $15.99 a month in the US on 8
-      November 2022, and from $149 to $159 a year. The May rise had left it alone.
+      November 2022, and from $149 to $159 a year. The May rise hadn't included it.
     before: $14.99 a month or $149 a year
     after: $15.99 a month or $159 a year
     user_impact: >-
@@ -296,7 +296,7 @@ changes:
     before: $8.99 a month with Prime, $15.99 for Family
     after: $9.99 a month with Prime, $16.99 for Family
     user_impact: >-
-      Existing US subscribers paid it from their first monthly renewal on or after 19 September
+      Existing US subscribers paid it from their next monthly renewal on or after 19 September
       2023.
     company_said: >-
       Amazon said it was updating prices "to help us bring you even more content and features".
@@ -357,7 +357,7 @@ changes:
     before: $4.99 a month
     after: $5.99 a month
     user_impact: >-
-      Existing US subscribers paid it from their first monthly renewal on or after 10 January 2024.
+      Existing US subscribers paid it from their next monthly renewal on or after 10 January 2024.
     company_said: >-
       Amazon said it was updating prices "to help us bring you even more content and features".
     severity: 1
@@ -399,7 +399,7 @@ changes:
     before: $9.99 a month with Prime, $10.99 without, $16.99 for Family
     after: $10.99 a month with Prime, $11.99 without, $19.99 for Family
     user_impact: >-
-      Existing US subscribers paid it from their first monthly renewal on or after 5 March 2025.
+      Existing US subscribers paid it from their next monthly renewal on or after 5 March 2025.
     company_said: >-
       Amazon said it was updating prices "in order to bring you even more content and new features".
     severity: 1
@@ -462,7 +462,7 @@ changes:
     before: $10.99 a month with Prime, $11.99 without, $19.99 for Family
     after: $11.99 a month with Prime, $12.99 without, $21.99 for Family
     user_impact: >-
-      Existing US subscribers paid it from their first monthly renewal on or after 5 March 2026, a year after the last one.
+      Existing US subscribers paid it from their next monthly renewal on or after 5 March 2026, a year after the last one.
     company_said: >-
       Amazon said it was updating prices "in order to bring you even more content and new features".
     severity: 1
@@ -532,7 +532,7 @@ changes:
     before: $5.99 a month
     after: $6.99 a month
     user_impact: >-
-      Existing US subscribers paid it from their first monthly renewal on or after 26 June 2026.
+      Existing US subscribers paid it from their next monthly renewal on or after 26 June 2026.
     company_said: >-
       Amazon said it was updating the price "in order to bring you even more content and new
       features".
