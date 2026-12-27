@@ -281,6 +281,11 @@
   url: https://www.bmwgroup.com
   wikipedia: https://en.wikipedia.org/wiki/BMW
 
+- id: nissan
+  name: Nissan
+  url: https://www.nissan-global.com/EN/
+  wikipedia: https://en.wikipedia.org/wiki/Nissan
+
 - id: mercedes-benz-group
   name: Mercedes-Benz Group
   url: https://group.mercedes-benz.com

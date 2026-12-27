@@ -1,0 +1,129 @@
+service: nissan
+name: Nissan
+company: nissan
+url: https://www.nissan-global.com/EN/
+wikipedia: https://en.wikipedia.org/wiki/Nissan
+
+changes:
+  - id: nissanconnect-ev-2g
+    date: 2024-04-01
+    date_kind: effective
+    category: removed-feature
+    title: Nissan ends app control for Leafs and e-NV200 vans built up to 2016
+    what_changed: >-
+      Nissan's NissanConnect EV app stopped working with Leafs and e-NV200 vans built up to 2016 on
+      1 April 2024. Owners could no longer turn the heating on or set up charging from their phone.
+    before: Heating and charging from a phone
+    after: Climate and charging timers in the car
+    user_impact: >-
+      It affected about 3,000 cars and vans in the UK. The climate and charging timers in the car
+      still worked.
+    company_said: >-
+      Nissan said it was "in preparation of the 2G technology sunset". DrivingElectric said many UK
+      networks still planned to run 2G until the end of the decade.
+    severity: 1
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/nissan-drops-app-support-for-the-original-leaf-are-evs-now-as-disposable-as-iphones
+        publisher: TechRadar
+        kind: press
+        published: 2024-03-05
+        archive: https://web.archive.org/web/20240314001516/https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/nissan-drops-app-support-for-the-original-leaf-are-evs-now-as-disposable-as-iphones
+        quote: >-
+          The NissanConnect EV app currently linked to Nissan Leaf and e-NV200 vehicles produced up
+          until 2016 will shut down from 1 April 2024 in preparation of the 2G technology sunset.
+      - url: https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/nissan-drops-app-support-for-the-original-leaf-are-evs-now-as-disposable-as-iphones
+        publisher: TechRadar
+        kind: press
+        published: 2024-03-05
+        archive: https://web.archive.org/web/20240314001516/https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/nissan-drops-app-support-for-the-original-leaf-are-evs-now-as-disposable-as-iphones
+        quote: >-
+          with some 3,000 Nissan Leaf and e-NV200 commercial vehicles manufactured before 2016
+          affected in the UK
+      - url: https://www.drivingelectric.com/news/42199/original-nissan-leaf-owners-dumped-after-remote-app-features-terminated
+        publisher: DrivingElectric
+        kind: press
+        published: 2024-03-04
+        archive: https://web.archive.org/web/20240417030612/https://www.drivingelectric.com/news/42199/original-nissan-leaf-owners-dumped-after-remote-app-features-terminated
+        quote: >-
+          However, many providers are still planning to offer 2G and 3G support until the end of the
+          decade.
+      - url: https://www.electrifying.com/blog/article/nissan-pulling-plug-on-pre-2019-leaf-app
+        publisher: Electrifying
+        kind: press
+        published: 2026-03-16
+        archive: https://web.archive.org/web/20260419182103/https://www.electrifying.com/blog/article/nissan-pulling-plug-on-pre-2019-leaf-app
+        quote: >-
+          they suffered the same fate back in 2024 when Nissan was forced to cut off their remote
+          app service because the UK’s 2G signal was turned off
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: nissanconnect-ev-ends
+    date: 2026-03-30
+    date_kind: effective
+    category: removed-feature
+    title: Nissan shuts the app for every Leaf built up to May 2019
+    question: When did the Nissan Leaf app stop working?
+    what_changed: >-
+      Nissan shut down the NissanConnect EV app on 30 March 2026, for Leafs built up to May 2019 and
+      e-NV200 vans built up to 2022. Owners lost remote heating, charging and battery checks from
+      their phone, and some of the map features.
+    before: Remote heating, charging and battery checks
+    after: Climate and charging timers in the car
+    user_impact: >-
+      Owners got about a month's notice, and lost the tool that shows where the car's parked too.
+      The climate and charging timers in the car still work.
+    company_said: >-
+      Nissan said the platform "cannot be upgraded to support future enhancements or align with our
+      ongoing development plans".
+    severity: 2
+    status: in-force
+    related: [nissan/nissanconnect-ev-2g]
+    sources:
+      - url: https://www.nissan.com.cy/ownership/maintenance-page.html
+        publisher: Nissan
+        kind: primary
+        published: 2026-06-12
+        archive: https://web.archive.org/web/20260612141158/https://www.nissan.com.cy/ownership/maintenance-page.html
+        quote: >-
+          The NissanConnect EV app, which enables the use of NissanConnect Services for the Nissan
+          LEAF (produced up until May 2019) and e-NV200 vehicles (produced up until 2022) will cease
+          operation from 30th March 2026.
+      - url: https://www.nissan.com.cy/ownership/maintenance-page.html
+        publisher: Nissan
+        kind: primary
+        published: 2026-06-12
+        archive: https://web.archive.org/web/20260612141158/https://www.nissan.com.cy/ownership/maintenance-page.html
+        quote: >-
+          However, remote services and certain map-related features will no longer be accessible in
+          affected vehicles.
+      - url: https://hackaday.com/2026/04/08/nissan-shuts-down-nissanconnect-app-for-older-leaf-evs
+        publisher: Hackaday
+        kind: press
+        published: 2026-04-08
+        archive: https://web.archive.org/web/20260410160922/https://hackaday.com/2026/04/08/nissan-shuts-down-nissanconnect-app-for-older-leaf-evs
+        quote: >-
+          giving affected users about a month to come to terms with the fact
+      - url: https://gizmodo.com/nissan-kills-nissanconnect-ev-for-cars-made-as-late-as-2022-2000733816
+        publisher: Gizmodo
+        kind: press
+        published: 2026-03-16
+        archive: https://web.archive.org/web/20260319045617/https://gizmodo.com/nissan-kills-nissanconnect-ev-for-cars-made-as-late-as-2022-2000733816
+        quote: >-
+          The NissanConnect EV app lets drivers turn on heat remotely, check charge status, and
+          access certain map features.
+      - url: https://www.electrifying.com/blog/article/nissan-pulling-plug-on-pre-2019-leaf-app
+        publisher: Electrifying
+        kind: press
+        published: 2026-03-16
+        archive: https://web.archive.org/web/20260419182103/https://www.electrifying.com/blog/article/nissan-pulling-plug-on-pre-2019-leaf-app
+        quote: >-
+          the locator that reminds you where you’ve parked
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
