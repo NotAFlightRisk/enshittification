@@ -1,0 +1,96 @@
+service: bitwarden
+name: Bitwarden
+company: bitwarden
+url: https://bitwarden.com
+wikipedia: https://en.wikipedia.org/wiki/Bitwarden
+
+plans:
+  - id: premium-us
+    name: Premium
+    region: US
+    currency: USD
+    billing: year
+    since: 2017-07-26
+    price: 10
+    source:
+      url: https://bitwarden.com/blog/premium-features-released/
+      publisher: Bitwarden
+      kind: primary
+      published: 2017-07-26
+      archive: https://web.archive.org/web/20210926215454/https://bitwarden.com/blog/premium-features-released/
+      quote: >-
+        A Bitwarden premium membership gives you access to additional premium features within
+        bitwarden at an affordable price of only $10 per year (USD).
+
+  - id: families-us
+    name: Families
+    region: US
+    currency: USD
+    billing: year
+    since: 2020-09
+    price: 40
+    source:
+      url: https://bitwarden.com/pricing/
+      publisher: Bitwarden
+      kind: pricing-page
+      published: 2020-09-25
+      archive: https://web.archive.org/web/20200925074245/https://bitwarden.com/pricing/
+      quote: Family Sharing $3.33/month $40/year annually
+
+changes:
+  - id: price-2026
+    date: 2026-01-21
+    date_kind: announced
+    category: price-rise
+    title: Bitwarden Premium goes from $10 to $19.80 a year, and Families from $40 to $47.88
+    what_changed: >-
+      Bitwarden put Premium up from $10 to $19.80 a year on 21 January 2026, and Families from $40
+      to $47.88. Existing customers pay it from their next renewal, with 15 days' notice, and the
+      ones on Premium (and a few on old Families plans) get 25% off that first renewal. The news was
+      in a post about new features, like alerts for weak passwords and 5 GB of attachments.
+    before: $10 a year for Premium, $40 for Families
+    after: $19.80 a year for Premium, $47.88 for Families
+    user_impact: >-
+      Premium customers pay nearly twice as much a year, once they've had the discount on their first
+      renewal.
+    company_said: >-
+      Bitwarden said the price "reflects enhanced value", and that Premium was still the most cost
+      effective of the leading password managers.
+    severity: 2
+    status: in-force
+    prices:
+      - { plan: premium-us, from: 10, to: 19.80 }
+      - { plan: families-us, from: 40, to: 47.88 }
+    sources:
+      - url: https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/
+        publisher: Bitwarden
+        kind: primary
+        published: 2026-01-21
+        archive: https://web.archive.org/web/20260122172102/https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/
+        quote: >-
+          Premium for individuals is now available at $1.65 per month, billed annually at $19.80 a year. The Families plan is available at $3.99 per month, billed annually at $47.88 a year for up to six users.
+      - url: https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/
+        publisher: Bitwarden
+        kind: primary
+        published: 2026-01-21
+        archive: https://web.archive.org/web/20260122172102/https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/
+        quote: >-
+          All current subscribers will receive a 15-day notice before their next renewal date, at which point subscriptions will reflect updated pricing.
+      - url: https://www.fastcompany.com/91483458/bitwarden-price-increase
+        publisher: Fast Company
+        kind: press
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260206181015/https://www.fastcompany.com/91483458/bitwarden-price-increase
+        quote: >-
+          But instead of announcing the change directly, the company buried the news in a blog post about new features
+      - url: https://bitwarden.com/pricing/
+        publisher: Bitwarden
+        kind: pricing-page
+        published: 2026-01-08
+        archive: https://web.archive.org/web/20260108014340/https://bitwarden.com/pricing/
+        quote: >-
+          Up to 6 users, $40 billed annually
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
