@@ -1,0 +1,578 @@
+service: amazon-music
+name: Amazon Music
+company: amazon
+url: https://www.amazon.com/music/unlimited
+wikipedia: https://en.wikipedia.org/wiki/Amazon_Music
+
+plans:
+  - id: individual-us
+    name: Unlimited Individual
+    region: US
+    currency: USD
+    billing: month
+    since: 2016-10-12
+    price: 9.99
+    source:
+      url: https://techcrunch.com/2016/10/12/amazon-music-unlimited-debuts-with-discounts-for-prime-members-cheap-echo-only-plan/
+      publisher: TechCrunch
+      kind: press
+      published: 2016-10-12
+      archive: https://web.archive.org/web/20161012125322/https://techcrunch.com/2016/10/12/amazon-music-unlimited-debuts-with-discounts-for-prime-members-cheap-echo-only-plan/
+      quote: >-
+        available for $7.99 per month for Prime members, or $9.99 per month for non-Prime members
+
+  - id: prime-monthly-us
+    name: Unlimited Individual for Prime members (monthly)
+    region: US
+    currency: USD
+    billing: month
+    since: 2016-10-12
+    price: 7.99
+    source:
+      url: https://press.aboutamazon.com/2016/10/now-streaming-amazon-music-unlimited
+      publisher: Amazon
+      kind: primary
+      published: 2016-10-12
+      archive: https://web.archive.org/web/20240506001748/https://press.aboutamazon.com/2016/10/now-streaming-amazon-music-unlimited
+      quote: >-
+        with a choice of subscribing for only $7.99 a month or even $79 per year
+
+  - id: prime-annual-us
+    name: Unlimited Individual for Prime members (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2016-10-12
+    price: 79
+    source:
+      url: https://press.aboutamazon.com/2016/10/now-streaming-amazon-music-unlimited
+      publisher: Amazon
+      kind: primary
+      published: 2016-10-12
+      archive: https://web.archive.org/web/20240506001748/https://press.aboutamazon.com/2016/10/now-streaming-amazon-music-unlimited
+      quote: >-
+        with a choice of subscribing for only $7.99 a month or even $79 per year
+
+  - id: single-device-us
+    name: Unlimited Single Device, was Unlimited for Echo
+    region: US
+    currency: USD
+    billing: month
+    since: 2016-10-12
+    price: 3.99
+    source:
+      url: https://techcrunch.com/2016/10/12/amazon-music-unlimited-debuts-with-discounts-for-prime-members-cheap-echo-only-plan/
+      publisher: TechCrunch
+      kind: press
+      published: 2016-10-12
+      archive: https://web.archive.org/web/20161012125322/https://techcrunch.com/2016/10/12/amazon-music-unlimited-debuts-with-discounts-for-prime-members-cheap-echo-only-plan/
+      quote: >-
+        subscription plan that lets you listen only on its connected speakers for just $3.99 per
+        month
+
+  - id: family-monthly-us
+    name: Unlimited Family (monthly)
+    region: US
+    currency: USD
+    billing: month
+    since: 2016-11-16
+    price: 14.99
+    source:
+      url: https://9to5mac.com/2016/11/16/amazon-music-unlimited-family-plan/
+      publisher: 9to5Mac
+      kind: press
+      published: 2016-11-16
+      archive: https://web.archive.org/web/20161117155515/https://9to5mac.com/2016/11/16/amazon-music-unlimited-family-plan/
+      quote: >-
+        The Amazon Music Unlimited Family plan gives six people access to the service for
+        $14.99/month or $149 year
+
+  - id: family-annual-us
+    name: Unlimited Family (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2016-11-16
+    price: 149
+    source:
+      url: https://9to5mac.com/2016/11/16/amazon-music-unlimited-family-plan/
+      publisher: 9to5Mac
+      kind: press
+      published: 2016-11-16
+      archive: https://web.archive.org/web/20161117155515/https://9to5mac.com/2016/11/16/amazon-music-unlimited-family-plan/
+      quote: >-
+        The Amazon Music Unlimited Family plan gives six people access to the service for
+        $14.99/month or $149 year
+
+  - id: student-us
+    name: Unlimited Student
+    region: US
+    currency: USD
+    billing: month
+    since: 2017-08-29
+    price: 4.99
+    source:
+      url: https://www.engadget.com/2017/08/29/amazon-music-unlimited-students/
+      publisher: Engadget
+      kind: press
+      published: 2017-08-29
+      archive: https://web.archive.org/web/20170829110802/https://www.engadget.com/2017/08/29/amazon-music-unlimited-students/
+      quote: >-
+        The online retail giant is offering up its relatively new music streaming service to all the
+        young folk for just $4.99 per month
+
+changes:
+  - id: prime-price-2022
+    date: 2022-05-05
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited goes from $7.99 to $8.99 a month for Prime members
+    what_changed: >-
+      Amazon Music Unlimited went from $7.99 to $8.99 a month for Prime members on 5 May 2022, and
+      from $79 to $89 a year. The Single-Device plan, which plays on 1 Echo or Fire TV, went from
+      $3.99 to $4.99. People without Prime still paid $9.99.
+    before: $7.99 a month with Prime, $3.99 for Single-Device
+    after: $8.99 a month with Prime, $4.99 for Single-Device
+    user_impact: >-
+      Prime members paid the new price from their first bill after 5 May, and the $2 a month they
+      saved by having Prime became $1.
+    company_said: >-
+      Amazon said it was updating prices "to help us bring you even more content and features".
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: prime-monthly-us, from: 7.99, to: 8.99 }
+      - { plan: prime-annual-us, from: 79, to: 89 }
+      - { plan: single-device-us, from: 3.99, to: 4.99 }
+    related: [amazon-prime/music-shuffle-only]
+    sources:
+      - url: https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        publisher: Amazon
+        kind: primary
+        published: 2022-04-06
+        archive: https://web.archive.org/web/20220406095039/https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        quote: >-
+          The Amazon Music Unlimited Individual Plan (discounted price for Amazon Prime members) is
+          changing from $7.99 to $8.99 per month, or from $79 to $89 per year.
+      - url: https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        publisher: Amazon
+        kind: primary
+        published: 2022-04-06
+        archive: https://web.archive.org/web/20220406095039/https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        quote: >-
+          The Amazon Music Single-Device Plan is changing from $3.99 to $4.99 per month
+      - url: https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        publisher: Amazon
+        kind: primary
+        published: 2022-04-06
+        archive: https://web.archive.org/web/20220406095039/https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        quote: >-
+          The updated pricing starts on May 5, 2022.
+      - url: https://techcrunch.com/2022/04/06/amazon-increasing-music-unlimited-plan-prices-prime-members/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-04-06
+        archive: https://web.archive.org/web/20220407075305/https://techcrunch.com/2022/04/06/amazon-increasing-music-unlimited-plan-prices-prime-members/
+        quote: >-
+          Prime members will no longer get a $2 discount when paying for Amazon Music Unlimited on
+          top of their regular Prime subscription and will now just get $1 off
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: family-price-2022
+    date: 2022-11-08
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited's Family plan goes from $14.99 to $15.99 a month
+    what_changed: >-
+      Amazon Music Unlimited's Family plan went from $14.99 to $15.99 a month in the US on 8
+      November 2022, and from $149 to $159 a year. The May rise hadn't included it.
+    before: $14.99 a month or $149 a year
+    after: $15.99 a month or $159 a year
+    user_impact: >-
+      US families paid $1 more a month, and the plan went up in the UK, Australia, Europe and South
+      America too.
+    company_said: >-
+      Amazon said it was updating prices "to help us bring you even more content and features".
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: family-monthly-us, from: 14.99, to: 15.99 }
+      - { plan: family-annual-us, from: 149, to: 159 }
+    sources:
+      - url: https://www.whathifi.com/news/first-apple-music-now-amazon-music-unlimited-is-about-to-get-more-expensive-for-families
+        publisher: What Hi-Fi?
+        kind: press
+        published: 2022-10-28
+        archive: https://web.archive.org/web/20221028161742/https://www.whathifi.com/news/first-apple-music-now-amazon-music-unlimited-is-about-to-get-more-expensive-for-families
+        quote: >-
+          From the 8th of next month, the Family Plan will cost £16.99 / $15.99 / AU$18.99 per
+          month, up from £14.99 / $14.99 / AU$17.99.
+      - url: https://www.whathifi.com/news/first-apple-music-now-amazon-music-unlimited-is-about-to-get-more-expensive-for-families
+        publisher: What Hi-Fi?
+        kind: press
+        published: 2022-10-28
+        archive: https://web.archive.org/web/20221028161742/https://www.whathifi.com/news/first-apple-music-now-amazon-music-unlimited-is-about-to-get-more-expensive-for-families
+        quote: >-
+          An annual family subscription to the music streaming service is increasing to £169 / $159,
+          up from £149 / $149 per year
+      - url: https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-01-20
+        archive: https://web.archive.org/web/20230123101137/https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        quote: >-
+          the prices for the Family Plan ($15.99/month) and Single-Device Plan ($4.99/month) appear
+          to remain unchanged
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: price-2023
+    date: 2023-02-21
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited goes from $9.99 to $10.99 a month without Prime
+    what_changed: >-
+      Amazon Music Unlimited went from $9.99 to $10.99 a month for people without Prime on 21
+      February 2023, and the student plan from $4.99 to $5.99.
+    before: $9.99 a month, $4.99 for students
+    after: $10.99 a month, $5.99 for students
+    user_impact: >-
+      US subscribers without Prime and students paid $1 more a month.
+    company_said: >-
+      Amazon said it was updating prices "to help us bring you even more content and features".
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 9.99, to: 10.99 }
+      - { plan: student-us, from: 4.99, to: 5.99 }
+    sources:
+      - url: https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-01-20
+        archive: https://web.archive.org/web/20230123101137/https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        quote: >-
+          Starting on February 21, Amazon’s Music Unlimited streaming service will increase by $1/£1
+          in the U.S. and the U.K.
+      - url: https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-01-20
+        archive: https://web.archive.org/web/20230123101137/https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        quote: >-
+          The Amazon Music Unlimited Individual Plan is increasing from $9.99 (£9.99) to $10.99
+          (£10.99) per month, whereas the student plan is changing from $4.99 (£4.99) to $5.99
+          (£5.99) per month.
+      - url: https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-01-20
+        archive: https://web.archive.org/web/20230123101137/https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        quote: >-
+          “To help us bring you even more content and features, we’re updating the prices of select
+          Amazon Music Unlimited plans,” Amazon wrote.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: prime-price-2023
+    date: 2023-08-15
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited goes from $8.99 to $9.99 for Prime members, and Family to $16.99
+    what_changed: >-
+      Amazon Music Unlimited went from $8.99 to $9.99 a month for new customers with Prime on 15
+      August 2023, and from $89 to $99 a year. The Family plan went from $15.99 to $16.99 a month,
+      or $159 to $169 a year.
+    before: $8.99 a month with Prime, $15.99 for Family
+    after: $9.99 a month with Prime, $16.99 for Family
+    user_impact: >-
+      Existing US subscribers paid it from their next monthly renewal on or after 19 September
+      2023.
+    company_said: >-
+      Amazon said it was updating prices "to help us bring you even more content and features".
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: prime-monthly-us, from: 8.99, to: 9.99 }
+      - { plan: prime-annual-us, from: 89, to: 99 }
+      - { plan: family-monthly-us, from: 15.99, to: 16.99 }
+      - { plan: family-annual-us, from: 159, to: 169 }
+    sources:
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2023-08-16
+        archive: https://web.archive.org/web/20230816165432/https://www.amazon.com/music/i/faq
+        quote: >-
+          The Amazon Music Unlimited Individual Plan for Prime members is changing from $8.99 to
+          $9.99 per month, $89 to $99 per year.
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2023-08-16
+        archive: https://web.archive.org/web/20230816165432/https://www.amazon.com/music/i/faq
+        quote: >-
+          The Amazon Music Unlimited Family Plan is changing from $15.99 to $16.99 per month, $159
+          to $169 per year.
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2023-08-16
+        archive: https://web.archive.org/web/20230816165432/https://www.amazon.com/music/i/faq
+        quote: >-
+          From August 15, 2023, new customers will see the updated price when signing up to Amazon
+          Music Unlimited. For existing customers, the updated price will go into effect on or after
+          September 19, 2023
+      - url: https://9to5mac.com/2023/08/16/amazon-music-unlimited-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-08-16
+        archive: https://web.archive.org/web/20230817142227/https://9to5mac.com/2023/08/16/amazon-music-unlimited-price-increases/
+        quote: >-
+          Amazon Music Unlimited is the latest music streaming to get more expensive.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: single-device-price-2023
+    date: 2023-12-06
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited's Single Device plan goes from $4.99 to $5.99 a month
+    what_changed: >-
+      Amazon Music Unlimited on a single Echo or Fire TV went from $4.99 to $5.99 a month for new
+      customers on 6 December 2023.
+    before: $4.99 a month
+    after: $5.99 a month
+    user_impact: >-
+      Existing US subscribers paid it from their next monthly renewal on or after 10 January 2024.
+    company_said: >-
+      Amazon said it was updating prices "to help us bring you even more content and features".
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: single-device-us, from: 4.99, to: 5.99 }
+    sources:
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2024-02-17
+        archive: https://web.archive.org/web/20240217165303/https://www.amazon.com/music/i/faq
+        quote: >-
+          The Amazon Music Unlimited Single Device Plan is changing from $4.99 to $5.99 per month.
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2024-02-17
+        archive: https://web.archive.org/web/20240217165303/https://www.amazon.com/music/i/faq
+        quote: >-
+          From December 6, 2023, new customers will see the updated price when signing up to Amazon
+          Music Unlimited. For existing customers, the updated price will go into effect on or after
+          January 10, 2024
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: price-2025
+    date: 2025-01-29
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited goes up $1 a month, and the Family plan from $16.99 to $19.99
+    what_changed: >-
+      Amazon Music Unlimited went up for new customers on 29 January 2025, from $9.99 to $10.99 a
+      month with Prime and $10.99 to $11.99 without. The Family plan went from $16.99 to $19.99 a
+      month, or $169 to $199 a year, and the annual plan for Prime members from $99 to $109.
+    before: $9.99 a month with Prime, $10.99 without, $16.99 for Family
+    after: $10.99 a month with Prime, $11.99 without, $19.99 for Family
+    user_impact: >-
+      Existing US subscribers paid it from their next monthly renewal on or after 5 March 2025.
+    company_said: >-
+      Amazon said it was updating prices "in order to bring you even more content and new features".
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 10.99, to: 11.99 }
+      - { plan: prime-monthly-us, from: 9.99, to: 10.99 }
+      - { plan: prime-annual-us, from: 99, to: 109 }
+      - { plan: family-monthly-us, from: 16.99, to: 19.99 }
+      - { plan: family-annual-us, from: 169, to: 199 }
+    sources:
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2025-01-30
+        archive: https://web.archive.org/web/20250130180049/https://www.amazon.com/music/i/faq
+        quote: >-
+          Amazon Music Unlimited Individual plan for Prime members is changing from $9.99 to $10.99
+          per month, $99.00 to $109.00 per year
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2025-01-30
+        archive: https://web.archive.org/web/20250130180049/https://www.amazon.com/music/i/faq
+        quote: >-
+          Amazon Music Unlimited Family plan is changing from $16.99 to $19.99 per month, $169.00 to
+          $199.00 per year
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2025-01-30
+        archive: https://web.archive.org/web/20250130180049/https://www.amazon.com/music/i/faq
+        quote: >-
+          For new customers signing up for Amazon Music Unlimited, the updated price will go into
+          effect January 29, 2025.
+      - url: https://variety.com/2025/digital/news/amazon-unlimited-music-price-increase-1236291671/
+        publisher: Variety
+        kind: press
+        published: 2025-01-30
+        archive: https://web.archive.org/web/20250201065319/https://variety.com/2025/digital/news/amazon-unlimited-music-price-increase-1236291671/
+        quote: >-
+          For customers without Prime, the price is going from $10.99 to $11.99 per month. In
+          addition, the price of the Amazon Music Unlimited Family plan (which offers up to six
+          accounts) is going from $16.99 to $19.99 per month (or $169 to $199 per year).
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: price-2026
+    date: 2026-02-03
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited goes to $12.99 a month, or $11.99 for Prime members
+    what_changed: >-
+      Amazon Music Unlimited went up again for new customers on 3 February 2026, from $11.99 to
+      $12.99 a month, or $10.99 to $11.99 with Prime. The Family plan went from $19.99 to $21.99 a
+      month, or $199 to $219 a year, and the annual plan for Prime members from $109 to $119.
+    before: $10.99 a month with Prime, $11.99 without, $19.99 for Family
+    after: $11.99 a month with Prime, $12.99 without, $21.99 for Family
+    user_impact: >-
+      Existing US subscribers paid it from their next monthly renewal on or after 5 March 2026, a year after the last one.
+    company_said: >-
+      Amazon said it was updating prices "in order to bring you even more content and new features".
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 11.99, to: 12.99 }
+      - { plan: prime-monthly-us, from: 10.99, to: 11.99 }
+      - { plan: prime-annual-us, from: 109, to: 119 }
+      - { plan: family-monthly-us, from: 19.99, to: 21.99 }
+      - { plan: family-annual-us, from: 199, to: 219 }
+    sources:
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2026-02-13
+        archive: https://web.archive.org/web/20260213141402/https://www.amazon.com/music/i/faq
+        quote: >-
+          Amazon Music Unlimited Individual plan for Prime members is changing from $10.99 to $11.99
+          per month, $109.00 to $119.00 per year
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2026-02-13
+        archive: https://web.archive.org/web/20260213141402/https://www.amazon.com/music/i/faq
+        quote: >-
+          Amazon Music Unlimited Family plan is changing from $19.99 to $21.99 per month, $199.00 to
+          $219.00 per year
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2026-02-13
+        archive: https://web.archive.org/web/20260213141402/https://www.amazon.com/music/i/faq
+        quote: >-
+          For existing customers in the United States, the updated price will go into effect on the
+          next monthly renewal billing date, on or after March 5, 2026.
+      - url: https://www.musicbusinessworldwide.com/amazon-music-raises-subscription-prices-in-the-us-and-uk/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2026-02-05
+        archive: https://web.archive.org/web/20260210175946/https://www.musicbusinessworldwide.com/amazon-music-raises-subscription-prices-in-the-us-and-uk/
+        quote: >-
+          The latest round means Amazon has now increased Music Unlimited prices twice within 12
+          months.
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2026-11-10
+        archive: https://web.archive.org/web/20261110044509/https://www.amazon.com/music/i/faq
+        quote: >-
+          As a Prime member, you can join Amazon Music Unlimited for $11.99/month for a monthly
+          subscription or $119/year for an annual subscription. Non-Prime customers pay
+          $12.99/month.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: single-device-price-2026
+    date: 2026-05-27
+    date_kind: effective
+    category: price-rise
+    title: Amazon Music Unlimited's Single Device plan goes from $5.99 to $6.99 a month
+    what_changed: >-
+      Amazon Music Unlimited on a single Echo or Fire TV went from $5.99 to $6.99 a month for new
+      customers on 27 May 2026. It was $3.99 until May 2022.
+    before: $5.99 a month
+    after: $6.99 a month
+    user_impact: >-
+      Existing US subscribers paid it from their next monthly renewal on or after 26 June 2026.
+    company_said: >-
+      Amazon said it was updating the price "in order to bring you even more content and new
+      features".
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: single-device-us, from: 5.99, to: 6.99 }
+    sources:
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2026-08-03
+        archive: https://web.archive.org/web/20260803222644/https://www.amazon.com/music/i/faq
+        quote: >-
+          we’re updating the price of your Amazon Music Unlimited Single Device Plan from $5.99 to
+          $6.99 per month
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2026-08-03
+        archive: https://web.archive.org/web/20260803222644/https://www.amazon.com/music/i/faq
+        quote: >-
+          For new customers signing up for Amazon Music Unlimited, the updated price will go into
+          effect May 27, 2026.
+      - url: https://www.amazon.com/music/i/faq
+        publisher: Amazon
+        kind: primary
+        published: 2026-11-10
+        archive: https://web.archive.org/web/20261110044509/https://www.amazon.com/music/i/faq
+        quote: >-
+          choose the Single Device plan for $6.99/month
+      - url: https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        publisher: Amazon
+        kind: primary
+        published: 2022-04-06
+        archive: https://web.archive.org/web/20220406095039/https://www.amazon.com/gp/help/customer/display.html?nodeId=G36ZHJ2DJCKQKQXZ
+        quote: >-
+          The Amazon Music Single-Device Plan is changing from $3.99 to $4.99 per month
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
