@@ -145,7 +145,8 @@ changes:
       from the Cortana box on the Windows 10 taskbar. It stopped the browser extensions and other
       tricks people had used to send those searches to Google instead of Bing. Outside the EEA,
       Windows search still opens Edge and Bing whatever your default browser, while in the EEA it
-      has used the default browser since 2025.
+      has used the default browser since 2025. A Windows 11 setting to turn the web results off
+      started rolling out in August 2026, but by late October not everyone had it.
     user_impact: >-
       People who used another browser or search engine got their Cortana box searches in Edge and
       Bing instead.
@@ -197,10 +198,26 @@ changes:
         quote: >-
           The Microsoft Bing app, which is a provider of web search experiences in Windows Search,
           now opens web content with the default browser in the EEA.
+      - url: https://www.pcworld.com/article/3271381/windows-11-search-can-now-skip-web-results-and-focus-on-your-pc.html
+        publisher: PCWorld
+        kind: press
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261028231415/https://www.pcworld.com/article/3271381/windows-11-search-can-now-skip-web-results-and-focus-on-your-pc.html
+        quote: >-
+          These appear alongside the apps and documents you're searching for, leading to Edge.
+          Microsoft now offers a way to disable such web results.
+      - url: https://www.pcworld.com/article/3271381/windows-11-search-can-now-skip-web-results-and-focus-on-your-pc.html
+        publisher: PCWorld
+        kind: press
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261028231415/https://www.pcworld.com/article/3271381/windows-11-search-can-now-skip-web-results-and-focus-on-your-pc.html
+        quote: >-
+          Microsoft began the phased rollout in August 2026, and despite widening, the feature is not
+          yet available to all users.
     added: 2026-11-19
-    updated: 2026-11-19
-    sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
 
   - id: upgrade-prompt-red-x
     date: 2016-05
@@ -922,7 +939,9 @@ changes:
       The Verge reported on 20 November 2024 that Windows 10 was showing full-screen prompts telling
       people to buy a new Windows 11 PC. They said to "level up to the new Copilot Plus PCs", and
       the link went to a promotional site with links to new PCs. Microsoft had used similar
-      prompts earlier in 2024 to warn about the end of Windows 10 support.
+      prompts earlier in 2024 to warn about the end of Windows 10 support. In December 2026 Windows
+      Latest reported still getting one, which offered extra security updates or a Copilot+ PC once
+      you'd turned down the free Windows 11 upgrade.
     user_impact: >-
       Some Windows 10 users had their whole screen taken over by an ad for new Windows 11 PCs.
     severity: 1
@@ -953,10 +972,18 @@ changes:
         quote: >-
           Rather, this new alert spotted by The Verge is just a full-on advertisement for a
           brand-new laptop.
+      - url: https://www.windowslatest.com/2026/12/06/just-buy-a-copilot-pc-microsoft-tells-windows-10-users-who-decline-windows-11-even-as-ram-prices-soar-and-it-pitches-cheap-8gb-laptops-to-everyone-else/
+        publisher: Windows Latest
+        kind: press
+        published: 2026-12-06
+        archive: https://web.archive.org/web/20261206210846/https://www.windowslatest.com/2026/12/06/just-buy-a-copilot-pc-microsoft-tells-windows-10-users-who-decline-windows-11-even-as-ram-prices-soar-and-it-pitches-cheap-8gb-laptops-to-everyone-else/
+        quote: >-
+          When you decline the free Windows 11 upgrade, Microsoft offers two other options: Extended
+          Security Updates or a new PC, and for the second one, it pitches Copilot+ PCs
     added: 2026-11-19
-    updated: 2026-11-19
-    sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
 
   - id: windows-10-end-of-support
     date: 2025-10-14
