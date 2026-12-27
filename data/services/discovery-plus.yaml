@@ -1,0 +1,163 @@
+service: discovery-plus
+name: discovery+
+company: skydance
+url: https://www.discoveryplus.com
+wikipedia: https://en.wikipedia.org/wiki/Discovery%2B
+
+plans:
+  - id: ads-us
+    name: With Ads, was Ad-Lite
+    region: US
+    currency: USD
+    billing: month
+    since: 2021-01-04
+    price: 4.99
+    source:
+      url: https://techcrunch.com/2021/01/04/discovery-plus-launch/
+      publisher: TechCrunch
+      kind: press
+      published: 2021-01-04
+      archive: https://web.archive.org/web/20210104173658/https://techcrunch.com/2021/01/04/discovery-plus-launch/
+      quote: it’s priced at just $4.99 per month, or $6.99 if you want to go ad-free
+
+  - id: ad-free-us
+    name: Ad-Free
+    region: US
+    currency: USD
+    billing: month
+    since: 2021-01-04
+    price: 6.99
+    source:
+      url: https://techcrunch.com/2021/01/04/discovery-plus-launch/
+      publisher: TechCrunch
+      kind: press
+      published: 2021-01-04
+      archive: https://web.archive.org/web/20210104173658/https://techcrunch.com/2021/01/04/discovery-plus-launch/
+      quote: it’s priced at just $4.99 per month, or $6.99 if you want to go ad-free
+
+changes:
+  - id: ad-free-price-2023
+    date: 2023-10-03
+    date_kind: announced
+    category: price-rise
+    title: discovery+ ad-free goes from $6.99 to $8.99 a month, its first US rise
+    what_changed: >-
+      discovery+ put its US ad-free plan up from $6.99 to $8.99 a month on 3 October 2023, its first
+      rise since launching in January 2021. Existing subscribers paid it from their first bill on or
+      after 2 November. Its plan with ads stayed at $4.99 in the US. In Canada ad-free went from
+      $6.99 to $8.99 CAD, and the plan with ads from $4.99 to $5.99 CAD.
+    before: $6.99 a month
+    after: $8.99 a month
+    user_impact: >-
+      Ad-free subscribers paid $2 more a month in the US and in Canada, where people on the plan with
+      ads paid $1 more too.
+    company_said: >-
+      Warner Bros. Discovery said the rise would let it "continue to provide" its food, home,
+      relationships, true crime and paranormal stories.
+    severity: 2
+    status: in-force
+    regions: [US, CA]
+    prices:
+      - { plan: ad-free-us, from: 6.99, to: 8.99 }
+    sources:
+      - url: https://www.businesswire.com/news/home/20231003265310/en/discovery-Announces-Price-Increase
+        publisher: Warner Bros. Discovery
+        kind: primary
+        published: 2023-10-03
+        archive: https://web.archive.org/web/20231003200943/https://www.businesswire.com/news/home/20231003265310/en/discovery-Announces-Price-Increase
+        quote: >-
+          Effective today, October 3, the price of a new discovery+ ad-free monthly subscription in the U.S. will increase from $6.99 to $8.99 plus applicable taxes. The ad-lite subscription will not change and remains $4.99/month.
+      - url: https://www.businesswire.com/news/home/20231003265310/en/discovery-Announces-Price-Increase
+        publisher: Warner Bros. Discovery
+        kind: primary
+        published: 2023-10-03
+        archive: https://web.archive.org/web/20231003200943/https://www.businesswire.com/news/home/20231003265310/en/discovery-Announces-Price-Increase
+        quote: >-
+          Existing subscribers will see their monthly rate increase on their next billing cycle on or after November 2.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: price-2025
+    date: 2025-01-07
+    date_kind: effective
+    category: price-rise
+    title: discovery+ puts both its US plans up by $1 a month
+    what_changed: >-
+      discovery+ went up by $1 a month in the US on 7 January 2025, to $5.99 with ads and $9.99
+      without. New customers paid it from that day, and existing ones from their first bill on or
+      after 7 February. It was the first rise for the plan with ads.
+    before: $4.99 a month with ads, $8.99 without
+    after: $5.99 a month with ads, $9.99 without
+    user_impact: US subscribers on either plan paid $1 more a month.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: ads-us, from: 4.99, to: 5.99 }
+      - { plan: ad-free-us, from: 8.99, to: 9.99 }
+    sources:
+      - url: https://help.discoveryplus.com/hc/en-us/articles/17971668663447-discovery-plan-price-changes
+        publisher: discovery+ Help Center
+        kind: primary
+        published: 2025-01-07
+        archive: https://web.archive.org/web/20250107161406/https://help.discoveryplus.com/hc/en-us/articles/17971668663447-discovery-plan-price-changes
+        quote: >-
+          The discovery+ plan (with ads) is increasing by $1 to $5.99/month (plus applicable taxes). The discovery+ Ad-Free plan is increasing by $1 to $9.99/month (plus applicable taxes).
+      - url: https://thewrap.com/discovery-plus-price-increase-2
+        publisher: TheWrap
+        kind: press
+        published: 2025-01-07
+        archive: https://web.archive.org/web/20250108180646/https://thewrap.com/discovery-plus-price-increase-2
+        quote: >-
+          the move marks the first increase for the ad-supported plan, which has cost $4.99 per month since the service’s launch back in 2021
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
+
+  - id: price-2026
+    date: 2026-10-13
+    date_kind: effective
+    category: price-rise
+    title: discovery+ goes to $6.99 with ads and $11.99 without, a week after Skydance took it over
+    what_changed: >-
+      discovery+ went up in the US on 13 October 2026, by $1 to $6.99 a month with ads and by $2 to
+      $11.99 without. New customers paid it from that day, and existing ones got 30 days' notice.
+      Skydance had taken it over a week before, though TheWrap heard the rise was already planned.
+    before: $5.99 a month with ads, $9.99 without
+    after: $6.99 a month with ads, $11.99 without
+    user_impact: US subscribers pay $1 more a month with ads, or $2 more without them.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: ads-us, from: 5.99, to: 6.99 }
+      - { plan: ad-free-us, from: 9.99, to: 11.99 }
+    sources:
+      - url: https://www.thewrap.com/media-platforms/streaming/discovery-plus-price-increase-under-skydance-merger/
+        publisher: TheWrap
+        kind: press
+        published: 2026-10-13
+        archive: https://web.archive.org/web/20261215205038/https://www.thewrap.com/media-platforms/streaming/discovery-plus-price-increase-under-skydance-merger/
+        quote: >-
+          The streaming service will now cost $1 more for the ad-supported plan ($6.99), and an extra $2 per month for ad-free ($11.99). The changes go into effect on Tuesday for new customers, while subscribers will have a 30-day window before their next pay period.
+      - url: https://www.thewrap.com/media-platforms/streaming/discovery-plus-price-increase-under-skydance-merger/
+        publisher: TheWrap
+        kind: press
+        published: 2026-10-13
+        archive: https://web.archive.org/web/20261215205038/https://www.thewrap.com/media-platforms/streaming/discovery-plus-price-increase-under-skydance-merger/
+        quote: >-
+          a change that was already in the works prior to the $110 billion Paramount-Warner Bros. merger closing
+      - url: https://www.discoveryplus.com/
+        publisher: discovery+
+        kind: pricing-page
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261204202320/https://www.discoveryplus.com/
+        quote: >-
+          discovery+ subscription plans start at $6.99 per month, with an ad-free version available for $11.99 per month.
+    added: 2026-12-27
+    updated: 2026-12-27
+    sources_checked: 2026-12-27
+    status_checked: 2026-12-27
