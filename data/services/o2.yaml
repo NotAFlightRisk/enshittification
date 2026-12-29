@@ -1,0 +1,62 @@
+service: o2
+name: O2
+company: virgin-media-o2
+url: https://www.o2.co.uk
+wikipedia: https://en.wikipedia.org/wiki/O2_(United_Kingdom)
+
+changes:
+  - id: mid-contract-price-rise
+    date: 2025-10-23
+    date_kind: announced
+    effective: 2026-04
+    category: price-rise
+    title: O2 puts its yearly price rise up from £1.80 to £2.50 a month, mid-contract
+    question: Why did O2 bills go up by £2.50 a month?
+    what_changed: >-
+      O2 said in October 2025 that phone and SIM plans would go up by £2.50 a month every April, not the
+      £1.80 that customers had in their contracts. It started in April 2026, and there's another £2.50
+      due in April 2027. Watch and data-only plans still go up by 75p.
+    before: £1.80 a month more each April
+    after: £2.50 a month more each April
+    user_impact: >-
+      It was the same £2.50 on a cheap plan as on a dear one, so some bills went up by nearly 30% and the
+      top plan's by 7.4%. People who were mid-contract had 30 days to leave without paying a penalty.
+    company_said: >-
+      O2 put it down to "demand for mobile data at an all-time high", and said £2.50 a month is "around 8p a
+      day".
+    severity: 1
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.moneysavingexpert.com/news/2025/10/o2-price-rise/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2025-10-28
+        archive: https://web.archive.org/web/20251029100740/https://www.moneysavingexpert.com/news/2025/10/o2-price-rise/
+        quote: >-
+          O2 has announced that in April 2026 those who are mid-contract will face bigger price rises than they had been told about (and that were in their contracts).
+      - url: https://www.ispreview.co.uk/index.php/2025/10/o2-uk-increases-mid-contract-price-hikes-for-mobile-customers.html
+        publisher: ISPreview
+        kind: press
+        published: 2025-10-23
+        archive: https://web.archive.org/web/20251028230331/https://www.ispreview.co.uk/index.php/2025/10/o2-uk-increases-mid-contract-price-hikes-for-mobile-customers.html
+        quote: >-
+          An annual rise of £2.50 a month – around 8p a day – continues to represent excellent value for services that customers are using more than ever before.
+      - url: https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-statement-on-o2-price-rises
+        publisher: Ofcom
+        kind: press
+        published: 2025-10-30
+        archive: https://web.archive.org/web/20251114221418/https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-statement-on-o2-price-rises
+        quote: >-
+          goes against the spirit of our rules which are designed to ensure greater certainty and transparency for customers when they sign up
+      - url: https://www.o2.co.uk/prices
+        publisher: O2
+        kind: primary
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20260810233922/https://www.o2.co.uk/prices
+        quote: >-
+          Each April, your airtime plan will increase by £2.50 for voice plans and 75p for data-only and smartwatch plans.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

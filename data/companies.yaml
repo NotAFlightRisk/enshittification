@@ -586,6 +586,11 @@
   url: https://www.vodafone.com
   wikipedia: https://en.wikipedia.org/wiki/Vodafone
 
+- id: virgin-media-o2
+  name: Virgin Media O2
+  url: https://news.virginmediao2.co.uk
+  wikipedia: https://en.wikipedia.org/wiki/Virgin_Media_O2
+
 - id: att
   name: AT&T
   url: https://www.att.com
