@@ -78,6 +78,11 @@
   url: https://www.autodesk.com
   wikipedia: https://en.wikipedia.org/wiki/Autodesk
 
+- id: figma
+  name: Figma
+  url: https://www.figma.com
+  wikipedia: https://en.wikipedia.org/wiki/Figma
+
 - id: trimble
   name: Trimble
   url: https://www.trimble.com
