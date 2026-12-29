@@ -1,0 +1,88 @@
+service: dymo-labelwriter
+name: DYMO LabelWriter
+company: dymo
+url: https://www.dymo.com
+wikipedia: https://en.wikipedia.org/wiki/DYMO_Corporation
+
+changes:
+  - id: labels-locked
+    date: 2022-02-15
+    date_kind: reported
+    category: lock-out
+    title: DYMO's new label printers only print on DYMO's own labels
+    question: Can you use other labels in a DYMO 550?
+    what_changed: >-
+      DYMO's LabelWriter 550 printers only work with DYMO's own labels, the EFF reported on 15
+      February 2022. They check each roll for a chip, and won't print if it isn't there. The 450
+      series before them wasn't locked like that.
+    before: Any brand of label
+    after: Only DYMO's own labels
+    user_impact: >-
+      People who buy one of the new printers have to pay for DYMO's labels, which the EFF put at $10
+      to $15 a roll when others cost $2 to $5.
+    company_said: >-
+      DYMO promotes the chip as a way for the printer to tell which labels are in it and count how
+      many are left.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        publisher: EFF
+        kind: press
+        published: 2022-02-15
+        archive: https://web.archive.org/web/20220217143826/https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        quote: >-
+          Dymo’s latest generation of desktop label printers use RFID chips to authenticate the
+          labels that Dymo’s customers put in their printers.
+      - url: https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        publisher: EFF
+        kind: press
+        published: 2022-02-15
+        archive: https://web.archive.org/web/20220217143826/https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        quote: For years, Dymo owners have assumed that they can use any labels with their printers.
+      - url: https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        publisher: EFF
+        kind: press
+        published: 2022-02-15
+        archive: https://web.archive.org/web/20220217143826/https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        quote: Dymo’s labels retail for about $10-$15 per roll; alternatives, about $2-$5 per roll
+      - url: https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        publisher: EFF
+        kind: press
+        published: 2022-02-15
+        archive: https://web.archive.org/web/20220217143826/https://www.eff.org/deeplinks/2022/02/worst-timeline-printer-company-putting-drm-paper-now
+        quote: >-
+          Dymo extols the virtues of chipping its label-rolls: auto-sensing of label types and
+          auto-counting of remaining labels
+      - url: https://appleinsider.com/articles/22/02/21/if-you-thought-printer-cartridge-drm-was-bad-dymo-is-forcing-users-to-buy-rfid-paper
+        publisher: AppleInsider
+        kind: press
+        published: 2022-02-21
+        archive: https://web.archive.org/web/20220223012522/https://appleinsider.com/articles/22/02/21/if-you-thought-printer-cartridge-drm-was-bad-dymo-is-forcing-users-to-buy-rfid-paper
+        quote: the new label printers won't work if they don't detect the chipped paper
+      - url: https://www.labelvalue.com/dymo-550-labelwriter-series-information
+        publisher: LabelValue
+        kind: press
+        published: 2022-05-28
+        archive: https://web.archive.org/web/20220528135709/https://www.labelvalue.com/dymo-550-labelwriter-series-information
+        quote: >-
+          in the DYMO 550 Series Printers that prevents everything except for DYMO brand authentic
+          labels to work with the software/printer
+      - url: https://www.labelvalue.com/dymo-550-labelwriter-series-information
+        publisher: LabelValue
+        kind: press
+        published: 2022-05-28
+        archive: https://web.archive.org/web/20220528135709/https://www.labelvalue.com/dymo-550-labelwriter-series-information
+        quote: >-
+          The biggest difference between the DYMO 550 Series from the 450 Series is that the 550
+          Series are "locked down" printers.
+      - url: https://www.labelvalue.com/dymo-labelwriter-550-turbo.html
+        publisher: LabelValue
+        kind: press
+        published: 2026-07-29
+        archive: https://web.archive.org/web/20260729020105/https://www.labelvalue.com/dymo-labelwriter-550-turbo.html
+        quote: The LabelWriter 550 series of printers work only with Authentic DYMO LW Labels.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
