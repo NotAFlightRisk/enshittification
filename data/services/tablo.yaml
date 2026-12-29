@@ -1,0 +1,94 @@
+service: tablo
+name: Tablo
+company: scripps
+url: https://www.tablotv.com
+wikipedia: https://en.wikipedia.org/wiki/Tablo_(DVR)
+
+changes:
+  - id: commercial-skip-ends
+    date: 2026-11-11
+    date_kind: reported
+    effective: 2026-12-31
+    category: removed-feature
+    title: Tablo is ending automatic commercial skip for the people still paying for it
+    question: When does Tablo's commercial skip end?
+    what_changed: >-
+      Tablo is ending Automatic Commercial Skip on 31 December 2026, for the last people who pay for
+      it. It stopped selling the Premium Service it came with in August 2022, but let existing
+      subscribers keep it. Recordings it had already processed won't skip the ads any more either.
+    before: Paying subscribers' recordings skipped the ad breaks by themselves
+    after: You fast-forward through them yourself
+    user_impact: >-
+      Owners of older Tablo DVRs who paid for Premium Service lose the feature it was for, and it isn't
+      on the newer 4th Generation ones. Yearly subscribers get a refund for the time they'd paid for
+      after 31 December 2026, but monthly ones don't.
+    company_said: >-
+      Tablo said the infrastructure that runs commercial skip "is no longer being maintained".
+    severity: 1
+    status: scheduled
+    sources:
+      - url: https://support.tablotv.com/hc/en-us/articles/6639419351316-Discontinuing-Premium-Service-and-Automatic-Commercial-Skip-for-Legacy-Tablo-Customers
+        publisher: Tablo Support
+        kind: primary
+        published: 2026-11-24
+        archive: https://web.archive.org/web/20261229125443/https://support.tablotv.com/hc/en-us/articles/6639419351316-Discontinuing-Premium-Service-and-Automatic-Commercial-Skip-for-Legacy-Tablo-Customers
+        quote: >-
+          Because the infrastructure that supports commercial skip processing is no longer being maintained , Automatic Commercial Skip will be discontinued for all remaining grandfathered users on December 31, 2026.
+      - url: https://support.tablotv.com/hc/en-us/articles/6639419351316-Discontinuing-Premium-Service-and-Automatic-Commercial-Skip-for-Legacy-Tablo-Customers
+        publisher: Tablo Support
+        kind: primary
+        published: 2026-11-24
+        archive: https://web.archive.org/web/20261229125443/https://support.tablotv.com/hc/en-us/articles/6639419351316-Discontinuing-Premium-Service-and-Automatic-Commercial-Skip-for-Legacy-Tablo-Customers
+        quote: >-
+          On that date, new recordings will no longer be uploaded for commercial skip processing, and previously processed recordings will play without automatic skips.
+      - url: https://cordcuttersnews.com/tablo-will-discontinue-automatic-commercial-skip-by-the-end-of-this-year/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2026-11-11
+        archive: https://web.archive.org/web/20261125024640/https://cordcuttersnews.com/tablo-will-discontinue-automatic-commercial-skip-by-the-end-of-this-year/
+        quote: >-
+          As long as a current Tablo customer’s Premium Service subscription remains active, they can continue enjoying Automatic Commercial Skip on completed recordings for the foreseeable future.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: pause-ads
+    date: 2026-09-20
+    date_kind: reported
+    category: ads
+    title: Tablo shows ads when you pause live TV or your own recordings
+    question: When did Tablo start showing pause ads?
+    what_changed: >-
+      Tablo owners with an Apple TV reported in September 2026 that ads were coming up on their own
+      recordings, and Tablo said it shows them when you pause. Its help page now says they can appear
+      on live or recorded TV on Roku, Fire TV, Android TV, Apple TV and Samsung.
+    before: Pausing a recording just paused it
+    after: A still ad may come up until you press play or Back
+    user_impact: >-
+      People who bought a Tablo to record free TV from their aerial may now get an ad from Tablo too
+      when they pause.
+    company_said: >-
+      Tablo said the ads come up "occasionally", "only when playback is paused", like in many other
+      streaming apps.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://support.tablotv.com/hc/en-us/articles/55560564796308-How-to-Clear-Pause-Ads-in-4th-Gen-Tablo-Apps
+        publisher: Tablo Support
+        kind: primary
+        published: 2026-11-16
+        archive: https://web.archive.org/web/20261229125903/https://support.tablotv.com/hc/en-us/articles/55560564796308-How-to-Clear-Pause-Ads-in-4th-Gen-Tablo-Apps
+        quote: >-
+          These static ads may appear when you pause live or recorded TV.
+      - url: https://cordcuttersnews.com/tablo-dvrs-are-adding-ads-to-your-recordings-when-you-pause/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2026-09-20
+        archive: https://web.archive.org/web/20261229125639/https://cordcuttersnews.com/tablo-dvrs-are-adding-ads-to-your-recordings-when-you-pause/
+        quote: >-
+          Like many other streaming apps, ads will occasionally be presented in the Tablo app only when playback is paused.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

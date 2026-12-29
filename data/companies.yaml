@@ -452,6 +452,11 @@
   url: https://www.echostar.com
   wikipedia: https://en.wikipedia.org/wiki/EchoStar
 
+- id: scripps
+  name: E.W. Scripps
+  url: https://scripps.com
+  wikipedia: https://en.wikipedia.org/wiki/E._W._Scripps_Company
+
 - id: dashlane
   name: Dashlane
   url: https://www.dashlane.com
