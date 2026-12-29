@@ -331,6 +331,11 @@
   url: https://about.gitlab.com
   wikipedia: https://en.wikipedia.org/wiki/GitLab_Inc.
 
+- id: telegram
+  name: Telegram
+  url: https://telegram.org
+  wikipedia: https://en.wikipedia.org/wiki/Telegram_(platform)
+
 - id: discord
   name: Discord
   url: https://discord.com/company
