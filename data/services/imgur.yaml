@@ -68,6 +68,9 @@ changes:
           We are removing old, unused, and inactive content that is not tied to an account -
           meaning an image must be anonymous, never used, and never viewed before we would
           consider deletion on these grounds.
+    corrections:
+      - date: 2026-12-29
+        what: Added that Imgur says it only considers removing anonymous images nobody has used or viewed, and lowered the severity from 3 to 2.
     added: 2026-11-22
     updated: 2026-12-29
     sources_checked: 2026-11-22
