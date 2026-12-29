@@ -1,0 +1,63 @@
+service: overwatch
+name: Overwatch
+company: blizzard
+url: https://overwatch.blizzard.com
+wikipedia: https://en.wikipedia.org/wiki/Overwatch_(video_game)
+
+changes:
+  - id: original-game-shut-down
+    date: 2022-10-03
+    date_kind: effective
+    category: bricked
+    title: Blizzard shuts down the original Overwatch and replaces it with a free sequel
+    question: Can you still play Overwatch 1?
+    what_changed: >-
+      Blizzard shut down the original Overwatch's servers on 3 October 2022, so the game that people
+      had bought can't be played any more. Overwatch 2 took its place a day later as a free game,
+      with teams of 5, a shop and a battle pass. People's skins carried over to it, though they had
+      to merge their accounts first.
+    user_impact: >-
+      People who'd paid for Overwatch lost it, and got a different version that's free for
+      everybody.
+    company_said: >-
+      Blizzard said that going free would help it to bring out more for the game more often, and let
+      more people play.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.pcgamer.com/heroes-never-die-but-games-do-an-overwatch-1-obituary/
+        publisher: PC Gamer
+        kind: press
+        published: 2022-10-03
+        archive: https://web.archive.org/web/20221005052047/https://www.pcgamer.com/heroes-never-die-but-games-do-an-overwatch-1-obituary/
+        quote: Overwatch is officially no longer playable.
+      - url: https://hypebeast.com/2022/10/overwatch-1-servers-officially-shutting-down-for-overwatch-2
+        publisher: Hypebeast
+        kind: press
+        published: 2022-10-03
+        archive: https://web.archive.org/web/20221005233626/https://hypebeast.com/2022/10/overwatch-1-servers-officially-shutting-down-for-overwatch-2
+        quote: the original game’s servers have been shut down
+      - url: https://hypebeast.com/2022/10/overwatch-1-servers-officially-shutting-down-for-overwatch-2
+        publisher: Hypebeast
+        kind: press
+        published: 2022-10-03
+        archive: https://web.archive.org/web/20221005233626/https://hypebeast.com/2022/10/overwatch-1-servers-officially-shutting-down-for-overwatch-2
+        quote: All skins and cosmetics will carry over from game to game
+      - url: https://www.nintendolife.com/news/2022/09/the-last-day-to-play-the-original-overwatch-will-be-early-next-month
+        publisher: Nintendo Life
+        kind: press
+        published: 2022-09-15
+        archive: https://web.archive.org/web/20220915233017/https://www.nintendolife.com/news/2022/09/the-last-day-to-play-the-original-overwatch-will-be-early-next-month
+        quote: we're going to be taking down the Overwatch 1 servers
+      - url: https://overwatch.blizzard.com/en-us/news/23824003/
+        publisher: Blizzard
+        kind: primary
+        published: 2022-10-05
+        archive: https://web.archive.org/web/20221005174306/https://overwatch.blizzard.com/en-us/news/23824003/
+        quote: >-
+          support our goals to deliver more content to the game, more regularly, all while helping
+          more players than ever before experience the Overwatch universe
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
