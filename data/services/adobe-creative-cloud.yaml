@@ -283,10 +283,18 @@ changes:
         quote: >-
           Should you continue to use or deploy these unauthorized versions, you may be at risk of
           potential claims of infringement by third parties.
+      - url: https://helpx.adobe.com/support/programs/cc-support-policy.html
+        publisher: Adobe
+        kind: primary
+        published: 2026-11-03
+        archive: https://web.archive.org/web/20261221183348/https://helpx.adobe.com/support/programs/cc-support-policy.html
+        quote: >-
+          Adobe Creative Cloud for individuals plans support the latest version and the immediately
+          preceding version of the apps.
     added: 2026-11-20
-    updated: 2026-11-20
-    sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
 
   - id: all-apps-price-2022
     date: 2022-03-22
