@@ -330,6 +330,9 @@ changes:
         archive: https://web.archive.org/web/20261229132014/https://kdp.amazon.com/en_US/help/topic/GDDXGH9VR22ACM8U
         quote: >-
           Applying DRM limits reader access to Kindle apps and devices only.
+    corrections:
+      - date: 2026-12-29
+        what: Added that buyers can download DRM-free books as EPUB and PDF files since January 2026.
     added: 2026-11-22
     updated: 2026-12-29
     sources_checked: 2026-11-22
