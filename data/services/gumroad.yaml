@@ -1,0 +1,72 @@
+service: gumroad
+name: Gumroad
+company: gumroad
+url: https://gumroad.com
+wikipedia: https://en.wikipedia.org/wiki/Gumroad
+
+changes:
+  - id: flat-10-percent-fee
+    date: 2023-01-31
+    date_kind: effective
+    category: price-rise
+    title: Gumroad's fee goes to a flat 10%, from as little as 2.9% plus 30¢
+    question: What percentage does Gumroad take?
+    what_changed: >-
+      Gumroad started to take 10% of every paid sale on 31 January 2023, on top of what it costs to
+      process the payment. Its fee used to go down as people sold more, from 9% plus 30¢ a sale for
+      somebody new to 2.9% plus 30¢ for anyone who'd made $1,000,000.
+    before: 9% plus 30¢ a sale, falling to 2.9% plus 30¢
+    after: 10% of every paid sale, plus payment processing
+    user_impact: >-
+      People who'd sold the most on Gumroad went from paying the lowest rate to paying the same as
+      everybody else.
+    company_said: >-
+      Its CEO Sahil Lavingia said that it would be painful, but that it was a necessary step to get
+      Gumroad to where it needs to be.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://gumroad.com/pricing
+        publisher: Gumroad
+        kind: pricing-page
+        published: 2022-11-08
+        archive: https://web.archive.org/web/20221108224058/https://gumroad.com/pricing
+        quote: >-
+          Lifetime earnings milestones Gumroad fee $0 9% $1,000 7% $10,000 5% $100,000 3%
+          $1,000,000+ 2.9%
+      - url: https://gumroad.com/pricing
+        publisher: Gumroad
+        kind: pricing-page
+        published: 2022-11-08
+        archive: https://web.archive.org/web/20221108224058/https://gumroad.com/pricing
+        quote: Starting out we take 9% + 30¢ per transaction.
+      - url: https://gumroad.com/pricing
+        publisher: Gumroad
+        kind: pricing-page
+        published: 2023-02-14
+        archive: https://web.archive.org/web/20230214113549/https://gumroad.com/pricing
+        quote: 10% flat
+      - url: https://thebootstrappedfounder.com/gumroads-pricing-disaster-with-sahil-lavingia/
+        publisher: The Bootstrapped Founder
+        kind: press
+        published: 2022-12-20
+        archive: https://web.archive.org/web/20221227120133/https://thebootstrappedfounder.com/gumroads-pricing-disaster-with-sahil-lavingia/
+        quote: we gave him until January 31
+      - url: https://thebootstrappedfounder.com/gumroads-pricing-disaster-with-sahil-lavingia/
+        publisher: The Bootstrapped Founder
+        kind: press
+        published: 2022-12-20
+        archive: https://web.archive.org/web/20221227120133/https://thebootstrappedfounder.com/gumroads-pricing-disaster-with-sahil-lavingia/
+        quote: this is going to be really painful. But I think this is a necessary step
+      - url: https://help.gumroad.com/article/66-gumroads-fees
+        publisher: Gumroad
+        kind: primary
+        published: 2023-03-23
+        archive: https://web.archive.org/web/20230323213740/https://help.gumroad.com/article/66-gumroads-fees
+        quote: >-
+          When you make a sale, we charge a 10% fee. This does not include credit card processing or
+          PayPal fees.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
