@@ -1,0 +1,125 @@
+service: redbubble
+name: Redbubble
+company: redbubble
+url: https://www.redbubble.com
+wikipedia: https://en.wikipedia.org/wiki/Redbubble
+
+changes:
+  - id: premium-and-markup-fees-2025
+    date: 2025-09-01
+    date_kind: effective
+    category: price-rise
+    title: Redbubble starts charging Premium artists too, and takes half of higher markups
+    question: How much does Redbubble take from artists?
+    what_changed: >-
+      Redbubble brought in a fee on 1 September 2025 that takes 50% of what artists make from any
+      markup above 20%. It also started to charge Premium accounts its monthly platform fee, which
+      they hadn't paid before. By July 2026 that took 20% of a Premium artist's earnings and 50% of
+      a Standard one's. The most that anybody can pay is $150 a month, and Pro accounts don't pay
+      either fee.
+    user_impact: >-
+      Artists on Premium accounts lose part of what they earn each month, and only keep half of what
+      they make from a markup above 20%.
+    company_said: >-
+      Redbubble said that it was down to the economy, changes in what customers want, and the rising
+      cost of supporting products with higher margins.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.redbubble.com/2025/08/excess-markup-fee-explained/
+        publisher: Redbubble
+        kind: primary
+        published: 2025-08-06
+        archive: https://web.archive.org/web/20250911190213/https://blog.redbubble.com/2025/08/excess-markup-fee-explained/
+        quote: >-
+          Starting September 1st, we will be introducing a new fee for Redbubble Standard and
+          Redbubble Premium accounts called the Excess Markup Fee, in addition to an updated
+          platform fee.
+      - url: https://blog.redbubble.com/2025/08/excess-markup-fee-explained/
+        publisher: Redbubble
+        kind: primary
+        published: 2025-08-06
+        archive: https://web.archive.org/web/20250911190213/https://blog.redbubble.com/2025/08/excess-markup-fee-explained/
+        quote: You will keep 50% of what you earn beyond the 20% markup.
+      - url: https://help.redbubble.com/hc/en-us/articles/202270799-How-is-my-payment-calculated
+        publisher: Redbubble
+        kind: primary
+        published: 2025-08-22
+        archive: https://web.archive.org/web/20250822112604/https://help.redbubble.com/hc/en-us/articles/202270799-How-is-my-payment-calculated
+        quote: Premium and Pro accounts are exempt from the fee
+      - url: https://help.redbubble.com/hc/en-us/articles/50959494599060-How-does-the-platform-fee-get-calculated
+        publisher: Redbubble
+        kind: primary
+        published: 2026-07-31
+        archive: https://web.archive.org/web/20261229155255/https://help.redbubble.com/hc/en-us/articles/50959494599060-How-does-the-platform-fee-get-calculated
+        quote: >-
+          Premium artists are charged a 20% platform fee on monthly earnings. Standard artists are
+          charged a 50% platform fee on monthly earnings.
+      - url: https://blog.redbubble.com/2025/08/excess-markup-fee-explained/
+        publisher: Redbubble
+        kind: primary
+        published: 2025-08-06
+        archive: https://web.archive.org/web/20250911190213/https://blog.redbubble.com/2025/08/excess-markup-fee-explained/
+        quote: >-
+          a strict fee cap is enforced and you will NOT be subject to more than $150 in account fees
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: standard-account-fee-2023
+    date: 2023-05-01
+    date_kind: effective
+    category: price-rise
+    title: Redbubble starts taking a monthly fee out of what Standard artists earn
+    what_changed: >-
+      Redbubble put artists into Standard, Premium and Pro accounts on 1 May 2023, and started to
+      charge the Standard ones a monthly fee. It comes out of what they earn, so somebody who made
+      $75 in a month would pay $28 of it. Which one an artist got depended on things like how active
+      they were and how much they sold, and Premium and Pro accounts didn't pay.
+    user_impact: >-
+      Artists on Standard accounts took home less from each month's sales. They don't pay anything
+      in a month without any.
+    company_said: >-
+      Redbubble said that the fee would help it to improve things for artists and customers, and
+      cover the cost of running the site.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.redbubble.com/2023/04/how-account-fees-may-apply-to-you/
+        publisher: Redbubble
+        kind: primary
+        published: 2023-04-19
+        archive: https://web.archive.org/web/20230421004713/https://blog.redbubble.com/2023/04/how-account-fees-may-apply-to-you/
+        quote: >-
+          On May 1st, we are introducing new artist account tiers and an account fee for Redbubble
+          Standard accounts.
+      - url: https://blog.redbubble.com/2023/04/how-account-fees-may-apply-to-you/
+        publisher: Redbubble
+        kind: primary
+        published: 2023-04-19
+        archive: https://web.archive.org/web/20230421004713/https://blog.redbubble.com/2023/04/how-account-fees-may-apply-to-you/
+        quote: Your account fee is based on the total earnings of $75 and is a flat rate of $28
+      - url: https://blog.redbubble.com/2023/04/how-account-fees-may-apply-to-you/
+        publisher: Redbubble
+        kind: primary
+        published: 2023-04-19
+        archive: https://web.archive.org/web/20230421004713/https://blog.redbubble.com/2023/04/how-account-fees-may-apply-to-you/
+        quote: The monthly earnings period will begin with orders shipped from the 1st of May, 2023
+      - url: https://blog.redbubble.com/2023/04/new-artist-account-tiers/
+        publisher: Redbubble
+        kind: primary
+        published: 2023-04-19
+        archive: https://web.archive.org/web/20230421002628/https://blog.redbubble.com/2023/04/new-artist-account-tiers/
+        quote: >-
+          your account will be classified as Redbubble Standard, Redbubble Premium, or Redbubble Pro
+      - url: https://help.redbubble.com/hc/en-us/articles/50959494599060-How-does-the-platform-fee-get-calculated
+        publisher: Redbubble
+        kind: primary
+        published: 2026-07-31
+        archive: https://web.archive.org/web/20261229155255/https://help.redbubble.com/hc/en-us/articles/50959494599060-How-does-the-platform-fee-get-calculated
+        quote: Standard artists are charged a 50% platform fee on monthly earnings.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
