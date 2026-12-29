@@ -211,3 +211,65 @@ changes:
     updated: 2026-12-29
     sources_checked: 2026-11-21
     status_checked: 2026-12-29
+
+  - id: spider-man-ad
+    date: 2026-07-27
+    date_kind: effective
+    category: ads
+    title: BMW puts a Spider-Man ad on the dashboards of cars people already own
+    question: Why is there a Spider-Man ad on my BMW?
+    what_changed: >-
+      From 27 July 2026, BMW showed a banner for the new Spider-Man film on the dashboard screen when
+      drivers started their car. It went to suitably equipped cars built after July 2020, in more than
+      70 countries. Tapping it played an animation for the film, with music and the ambient lighting.
+      BMW's press release said it'd be there until 10 August.
+    after: A banner for a film when the car starts, for 2 weeks
+    user_impact: >-
+      Owners of those cars got a banner for a film on the screen of something they'd already paid for.
+      The animation only played if they tapped it, but the banner came up by itself.
+    company_said: >-
+      BMW called it "a special surprise for its drivers", and said that the animation was "only visible
+      to drivers who proactively initiate it". In 2023, one of its senior vice presidents had said
+      "it's a private space" about selling the screen for commercials.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2026-08-10
+      what: >-
+        It wasn't a U-turn. BMW's press release had it running from the film's premiere until 10 August
+        2026.
+      sources:
+        - url: https://www.press.bmwgroup.com/global/article/detail/T0459622EN/
+          publisher: BMW Group PressClub
+          kind: primary
+          published: 2026-07-28
+          archive: https://web.archive.org/web/20260818234835/https://www.press.bmwgroup.com/global/article/detail/T0459622EN/
+          quote: >-
+            from the film’s premiere until 10 August.
+    sources:
+      - url: https://www.press.bmwgroup.com/global/article/detail/T0459622EN/
+        publisher: BMW Group PressClub
+        kind: primary
+        published: 2026-07-28
+        archive: https://web.archive.org/web/20260818234835/https://www.press.bmwgroup.com/global/article/detail/T0459622EN/
+        quote: >-
+          Starting the car brings up a special banner in the Control Display.
+      - url: https://www.engadget.com/2230202/bmw-is-forcing-a-weird-spider-man-ad-onto-its-dashboard-displays/
+        publisher: Engadget
+        kind: press
+        published: 2026-08-04
+        archive: https://web.archive.org/web/20261017191741/https://www.engadget.com/2230202/bmw-is-forcing-a-weird-spider-man-ad-onto-its-dashboard-displays/
+        quote: >-
+          The display ads started on July 27 and will run on supported BMW vehicles until August 10.
+          This promotion is occurring all over the world, in more than 70 countries.
+      - url: https://www.engadget.com/2230202/bmw-is-forcing-a-weird-spider-man-ad-onto-its-dashboard-displays/
+        publisher: Engadget
+        kind: press
+        published: 2026-08-04
+        archive: https://web.archive.org/web/20261017191741/https://www.engadget.com/2230202/bmw-is-forcing-a-weird-spider-man-ad-onto-its-dashboard-displays/
+        quote: >-
+          only visible to drivers who proactively initiate it on their vehicle's touch screen.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
