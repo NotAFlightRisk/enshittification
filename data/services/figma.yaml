@@ -1,0 +1,129 @@
+service: figma
+name: Figma
+company: figma
+url: https://www.figma.com
+wikipedia: https://en.wikipedia.org/wiki/Figma
+
+changes:
+  - id: starter-three-files
+    date: 2021-04-21
+    date_kind: effective
+    category: paywall
+    title: Figma limits free teams to 3 files, and lets any number of people edit them
+    question: When did Figma limit free teams to 3 files?
+    what_changed: >-
+      Figma's free Starter plan got a limit of 3 files in a team on 21 April 2021. It used to allow 3
+      projects with 2 editors, and the new plan lets any number of people edit, but caps each file at
+      3 pages. Drafts stayed unlimited, but people can't edit them together.
+    before: 3 projects, with 2 editors
+    after: 3 files of up to 3 pages, with unlimited editors
+    user_impact: >-
+      Free teams could only work together on 3 files at a time, unless they paid. Files they'd made
+      before the change were left as they were.
+    company_said: >-
+      Figma said that its 2-editor limit "didn't let teams experience the full potential of
+      multiplayer", and that people usually only work together on 2-3 files at a time.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.figma.com/blog/about-figmas-new-starter-plan/
+        publisher: Figma Blog
+        kind: primary
+        published: 2021-04-06
+        archive: https://web.archive.org/web/20210413192153/https://www.figma.com/blog/about-figmas-new-starter-plan/
+        quote: >-
+          we'll be adding a new maximum of three files in the team space.
+      - url: https://www.figma.com/blog/about-figmas-new-starter-plan/
+        publisher: Figma Blog
+        kind: primary
+        published: 2021-04-06
+        archive: https://web.archive.org/web/20210413192153/https://www.figma.com/blog/about-figmas-new-starter-plan/
+        quote: >-
+          All existing files, pages, and projects created before then will not be moved, changed, or impacted.
+      - url: https://www.figma.com/pricing/
+        publisher: Figma
+        kind: pricing-page
+        published: 2020-06-10
+        archive: https://web.archive.org/web/20200610163442/https://www.figma.com/pricing/
+        quote: >-
+          2 editors and 3 projects
+      - url: https://help.figma.com/hc/en-us/articles/13838684089751-Starter-plan-overview
+        publisher: Figma Help Center
+        kind: primary
+        published: 2026-12-11
+        archive: https://web.archive.org/web/20261211193346/https://help.figma.com/hc/en-us/articles/13838684089751-Starter-plan-overview
+        quote: >-
+          3 total Figma Design and Figma Sites files
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: price-2025
+    date: 2024-12-10
+    date_kind: announced
+    effective: 2025-03-11
+    category: price-rise
+    title: Figma Professional goes from $12 to $16 a month, billed yearly
+    question: When did Figma put its prices up?
+    what_changed: >-
+      Figma said on 10 December 2024 that full seats, the ones people design with, would go up from
+      each team's first renewal on or after 11 March 2025. Billed yearly, a Professional one went from
+      $12 to $16 a month, an Organization one from $45 to $55 and an Enterprise one from $75 to $90.
+      They come with FigJam and Figma Slides now, and Dev and Collab seats stayed the same price.
+    before: $12 a month for a full Professional seat, billed yearly
+    after: $16 a month for a full Professional seat, billed yearly
+    user_impact: >-
+      Freelancers and small teams on Professional paid a third more for each person who designs.
+    company_said: >-
+      Figma said that its products had expanded since 2016, and its "billing experience hasn't kept
+      pace".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://help.figma.com/hc/en-us/articles/27468498501527-Updates-to-Figma-s-pricing-seats-and-billing-experience
+        publisher: Figma Help Center
+        kind: primary
+        published: 2025-04-01
+        archive: https://web.archive.org/web/20250401013406/https://help.figma.com/hc/en-us/articles/27468498501527-Updates-to-Figma-s-pricing-seats-and-billing-experience
+        quote: >-
+          New pricing goes into effect at your first subscription renewal on or after March 11, 2025
+      - url: https://www.figma.com/blog/billing-experience-update-2025/
+        publisher: Figma Blog
+        kind: primary
+        published: 2024-12-10
+        archive: https://web.archive.org/web/20250116045320/https://www.figma.com/blog/billing-experience-update-2025/
+        quote: >-
+          While our features and products have expanded since then, our billing experience hasn’t kept pace.
+      - url: https://www.figma.com/pricing/
+        publisher: Figma
+        kind: pricing-page
+        published: 2020-06-10
+        archive: https://web.archive.org/web/20200610163442/https://www.figma.com/pricing/
+        quote: >-
+          $12 per editor/month Billed annually or $15 month-to-month
+      - url: https://www.figma.com/pricing/
+        publisher: Figma
+        kind: pricing-page
+        published: 2024-11-06
+        archive: https://web.archive.org/web/20241106161627/https://www.figma.com/pricing/
+        quote: >-
+          $15 /full seat/mo Save 20% when billed annually
+      - url: https://www.figma.com/pricing/
+        publisher: Figma
+        kind: pricing-page
+        published: 2025-04-16
+        archive: https://web.archive.org/web/20250416091720/https://www.figma.com/pricing/
+        quote: >-
+          Collab seat $3 /mo Dev seat $12 /mo Full seat $16 /mo
+      - url: https://www.figma.com/pricing/
+        publisher: Figma
+        kind: pricing-page
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202113315/https://www.figma.com/pricing/
+        quote: >-
+          Full seat $16 /mo + 3,000 AI credits/mo
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
