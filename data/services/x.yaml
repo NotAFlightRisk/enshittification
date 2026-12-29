@@ -564,7 +564,8 @@ changes:
     title: X doubles its Basic API tier from $100 to $200 a month
     what_changed: >-
       X raised its Basic API tier from $100 to $200 a month on 30 October 2024, with higher limits
-      and new endpoints. It also added annual plans at a discount.
+      and new endpoints. It also added annual plans at a discount. Basic has since gone. X started
+      ending people's plans after 1 June 2026, and moved them to paying by use unless they opted out.
     before: $100 a month
     after: $200 a month
     user_impact: >-
@@ -572,7 +573,7 @@ changes:
       endpoints.
     severity: 2
     status: in-force
-    related: [x/free-api-ends]
+    related: [x/free-api-ends, x/free-api-tier-ends-2026]
     sources:
       - url: https://techcrunch.com/2024/10/30/x-makes-its-basic-api-tier-more-costly-launches-annual-subscriptions/
         publisher: TechCrunch
@@ -582,10 +583,27 @@ changes:
         quote: >-
           The company raised the prices of the basic API tier from $100 to $200 and said it would
           introduce higher limits and new endpoints for this subscription plan.
+      - url: https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-05-21
+        archive: https://web.archive.org/web/20261229115819/https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        quote: >-
+          All Basic subscribers will be automatically migrated to our new flagship Pay-Per-Use (PPU)
+          plan.
+      - url: https://docs.x.com/x-api/getting-started/pricing
+        publisher: X Docs
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201141256/https://docs.x.com/x-api/getting-started/pricing
+        quote: The X API uses pay-per-usage pricing with no subscriptions.
+    corrections:
+      - date: 2026-12-29
+        what: Added that X has since ended the Basic plan.
     added: 2026-11-20
-    updated: 2026-11-20
-    sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
 
   - id: block-shows-public-posts-2024
     date: 2024-11
