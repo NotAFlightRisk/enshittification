@@ -118,7 +118,9 @@ changes:
       what: >-
         Pieter Nota told Autocar on 7 September 2023 that BMW no longer sold seat heating this way,
         and wasn't considering charging owners to activate hardware-based functions in future. A
-        spokesperson told The Verge the heated steering wheel subscription had gone too.
+        spokesperson told The Verge the heated steering wheel subscription had gone too. BMW's UK
+        store still sells front seat heating as an upgrade for cars that have the hardware, but only
+        shows the price to owners who sign in.
       sources:
         - url: https://www.theverge.com/2023/9/7/23863258/bmw-cancel-heated-seat-subscription-microtransaction
           publisher: The Verge
@@ -144,6 +146,22 @@ changes:
           quote: >-
             its sales boss has said the firm is not considering charging customers to activate
             hardware-based functions in the future
+        - url: https://www.bmw.co.uk/en/shop/ls/dp/Seat_Heating_SFA_gb
+          publisher: BMW UK ConnectedDrive Store
+          kind: primary
+          published: 2026-12-21
+          archive: https://web.archive.org/web/20261221155245/https://www.bmw.co.uk/en/shop/ls/dp/Seat_Heating_SFA_gb
+          quote: >-
+            The availability of this feature depends on the hardware installed in your BMW. When
+            you log in to the BMW Store, you are only shown services that you can purchase for
+            your vehicle.
+        - url: https://www.bmw.co.uk/en/shop/ls/dp/Seat_Heating_SFA_gb
+          publisher: BMW UK ConnectedDrive Store
+          kind: primary
+          published: 2026-12-21
+          archive: https://web.archive.org/web/20261221155245/https://www.bmw.co.uk/en/shop/ls/dp/Seat_Heating_SFA_gb
+          quote: >-
+            To display personalised prices, please sign in and add your vehicle to your profile.
     regions: [GB, DE, KR, NZ, ZA]
     sources:
       - url: https://www.bmw.co.uk/en/shop/ls/dp/Seat_Heating_SFA_gb
@@ -187,6 +205,6 @@ changes:
           We thought that we would provide an extra service to the customer by offering the chance
           to activate that later, but the user acceptance isn’t that high.
     added: 2026-11-21
-    updated: 2026-12-01
+    updated: 2026-12-29
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-29
