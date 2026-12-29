@@ -13,8 +13,8 @@ changes:
     question: When did the Authy desktop app stop working?
     what_changed: >-
       Twilio logged people out of Authy's Windows, macOS and Linux apps in July 2024, and they
-      couldn't log back in. It had set their end of life for August 2024, then in February moved it
-      up to 19 March. They carried on working after that with a warning, until the logout.
+      couldn't log back in. It had set their end of life for August 2024, then moved it up to 19
+      March. They carried on working after that with a warning, until the logout.
     before: Authy codes on a phone or a computer
     after: Authy codes in the mobile apps only
     user_impact: >-
