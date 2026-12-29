@@ -93,6 +93,11 @@
   url: https://news.adobe.com
   wikipedia: https://en.wikipedia.org/wiki/Adobe_Inc.
 
+- id: linksys
+  name: Linksys
+  url: https://www.linksys.com
+  wikipedia: https://en.wikipedia.org/wiki/Linksys
+
 - id: bitly
   name: Bitly
   url: https://bitly.com
