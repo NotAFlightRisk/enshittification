@@ -1,0 +1,78 @@
+service: nyt-games
+name: NYT Games
+company: the-new-york-times
+url: https://www.nytimes.com/crosswords
+wikipedia: https://en.wikipedia.org/wiki/The_New_York_Times_Games
+
+changes:
+  - id: mini-crossword-paywall
+    date: 2025-08
+    date_kind: effective
+    category: paywall
+    title: The New York Times puts its free Mini Crossword behind the Games subscription
+    question: When did the NYT Mini Crossword stop being free?
+    what_changed: >-
+      The New York Times put its daily Mini Crossword behind a paywall in the last week of August
+      2025. It had been free to play since it launched on 21 August 2014, with only the archive
+      needing a subscription. The Games subscription cost $6 a month or $50 a year at the time.
+    before: Free to play every day
+    after: Needs a subscription that includes Games
+    user_impact: >-
+      People who played it regularly found a paywall instead of the puzzle, with no notice
+      beforehand. Wordle, Connections, Strands and Sudoku stayed free.
+    company_said: >-
+      The Times said it will keep experimenting with what works best for its subscribers, and with
+      how Games can add more to its subscription strategy.
+    severity: 2
+    status: in-force
+    related: [strava/leaderboards-routes-paywall]
+    sources:
+      - url: https://www.aol.com/york-times-put-mini-crossword-194602177.html
+        publisher: USA Today, on AOL
+        kind: press
+        published: 2025-08-28
+        archive: https://web.archive.org/web/20250901130927/https://www.aol.com/york-times-put-mini-crossword-194602177.html
+        quote: >-
+          On Tuesday, Aug. 26, instead of their daily crossword, players were met with a paywall
+      - url: https://www.aol.com/york-times-put-mini-crossword-194602177.html
+        publisher: USA Today, on AOL
+        kind: press
+        published: 2025-08-28
+        archive: https://web.archive.org/web/20250901130927/https://www.aol.com/york-times-put-mini-crossword-194602177.html
+        quote: games subscription package costs $6 per month, or $50 per year.
+      - url: https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free
+        publisher: Game Rant, on OpenCritic
+        kind: press
+        published: 2025-08-30
+        archive: https://web.archive.org/web/20251102042018/https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free
+        quote: it was originally launched on August 21, 2014
+      - url: https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free
+        publisher: Game Rant, on OpenCritic
+        kind: press
+        published: 2025-08-30
+        archive: https://web.archive.org/web/20251102042018/https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free
+        quote: >-
+          The Mini Crossword's daily puzzles have always been free to play, with only its archive
+          requiring a subscription.
+      - url: https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free
+        publisher: Game Rant, on OpenCritic
+        kind: press
+        published: 2025-08-30
+        archive: https://web.archive.org/web/20251102042018/https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free
+        quote: who noted that The Mini Crossword was paywalled with no notice.
+      - url: https://www.yahoo.com/news/articles/york-times-angers-readers-mini-144836422.html
+        publisher: The Hill, on Yahoo
+        kind: press
+        published: 2025-08-28
+        archive: https://web.archive.org/web/20250828172149/https://www.yahoo.com/news/articles/york-times-angers-readers-mini-144836422.html
+        quote: Connections, Strands and Sudoku, remain free to play
+      - url: https://www.yahoo.com/news/articles/york-times-angers-readers-mini-144836422.html
+        publisher: The Hill, on Yahoo
+        kind: press
+        published: 2025-08-28
+        archive: https://web.archive.org/web/20250828172149/https://www.yahoo.com/news/articles/york-times-angers-readers-mini-144836422.html
+        quote: continue to experiment with what works best for our subscribers
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
