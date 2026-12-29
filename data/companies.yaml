@@ -529,6 +529,11 @@
   url: https://www.scribd.com
   wikipedia: https://en.wikipedia.org/wiki/Scribd
 
+- id: shutterfly
+  name: Shutterfly
+  url: https://www.shutterflyinc.com
+  wikipedia: https://en.wikipedia.org/wiki/Shutterfly
+
 - id: suno
   name: Suno
   url: https://suno.com
