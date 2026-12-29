@@ -1,0 +1,83 @@
+service: godaddy
+name: GoDaddy
+company: godaddy
+url: https://www.godaddy.com
+wikipedia: https://en.wikipedia.org/wiki/GoDaddy
+
+changes:
+  - id: dns-api-10-domains
+    date: 2024-06-03
+    date_kind: reported
+    category: api-restriction
+    title: GoDaddy cuts off its DNS API for customers with fewer than 10 domains
+    question: Why did the GoDaddy API stop working?
+    what_changed: >-
+      GoDaddy had cut customers with fewer than 10 domains off from its API, Domain Name Wire
+      reported on 3 June 2024. It lets people change their DNS records from a script or an app, and
+      some used it to validate their SSL certificates. They could only keep it by joining GoDaddy's
+      Discount Domain Club.
+    user_impact: >-
+      Many developers were caught off guard. One found out when a client's web app went down,
+      because its SSL certificate couldn't be renewed.
+    company_said: >-
+      GoDaddy said that it had seen a high volume of misuse of its APIs, which could affect its
+      performance for customers.
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2026-04
+      what: >-
+        GoDaddy opened the DNS API back up in April 2026 to anyone with 1 domain in their account,
+        down from 10. It said that this was based on user feedback.
+      sources:
+        - url: https://www.godaddy.com/resources/news/godaddy-dns-api-now-works-with-a-single-domain
+          publisher: GoDaddy
+          kind: primary
+          published: 2026-04-28
+          archive: https://web.archive.org/web/20260817015738/https://www.godaddy.com/resources/news/godaddy-dns-api-now-works-with-a-single-domain
+          quote: >-
+            As of April 2026, accessing the DNS/Domain Management API requires just one domain in
+            your account.
+        - url: https://www.godaddy.com/resources/news/godaddy-dns-api-now-works-with-a-single-domain
+          publisher: GoDaddy
+          kind: primary
+          published: 2026-04-28
+          archive: https://web.archive.org/web/20260817015738/https://www.godaddy.com/resources/news/godaddy-dns-api-now-works-with-a-single-domain
+          quote: >-
+            Based on user feedback, we’re excited to share that the DNS/Domain Management API access
+            threshold dropped from 10 domains to 1.
+    sources:
+      - url: https://domainnamewire.com/2024/06/03/developers-frustrated-by-recent-godaddy-api-restrictions/
+        publisher: Domain Name Wire
+        kind: press
+        published: 2024-06-03
+        archive: https://web.archive.org/web/20240603123931/https://domainnamewire.com/2024/06/03/developers-frustrated-by-recent-godaddy-api-restrictions/
+        quote: GoDaddy is taking heat from some customers after cutting access to its APIs.
+      - url: https://domainnamewire.com/2024/06/03/developers-frustrated-by-recent-godaddy-api-restrictions/
+        publisher: Domain Name Wire
+        kind: press
+        published: 2024-06-03
+        archive: https://web.archive.org/web/20240603123931/https://domainnamewire.com/2024/06/03/developers-frustrated-by-recent-godaddy-api-restrictions/
+        quote: >-
+          who have 10 or more domain names or are part of the Discount Domain Club can continue
+          accessing the API
+      - url: https://domainnamewire.com/2024/06/03/developers-frustrated-by-recent-godaddy-api-restrictions/
+        publisher: Domain Name Wire
+        kind: press
+        published: 2024-06-03
+        archive: https://web.archive.org/web/20240603123931/https://domainnamewire.com/2024/06/03/developers-frustrated-by-recent-godaddy-api-restrictions/
+        quote: >-
+          We have observed a high volume of misuse of our APIs recently, potentially impacting our
+          platforms’ performance and hence our customers.
+      - url: https://developer.godaddy.com/getstarted
+        publisher: GoDaddy
+        kind: primary
+        published: 2024-09-05
+        archive: https://web.archive.org/web/20240905171503/https://developer.godaddy.com/getstarted
+        quote: >-
+          Management and DNS APIs: Limited to accounts with 10 or more domains and/or an active
+          Discount Domain Club
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
