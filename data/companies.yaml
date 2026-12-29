@@ -512,6 +512,11 @@
   url: https://www.idera.com
   wikipedia: https://en.wikipedia.org/wiki/Idera,_Inc.
 
+- id: prosus
+  name: Prosus
+  url: https://www.prosus.com
+  wikipedia: https://en.wikipedia.org/wiki/Prosus
+
 - id: mazda
   name: Mazda
   url: https://www.mazda.com
