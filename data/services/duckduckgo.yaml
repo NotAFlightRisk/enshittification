@@ -1,0 +1,106 @@
+service: duckduckgo
+name: DuckDuckGo
+company: duckduckgo
+url: https://duckduckgo.com
+wikipedia: https://en.wikipedia.org/wiki/DuckDuckGo
+
+changes:
+  - id: microsoft-trackers-allowed
+    date: 2022-05-23
+    date_kind: reported
+    category: tracking
+    title: DuckDuckGo's browser lets Microsoft trackers load because of a search deal
+    question: Did DuckDuckGo let Microsoft track people?
+    what_changed: >-
+      DuckDuckGo's CEO confirmed on 23 May 2022 that its browser let Microsoft trackers load on
+      other sites, because of its search deal with Microsoft. A security researcher had found that
+      it blocked Google's and Facebook's trackers but not ones from bing.com and linkedin.com.
+      DuckDuckGo hadn't disclosed it until then.
+    user_impact: >-
+      People who used its browser to avoid trackers could still have Microsoft's load on the sites
+      they visited. Its search engine wasn't affected, and the browser did still block Microsoft's
+      third-party cookies.
+    company_said: >-
+      DuckDuckGo said that its deal to use Bing for its search results stopped it from doing more,
+      and that it was working with Microsoft to remove the limit.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2022-08-05
+      what: >-
+        DuckDuckGo said on 5 August 2022 that it would block Microsoft's tracking scripts in its
+        phone apps and browser extensions over the next week, as the deal no longer stopped it.
+        There's still 1 exception, which is that Microsoft's bat.bing.com can load on an
+        advertiser's site after somebody clicks their ad on DuckDuckGo.
+      sources:
+        - url: https://spreadprivacy.com/more-privacy-and-transparency/
+          publisher: DuckDuckGo Blog
+          kind: primary
+          published: 2022-08-05
+          archive: https://web.archive.org/web/20220831043235/https://spreadprivacy.com/more-privacy-and-transparency/
+          quote: >-
+            Over the next week, we will expand the third-party tracking scripts we block from
+            loading on websites to include scripts from Microsoft in our browsing apps (iOS and
+            Android) and our browser extensions
+        - url: https://spreadprivacy.com/more-privacy-and-transparency/
+          publisher: DuckDuckGo Blog
+          kind: primary
+          published: 2022-08-05
+          archive: https://web.archive.org/web/20220831043235/https://spreadprivacy.com/more-privacy-and-transparency/
+          quote: >-
+            Previously, we were limited in how we could apply our 3rd-Party Tracker Loading
+            Protection on Microsoft tracking scripts due to a policy requirement related to our use
+            of Bing as a source for our private search results.
+        - url: https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections
+          publisher: DuckDuckGo Help
+          kind: primary
+          published: 2026-11-30
+          archive: https://web.archive.org/web/20261130165649/https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections
+          quote: >-
+            3rd-Party Tracker Loading Protection will not block bat.bing.com requests from loading
+            on the advertiser’s website following DuckDuckGo ad clicks
+    sources:
+      - url: https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        publisher: BleepingComputer
+        kind: press
+        published: 2022-05-24
+        archive: https://web.archive.org/web/20220527184129/https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        quote: >-
+          while the browser blocks Google and Facebook trackers, it allowed Microsoft trackers to
+          continue running
+      - url: https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        publisher: BleepingComputer
+        kind: press
+        published: 2022-05-24
+        archive: https://web.archive.org/web/20220527184129/https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        quote: >-
+          DuckDuckGo CEO and Founder Gabriel Weinberg confirmed that their browser intentionally
+          allows Microsoft trackers third-party sites due to a search syndication agreement with
+          Redmond.
+      - url: https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        publisher: BleepingComputer
+        kind: press
+        published: 2022-05-24
+        archive: https://web.archive.org/web/20220527184129/https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        quote: >-
+          it is not clear why they did not disclose the allowing of Microsoft trackers until a
+          security researcher discovered it
+      - url: https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        publisher: BleepingComputer
+        kind: press
+        published: 2022-05-24
+        archive: https://web.archive.org/web/20220527184129/https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/
+        quote: >-
+          we are working with Microsoft to remove this limited restriction the article refers to
+      - url: https://spreadprivacy.com/more-privacy-and-transparency/
+        publisher: DuckDuckGo Blog
+        kind: primary
+        published: 2022-08-05
+        archive: https://web.archive.org/web/20220831043235/https://spreadprivacy.com/more-privacy-and-transparency/
+        quote: >-
+          we were already restricting Microsoft tracking through our other web tracking protections,
+          like blocking Microsoft’s third-party cookies in our browsers
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

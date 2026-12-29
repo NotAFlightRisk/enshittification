@@ -18,6 +18,11 @@
   url: https://redditinc.com
   wikipedia: https://en.wikipedia.org/wiki/Reddit
 
+- id: duckduckgo
+  name: DuckDuckGo
+  url: https://duckduckgo.com/about
+  wikipedia: https://en.wikipedia.org/wiki/DuckDuckGo
+
 - id: roku
   name: Roku
   url: https://www.roku.com
