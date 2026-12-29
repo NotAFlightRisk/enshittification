@@ -4,7 +4,8 @@ import { htmlToText } from '#lib/text.ts';
 
 // The one door to the Wayback Machine: 4s apart, and a minute off after a 429, 5xx or refusal
 
-export const userAgent = 'Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0';
+const archiveAgent = 'snapshot-check/1.0';
+const browserAgent = 'Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0';
 
 const gap = Number(process.env.WAYBACK_GAP_MS ?? 4000);
 const cooldown = Number(process.env.WAYBACK_COOLDOWN_MS ?? 60_000);
@@ -18,7 +19,7 @@ export class Unavailable extends Error {}
 /** A plain GET, as fetch always sends `Sec-Fetch-Mode: cors` and the archive 429s that */
 function get(url: string, deadline: number, redirects: number): Promise<Response> {
   return new Promise((resolve, reject) => {
-    const req = request(url, { headers: { 'User-Agent': userAgent } }, (res) => {
+    const req = request(url, { headers: { 'User-Agent': archiveAgent } }, (res) => {
       const { statusCode = 0, headers } = res;
       const next = headers.location && URL.parse(headers.location, url);
       if (redirects && next && statusCode >= 300 && statusCode < 400) {
@@ -124,7 +125,7 @@ export async function save(url: string) {
 /** A live page as text, or the reason it couldn't be read */
 export async function livePage(url: string) {
   const response = await fetch(url, {
-    headers: { 'User-Agent': userAgent, Accept: 'text/html,*/*', 'Accept-Language': 'en-US,en' },
+    headers: { 'User-Agent': browserAgent, Accept: 'text/html,*/*', 'Accept-Language': 'en-US,en' },
     signal: AbortSignal.timeout(45_000)
   });
   const home = new URL(response.url).pathname === '/' && new URL(url).pathname !== '/';
