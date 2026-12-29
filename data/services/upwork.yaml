@@ -1,0 +1,122 @@
+service: upwork
+name: Upwork
+company: upwork
+url: https://www.upwork.com
+wikipedia: https://en.wikipedia.org/wiki/Upwork
+
+changes:
+  - id: freelancer-fee-up-to-15
+    date: 2025-05-01
+    date_kind: effective
+    category: price-rise
+    title: Upwork's fee for freelancers goes from 10% to as much as 15%
+    question: What percentage does Upwork take?
+    what_changed: >-
+      Upwork's fee for freelancers went from a fixed 10% to anything up to 15% on 1 May 2025. It's
+      set for each new contract, based on things like how much demand there is for that kind of
+      work. Contracts that people already had kept their old fee.
+    before: 10% of earnings
+    after: 0% to 15% of earnings, set per contract
+    user_impact: >-
+      Freelancers can be charged a fee that's half as much again on a new job, though some pay less
+      than they did.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.upwork.com/hc/en-us/articles/211062538-Freelancer-Service-Fee
+        publisher: Upwork
+        kind: primary
+        published: 2025-05-22
+        archive: https://web.archive.org/web/20250522120050/https://support.upwork.com/hc/en-us/articles/211062538-Freelancer-Service-Fee
+        quote: >-
+          Starting May 1, 2025, the Freelancer Service Fee for new contracts changed from a fixed
+          10% to a variable fee (up to 15%) based on factors such as client demand for certain work.
+      - url: https://support.upwork.com/hc/en-us/articles/211062538-Freelancer-Service-Fee
+        publisher: Upwork
+        kind: primary
+        published: 2025-05-22
+        archive: https://web.archive.org/web/20250522120050/https://support.upwork.com/hc/en-us/articles/211062538-Freelancer-Service-Fee
+        quote: fees on existing contracts will not change
+      - url: https://support.upwork.com/hc/en-us/articles/211062538
+        publisher: Upwork
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216185235/https://support.upwork.com/hc/en-us/articles/211062538
+        quote: The fee ranges from 0% to 15% per contract
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: paid-connects-2019
+    date: 2019-04-02
+    date_kind: announced
+    category: paywall
+    title: Upwork makes freelancers pay to apply for jobs
+    question: Do you have to pay to apply for jobs on Upwork?
+    what_changed: >-
+      Upwork said on 2 April 2019 that freelancers would have to pay to apply for jobs, at $0.15 for
+      each of the tokens it calls Connects. An application needed up to 6 of them. People on the
+      free plan used to get 60 of them at no cost. New freelancers got 20 to start with, and it
+      stayed free to apply if a client invited you.
+    user_impact: Freelancers pay for most of the jobs they apply for, whether or not they get them.
+    company_said: >-
+      Upwork said that it expected people to send fewer proposals, which would make each one more
+      likely to win the job.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.entrepreneur.com/article/331700
+        publisher: Entrepreneur
+        kind: press
+        published: 2019-04-04
+        archive: https://web.archive.org/web/20190405124824/https://www.entrepreneur.com/article/331700
+        quote: will no longer be free beginning sometime between May and June 2019
+      - url: https://www.entrepreneur.com/article/331700
+        publisher: Entrepreneur
+        kind: press
+        published: 2019-04-04
+        archive: https://web.archive.org/web/20190405124824/https://www.entrepreneur.com/article/331700
+        quote: Connects will cost $0.15 each
+      - url: https://www.entrepreneur.com/article/331700
+        publisher: Entrepreneur
+        kind: press
+        published: 2019-04-04
+        archive: https://web.archive.org/web/20190405124824/https://www.entrepreneur.com/article/331700
+        quote: freelancers will need between one and six tokens to apply
+      - url: https://www.entrepreneur.com/article/331700
+        publisher: Entrepreneur
+        kind: press
+        published: 2019-04-04
+        archive: https://web.archive.org/web/20190405124824/https://www.entrepreneur.com/article/331700
+        quote: which provided 60 free Connects as part of the Freelancer Basic plan
+      - url: https://www.entrepreneur.com/article/331700
+        publisher: Entrepreneur
+        kind: press
+        published: 2019-04-04
+        archive: https://web.archive.org/web/20190405124824/https://www.entrepreneur.com/article/331700
+        quote: >-
+          With paid Connects, we expect freelancers will submit fewer proposals, increasing your
+          likelihood of winning projects
+      - url: https://www.entrepreneur.com/article/331700
+        publisher: Entrepreneur
+        kind: press
+        published: 2019-04-04
+        archive: https://web.archive.org/web/20190405124824/https://www.entrepreneur.com/article/331700
+        quote: Upwork will also offer a free 20-pack of Connects to new freelancers
+      - url: https://www.entrepreneur.com/article/331700
+        publisher: Entrepreneur
+        kind: press
+        published: 2019-04-04
+        archive: https://web.archive.org/web/20190405124824/https://www.entrepreneur.com/article/331700
+        quote: when a freelancer is invited to a job, there is no cost to submit a proposal
+      - url: https://support.upwork.com/hc/en-us/articles/211062898-About-Connects-costs-uses-balances-and-expiration
+        publisher: Upwork
+        kind: primary
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229155237/https://support.upwork.com/hc/en-us/articles/211062898-About-Connects-costs-uses-balances-and-expiration
+        quote: Connects cost $0.15 USD each
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
