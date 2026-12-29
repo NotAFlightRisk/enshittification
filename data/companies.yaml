@@ -494,6 +494,11 @@
   name: PlanetScale
   url: https://planetscale.com
 
+- id: replit
+  name: Replit
+  url: https://replit.com
+  wikipedia: https://en.wikipedia.org/wiki/Replit
+
 - id: idera
   name: Idera
   url: https://www.idera.com
