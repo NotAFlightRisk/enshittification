@@ -1,0 +1,74 @@
+service: parse
+name: Parse
+company: meta
+url: https://parseplatform.org
+wikipedia: https://en.wikipedia.org/wiki/Parse,_Inc.
+
+changes:
+  - id: shutdown
+    date: 2017-01-30
+    date_kind: effective
+    category: api-restriction
+    title: Facebook shuts down Parse, which developers ran their apps on
+    question: When did Parse shut down?
+    what_changed: >-
+      Facebook shut down Parse on 30 January 2017, and turned its API off for each app that still
+      used it. It stored the data and ran the server side for mobile apps, and 600,000 of them had
+      been built on it. The closure was announced on 28 January 2016, with a tool to move the data
+      out and an open source version that developers could run themselves.
+    user_impact: >-
+      Developers who had built on Parse had to move their apps to another service or a server of
+      their own, and any app that wasn't moved could no longer use the Parse API.
+    company_said: Parse said that it needed to focus its resources elsewhere.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://techcrunch.com/2016/01/28/facebook-shutters-its-parse-developer-platform/
+        publisher: TechCrunch
+        kind: press
+        published: 2016-01-28
+        archive: https://web.archive.org/web/20160131004352/http://techcrunch.com/2016/01/28/facebook-shutters-its-parse-developer-platform/
+        quote: Facebook is closing its Parse developer platform.
+      - url: https://techcrunch.com/2016/01/28/facebook-shutters-its-parse-developer-platform/
+        publisher: TechCrunch
+        kind: press
+        published: 2016-01-28
+        archive: https://web.archive.org/web/20160131004352/http://techcrunch.com/2016/01/28/facebook-shutters-its-parse-developer-platform/
+        quote: >-
+          That will still be quite a hassle for the devs behind the 600,000 apps built on the
+          platform.
+      - url: https://status.parse.com/incidents/6mpkbscqw6p9
+        publisher: Parse Status
+        kind: primary
+        published: 2017-01-30
+        archive: https://web.archive.org/web/20170131154159/https://status.parse.com/incidents/6mpkbscqw6p9
+        quote: The Parse service shutdown has been completed.
+      - url: https://status.parse.com/incidents/6mpkbscqw6p9
+        publisher: Parse Status
+        kind: primary
+        published: 2017-01-30
+        archive: https://web.archive.org/web/20170131154159/https://status.parse.com/incidents/6mpkbscqw6p9
+        quote: >-
+          When your app is disabled, you will not be able to access the data browser or export any
+          data, and your applications will no longer be able to access the Parse API.
+      - url: https://blog.parse.com/announcements/moving-on/
+        publisher: Parse Blog
+        kind: primary
+        published: 2016-01-28
+        archive: https://web.archive.org/web/20160202050050/http://blog.parse.com/announcements/moving-on/
+        quote: >-
+          Beginning today we’re winding down the Parse service, and Parse will be fully retired
+          after a year-long period ending on January 28, 2017. We’re proud that we’ve been able to
+          help so many of you build great mobile apps, but we need to focus our resources elsewhere.
+      - url: https://blog.parse.com/announcements/moving-on/
+        publisher: Parse Blog
+        kind: primary
+        published: 2016-01-28
+        archive: https://web.archive.org/web/20160202050050/http://blog.parse.com/announcements/moving-on/
+        quote: >-
+          we’re releasing the open source Parse Server , which lets you run most of the Parse API
+          from your own Node.js server
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
