@@ -102,7 +102,8 @@ changes:
     what_changed: >-
       Amazon dropped Do Not Send Voice Recordings, which processed Alexa requests on the Echo itself,
       on 28 March 2025, after emailing owners who used it on 14 March. They were moved to Don't save
-      recordings, so every request goes to Amazon's cloud and is deleted afterwards.
+      recordings, so every request goes to Amazon's cloud and the recording is deleted afterwards.
+      Amazon's FAQ now says it keeps the text transcripts for 30 days.
     before: Alexa requests processed on the Echo, recordings never sent
     after: Requests on those Echos sent to Amazon's cloud
     user_impact: >-
@@ -150,10 +151,24 @@ changes:
         quote: >-
           If you have “Do Not Send Voice Recordings” option turned on, it will default to the “Don’t
           save recordings” setting on March 28th.
+      - url: https://www.amazon.com/gp/help/customer/display.html?nodeId=201602230
+        publisher: Amazon Help
+        kind: primary
+        published: 2026-12-29
+        archive: https://web.archive.org/web/20261229130629/https://www.amazon.com/gp/help/customer/display.html?nodeId=201602230
+        quote: >-
+          If you choose not to save any voice recordings, we will automatically delete your voice
+          recordings after we process your requests and automatically delete all existing voice
+          recordings associated with your account, but your text transcripts of those recordings
+          and any typed requests will be retained for 30 days after your last interaction with
+          Alexa in a given chat
+    corrections:
+      - date: 2026-12-29
+        what: Added that Amazon keeps the text transcripts for 30 days.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-29
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-29
 
   - id: echo-show-full-screen-ads
     date: 2025-10-09
