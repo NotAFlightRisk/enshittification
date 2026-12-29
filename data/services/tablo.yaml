@@ -21,7 +21,7 @@ changes:
     user_impact: >-
       Owners of older Tablo DVRs who paid for Premium Service lose the feature it was for, and it isn't
       on the newer 4th Generation ones. Yearly subscribers get a refund for the time they'd paid for
-      after 31 December 2026, but monthly ones don't.
+      after 31 December 2026, and monthly ones stop on their next billing date.
     company_said: >-
       Tablo said the infrastructure that runs commercial skip "is no longer being maintained".
     severity: 1
