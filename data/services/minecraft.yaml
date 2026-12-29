@@ -1,0 +1,77 @@
+service: minecraft
+name: Minecraft
+company: microsoft
+url: https://www.minecraft.net
+wikipedia: https://en.wikipedia.org/wiki/Minecraft
+
+changes:
+  - id: mojang-accounts-end
+    date: 2023-09-19
+    date_kind: effective
+    category: lock-out
+    title: Minecraft ends Mojang accounts, and locks out the ones that hadn't been moved
+    question: Can you still migrate a Mojang account?
+    what_changed: >-
+      Minecraft stopped letting people move their old Mojang accounts to Microsoft ones on 19
+      September 2023. Anyone who hadn't can't sign in to its launcher or website with theirs any
+      more. Java Edition had needed a Microsoft account to play since 10 March 2022. Moving was
+      free, and players had been doing it since 2021.
+    user_impact: >-
+      People who didn't move their account in time can't play Java Edition with it. Anyone who did
+      kept their username, skins and worlds.
+    company_said: >-
+      Mojang said that it was doing this so that everybody has an account with improved security and
+      player safety.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.minecraft.net/en-us/article/account-migration-last-call
+        publisher: Minecraft
+        kind: primary
+        published: 2023-09-19
+        archive: https://web.archive.org/web/20261114152619/https://www.minecraft.net/en-us/article/account-migration-last-call
+        quote: >-
+          The migration of Mojang accounts has now been completed. It is no longer possible to
+          migrate unmigrated accounts or make the move.
+      - url: https://www.minecraft.net/en-us/article/account-migration-last-call
+        publisher: Minecraft
+        kind: primary
+        published: 2023-05-08
+        archive: https://web.archive.org/web/20230510151755/https://www.minecraft.net/en-us/article/account-migration-last-call
+        quote: >-
+          unmigrated Mojang accounts will not be able to sign in to Minecraft.net or the Minecraft
+          Launcher to migrate
+      - url: https://www.minecraft.net/en-us/article/account-migration-last-call
+        publisher: Minecraft
+        kind: primary
+        published: 2023-05-08
+        archive: https://web.archive.org/web/20230510151755/https://www.minecraft.net/en-us/article/account-migration-last-call
+        quote: >-
+          We’re doing this to ensure that everyone is playing using accounts with improved security
+          and player safety.
+      - url: https://www.minecraft.net/en-us/article/account-migration-last-call
+        publisher: Minecraft
+        kind: primary
+        published: 2023-05-08
+        archive: https://web.archive.org/web/20230510151755/https://www.minecraft.net/en-us/article/account-migration-last-call
+        quote: >-
+          Since 2021, millions of Java Edition players have switched over from their old accounts to
+          Microsoft accounts
+      - url: https://www.pcgamesn.com/minecraft/account-migration-deadline
+        publisher: PCGamesN
+        kind: press
+        published: 2022-02-04
+        archive: https://web.archive.org/web/20240224072119/https://www.pcgamesn.com/minecraft/account-migration-deadline
+        quote: >-
+          As of March 10, you will no longer be able to play Minecraft: Java Edition with a Mojang
+          account.
+      - url: https://www.windowscentral.com/minecraft-java-edition-microsoft-account-migration-deadline
+        publisher: Windows Central
+        kind: press
+        published: 2022-02-04
+        archive: https://web.archive.org/web/20220218092238/https://www.windowscentral.com/minecraft-java-edition-microsoft-account-migration-deadline
+        quote: After Mar. 10, 2022, a Microsoft Account will be required
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
