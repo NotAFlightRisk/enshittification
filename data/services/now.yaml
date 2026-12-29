@@ -1,0 +1,379 @@
+service: now
+name: NOW
+company: comcast
+url: https://www.nowtv.com
+wikipedia: https://en.wikipedia.org/wiki/Now_(Sky)
+
+plans:
+  - id: entertainment-uk
+    name: Entertainment & HBO Max, was Entertainment
+    region: UK
+    currency: GBP
+    billing: month
+    since: 2014-10-16
+    price: 6.99
+    source:
+      url: https://vodzilla.co/blog/vod-news/now-tv-to-raise-entertainment-pass-price-on-16th-october/
+      publisher: VODzilla.co
+      kind: press
+      published: 2014-09-18
+      archive: https://web.archive.org/web/20150329114427/http://vodzilla.co/blog/vod-news/now-tv-to-raise-entertainment-pass-price-on-16th-october/
+      quote: >-
+        And so, from Thursday 16th October, the Entertainment Pass will increase in price from £4.99 to £6.99 a month.
+  - id: boost-uk
+    name: Boost
+    region: UK
+    currency: GBP
+    billing: month
+    since: 2019-11-22
+    price: 3
+    source:
+      url: https://www.cordbusters.co.uk/now-tv-adds-full-hd-pay-extra/
+      publisher: Cord Busters
+      kind: press
+      published: 2019-11-22
+      archive: https://web.archive.org/web/20191214130937/https://www.cordbusters.co.uk/now-tv-adds-full-hd-pay-extra/
+      quote: >-
+        NOW TV wants you to pay an additional £3 per month for what most other services offer as standard.
+
+changes:
+  - id: entertainment-price-2017
+    date: 2017-07-14
+    date_kind: reported
+    effective: 2017-08-15
+    category: price-rise
+    title: NOW TV's Entertainment pass goes from £6.99 to £7.99 a month
+    what_changed: >-
+      NOW TV's Entertainment pass went from £6.99 to £7.99 a month on 15 August 2017, or the first
+      renewal after it for people who already had one. It had been £4.99 until 2014, which was sold
+      as an introductory price.
+    before: £6.99 a month
+    after: £7.99 a month
+    user_impact: Entertainment members in the UK paid £1 a month more.
+    severity: 1
+    status: in-force
+    regions: [GB]
+    prices: [{ plan: entertainment-uk, from: 6.99, to: 7.99 }]
+    sources:
+      - url: https://vodzilla.co/blog/vod-news/now-tv-to-raise-entertainment-month-pass-price/
+        publisher: VODzilla.co
+        kind: press
+        published: 2017-07-14
+        archive: https://web.archive.org/web/20220527143858/https://vodzilla.co/blog/vod-news/now-tv-to-raise-entertainment-month-pass-price/
+        quote: >-
+          The new price will come into effect from 15th August 2017.
+      - url: https://thenextweb.com/news/skys-now-tv-service-now-offers-access-10-entertainment-channels-4-99-per-month
+        publisher: The Next Web
+        kind: press
+        published: 2013-10-29
+        archive: https://web.archive.org/web/20211208074619/https://thenextweb.com/news/skys-now-tv-service-now-offers-access-10-entertainment-channels-4-99-per-month
+        quote: >-
+          though the entertainment pass comes in at a more affordable
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: entertainment-price-2019
+    date: 2019-09-05
+    date_kind: announced
+    effective: 2019-10-09
+    category: price-rise
+    title: NOW TV's Entertainment pass goes from £7.99 to £8.99 a month
+    what_changed: >-
+      NOW TV's Entertainment pass went from £7.99 to £8.99 a month on 9 October 2019. Anyone on a
+      fixed-term pass or bundle offer kept their price until it ended.
+    before: £7.99 a month
+    after: £8.99 a month
+    user_impact: Entertainment members in the UK paid £1 a month more.
+    severity: 1
+    status: in-force
+    regions: [GB]
+    prices: [{ plan: entertainment-uk, from: 7.99, to: 8.99 }]
+    sources:
+      - url: https://www.moneysavingexpert.com/news/2019/09/now-tv-set-to-hike-entertainment-pass-price/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2019-09-05
+        archive: https://web.archive.org/web/20190915074854/https://www.moneysavingexpert.com/news/2019/09/now-tv-set-to-hike-entertainment-pass-price/
+        quote: >-
+          The rise takes effect from Wednesday 9 October.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: entertainment-price-2020
+    date: 2020-07-19
+    date_kind: reported
+    effective: 2020-09-01
+    category: price-rise
+    title: NOW TV's Entertainment pass goes from £8.99 to £9.99 a month
+    what_changed: >-
+      NOW TV's Entertainment pass went from £8.99 to £9.99 a month on 1 September 2020, less than a
+      year after the last rise. Combo customers kept the price they'd signed up at. It was renamed
+      Entertainment & HBO Max in March 2026 and it's still £9.99, next to a new £7.99 plan without
+      everything from HBO Max.
+    before: £8.99 a month
+    after: £9.99 a month
+    user_impact: Entertainment members in the UK paid £1 a month more.
+    company_said: >-
+      NOW TV said it reviews its pricing now and then "so that we can continue to bring you the best
+      shows".
+    severity: 1
+    status: in-force
+    regions: [GB]
+    prices: [{ plan: entertainment-uk, from: 8.99, to: 9.99 }]
+    sources:
+      - url: https://help.nowtv.com/article/changes-to-hayu-and-entertainment-passes
+        publisher: NOW TV Help
+        kind: primary
+        published: 2020-08-10
+        archive: https://web.archive.org/web/20200810114651/https://help.nowtv.com/article/changes-to-hayu-and-entertainment-passes
+        quote: >-
+          From 1 September 2020, the Entertainment and hayu Passes will be going up by £1 each , from £8.99 to £9.99 and from £3.99 to £4.99 respectively.
+      - url: https://www.nowtv.com/gb/help/article/levelling-up-entertainment-membership
+        publisher: NOW Help
+        kind: primary
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260326073741/https://www.nowtv.com/gb/help/article/levelling-up-entertainment-membership
+        quote: >-
+          If you're an existing Entertainment Member, we've automatically updated your membership to NOW Entertainment & HBO Max.
+      - url: https://www.nowtv.com/membership/faqs
+        publisher: NOW
+        kind: primary
+        published: 2026-12-10
+        archive: https://web.archive.org/web/20261210103121/https://www.nowtv.com/membership/faqs
+        quote: >-
+          Our Fully Flexible Entertainment & HBO Max Membership is £9.99 a month, and you can cancel at any time.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: on-demand-ads
+    date: 2021-07-15
+    date_kind: effective
+    category: ads
+    title: NOW puts ads in on-demand shows and films unless you pay for Boost
+    question: When did NOW start showing ads?
+    what_changed: >-
+      NOW was bringing ads into on-demand shows and films by March 2021, and from 15 July 2021 members
+      needed Boost to be sure of avoiding them. Its live channels already had ads. Boost went from
+      £3 to £5 a month for new members on the same day.
+    before: Ads on the live channels, none on demand
+    after: Ads on demand too on most devices, or £5 a month extra for Boost
+    user_impact: >-
+      Entertainment members on £9.99 a month had to pay for Boost on top to be sure of no ads on demand,
+      and so did anyone who joined later. NOW gave Boost to its existing Cinema members, and to
+      Entertainment ones who had Kids too, without putting their bill up.
+    company_said: >-
+      NOW said it wanted to "simplify our membership options providing more value for our members".
+    severity: 3
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.moneysavingexpert.com/news/2021/06/now-service-price-and-service-changes---what-you-need-to-know/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2021-06-23
+        archive: https://web.archive.org/web/20210623091832/https://www.moneysavingexpert.com/news/2021/06/now-service-price-and-service-changes---what-you-need-to-know/
+        quote: >-
+          Currently, Now TV plays adverts on its live services provided via its parent company Sky, but not on its on-demand video services. But from 15 July, on-demand services will now be subject to ads.
+      - url: https://help.nowtv.com/article/can-i-watch-without-ads
+        publisher: NOW TV Help
+        kind: primary
+        published: 2021-03-01
+        archive: https://web.archive.org/web/20210301193518/https://help.nowtv.com/article/can-i-watch-without-ads
+        quote: >-
+          you might be seeing third-party ads that we've started to introduce in some on-demand shows and movies on our Sky Cinema and Entertainment Passes.
+      - url: https://help.nowtv.com/article/can-i-watch-without-ads
+        publisher: NOW Help
+        kind: primary
+        published: 2021-08-04
+        archive: https://web.archive.org/web/20210804061033/https://help.nowtv.com/article/can-i-watch-without-ads
+        quote: >-
+          If you're a Cinema or Entertainment Member and you don't have NOW Boost, you'll probably be seeing ads when you watch on-demand shows and movies.
+      - url: https://www.cordbusters.co.uk/sky-now-big-changes-pricing-plans/
+        publisher: Cord Busters
+        kind: press
+        published: 2021-06-10
+        archive: https://web.archive.org/web/20210610114955/https://www.cordbusters.co.uk/sky-now-big-changes-pricing-plans/
+        quote: >-
+          simplify our membership options providing more value for our members
+      - url: https://www.nowtv.com/gb/help/article/can-i-watch-without-ads
+        publisher: NOW Help
+        kind: primary
+        published: 2026-12-18
+        archive: https://web.archive.org/web/20261218134753/https://www.nowtv.com/gb/help/article/can-i-watch-without-ads
+        quote: >-
+          If you're a NOW Member and you don't have Boost or Ultra Boost, you'll probably be seeing ads when you watch on-demand shows, movies and sport.
+    related: [now/one-screen-at-a-time]
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: one-screen-at-a-time
+    date: 2021-07-15
+    date_kind: effective
+    category: paywall
+    title: NOW cuts its memberships from 2 screens at once to 1 unless you pay for Boost
+    question: How many people can watch NOW at once?
+    what_changed: >-
+      NOW members without Boost could only watch on 1 screen at a time from 15 July 2021, down from
+      2. Boost allowed 3 until August 2024, when a new £9 Ultra Boost took the third one and
+      anyone joining Boost got 2.
+    before: 2 screens at once with any membership
+    after: 1 screen, 2 with Boost or 3 with Ultra Boost
+    user_impact: >-
+      Entertainment and Sports households that watched 2 things at once had to pay for Boost to carry
+      on. It was £5 a month for anyone joining it after the change, and it's £6 now. NOW added it for
+      existing Cinema members without putting their bill up.
+    severity: 2
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.moneysavingexpert.com/news/2021/06/now-service-price-and-service-changes---what-you-need-to-know/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2021-06-23
+        archive: https://web.archive.org/web/20210623091832/https://www.moneysavingexpert.com/news/2021/06/now-service-price-and-service-changes---what-you-need-to-know/
+        quote: >-
+          But from 15 July, you'll only be able to watch content on more than one screen at a time if you have Boost.
+      - url: https://www.cordbusters.co.uk/sky-now-big-changes-pricing-plans/
+        publisher: Cord Busters
+        kind: press
+        published: 2021-06-10
+        archive: https://web.archive.org/web/20210610114955/https://www.cordbusters.co.uk/sky-now-big-changes-pricing-plans/
+        quote: >-
+          Currently, members of the Cinema, Entertainment, Kids and Sports plans can watch on up to 2 streams/devices at the same time.
+      - url: https://www.cordbusters.co.uk/sky-now-tv-downgrades-boost-tier/
+        publisher: Cord Busters
+        kind: press
+        published: 2024-08-04
+        archive: https://web.archive.org/web/20240920080052/https://www.cordbusters.co.uk/sky-now-tv-downgrades-boost-tier/
+        quote: >-
+          NOW downgraded its regular Boost tier – which now only supports two simultaneous streams.
+      - url: https://www.nowtv.com/gb/help/article/what-are-boost-and-ultra-boost
+        publisher: NOW Help
+        kind: primary
+        published: 2026-12-13
+        archive: https://web.archive.org/web/20261213094439/https://www.nowtv.com/gb/help/article/what-are-boost-and-ultra-boost
+        quote: >-
+          1 person can stream at a time 2 people can stream at a time 3 people can stream at a time
+    related: [now/on-demand-ads]
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: boost-price-2021
+    date: 2021-06-10
+    date_kind: reported
+    effective: 2021-07-15
+    category: price-rise
+    title: NOW Boost goes from £3 to £5 a month for new members
+    what_changed: >-
+      NOW put its Boost add-on up from £3 to £5 a month on 15 July 2021, for anyone joining or
+      rejoining. People who already had it kept paying £3.
+    before: £3 a month
+    after: £5 a month
+    user_impact: >-
+      New members paid £2 more for full HD and extra screens, on the day NOW made Boost the only way
+      to avoid ads on demand.
+    severity: 1
+    status: in-force
+    regions: [GB]
+    prices: [{ plan: boost-uk, from: 3, to: 5 }]
+    sources:
+      - url: https://www.moneysavingexpert.com/news/2021/06/now-service-price-and-service-changes---what-you-need-to-know/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2021-06-23
+        archive: https://web.archive.org/web/20210623091832/https://www.moneysavingexpert.com/news/2021/06/now-service-price-and-service-changes---what-you-need-to-know/
+        quote: >-
+          Boost Membership prices for new subscribers or rejoining customers will rise by £2/mth from 15 July.
+    related: [now/on-demand-ads]
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: boost-price-2023
+    date: 2023-01-28
+    date_kind: reported
+    effective: 2023-02-28
+    category: price-rise
+    title: NOW Boost goes from £5 to £6 a month, and Sky Sports goes up £1 too
+    what_changed: >-
+      NOW put Boost up from £5 to £6 a month on 28 February 2023, and its Sports Month Membership from
+      £33.99 to £34.99. Anyone on an offer paid the new price once it ended.
+    before: £5 a month
+    after: £6 a month
+    user_impact: >-
+      Members paid £1 a month more for full HD and no ads on demand. Anyone with the Sports Month
+      Membership as well paid £2 more in all, once any offer had ended.
+    severity: 1
+    status: in-force
+    regions: [GB]
+    prices: [{ plan: boost-uk, from: 5, to: 6 }]
+    sources:
+      - url: https://help.nowtv.com/article/changes-to-boost-and-sports-prices
+        publisher: NOW Help
+        kind: primary
+        published: 2023-03-31
+        archive: https://web.archive.org/web/20230331193549/https://help.nowtv.com/article/changes-to-boost-and-sports-prices
+        quote: >-
+          The price of Boost also went up by £1 , to £6 a month.
+      - url: https://www.cordbusters.co.uk/sky-raising-prices-now-tv/
+        publisher: Cord Busters
+        kind: press
+        published: 2023-01-28
+        archive: https://web.archive.org/web/20230128085052/https://www.cordbusters.co.uk/sky-raising-prices-now-tv/
+        quote: >-
+          The NOW Boost add-on will go up from £5/month to £6/month.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: sports-day-price-2024
+    date: 2024-04-24
+    date_kind: announced
+    effective: 2024-04-30
+    category: price-rise
+    title: A day of Sky Sports on NOW goes from £11.99 to £14.99
+    question: When did the NOW day pass go up?
+    what_changed: >-
+      NOW put its Sports Day Membership up from £11.99 to £14.99 on 30 April 2024, a 25% rise. The
+      month's price stayed at £34.99.
+    before: £11.99 for 24 hours
+    after: £14.99 for 24 hours
+    user_impact: >-
+      Anyone who only wanted Sky Sports for 1 match or race paid £3 more, and 2 days cost £29.98.
+    company_said: >-
+      NOW said it always tries "to keep prices as low as possible while continuing to offer the best
+      member experience".
+    severity: 2
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.cordbusters.co.uk/sky-now-tv-sports-membership-day-price-increase/
+        publisher: Cord Busters
+        kind: press
+        published: 2024-04-24
+        archive: https://web.archive.org/web/20240524130243/https://www.cordbusters.co.uk/sky-now-tv-sports-membership-day-price-increase/
+        quote: >-
+          will go up from £11.99 to £14.99
+      - url: https://www.cordbusters.co.uk/now-splits-sky-sports-football-cheaper/
+        publisher: Cord Busters
+        kind: press
+        published: 2026-10-13
+        archive: https://web.archive.org/web/20261013213415/https://www.cordbusters.co.uk/now-splits-sky-sports-football-cheaper/
+        quote: >-
+          It still costs £14.99 for 24 hours of every Sky Sports channel
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
