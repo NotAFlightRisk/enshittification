@@ -503,6 +503,76 @@ changes:
     sources_checked: 2026-11-23
     status_checked: 2026-11-23
 
+  - id: premium-early-access-india
+    date: 2026-08-28
+    date_kind: effective
+    category: paywall
+    title: Spotify holds some new releases back from free listeners in India for up to 3 days
+    question: Why can't I play some new releases on Spotify Free in India?
+    what_changed: >-
+      Spotify started giving Premium subscribers in India some new releases up to 3 days before free
+      listeners on 28 August 2026. Universal Music Group was the first label to take part, and a
+      release is only held back if its artist and label have agreed to it.
+    user_impact: >-
+      Free listeners who try to play one of those releases get a pop-up saying it's only for Premium
+      for now. Every Spotify listener can play it once the wait is over.
+    company_said: >-
+      Spotify called it a pilot with labels in India, and said no music is held back permanently.
+    severity: 1
+    status: test
+    regions: [IN]
+    related: [spotify/lyrics-free-limit]
+    sources:
+      - url: https://www.techradar.com/audio/streams-and-roundabouts-apple-music-just-fixed-one-long-running-issue-while-spotify-added-a-different-one
+        publisher: TechRadar
+        kind: press
+        published: 2026-09-22
+        archive: https://web.archive.org/web/20260922134406/https://www.techradar.com/audio/streams-and-roundabouts-apple-music-just-fixed-one-long-running-issue-while-spotify-added-a-different-one
+        quote: >-
+          a pop-up appears when you try to listen to a new release saying that only Premium
+          listeners can hear a track in its first three days of upload.
+      - url: https://www.techradar.com/audio/streams-and-roundabouts-apple-music-just-fixed-one-long-running-issue-while-spotify-added-a-different-one
+        publisher: TechRadar
+        kind: press
+        published: 2026-09-22
+        archive: https://web.archive.org/web/20260922134406/https://www.techradar.com/audio/streams-and-roundabouts-apple-music-just-fixed-one-long-running-issue-while-spotify-added-a-different-one
+        quote: >-
+          Premium Early Access is a label pilot in India. Premium subscribers hear select new
+          releases on release day. All other listeners get them within three days.
+      - url: https://t2online.in/tech/tech-news/spotify-premium-gets-early-access-to-new-releases-india/2007572
+        publisher: t2 Online
+        kind: press
+        published: 2026-08-27
+        archive: https://web.archive.org/web/20261229115723/https://t2online.in/tech/tech-news/spotify-premium-gets-early-access-to-new-releases-india/2007572
+        quote: >-
+          Spotify will let Premium subscribers in India hear select new releases up to three days
+          before everyone else, starting August 28
+      - url: https://t2online.in/tech/tech-news/spotify-premium-gets-early-access-to-new-releases-india/2007572
+        publisher: t2 Online
+        kind: press
+        published: 2026-08-27
+        archive: https://web.archive.org/web/20261229115723/https://t2online.in/tech/tech-news/spotify-premium-gets-early-access-to-new-releases-india/2007572
+        quote: Universal Music Group is the first label to take part
+      - url: https://t2online.in/tech/tech-news/spotify-premium-gets-early-access-to-new-releases-india/2007572
+        publisher: t2 Online
+        kind: press
+        published: 2026-08-27
+        archive: https://web.archive.org/web/20261229115723/https://t2online.in/tech/tech-news/spotify-premium-gets-early-access-to-new-releases-india/2007572
+        quote: >-
+          participation depends on whether the artiste and their label have agreed to take part.
+      - url: https://support.spotify.com/in-en/article/premium-early-access/
+        publisher: Spotify Support
+        kind: primary
+        published: 2026-12-29
+        archive: https://web.archive.org/web/20260924033731/https://support.spotify.com/in-en/article/premium-early-access/
+        quote: >-
+          Premium Early Access gives Premium subscribers in India access to new releases before
+          listeners on the free plan.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
   - id: family-qr-verification
     date: 2026-10-19
     date_kind: reported
