@@ -1,0 +1,114 @@
+service: samsung-tvs
+name: Samsung TVs
+company: samsung
+url: https://www.samsung.com/us/televisions-home-theater/
+wikipedia: https://en.wikipedia.org/wiki/Samsung_Electronics
+
+changes:
+  - id: home-screen-carousel-ads
+    date: 2026-02-24
+    date_kind: effective
+    category: ads
+    title: Samsung launches home screen ads for its TVs in Europe that rotate every 5 seconds
+    what_changed: >-
+      Samsung launched a new home screen ad for its TVs in Europe on 24 February 2026, with up to 5
+      tiles that rotate every 5 seconds. They can be for different products or shows, and you can
+      also go through them with the remote.
+    user_impact: >-
+      People with a Samsung TV in Europe can get an ad on their home screen that moves by itself.
+    company_said: >-
+      Samsung said that the home screen is where people start to look for something to watch.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.advanced-television.com/2026/02/24/279863/
+        publisher: Advanced Television
+        kind: press
+        published: 2026-02-24
+        archive: https://web.archive.org/web/20260224132155/https://www.advanced-television.com/2026/02/24/279863/
+        quote: >-
+          has launched an Immersive Carousel ad unit which enables advertisers on Samsung TV home
+          screens to run ads with up to five separate tiles
+      - url: https://www.advanced-television.com/2026/02/24/279863/
+        publisher: Advanced Television
+        kind: press
+        published: 2026-02-24
+        archive: https://web.archive.org/web/20260224132155/https://www.advanced-television.com/2026/02/24/279863/
+        quote: The format auto-rotates every five seconds, or manually via the remote control
+      - url: https://www.advanced-television.com/2026/02/24/279863/
+        publisher: Advanced Television
+        kind: press
+        published: 2026-02-24
+        archive: https://web.archive.org/web/20260224132155/https://www.advanced-television.com/2026/02/24/279863/
+        quote: We know the home screen is where viewers’ content discovery journey begins
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: menu-ads-old-tvs
+    date: 2016-05-30
+    date_kind: reported
+    category: ads
+    title: Samsung adds ads to the menu of smart TVs that people already own
+    question: Why does my Samsung TV show ads?
+    what_changed: >-
+      Samsung was going to use software updates to put ads in the menu of TVs that people in Europe
+      already had, the Verge reported on 30 May 2016. It had started in the US a year before, on its
+      high-end smart TVs. The first ones were mostly for apps, films and its own products, but by
+      the end of 2019 people were getting them for discount supermarkets and canned beans.
+    user_impact: >-
+      People who'd bought a Samsung TV with no ads in its menu started to get them after an update,
+      and Samsung said that the banner can't generally be turned off.
+    company_said: >-
+      Samsung Germany said that it takes customer feedback into account when it develops its
+      products.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.theverge.com/2016/5/30/11814706/samsung-smart-televisions-new-menu-bar-ads-european-expansion
+        publisher: The Verge
+        kind: press
+        published: 2016-05-30
+        archive: https://web.archive.org/web/20160601005434/http://www.theverge.com/2016/5/30/11814706/samsung-smart-televisions-new-menu-bar-ads-european-expansion
+        quote: >-
+          the company reportedly plans to use software updates to retroactively bring the ads to
+          older models that people already have in their homes
+      - url: https://www.theverge.com/2016/5/30/11814706/samsung-smart-televisions-new-menu-bar-ads-european-expansion
+        publisher: The Verge
+        kind: press
+        published: 2016-05-30
+        archive: https://web.archive.org/web/20160601005434/http://www.theverge.com/2016/5/30/11814706/samsung-smart-televisions-new-menu-bar-ads-european-expansion
+        quote: an initiative it started in the United States last June
+      - url: https://www.flatpanelshd.com/news.php?subaction=showfull&id=1583755244
+        publisher: FlatpanelsHD
+        kind: press
+        published: 2020-03-09
+        archive: https://web.archive.org/web/20201001003541/https://www.flatpanelshd.com/news.php?subaction=showfull&id=1583755244
+        quote: >-
+          Sometime in 2016 Samsung began pushing a software update to enable ads in the user
+          interface of previously acquired Smart TVs as well as new TVs.
+      - url: https://www.flatpanelshd.com/news.php?subaction=showfull&id=1583755244
+        publisher: FlatpanelsHD
+        kind: press
+        published: 2020-03-09
+        archive: https://web.archive.org/web/20201001003541/https://www.flatpanelshd.com/news.php?subaction=showfull&id=1583755244
+        quote: These include ads for canned beans or discount supermarkets
+      - url: https://www.flatpanelshd.com/news.php?subaction=showfull&id=1583755244
+        publisher: FlatpanelsHD
+        kind: press
+        published: 2020-03-09
+        archive: https://web.archive.org/web/20201001003541/https://www.flatpanelshd.com/news.php?subaction=showfull&id=1583755244
+        quote: In general, the banner cannot be deactivated in the Smart Hub.
+      - url: https://news.samsung.com/us/samsung-ads-easier-brands-advertise-programmatically-home-screens-1-global-tv-brand/
+        publisher: Samsung
+        kind: primary
+        published: 2026-06-10
+        archive: https://web.archive.org/web/20260626103806/https://news.samsung.com/us/samsung-ads-easier-brands-advertise-programmatically-home-screens-1-global-tv-brand/
+        quote: >-
+          advertisers will be able to automate buying of home screen ad placements on Samsung Smart
+          TVs
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
