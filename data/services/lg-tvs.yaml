@@ -1,0 +1,76 @@
+service: lg-tvs
+name: LG TVs
+company: lg
+url: https://www.lg.com/us/tvs
+wikipedia: https://en.wikipedia.org/wiki/WebOS
+
+changes:
+  - id: screensaver-ads
+    date: 2024-09
+    date_kind: reported
+    category: ads
+    title: LG shows full-screen ads on its TVs before the screensaver
+    question: Why is my LG TV showing screensaver ads?
+    what_changed: >-
+      LG started showing full-screen ads on its smart TVs in September 2024, when they're left idle
+      and before the usual screensaver comes on. They show on the home screen, LG Channels and the
+      Content Store. They're on by default, on new TVs and, after an update, on some from as far
+      back as 2020.
+    user_impact: >-
+      People who'd already paid for their TV got full-screen ads on it after an update, and have to
+      find a setting called Screen Saver Promotion to turn them off.
+    company_said: >-
+      LG's ad business said that the ads make use of idle screen time, and that people remain
+      engaged even when the TV is idle.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://advanced-television.com/2024/09/06/lg-ad-solutions-launches-native-screensaver-ads/
+        publisher: Advanced Television
+        kind: press
+        published: 2024-09-06
+        archive: https://web.archive.org/web/20240911061706/https://advanced-television.com/2024/09/06/lg-ad-solutions-launches-native-screensaver-ads/
+        quote: >-
+          a full-screen advertising experience that activates across the Home Screen, LG Channels
+          and Content Store on LG Smart TVs
+      - url: https://advanced-television.com/2024/09/06/lg-ad-solutions-launches-native-screensaver-ads/
+        publisher: Advanced Television
+        kind: press
+        published: 2024-09-06
+        archive: https://web.archive.org/web/20240911061706/https://advanced-television.com/2024/09/06/lg-ad-solutions-launches-native-screensaver-ads/
+        quote: Screensaver ads are proving that even when the TV is idle, viewers remain engaged.
+      - url: https://www.flatpanelshd.com/news.php?subaction=showfull&id=1727255253
+        publisher: FlatpanelsHD
+        kind: press
+        published: 2024-09-25
+        archive: https://web.archive.org/web/20240927000358/https://www.flatpanelshd.com/news.php?id=1727255253&subaction=showfull
+        quote: >-
+          it now shows full-screen screensaver ads. The ad appeared before the conventional
+          screensaver kicks in
+      - url: https://www.engadget.com/entertainment/streaming/lg-smart-tvs-bring-ads-to-the-screensaver-131445950.html
+        publisher: Engadget
+        kind: press
+        published: 2024-09-26
+        archive: https://web.archive.org/web/20240926213414/https://www.engadget.com/entertainment/streaming/lg-smart-tvs-bring-ads-to-the-screensaver-131445950.html
+        quote: These are now turned on by default but can be disabled in the settings.
+      - url: https://www.whathifi.com/advice/suddenly-seeing-screensaver-adverts-on-your-lg-tv-you-can-turn-them-off-heres-how
+        publisher: What Hi-Fi?
+        kind: press
+        published: 2024-10-25
+        archive: https://web.archive.org/web/20241106135346/https://www.whathifi.com/advice/suddenly-seeing-screensaver-adverts-on-your-lg-tv-you-can-turn-them-off-heres-how
+        quote: >-
+          FlatpanelsHD has seen the ads appearing on TVs from as long ago as 2020, and it seems that
+          users weren't warned about the addition before they updated their TVs to the latest
+          software.
+      - url: https://www.whathifi.com/advice/suddenly-seeing-screensaver-adverts-on-your-lg-tv-you-can-turn-them-off-heres-how
+        publisher: What Hi-Fi?
+        kind: press
+        published: 2024-10-25
+        archive: https://web.archive.org/web/20241106135346/https://www.whathifi.com/advice/suddenly-seeing-screensaver-adverts-on-your-lg-tv-you-can-turn-them-off-heres-how
+        quote: >-
+          go to Settings > General > Additional Settings and click off the 'Screen Saver Promotion'
+          option
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
