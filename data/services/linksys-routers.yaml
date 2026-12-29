@@ -1,0 +1,117 @@
+service: linksys-routers
+name: Linksys routers
+company: linksys
+url: https://www.linksys.com
+wikipedia: https://en.wikipedia.org/wiki/Linksys
+
+changes:
+  - id: cloud-only-settings
+    date: 2012-06
+    date_kind: effective
+    category: removed-feature
+    title: Cisco moves the settings on some Linksys routers to its cloud with an update
+    question: What was Cisco Connect Cloud?
+    what_changed: >-
+      Cisco updated some of its Linksys EA3500 and EA4500 routers in June 2012 to be managed through
+      its Connect Cloud service. Some people said it happened overnight. There was still a way to do
+      it on their own network, but they said it was missing a lot of what the old one had.
+    user_impact: >-
+      Some people with one of the routers were moved to a cloud service to change its settings. Its
+      terms said that Cisco might collect their internet history.
+    company_said: >-
+      Cisco said that its routers and the service don't monitor how people use the internet, and it
+      apologised for its terms not being clear.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2012-07-05
+      what: >-
+        Cisco made the usual settings page on the router the default again on 5 July 2012, and left
+        Connect Cloud for people who choose it. That page still had fewer settings than the cloud
+        one, though people could go back to the older software.
+      sources:
+        - url: https://www.itpro.co.uk/641572/cisco-backtracks-on-cloud-based-router-strategy
+          publisher: IT Pro
+          kind: press
+          published: 2012-07-08
+          archive: https://web.archive.org/web/20120708234515/http://www.itpro.co.uk/641572/cisco-backtracks-on-cloud-based-router-strategy
+          quote: >-
+            we have simplified the process for opting-out of the Cisco Connect Cloud service and
+            have changed the default setting back to traditional router set-up and management
+        - url: https://www.itpro.co.uk/641572/cisco-backtracks-on-cloud-based-router-strategy
+          publisher: IT Pro
+          kind: press
+          published: 2012-07-08
+          archive: https://web.archive.org/web/20120708234515/http://www.itpro.co.uk/641572/cisco-backtracks-on-cloud-based-router-strategy
+          quote: >-
+            the on-premise router management doesn’t have the advanced settings that the cloud
+            service offers
+        - url: https://www.itpro.co.uk/641572/cisco-backtracks-on-cloud-based-router-strategy
+          publisher: IT Pro
+          kind: press
+          published: 2012-07-08
+          archive: https://web.archive.org/web/20120708234515/http://www.itpro.co.uk/641572/cisco-backtracks-on-cloud-based-router-strategy
+          quote: Cisco said customers could now downgrade their routers to the previous version
+        - url: https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+          publisher: Macworld
+          kind: press
+          published: 2012-07-06
+          archive: https://web.archive.org/web/20210512111412/https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+          quote: >-
+            The default method for managing the high-end Linksys routers has been changed to
+            traditional setup and management over the local network, Cisco said in a blog entry
+            posted on Thursday.
+        - url: https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+          publisher: Macworld
+          kind: press
+          published: 2012-07-06
+          archive: https://web.archive.org/web/20210512111412/https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+          quote: >-
+            After the complaints, Cisco rewrote the privacy policy and took steps to help users roll
+            back their router firmware to the previous version and opt out of automatic updates.
+    sources:
+      - url: https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        publisher: Macworld
+        kind: press
+        published: 2012-07-06
+        archive: https://web.archive.org/web/20210512111412/https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        quote: >-
+          some owners of the EA3500 and EA4500 routers complained on user forums that Cisco had
+          updated their routers’ firmware overnight and effectively forced them to move to
+          cloud-based management
+      - url: https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        publisher: Macworld
+        kind: press
+        published: 2012-07-06
+        archive: https://web.archive.org/web/20210512111412/https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        quote: >-
+          A LAN-based option was made available, but the users said it lacked many of the features
+          that came with the previous LAN-based management.
+      - url: https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        publisher: Macworld
+        kind: press
+        published: 2012-07-06
+        archive: https://web.archive.org/web/20210512111412/https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        quote: >-
+          Cisco said it might collect information about use of the service, including users’
+          Internet history
+      - url: https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        publisher: Macworld
+        kind: press
+        published: 2012-07-06
+        archive: https://web.archive.org/web/20210512111412/https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        quote: >-
+          Cisco Connect Cloud and Cisco Linksys routers do not monitor or store information about
+          how our customers are using the Internet
+      - url: https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        publisher: Macworld
+        kind: press
+        published: 2012-07-06
+        archive: https://web.archive.org/web/20210512111412/https://www.macworld.com/article/218376/cisco_apologizes_for_privacy_confusion_makes_cloud_service_an_optin_feature.html
+        quote: >-
+          lack of clarity in our own terms of service has contributed to many of our customers’
+          concerns, and we apologize for the confusion and inconvenience this has caused
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
