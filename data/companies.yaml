@@ -489,6 +489,10 @@
   name: PlanetScale
   url: https://planetscale.com
 
+- id: instabridge
+  name: Instabridge
+  url: https://instabridge.com
+
 - id: idera
   name: Idera
   url: https://www.idera.com
