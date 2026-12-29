@@ -341,6 +341,11 @@
   url: https://www.dropbox.com/about
   wikipedia: https://en.wikipedia.org/wiki/Dropbox
 
+- id: couchsurfing
+  name: Couchsurfing
+  url: https://www.couchsurfing.com
+  wikipedia: https://en.wikipedia.org/wiki/CouchSurfing
+
 - id: general-motors
   name: General Motors
   url: https://www.gm.com

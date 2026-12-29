@@ -1,0 +1,87 @@
+service: couchsurfing
+name: Couchsurfing
+company: couchsurfing
+url: https://www.couchsurfing.com
+wikipedia: https://en.wikipedia.org/wiki/CouchSurfing
+
+changes:
+  - id: membership-paywall
+    date: 2020-05
+    date_kind: effective
+    category: paywall
+    title: Couchsurfing makes most of its members pay to use the site
+    question: When did Couchsurfing stop being free?
+    what_changed: >-
+      Couchsurfing put up a paywall in May 2020, and most of its members had to pay $2.39 a month or
+      $14.29 a year to use it. It had been free to join and use until then, and people who already
+      had an account had to pay too. You still need a paid membership to use all of it.
+    before: Free
+    after: $2.39 a month or $14.29 a year
+    user_impact: >-
+      Most members had to pay to carry on using the site, even just to get to the data that they'd
+      already put on it.
+    company_said: >-
+      Couchsurfing said that because of the pandemic it would soon be unable to meet its financial
+      obligations. A week later it said that not warning people was a mistake, and in 2021 that it
+      looked forward to ending the payments one day.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        publisher: Input
+        kind: press
+        published: 2021-09-15
+        archive: https://web.archive.org/web/20210920225846/https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        quote: To access the platform, most members had to pay $2.39 per month, or $14.29 per year.
+      - url: https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        publisher: Input
+        kind: press
+        published: 2021-09-15
+        archive: https://web.archive.org/web/20210920225846/https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        quote: In a mid-May 2020 announcement of the paywall, the company told members
+      - url: https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        publisher: Input
+        kind: press
+        published: 2021-09-15
+        archive: https://web.archive.org/web/20210920225846/https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        quote: members of the site could keep using Couchsurfing for free as before
+      - url: https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        publisher: Input
+        kind: press
+        published: 2021-09-15
+        archive: https://web.archive.org/web/20210920225846/https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        quote: >-
+          changing the model such that even people that already had an account then suddenly need to
+          pay to access their own data
+      - url: https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        publisher: Input
+        kind: press
+        published: 2021-09-15
+        archive: https://web.archive.org/web/20210920225846/https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        quote: Couchsurfing will soon be unable to meet our financial obligations
+      - url: https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        publisher: Input
+        kind: press
+        published: 2021-09-15
+        archive: https://web.archive.org/web/20210920225846/https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        quote: Looking back, not informing you of such a drastic change was a mistake
+      - url: https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        publisher: Input
+        kind: press
+        published: 2021-09-15
+        archive: https://web.archive.org/web/20210920225846/https://www.inputmag.com/features/rise-and-ruin-of-couchsurfing
+        quote: >-
+          We are looking forward to eventually ending Couchsurfing’s contribution program once the
+          pandemic fully subsides.
+      - url: https://support.couchsurfing.org/hc/en-us/articles/49996228583835-What-Is-Couchsurfing
+        publisher: Couchsurfing Help Center
+        kind: primary
+        published: 2026-10-08
+        archive: blocked
+        quote: >-
+          Joining Couchsurfing requires a paid membership for full access to the platform, including
+          the ability to send and receive hosting requests and attend events.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
