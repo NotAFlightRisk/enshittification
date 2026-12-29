@@ -461,6 +461,11 @@
   url: https://openai.com
   wikipedia: https://en.wikipedia.org/wiki/OpenAI
 
+- id: oracle
+  name: Oracle
+  url: https://www.oracle.com
+  wikipedia: https://en.wikipedia.org/wiki/Oracle_Corporation
+
 - id: happiest-baby
   name: Happiest Baby
   url: https://www.happiestbaby.com
