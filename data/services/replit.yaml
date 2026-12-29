@@ -68,8 +68,8 @@ changes:
     before: $0.25 for each checkpoint
     after: Less than $0.25 for small jobs, and more for bigger ones
     user_impact: >-
-      Small jobs got cheaper, but there was no longer a set price to go by for the big ones. Some
-      people told The Register their bills shot up when Agent 3 came out that September.
+      Small jobs got cheaper, but there was no longer a set price to go by for the big ones. The
+      Register found people whose bills shot up when Agent 3 came out that September.
     company_said: >-
       Replit said the new pricing would "better reflect the effort" that goes into each request, and
       that people would pay less for simple ones.
