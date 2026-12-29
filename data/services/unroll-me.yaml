@@ -1,0 +1,86 @@
+service: unroll-me
+name: Unroll.me
+company: nielseniq
+url: https://unroll.me
+wikipedia: https://en.wikipedia.org/wiki/Unroll.Me
+
+changes:
+  - id: email-receipts-sold
+    date: 2017-04-23
+    date_kind: reported
+    category: tracking
+    title: Unroll.me sells data from the receipts in people's email
+    question: Does Unroll.me sell your data?
+    what_changed: >-
+      Unroll.me's owner took the receipts from its users' email and sold the data, the New York
+      Times reported on 23 April 2017. Uber bought data on Lyft receipts to see how Lyft was doing.
+      Unroll.me is a free service that unsubscribes people from newsletters, so it asks for access
+      to their inbox. It still collects receipts and shares data from them in 2026, though its site
+      says so now.
+    user_impact: >-
+      People who'd signed up to tidy their inbox had data from their shopping receipts sold on,
+      without their names. The FTC later said that Unroll.me had told some of them it would never
+      touch their personal emails.
+    company_said: >-
+      Unroll.me's CEO said it was heartbreaking to see that some people were upset to learn how it
+      makes money, and that it hadn't been explicit enough. He said that the data was anonymous.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://theintercept.com/2017/04/24/stop-using-unroll-me-right-now-it-sold-your-data-to-uber/
+        publisher: The Intercept
+        kind: press
+        published: 2017-04-24
+        archive: https://web.archive.org/web/20170426000428/https://theintercept.com/2017/04/24/stop-using-unroll-me-right-now-it-sold-your-data-to-uber/
+        quote: >-
+          Slice collected its customers’ emailed Lyft receipts from their inboxes and sold the
+          anonymized data to Uber.
+      - url: https://www.ibtimes.co.uk/unroll-me-ceo-heartbroken-after-users-find-out-it-sells-their-inbox-data-uber-1618353
+        publisher: International Business Times
+        kind: press
+        published: 2017-04-24
+        archive: https://web.archive.org/web/20170427180508/http://www.ibtimes.co.uk/unroll-me-ceo-heartbroken-after-users-find-out-it-sells-their-inbox-data-uber-1618353
+        quote: >-
+          The New York Times reported on Sunday (23 April) that Uber assigned "competitive
+          intelligence" teams to purchase data from Slice's analytics division
+      - url: https://blog.unroll.me/we-can-do-better/
+        publisher: Unroll.me
+        kind: primary
+        published: 2017-04-23
+        archive: https://web.archive.org/web/20170426101112/http://blog.unroll.me/we-can-do-better/
+        quote: >-
+          it was heartbreaking to see that some of our users were upset to learn about how we
+          monetize our free service
+      - url: https://blog.unroll.me/we-can-do-better/
+        publisher: Unroll.me
+        kind: primary
+        published: 2017-04-23
+        archive: https://web.archive.org/web/20170426101112/http://blog.unroll.me/we-can-do-better/
+        quote: recent customer feedback tells me we weren’t explicit enough
+      - url: https://www.ftc.gov/news-events/press-releases/2019/08/operator-email-management-service-settles-ftc-allegations-it
+        publisher: FTC
+        kind: press
+        published: 2019-08-08
+        archive: https://web.archive.org/web/20190812014705/https://www.ftc.gov/news-events/press-releases/2019/08/operator-email-management-service-settles-ftc-allegations-it
+        quote: >-
+          falsely told consumers that it would not “touch” their personal emails, when in fact it
+          was sharing the users’ email receipts (e-receipts) with its parent company, Slice
+          Technologies, Inc.
+      - url: https://unroll.me/your-data/
+        publisher: Unroll.me
+        kind: primary
+        published: 2026-09-23
+        archive: https://web.archive.org/web/20260923012633/https://unroll.me/your-data/
+        quote: These connections allow us to collect information from your transactional emails
+      - url: https://unroll.me/your-data/
+        publisher: Unroll.me
+        kind: primary
+        published: 2026-09-23
+        archive: https://web.archive.org/web/20260923012633/https://unroll.me/your-data/
+        quote: >-
+          We share information about the commercial emails you receive and some demographic details
+          with clients like e-commerce businesses and data brokers for market analysis.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
