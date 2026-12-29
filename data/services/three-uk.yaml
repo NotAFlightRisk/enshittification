@@ -1,0 +1,64 @@
+service: three-uk
+name: Three UK
+company: vodafone
+url: https://www.three.co.uk
+wikipedia: https://en.wikipedia.org/wiki/Three_UK
+
+changes:
+  - id: roaming-charges
+    date: 2021-09-09
+    date_kind: announced
+    effective: 2022-05-23
+    category: paywall
+    title: Go Roam stops being free on new plans, at £2 a day in Europe and £5 further afield
+    question: When did Three bring back roaming charges?
+    what_changed: >-
+      Anyone who joined or upgraded from 1 October 2021 has paid £2 a day to use their plan in Europe
+      since 23 May 2022, and £5 in places like the USA. Before that, Go Roam let most plans work in 71
+      destinations at no extra cost. Europe has been £2.75 a day since April 2026 for people who joined
+      or upgraded from 18 December 2025, apart from on some Lite plans.
+    before: Most plans worked in 71 destinations at no extra cost
+    after: £2 a day in Europe and £5 a day further afield, or £2.75 in Europe on the newest plans
+    user_impact: >-
+      A 2-week holiday added £28 to the bill in Spain or £70 in the USA for anyone affected, and no
+      pay monthly plan let you avoid it. People who stayed on an older contract weren't charged, and
+      nor was pay as you go or anyone in the Republic of Ireland.
+    company_said: >-
+      Three said it meant "only those who roam will pay for the service", and that it could "continue
+      investing in our UK network".
+    severity: 2
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.bbc.co.uk/news/technology-58501527
+        publisher: BBC News
+        kind: press
+        published: 2021-09-09
+        archive: https://web.archive.org/web/20210909175722/https://www.bbc.co.uk/news/technology-58501527
+        quote: >-
+          The move effectively ends Three's long-standing roaming feature, branded "Go Roam", which allowed customers to use their contract allowances in 71 countries
+      - url: https://www.moneysavingexpert.com/news/2021/09/three-to-introduce-roaming-charges-from-may-2022/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2021-09-09
+        archive: https://web.archive.org/web/20210910205258/https://www.moneysavingexpert.com/news/2021/09/three-to-introduce-roaming-charges-from-may-2022/
+        quote: >-
+          The mobile provider doesn't offer any other roaming plans that would allow customers to avoid or reduce the cost of these charges.
+      - url: https://www.moneysavingexpert.com/news/2022/05/three-s-p2-day-roaming-charges-come-into-effect-today---here-s-a/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2022-05-23
+        archive: https://web.archive.org/web/20220626224006/https://www.moneysavingexpert.com/news/2022/05/three-s-p2-day-roaming-charges-come-into-effect-today---here-s-a/
+        quote: >-
+          The move impacts pay monthly and Sim-only customers who signed up or renewed their contract on or from 1 October 2021.
+      - url: https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/go-roam
+        publisher: Three
+        kind: primary
+        published: 2026-12-05
+        archive: https://web.archive.org/web/20261205120837/https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/go-roam
+        quote: >-
+          If you joined or upgraded between 1 October 2021 and 17 December 2025, the daily roaming charge will be £2
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
