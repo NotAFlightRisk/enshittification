@@ -1,0 +1,74 @@
+service: nova-launcher
+name: Nova Launcher
+company: instabridge
+url: https://novalauncher.com
+
+changes:
+  - id: ads-free-version
+    date: 2026-01-20
+    date_kind: reported
+    category: ads
+    title: Nova Launcher puts ads on the home screen of its free version
+    question: Why does Nova Launcher have ads now?
+    what_changed: >-
+      Nova Launcher started showing ads in its free version in January 2026, in the app drawer and on
+      the home screen. The first users reported them on the day that Instabridge said it had bought
+      the app and was "evaluating ad based options". That update had Google and Facebook ad trackers
+      in it, and by February the app was up to 8 trackers, from 2 before the sale.
+    before: No ads in the free version
+    after: Ads in the app drawer and on the home screen, unless you pay for Nova Prime
+    user_impact: >-
+      Free users can get ads on their phone's home screen, and Nova Prime is the way to be rid of
+      them.
+    company_said: >-
+      Instabridge said that Nova "needs a sustainable business model to support ongoing development
+      and maintenance".
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://novalauncher.com/nova-is-here-to-stay
+        publisher: Nova Launcher
+        kind: primary
+        published: 2026-01-20
+        archive: https://web.archive.org/web/20260203014011/https://novalauncher.com/nova-is-here-to-stay
+        quote: >-
+          Nova needs a sustainable business model to support ongoing development and maintenance.
+      - url: https://novalauncher.com/nova-is-here-to-stay
+        publisher: Nova Launcher
+        kind: primary
+        published: 2026-01-20
+        archive: https://web.archive.org/web/20260203014011/https://novalauncher.com/nova-is-here-to-stay
+        quote: >-
+          As many of you have already anticipated, we are also evaluating ad based options for the free version.
+      - url: https://novalauncher.com/
+        publisher: Nova Launcher
+        kind: primary
+        published: 2026-12-29
+        archive: https://web.archive.org/web/20261229131744/https://novalauncher.com/
+        quote: >-
+          If you want access to all features and an ad-free experience, Nova Launcher Prime is available as a yearly subscription or lifetime purchase.
+      - url: https://www.androidauthority.com/nova-launcher-acquisition-ads-update-3633871/
+        publisher: Android Authority
+        kind: press
+        published: 2026-01-20
+        archive: https://web.archive.org/web/20260612112154/https://www.androidauthority.com/nova-launcher-acquisition-ads-update-3633871/
+        quote: >-
+          The latest Nova Launcher version (v8.2.4) contains code for Facebook Ads and Google AdMob trackers, as well as strings for ad integration. Users have also spotted ads already.
+      - url: https://www.androidauthority.com/nova-launcher-ads-trackers-3637496/
+        publisher: Android Authority
+        kind: press
+        published: 2026-02-04
+        archive: https://web.archive.org/web/20260609172238/https://www.androidauthority.com/nova-launcher-ads-trackers-3637496/
+        quote: >-
+          Nova Launcher 8.1.6, launched before the Instabridge purchase confirmation, had just two trackers.
+      - url: https://bgr.com/2176778/reasons-stop-using-nova-launcher-android-phone/
+        publisher: BGR
+        kind: press
+        published: 2026-05-24
+        archive: https://web.archive.org/web/20261229133845/https://bgr.com/2176778/reasons-stop-using-nova-launcher-android-phone/
+        quote: >-
+          Despite its popularity over the years, Nova Launcher remained ad-free
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

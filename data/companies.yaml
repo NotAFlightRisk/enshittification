@@ -503,6 +503,10 @@
   url: https://www.jetbrains.com
   wikipedia: https://en.wikipedia.org/wiki/JetBrains
 
+- id: instabridge
+  name: Instabridge
+  url: https://instabridge.com
+
 - id: replit
   name: Replit
   url: https://replit.com
@@ -512,6 +516,11 @@
   name: Idera
   url: https://www.idera.com
   wikipedia: https://en.wikipedia.org/wiki/Idera,_Inc.
+
+- id: prosus
+  name: Prosus
+  url: https://www.prosus.com
+  wikipedia: https://en.wikipedia.org/wiki/Prosus
 
 - id: mazda
   name: Mazda

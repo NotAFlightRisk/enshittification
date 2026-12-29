@@ -1,0 +1,56 @@
+service: stack-overflow
+name: Stack Overflow
+company: prosus
+url: https://stackoverflow.com
+wikipedia: https://en.wikipedia.org/wiki/Stack_Overflow
+
+changes:
+  - id: data-dump-agreement
+    date: 2024-08-14
+    date_kind: effective
+    category: api-restriction
+    title: Stack Overflow puts its data dumps behind a login and an agreement
+    question: Can you still download the Stack Overflow data dump?
+    what_changed: >-
+      Since 14 August 2024, anyone who wants a copy of Stack Overflow's questions and answers has to
+      log in and get it from their profile. They also have to agree that it's for their own use and
+      not for training a large language model, which needs a separate deal. Before that, it went up
+      on the Internet Archive every 3 months for anyone to download.
+    before: A public download on the Internet Archive
+    after: A free download behind a login, with terms to agree to
+    user_impact: >-
+      Anyone who uses the dumps needs an account, and has to ask for each site's one separately. The
+      people who wrote the answers had done it under a licence that lets anyone reuse them, even
+      commercially.
+    company_said: >-
+      Stack Overflow called it "primarily only a change in location", and said it was trying to put
+      "commercial pressure on LLM manufacturers" to give something back.
+    severity: 2
+    status: in-force
+    related: [reddit/api-pricing]
+    sources:
+      - url: https://meta.stackexchange.com/questions/401324/announcing-a-change-to-the-data-dump-process
+        publisher: Meta Stack Exchange
+        kind: primary
+        published: 2024-07-12
+        archive: https://web.archive.org/web/20260620132529/https://meta.stackexchange.com/questions/401324/announcing-a-change-to-the-data-dump-process
+        quote: >-
+          Moving forward, we’ll be providing the data dump from a section of the site user profile on a Stack Exchange profile.
+      - url: https://meta.stackexchange.com/questions/401324/announcing-a-change-to-the-data-dump-process
+        publisher: Meta Stack Exchange
+        kind: primary
+        published: 2024-07-26
+        archive: https://web.archive.org/web/20260620132529/https://meta.stackexchange.com/questions/401324/announcing-a-change-to-the-data-dump-process
+        quote: >-
+          I understand that this file is being provided to me for my own use and for projects that do not include training a large language model (LLM)
+      - url: https://www.devclass.com/development/2024/07/30/stack-exchange-restricts-access-to-dump-of-user-contributed-data-critics-complain-this-contradicts-license/1625192
+        publisher: DevClass
+        kind: press
+        published: 2024-07-30
+        archive: https://web.archive.org/web/20260321221844/https://www.devclass.com/development/2024/07/30/stack-exchange-restricts-access-to-dump-of-user-contributed-data-critics-complain-this-contradicts-license/1625192
+        quote: >-
+          The company formerly posted user-contributed data to the Internet Archive every three months, most recently in April 2024.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
