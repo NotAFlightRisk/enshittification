@@ -1,0 +1,93 @@
+service: brave
+name: Brave
+company: brave-software
+url: https://brave.com
+wikipedia: https://en.wikipedia.org/wiki/Brave_(web_browser)
+
+changes:
+  - id: affiliate-codes-in-addresses
+    date: 2020-06-06
+    date_kind: reported
+    category: ads
+    title: Brave adds its own affiliate code to some addresses that people type in
+    question: Did Brave add affiliate links to addresses?
+    what_changed: >-
+      Brave's CEO apologised on 6 June 2020, after a user noticed that the browser added its
+      affiliate code when they typed binance.us. Brave said it also happened for a small set of
+      other addresses. It was meant to offer those links as suggestions to pick from, and not as
+      what you get when you press enter.
+    user_impact: >-
+      People who typed one of those addresses in and pressed enter went to Brave's affiliate link
+      instead of the plain address.
+    company_said: >-
+      Brave called it a mistake. It said that the code identified Brave and not the person using it,
+      and that it wouldn't make any money from the codes it added that way.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2020-06-09
+      what: >-
+        Brave turned its suggested sites off by default in version 1.9.80, and promised never to add
+        anything to an address that somebody has typed in.
+      sources:
+        - url: https://brave.com/referral-codes-in-suggested-sites/
+          publisher: Brave Blog
+          kind: primary
+          published: 2020-06-09
+          archive: https://web.archive.org/web/20200615154443/https://brave.com/referral-codes-in-suggested-sites/
+          quote: >-
+            as well as in the Stable (1.9.80) release of our desktop browser that just went live, by
+            changing the “Show Brave suggested sites in autocomplete suggestions” setting’s default
+            to “off”
+        - url: https://brave.com/referral-codes-in-suggested-sites/
+          publisher: Brave Blog
+          kind: primary
+          published: 2020-06-09
+          archive: https://web.archive.org/web/20200615154443/https://brave.com/referral-codes-in-suggested-sites/
+          quote: >-
+            We promise never to add anything to the default completion for URLs typed into the
+            address bar.
+    sources:
+      - url: https://www.theverge.com/2020/6/8/21283769/brave-browser-affiliate-links-crypto-privacy-ceo-apology
+        publisher: The Verge
+        kind: press
+        published: 2020-06-08
+        archive: https://web.archive.org/web/20200611161218/https://www.theverge.com/2020/6/8/21283769/brave-browser-affiliate-links-crypto-privacy-ceo-apology
+        quote: A Twitter user spotted the redirect when he typed
+      - url: https://www.theverge.com/2020/6/8/21283769/brave-browser-affiliate-links-crypto-privacy-ceo-apology
+        publisher: The Verge
+        kind: press
+        published: 2020-06-08
+        archive: https://web.archive.org/web/20200611161218/https://www.theverge.com/2020/6/8/21283769/brave-browser-affiliate-links-crypto-privacy-ceo-apology
+        quote: >-
+          Sorry for this mistake — we are clearly not perfect, but we correct course quickly. —
+          BrendanEich (@BrendanEich) June 6, 2020
+      - url: https://brave.com/referral-codes-in-suggested-sites/
+        publisher: Brave Blog
+        kind: primary
+        published: 2020-06-09
+        archive: https://web.archive.org/web/20200615154443/https://brave.com/referral-codes-in-suggested-sites/
+        quote: >-
+          The error was adding the affiliate code to the default completion (where you go if you hit
+          the <enter> or <return> key) for a small set of URLs, instead of only to the suggested
+          alternative completions that users must pick manually.
+      - url: https://brave.com/referral-codes-in-suggested-sites/
+        publisher: Brave Blog
+        kind: primary
+        published: 2020-06-09
+        archive: https://web.archive.org/web/20200615154443/https://brave.com/referral-codes-in-suggested-sites/
+        quote: >-
+          The affiliate code identifies Brave to the partner; it does not identify the user or
+          anyone else.
+      - url: https://brave.com/referral-codes-in-suggested-sites/
+        publisher: Brave Blog
+        kind: primary
+        published: 2020-06-09
+        archive: https://web.archive.org/web/20200615154443/https://brave.com/referral-codes-in-suggested-sites/
+        quote: >-
+          we have checked with Binance to confirm that we will make no revenue from the unintended
+          default URL auto-completions
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

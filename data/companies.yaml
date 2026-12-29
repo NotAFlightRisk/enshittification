@@ -183,6 +183,11 @@
   url: https://about.meta.com
   wikipedia: https://en.wikipedia.org/wiki/Meta_Platforms
 
+- id: brave-software
+  name: Brave Software
+  url: https://brave.com/about/
+  wikipedia: https://en.wikipedia.org/wiki/Brave_(web_browser)
+
 - id: bending-spoons
   name: Bending Spoons
   url: https://www.bendingspoons.com
