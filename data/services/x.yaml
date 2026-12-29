@@ -708,3 +708,255 @@ changes:
     updated: 2026-11-20
     sources_checked: 2026-11-20
     status_checked: 2026-11-20
+
+  - id: free-api-tier-ends-2026
+    date: 2026-02-06
+    date_kind: effective
+    category: api-restriction
+    title: X ends its free API tier for all but public utility apps, and charges by use instead
+    what_changed: >-
+      X ended the free tier of its API on 6 February 2026, except for apps it counts as public
+      utilities, and started charging developers by how much they use. People who'd recently used
+      the free tier got a one-time voucher. X then moved its Basic and Pro plans over too, at the
+      end of each subscriber's billing cycle, starting after 1 June for Basic and 1 September for
+      Pro.
+    before: Free tier, or a fixed price for Basic and Pro
+    after: Credits bought upfront, with a price for each thing read or posted
+    user_impact: >-
+      Hobbyists and small developers who used the free tier need to buy credits to keep going once
+      the voucher's spent, at $0.015 for each post they make and $0.005 for each one they read.
+      Basic subscribers who paid monthly were charged $200 for their first credits, and lost their
+      API access if they opted out of the move.
+    company_said: >-
+      X said the new pricing gives developers more flexibility, as they only pay for what they use.
+    severity: 2
+    status: in-force
+    related: [x/free-api-ends, x/api-link-price-2026]
+    sources:
+      - url: https://devcommunity.x.com/t/announcing-the-launch-of-x-api-pay-per-use-pricing/256476
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-02-06
+        archive: https://web.archive.org/web/20260207080956/https://devcommunity.x.com/t/announcing-the-launch-of-x-api-pay-per-use-pricing/256476
+        quote: >-
+          Starting now, only apps classified as Public Utility Apps will continue to receive free
+          scaled access.
+      - url: https://devcommunity.x.com/t/announcing-the-launch-of-x-api-pay-per-use-pricing/256476
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-02-06
+        archive: https://web.archive.org/web/20260207080956/https://devcommunity.x.com/t/announcing-the-launch-of-x-api-pay-per-use-pricing/256476
+        quote: you’ll be transitioned to Pay-Per-Use with a one-time $20 voucher to get you started.
+      - url: https://devcommunity.x.com/t/announcing-the-launch-of-x-api-pay-per-use-pricing/256476
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-02-06
+        archive: https://web.archive.org/web/20260207080956/https://devcommunity.x.com/t/announcing-the-launch-of-x-api-pay-per-use-pricing/256476
+        quote: indie builders, early-stage products, startups, and hobbyists
+      - url: https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-05-21
+        archive: https://web.archive.org/web/20261229115819/https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        quote: >-
+          your current Basic subscription will end on your cutover date (the end of your current
+          billing cycle)
+      - url: https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-05-21
+        archive: https://web.archive.org/web/20261229115819/https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        quote: you only pay for the API usage you actually consume
+      - url: https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-05-21
+        archive: https://web.archive.org/web/20261229115819/https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        quote: A $200 initial credit will be charged to your payment method via Stripe.
+      - url: https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-05-21
+        archive: https://web.archive.org/web/20261229115819/https://devcommunity.x.com/t/important-update-legacy-x-api-basic-plans-are-moving-to-pay-per-use-ppu/266305
+        quote: Opting out means you will lose API access after your cutover date.
+      - url: https://devcommunity.x.com/t/important-update-legacy-x-api-pro-plans-are-moving-to-pay-per-use-ppu/273255
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-08-14
+        archive: https://web.archive.org/web/20261229115751/https://devcommunity.x.com/t/important-update-legacy-x-api-pro-plans-are-moving-to-pay-per-use-ppu/273255
+        quote: >-
+          your current Pro subscription will end on your cutover date (the end of your current
+          billing cycle)
+      - url: https://docs.x.com/x-api/getting-started/pricing
+        publisher: X Docs
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201141256/https://docs.x.com/x-api/getting-started/pricing
+        quote: The X API uses pay-per-usage pricing with no subscriptions.
+      - url: https://docs.x.com/x-api/getting-started/pricing
+        publisher: X Docs
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201141256/https://docs.x.com/x-api/getting-started/pricing
+        quote: >-
+          Posts: Read $0.005 per resource
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: x-pro-premium-plus-only
+    date: 2026-03-26
+    date_kind: effective
+    category: paywall
+    title: X Pro, which used to be TweetDeck, moves to the $40 a month Premium+ plan
+    question: When did X Pro become Premium+ only?
+    what_changed: >-
+      X took X Pro, which used to be TweetDeck, out of its Premium plan on 26 March 2026 and made it
+      part of Premium+. Premium cost $8 a month and Premium+ $40. The people using it got no notice,
+      and it went partway through their billing cycle.
+    before: Included in X Premium at $8 a month
+    after: Only with X Premium+ at $40 a month
+    user_impact: >-
+      Premium subscribers who used X Pro to follow several feeds and lists side by side lost it
+      straight away, and getting it back means a plan that costs 5 times as much.
+    company_said: >-
+      X's website says the features in Premium can change at any time as it carries on improving the
+      service.
+    severity: 2
+    status: in-force
+    related: [x/tweetdeck-paywall]
+    sources:
+      - url: https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        publisher: MacRumors
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260327175133/https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        quote: >-
+          Before March 26, X subscribers with the standard $8/month Premium plan were able to use X
+          Pro
+      - url: https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        publisher: MacRumors
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260327175133/https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        quote: >-
+          No notice was provided to X Pro users about the change and access was suddenly cut off
+      - url: https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        publisher: MacRumors
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260327175133/https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        quote: >-
+          The X Help center clearly states that access to X Pro is now limited to the Premium+ tier.
+      - url: https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        publisher: MacRumors
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260327175133/https://www.macrumors.com/2026/03/26/x-pro-premium-plus-restriction/
+        quote: are subject to change at any time as we continue to improve the service.
+      - url: https://www.engadget.com/social-media/x-moves-the-ashes-of-tweetdeck-behind-its-40-premium-subscription-210601250.html
+        publisher: Engadget
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260327064254/https://www.engadget.com/social-media/x-moves-the-ashes-of-tweetdeck-behind-its-40-premium-subscription-210601250.html
+        quote: It is now only part of the Premium+ tier, which costs $40 a month.
+      - url: https://www.engadget.com/social-media/x-moves-the-ashes-of-tweetdeck-behind-its-40-premium-subscription-210601250.html
+        publisher: Engadget
+        kind: press
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260327064254/https://www.engadget.com/social-media/x-moves-the-ashes-of-tweetdeck-behind-its-40-premium-subscription-210601250.html
+        quote: The change came mid-billing cycle and seemingly without warning.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: api-link-price-2026
+    date: 2026-04-20
+    date_kind: effective
+    category: price-rise
+    title: X puts the API price of a post with a link up from $0.01 to $0.20
+    what_changed: >-
+      X raised the price of posting a link through its API from $0.01 to $0.20 on 20 April 2026.
+      Posts with no link went from $0.01 to $0.015. The same day, it stopped apps on its self-serve
+      plans following accounts, liking posts and quoting them.
+    before: $0.01 a post, with or without a link
+    after: $0.20 with a link, $0.015 without
+    user_impact: >-
+      Automated posts with a link cost 20 times as much, except for what X calls summoned replies,
+      which stay at $0.01. Techmeme, which posts links to tech news, stopped putting them in its
+      posts that week, and the price was one of its reasons. Reading your own posts, followers and
+      bookmarks through the API got cheaper.
+    company_said: >-
+      X said the changes are meant to encourage healthier behaviour from developers, and to cut down
+      on spam and other misuse.
+    severity: 2
+    status: in-force
+    related: [x/free-api-tier-ends-2026]
+    sources:
+      - url: https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-04-16
+        archive: https://web.archive.org/web/20260417213226/https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        quote: Writes via X API will increase to $0.015 per post (from $0.01).
+      - url: https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-04-16
+        archive: https://web.archive.org/web/20260417213226/https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        quote: $0.20 per post
+      - url: https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-04-16
+        archive: https://web.archive.org/web/20260417213226/https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        quote: except for summoned replies (which will remain at $0.01).
+      - url: https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-04-16
+        archive: https://web.archive.org/web/20260417213226/https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        quote: >-
+          Following, Likes, and Quote-Posts via API Writes will be removed for all self-serve tiers.
+      - url: https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        publisher: X Developer Community
+        kind: primary
+        published: 2026-04-16
+        archive: https://web.archive.org/web/20260417213226/https://devcommunity.x.com/t/x-api-pricing-update-owned-reads-now-0-001-other-changes-effective-april-20-2026/263025
+        quote: >-
+          This change significantly lowers the cost of common operations such as fetching your own
+          posts, followers, likes, bookmarks, lists, and more.
+      - url: https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-22
+        archive: https://web.archive.org/web/20260423082314/https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        quote: The new pricing increased costs from $0.01 per link to $0.20.
+      - url: https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-22
+        archive: https://web.archive.org/web/20260423082314/https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        quote: >-
+          tech news aggregator Techmeme stopped adding links to the original articles in its posts
+          on X this week.
+      - url: https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-22
+        archive: https://web.archive.org/web/20260423082314/https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        quote: >-
+          These changes are designed to drive healthier developer behavior and curb vectors of
+          misuse.
+      - url: https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-04-22
+        archive: https://web.archive.org/web/20260423082314/https://techcrunch.com/2026/04/22/x-makes-it-more-expensive-to-post-links-through-its-api/
+        quote: The change is designed to thwart spam
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
