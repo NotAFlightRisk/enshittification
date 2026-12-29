@@ -204,6 +204,9 @@ changes:
         quote: >-
           We thought that we would provide an extra service to the customer by offering the chance
           to activate that later, but the user acceptance isn’t that high.
+    corrections:
+      - date: 2026-12-29
+        what: Added that BMW's UK store still sells front seat heating for cars that have the hardware.
     added: 2026-11-21
     updated: 2026-12-29
     sources_checked: 2026-11-21
