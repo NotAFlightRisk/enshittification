@@ -1,0 +1,62 @@
+service: memrise
+name: Memrise
+company: memrise
+url: https://www.memrise.com
+wikipedia: https://en.wikipedia.org/wiki/Memrise
+
+changes:
+  - id: community-courses-leave-app
+    date: 2024-03-31
+    date_kind: effective
+    category: removed-feature
+    title: Memrise takes community courses out of its app
+    question: What happened to Memrise community courses?
+    what_changed: >-
+      Memrise took the courses that its users had made out of its app and main site on 31 March
+      2024. They went to a separate website, which only works in a browser. That included every list
+      that isn't about a language, like geography or biology. In 2026 it started to bring courses
+      that people had made back into the app, as word lists.
+    user_impact: >-
+      People learning from a course that somebody else had made, or one of their own, couldn't do it
+      in the app any more. They kept their progress and could still make courses on the new site.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.memrise.com/blog/changes-to-the-memrise-app
+        publisher: Memrise
+        kind: primary
+        published: 2024-03-27
+        archive: https://web.archive.org/web/20240420143928/https://www.memrise.com/blog/changes-to-the-memrise-app
+        quote: >-
+          From the 31st of March of 2024, they will be moved to a separate website and will no
+          longer be accessible on memrise.com or the mobile apps.
+      - url: https://www.memrise.com/blog/changes-to-the-memrise-app
+        publisher: Memrise
+        kind: primary
+        published: 2024-03-27
+        archive: https://web.archive.org/web/20240420143928/https://www.memrise.com/blog/changes-to-the-memrise-app
+        quote: All non-language lists, like Geography or Biology, are community courses.
+      - url: https://www.memrise.com/blog/changes-to-the-memrise-app
+        publisher: Memrise
+        kind: primary
+        published: 2024-03-27
+        archive: https://web.archive.org/web/20240420143928/https://www.memrise.com/blog/changes-to-the-memrise-app
+        quote: They won’t be accessible via the Memrise app past March 31st 2024
+      - url: https://memrise.zendesk.com/hc/en-us/articles/29804562432913-Will-Memrise-delete-Community-Courses
+        publisher: Memrise
+        kind: primary
+        published: 2024-11-05
+        archive: https://web.archive.org/web/20251206204242/https://memrise.zendesk.com/hc/en-us/articles/29804562432913-Will-Memrise-delete-Community-Courses
+        quote: these courses live on a dedicated site
+      - url: https://explore.memrise.com/community-courses
+        publisher: Memrise
+        kind: primary
+        published: 2026-10-16
+        archive: https://web.archive.org/web/20261016155014/https://explore.memrise.com/community-courses
+        quote: >-
+          Since 2026, we have started bringing user-created content back into the main product as
+          word lists
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
