@@ -608,6 +608,80 @@ changes:
     sources_checked: 2026-11-20
     status_checked: 2026-12-07
 
+  - id: mobile-browser-background-play
+    date: 2026-02
+    date_kind: reported
+    category: paywall
+    title: YouTube blocks background play in mobile browsers for people without Premium
+    question: Why did YouTube stop playing in the background in my phone browser?
+    what_changed: >-
+      YouTube stopped videos playing in the background in some mobile browsers for people without
+      Premium, which Google confirmed at the start of February 2026. Browsers such as Samsung
+      Internet, Brave, Vivaldi and Edge had let people keep listening with the screen off.
+    before: Background play worked in some mobile browsers
+    after: Blocked in those browsers without YouTube Premium
+    user_impact: >-
+      People who listened to YouTube for free with their screen off lost an easy way to do it. Other
+      workarounds were left, but they take a lot more effort. Premium was $14 a month at the time.
+    company_said: >-
+      Google said background play is meant to be only for Premium members, and that it made the
+      change so YouTube works the same way everywhere.
+    severity: 1
+    status: in-force
+    related: [youtube/ad-blocker-crackdown]
+    sources:
+      - url: https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        publisher: GSMArena
+        kind: press
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260203195659/https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        quote: >-
+          Background playback is a feature intended to be exclusive for YouTube Premium members.
+      - url: https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        publisher: GSMArena
+        kind: press
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260203195659/https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        quote: >-
+          use a third-party browser like Samsung Internet, Brave or Vivaldi (to name a few) to play
+          content in the background
+      - url: https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        publisher: GSMArena
+        kind: press
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260203195659/https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        quote: >-
+          Google has finally confirmed that it is cracking down on such loopholes for background
+          playback.
+      - url: https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        publisher: GSMArena
+        kind: press
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260203195659/https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        quote: we have updated the experience to ensure consistency across all our platforms.
+      - url: https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        publisher: GSMArena
+        kind: press
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260203195659/https://www.gsmarena.com/google_confirmed_it_is_closing_free_youtube_background_playback_loopholes-news-71355.php
+        quote: require a lot more effort than simply opening up a browser
+      - url: https://www.windowscentral.com/software-apps/youtube-blocks-background-play-on-third-party-mobile-browsers
+        publisher: Windows Central
+        kind: press
+        published: 2026-02-03
+        archive: https://web.archive.org/web/20260204080814/https://www.windowscentral.com/software-apps/youtube-blocks-background-play-on-third-party-mobile-browsers
+        quote: to play the audio of a YouTube video with the screen off
+      - url: https://www.windowscentral.com/software-apps/youtube-blocks-background-play-on-third-party-mobile-browsers
+        publisher: Windows Central
+        kind: press
+        published: 2026-02-03
+        archive: https://web.archive.org/web/20260204080814/https://www.windowscentral.com/software-apps/youtube-blocks-background-play-on-third-party-mobile-browsers
+        quote: it’s exclusive to its $14/month Premium subscription plan.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
   - id: music-lyrics-premium-test
     date: 2026-02-07
     date_kind: reported
