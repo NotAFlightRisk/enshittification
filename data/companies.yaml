@@ -168,6 +168,11 @@
   url: https://www.hp.com
   wikipedia: https://en.wikipedia.org/wiki/HP_Inc.
 
+- id: dymo
+  name: DYMO
+  url: https://www.dymo.com
+  wikipedia: https://en.wikipedia.org/wiki/DYMO_Corporation
+
 - id: sonos
   name: Sonos
   url: https://newsroom.sonos.com
