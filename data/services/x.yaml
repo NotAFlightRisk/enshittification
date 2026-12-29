@@ -231,7 +231,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: sms-2fa-paywall
     date: 2023-02-15
@@ -280,7 +280,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: free-api-ends
     date: 2023-03-29
@@ -300,7 +300,7 @@ changes:
       Elon Musk said the free API was "being abused badly" by "bot scammers & opinion manipulators".
     severity: 4
     status: in-force
-    related: [x/third-party-clients-cut-off]
+    related: [x/third-party-clients-cut-off, x/free-api-tier-ends-2026]
     sources:
       - url: https://www.theverge.com/2023/3/30/23662832/twitter-api-tiers-free-bot-novelty-accounts-basic-enterprice-monthly-price
         publisher: The Verge
@@ -325,7 +325,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: legacy-checkmarks-removed-2023
     date: 2023-04-20
@@ -389,6 +389,7 @@ changes:
       marketers, had to pay for X Premium to keep it.
     severity: 2
     status: in-force
+    related: [x/x-pro-premium-plus-only]
     sources:
       - url: https://www.theverge.com/2023/8/15/23833707/tweetdeck-xpro-paid-service-x-premium-twitter
         publisher: The Verge
@@ -399,7 +400,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: circle-removed-2023
     date: 2023-09-21
@@ -707,7 +708,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: free-api-tier-ends-2026
     date: 2026-02-06
@@ -819,7 +820,7 @@ changes:
     after: Only with X Premium+ at $40 a month
     user_impact: >-
       Premium subscribers who used X Pro to follow several feeds and lists side by side lost it
-      straight away, and getting it back means a plan that costs 5 times as much.
+      straight away, and getting it back meant a plan that cost 5 times as much.
     company_said: >-
       X's website says the features in Premium can change at any time as it carries on improving the
       service.
