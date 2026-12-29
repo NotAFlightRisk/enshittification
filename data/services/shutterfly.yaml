@@ -1,0 +1,75 @@
+service: shutterfly
+name: Shutterfly
+company: shutterfly
+url: https://www.shutterfly.com
+wikipedia: https://en.wikipedia.org/wiki/Shutterfly
+
+changes:
+  - id: storage-needs-a-purchase
+    date: 2023-01
+    date_kind: effective
+    category: paywall
+    title: Shutterfly stops storing photos for free unless you buy something every 18 months
+    question: Does Shutterfly delete your photos?
+    what_changed: >-
+      Shutterfly stopped storing photos for free in January 2023 for anyone who doesn't buy
+      something at least every 18 months. It told them that their photos would be deleted on 29
+      March, then put back some that had already gone and moved the date to 30 May. Since 23
+      September 2024 it's archived them instead, so they can't be downloaded or shared until you
+      place an order.
+    before: Free unlimited storage, with photos never deleted
+    after: An order every 18 months, or you can't download them
+    user_impact: >-
+      People who keep their photos on Shutterfly and don't order anything can't download or share
+      them any more, until they do.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.nbcconnecticut.com/news/national-international/shutterfly-removing-photos-from-inactive-accounts/3018493/
+        publisher: NBC Connecticut
+        kind: press
+        published: 2023-04-21
+        archive: https://web.archive.org/web/20230421203817/https://www.nbcconnecticut.com/news/national-international/shutterfly-removing-photos-from-inactive-accounts/3018493/
+        quote: changed its longstanding policy that offered free unlimited photo storage in January
+      - url: https://www.nbcconnecticut.com/news/national-international/shutterfly-removing-photos-from-inactive-accounts/3018493/
+        publisher: NBC Connecticut
+        kind: press
+        published: 2023-04-21
+        archive: https://web.archive.org/web/20230421203817/https://www.nbcconnecticut.com/news/national-international/shutterfly-removing-photos-from-inactive-accounts/3018493/
+        quote: we have extended the deadline to May 30, 2023
+      - url: https://www.ecommercebytes.com/2023/03/14/warning-shutterfly-to-zap-photos-of-older-customer-accounts/
+        publisher: EcommerceBytes
+        kind: press
+        published: 2023-03-14
+        archive: https://web.archive.org/web/20230315162053/https://www.ecommercebytes.com/2023/03/14/warning-shutterfly-to-zap-photos-of-older-customer-accounts/
+        quote: >-
+          On March 29, 2023, all inactive account projects and photos will be permanently deleted
+      - url: https://www.shutterfly.com/storage/
+        publisher: Shutterfly
+        kind: primary
+        published: 2022-06-03
+        archive: https://web.archive.org/web/20220603101157/https://www.shutterfly.com/storage/
+        quote: >-
+          Free means free. We'll keep each photo you upload safe and sound without costing you a
+          dime.
+      - url: https://support.shutterfly.com/s/article/shutterflys-unlimited-photo-storage-for-active-customers
+        publisher: Shutterfly
+        kind: primary
+        published: 2026-08-19
+        archive: https://web.archive.org/web/20260819210829/https://support.shutterfly.com/s/article/shutterflys-unlimited-photo-storage-for-active-customers
+        quote: >-
+          Archived photos remain visible and usable in products and orders but cannot be shared or
+          downloaded.
+      - url: https://support.shutterfly.com/s/article/shutterflys-unlimited-photo-storage-for-active-customers
+        publisher: Shutterfly
+        kind: primary
+        published: 2026-08-19
+        archive: https://web.archive.org/web/20260819210829/https://support.shutterfly.com/s/article/shutterflys-unlimited-photo-storage-for-active-customers
+        quote: >-
+          Effective September 23, 2024, Shutterfly's updated photo storage policy provides unlimited
+          photo storage, sharing, and downloading for active accounts with at least one order placed
+          every 18 months.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
