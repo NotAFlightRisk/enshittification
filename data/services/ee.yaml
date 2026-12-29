@@ -1,0 +1,175 @@
+service: ee
+name: EE
+company: bt
+url: https://ee.co.uk
+wikipedia: https://en.wikipedia.org/wiki/EE_Limited
+
+changes:
+  - id: payg-roaming-pass-price
+    date: 2026-12-29
+    date_kind: reported
+    effective: 2027-01-05
+    category: price-rise
+    title: EE's 7-day Europe pass for pay as you go goes from £10 to £13.50
+    question: How much does EE's pay as you go roaming cost?
+    what_changed: >-
+      EE said in December 2026 that its 7-day Roam like Home add-on goes from £10 to £13.50 on 5 January
+      2027. The 24-hour one goes from £2.50 to £2.75.
+    before: £10 for 7 days
+    after: £13.50 for 7 days
+    user_impact: >-
+      A week in Europe costs over a third more for anyone on pay as you go who wants to use the plan
+      they've already paid for.
+    severity: 2
+    status: scheduled
+    regions: [GB]
+    sources:
+      - url: https://ee.co.uk/help/mobile/roaming/pay-as-you-go-charges-for-roaming-in-the-eu
+        publisher: EE Help
+        kind: primary
+        published: 2026-12-29
+        archive: https://web.archive.org/web/20261229133053/https://ee.co.uk/help/mobile/roaming/pay-as-you-go-charges-for-roaming-in-the-eu
+        quote: >-
+          The Roam like Home 24-hour add-on will increase from £2.50 to £2.75 and the Roam like Home 7-day add-on will increase from £10.00 to £13.50.
+    related: [ee/payg-roaming-charge]
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: eu-roaming-charge
+    date: 2021-06-24
+    date_kind: reported
+    effective: 2022-03-03
+    category: paywall
+    title: EE brings back charges for using your phone in Europe, at £2 a day
+    question: When did EE bring back roaming charges?
+    what_changed: >-
+      EE started charging £2 a day in March 2022 to use your plan in 47 European destinations, if you
+      joined or upgraded from 7 July 2021. It was the first UK network to do it after Brexit, and in
+      January 2021 it had said it had no plans to. The charge was up to £2.72 a day by June 2026.
+    before: Your plan worked across Europe at no extra cost
+    after: £2 a day at first, £2.72 a day by June 2026
+    user_impact: >-
+      A 2-week holiday added £28 to the bill for anyone affected, at the £2 rate. The dearer Smart and
+      Full Works plans still included it, and people kept free roaming if they left their old contract
+      to run on.
+    company_said: >-
+      EE said the charges would "support investment into our UK based customer service and leading UK
+      network".
+    severity: 2
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.bbc.co.uk/news/technology-57595913
+        publisher: BBC News
+        kind: press
+        published: 2021-06-24
+        archive: https://web.archive.org/web/20210624120859/https://www.bbc.co.uk/news/technology-57595913
+        quote: >-
+          Those joining or upgrading from 7 July 2021 will be charged £2 a day to use their allowances in 47 European destinations from January 2022.
+      - url: https://www.moneysavingexpert.com/news/2021/06/ee-mobile-roaming-charges-europe-january/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2021-06-24
+        archive: https://web.archive.org/web/20210625082105/https://www.moneysavingexpert.com/news/2021/06/ee-mobile-roaming-charges-europe-january/
+        quote: >-
+          If you're an existing customer and simply let your contract roll on once it's expired you WON'T be charged
+      - url: https://www.mobileworldlive.com/bt/ee-vodafone-uk-push-back-eu-roaming-moves/
+        publisher: Mobile World Live
+        kind: press
+        published: 2022-01-06
+        archive: https://web.archive.org/web/20250722094745/https://www.mobileworldlive.com/bt/ee-vodafone-uk-push-back-eu-roaming-moves/
+        quote: >-
+          Vodafone plans to begin charging for roaming within the EU at the end of the month, with EE setting a new date of 3 March.
+      - url: https://kenstechtips.com/index.php/european-roaming
+        publisher: Ken's Tech Tips
+        kind: press
+        published: 2026-06-02
+        archive: https://web.archive.org/web/20260627091540/https://kenstechtips.com/index.php/european-roaming
+        quote: >-
+          On EE, you'll pay £2.72 per day to use your mobile phone in Europe, unless you plan comes with inclusive EU roaming.
+    related: [ee/payg-roaming-charge, ee/roam-abroad-pass-price]
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: roam-abroad-pass-price
+    date: 2023-11-13
+    date_kind: reported
+    effective: 2023-10-18
+    category: price-rise
+    title: EE's monthly roaming pass goes from £10 to £25 in 7 months
+    what_changed: >-
+      EE's Roam Abroad pass went from £10 to £15 a month in March 2023, and to £25 on 18 October
+      2023. It's the one that lets you use your plan in Europe for a month without the daily charge,
+      and the rise was for existing customers too.
+    before: £10 a month
+    after: £25 a month
+    user_impact: >-
+      A month's pass cost £15 more than it had at the start of 2023. Without it you'd pay £2.29 for
+      every day you used your phone in Europe.
+    company_said: >-
+      EE said the price was "reflecting increasing costs in providing the ability to roam for our
+      customers".
+    severity: 2
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.ispreview.co.uk/index.php/2023/11/ee-uk-hikes-monthly-roaming-fees-by-150-percent-in-2023.html
+        publisher: ISPreview
+        kind: press
+        published: 2023-11-13
+        archive: https://web.archive.org/web/20231113125331/https://www.ispreview.co.uk/index.php/2023/11/ee-uk-hikes-monthly-roaming-fees-by-150-percent-in-2023.html
+        quote: >-
+          From 18th October the Roam Abroad Pass increased to £25. This will apply to new and existing EE customers.
+      - url: https://ee.co.uk/help/mobile/roaming/eu-roaming-charges
+        publisher: EE Help
+        kind: primary
+        published: 2024-02-29
+        archive: https://web.archive.org/web/20240229045924/https://ee.co.uk/help/mobile/roaming/eu-roaming-charges
+        quote: >-
+          Add Roam Abroad to your plan for just £25 a month and cancel at any time.
+    related: [ee/eu-roaming-charge]
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: payg-roaming-charge
+    date: 2023-06-06
+    date_kind: effective
+    category: paywall
+    title: EE stops including Europe for its pay as you go customers
+    what_changed: >-
+      EE began charging all its pay as you go customers to use their phones in Europe on 6 June 2023.
+      Their allowance had worked in the same 47 destinations until then.
+    before: Your allowance worked in 47 European destinations
+    after: £2.50 a day or £10 for 7 days on top, or 70p a minute and 30p a text
+    user_impact: >-
+      People had to buy an add-on to use a pack they'd already paid for. Anyone without a pack paid by
+      the minute and by the text, with data at £3 for 500MB.
+    severity: 2
+    status: in-force
+    regions: [GB]
+    sources:
+      - url: https://www.moneysavingexpert.com/news/2023/06/ee-to-charge-pay-as-you-go-customers-to-use-their-handsets-in-eu/
+        publisher: MoneySavingExpert
+        kind: press
+        published: 2023-06-06
+        archive: https://web.archive.org/web/20230608180914/https://www.moneysavingexpert.com/news/2023/06/ee-to-charge-pay-as-you-go-customers-to-use-their-handsets-in-eu/
+        quote: >-
+          The change means you'll have to pay to use your mobile data, make voice calls and send texts in 47 European countries and destinations
+      - url: https://ee.co.uk/help/mobile/roaming/pay-as-you-go-charges-for-roaming-in-the-eu
+        publisher: EE Help
+        kind: primary
+        published: 2026-12-29
+        archive: https://web.archive.org/web/20261229133053/https://ee.co.uk/help/mobile/roaming/pay-as-you-go-charges-for-roaming-in-the-eu
+        quote: >-
+          if you have an active 30-Day plan/Saver plan we'll send you a text to opt in to either of our roaming add-ons
+    related: [ee/eu-roaming-charge, ee/payg-roaming-pass-price]
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
