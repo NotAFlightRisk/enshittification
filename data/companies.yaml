@@ -395,6 +395,10 @@
   url: https://www.cloudflare.com
   wikipedia: https://en.wikipedia.org/wiki/Cloudflare
 
+- id: trakt
+  name: Trakt
+  url: https://trakt.tv
+
 - id: fastly
   name: Fastly
   url: https://www.fastly.com
