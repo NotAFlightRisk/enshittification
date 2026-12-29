@@ -1,0 +1,114 @@
+service: glitch
+name: Glitch
+company: fastly
+url: https://glitch.com
+wikipedia: https://en.wikipedia.org/wiki/Glitch_(company)
+
+changes:
+  - id: private-projects-paid
+    date: 2020-12-09
+    date_kind: effective
+    category: paywall
+    title: Glitch makes private projects a paid feature
+    what_changed: >-
+      From 9 December 2020, only paying Glitch members could make a project private. Free users could
+      hide a project's code before that. Projects that were already private stayed that way, but a
+      free account that made one public couldn't change it back.
+    before: Free users could make a project's code private
+    after: Private code needs a paid plan, for any new project
+    user_impact: >-
+      Anyone on the free plan who started a new project had to leave its code open for everyone to
+      see and copy, or pay.
+    severity: 2
+    status: in-force
+    related: [glitch/project-hosting-shutdown]
+    sources:
+      - url: https://blog.glitch.com/post/the-easiest-way-ever-to-control-who-you-share-your-app-with
+        publisher: Glitch Blog
+        kind: primary
+        published: 2020-12-09
+        archive: https://web.archive.org/web/20250107171333/https://blog.glitch.com/post/the-easiest-way-ever-to-control-who-you-share-your-app-with/
+        quote: >-
+          Current free users with “private” projects will still have their code only visible to members of their project. However, changing a project from private to public on a free account can’t be reversed.
+      - url: https://support.glitch.com/t/private-projects-feedback/35358
+        publisher: Glitch Support
+        kind: primary
+        published: 2020-12-09
+        archive: https://web.archive.org/web/20210127134439/https://support.glitch.com/t/private-projects-feedback/35358
+        quote: >-
+          we’ve just made it so only paying users can make projects private going forward
+      - url: https://support.glitch.com/t/goodbye-private-projects/35049
+        publisher: Glitch Support
+        kind: primary
+        published: 2020-12-03
+        archive: https://web.archive.org/web/20210127122150/https://support.glitch.com/t/goodbye-private-projects/35049
+        quote: >-
+          The ability to make code private (a current offering) will be moving to the paid tier so, no, free users will not be able to make private-code projects.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: project-hosting-shutdown
+    date: 2025-05-22
+    date_kind: announced
+    effective: 2025-07-08
+    category: removed-feature
+    title: Glitch stops hosting apps, and shuts its user profiles
+    question: When did Glitch shut down?
+    what_changed: >-
+      Glitch said on 22 May 2025 that it would stop hosting people's apps and shut its user profiles
+      on 8 July 2025. People had until the end of 2025 to download their code and set up redirects,
+      which Glitch said it would keep going until at least the end of 2026. On 23 July the team
+      said that shutting down hosting was mostly done. Paying members got refunds for unused time.
+    before: Free hosting for apps and websites, with an editor in the browser
+    after: No hosting, and redirects for anyone who'd moved their app and set one up
+    user_impact: >-
+      Anyone with an app or website on Glitch had from late May until 8 July to move it somewhere
+      else, or it went offline.
+    company_said: >-
+      Glitch, which had millions of users with tens of millions of apps, said they took a lot of
+      time and money to run, more so as the platform got older and "bad actors try to misuse" it.
+    severity: 4
+    status: in-force
+    related: [heroku/free-plans-end]
+    sources:
+      - url: https://blog.glitch.com/post/changes-are-coming-to-glitch/
+        publisher: Glitch Blog
+        kind: primary
+        published: 2025-05-22
+        archive: https://web.archive.org/web/20250801140804/https://blog.glitch.com/post/changes-are-coming-to-glitch/
+        quote: >-
+          On July 8, 2025 Glitch project hosting and user profiles will be shut down.
+      - url: https://blog.glitch.com/post/changes-are-coming-to-glitch/
+        publisher: Glitch Blog
+        kind: primary
+        published: 2025-05-22
+        archive: https://web.archive.org/web/20250801140804/https://blog.glitch.com/post/changes-are-coming-to-glitch/
+        quote: >-
+          It takes a lot of time and money to run millions of apps, and that has greatly increased as the platform has gotten older and bad actors try to misuse the platform.
+      - url: https://blog.glitch.com/post/goodbye-glitch
+        publisher: Glitch Blog
+        kind: primary
+        published: 2025-07-23
+        archive: https://web.archive.org/web/20250911143621/https://blog.glitch.com/post/goodbye-glitch
+        quote: >-
+          Earlier this month our team began the very difficult work of ending support for project hosting on Glitch. That work has now mostly been completed, meaning that the large majority of our work on Glitch have also come to an end.
+      - url: https://blog.glitch.com/post/fast-free-static-site-hosting-glitch-project-hours
+        publisher: Glitch Blog
+        kind: primary
+        published: 2020-07-22
+        archive: https://web.archive.org/web/20240808174925/https://blog.glitch.com/post/fast-free-static-site-hosting-glitch-project-hours/
+        quote: >-
+          As of today, you’re getting static sites hosted for free without going to sleep. You’re getting a full-stack container and in-browser editor that’s simple enough for beginners, but powerful enough for professionals.
+      - url: https://www.theregister.com/2025/05/23/glitch_app_hosting_gone/
+        publisher: The Register
+        kind: press
+        published: 2025-05-23
+        archive: https://web.archive.org/web/20250529075340/https://www.theregister.com/2025/05/23/glitch_app_hosting_gone/
+        quote: >-
+          Glitch project hosting and user profiles will be shut down on July 8, although user dashboards will remain available until the end of 2025
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
