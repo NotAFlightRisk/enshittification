@@ -489,6 +489,11 @@
   name: PlanetScale
   url: https://planetscale.com
 
+- id: jetbrains
+  name: JetBrains
+  url: https://www.jetbrains.com
+  wikipedia: https://en.wikipedia.org/wiki/JetBrains
+
 - id: idera
   name: Idera
   url: https://www.idera.com
