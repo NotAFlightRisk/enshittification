@@ -16,11 +16,13 @@ changes:
       Imgur said on 19 April 2023 that once its new terms took effect on 15 May, it would remove
       old, unused and inactive uploads not tied to an account. It told people to download anything
       they wanted to keep. For years, people had uploaded to Imgur without an account and linked the
-      images from Reddit and other sites.
+      images from Reddit and other sites. Its help page now says it'd only consider removing an image
+      this way if it's anonymous, never used and never viewed.
     user_impact: >-
       People who'd uploaded without an account had to download any old images they wanted to keep,
-      and links to them from Reddit and other sites could go dead.
-    severity: 3
+      and TechCrunch warned that links to them could go dead, though Imgur says it'd only go for
+      images nobody has ever used or viewed.
+    severity: 2
     status: in-force
     sources:
       - url: https://help.imgur.com/hc/en-us/articles/14415587638029
@@ -57,7 +59,16 @@ changes:
         quote: >-
           Many Reddit users are familiar with Imgur because Reddit didn’t support image uploads at
           first. Users would rely on Imgur to upload images and then share them on Reddit.
+      - url: https://help.imgur.com/hc/en-us/articles/26479362527771-Imgur-Terms-of-Service-Update
+        publisher: Imgur Help
+        kind: primary
+        published: 2024-06-14
+        archive: https://web.archive.org/web/20261116235919/https://help.imgur.com/hc/en-us/articles/26479362527771-Imgur-Terms-of-Service-Update
+        quote: >-
+          We are removing old, unused, and inactive content that is not tied to an account -
+          meaning an image must be anonymous, never used, and never viewed before we would
+          consider deletion on these grounds.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-29
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-29
