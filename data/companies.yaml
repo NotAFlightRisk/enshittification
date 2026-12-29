@@ -396,6 +396,11 @@
   url: https://telegram.org
   wikipedia: https://en.wikipedia.org/wiki/Telegram_(platform)
 
+- id: teamviewer
+  name: TeamViewer
+  url: https://www.teamviewer.com
+  wikipedia: https://en.wikipedia.org/wiki/TeamViewer
+
 - id: discord
   name: Discord
   url: https://discord.com/company

@@ -1,0 +1,74 @@
+service: teamviewer
+name: TeamViewer
+company: teamviewer
+url: https://www.teamviewer.com
+wikipedia: https://en.wikipedia.org/wiki/TeamViewer
+
+changes:
+  - id: bought-licences-cut-off
+    date: 2025-12-31
+    date_kind: effective
+    category: removed-feature
+    title: TeamViewer ends support for versions 11 and 12, and asks owners to subscribe
+    question: Do TeamViewer lifetime licences still work?
+    what_changed: >-
+      TeamViewer ended support for versions 11 and 12 on 31 December 2025, and said that they may
+      not be able to connect over the internet any more. When version 11 was on sale in 2016, its
+      pricing page said to pay just once and you own the license. It offered owners a discount on a
+      subscription, and said that the old versions would still work on a local network. It started
+      to phase out versions 13 and 14 on 31 October 2026.
+    user_impact: >-
+      People and small businesses who'd paid once for one of these can't count on it to connect over
+      the internet, and are being told to subscribe for one that does.
+    company_said: >-
+      TeamViewer said that supporting older versions adds security risks, and limits how stable and
+      secure it can be.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://community.teamviewer.com/English/discussion/141015/end-of-support-for-teamviewer-versions-11-and-12/p1
+        publisher: TeamViewer
+        kind: primary
+        published: 2025-05-26
+        archive: https://web.archive.org/web/20260213075919/https://community.teamviewer.com/English/discussion/141015/end-of-support-for-teamviewer-versions-11-and-12/p1
+        quote: TeamViewer will officially end support for Versions 11 and 12 on
+      - url: https://community.teamviewer.com/English/discussion/141015/end-of-support-for-teamviewer-versions-11-and-12/p1
+        publisher: TeamViewer
+        kind: primary
+        published: 2025-05-26
+        archive: https://web.archive.org/web/20260213075919/https://community.teamviewer.com/English/discussion/141015/end-of-support-for-teamviewer-versions-11-and-12/p1
+        quote: >-
+          Devices running these versions may no longer be able to connect to TeamViewer servers for
+          remote sessions over the internet.
+      - url: https://www.teamviewer.com/en/pricing
+        publisher: TeamViewer
+        kind: primary
+        published: 2016-06-04
+        archive: https://web.archive.org/web/20160604033308/http://www.teamviewer.com/en/pricing
+        quote: Pay just once and you own the license.
+      - url: https://community.teamviewer.com/English/discussion/141015/end-of-support-for-teamviewer-versions-11-and-12/p1
+        publisher: TeamViewer
+        kind: primary
+        published: 2025-05-26
+        archive: https://web.archive.org/web/20260213075919/https://community.teamviewer.com/English/discussion/141015/end-of-support-for-teamviewer-versions-11-and-12/p1
+        quote: >-
+          you are eligible for an exclusive upgrade discount when transitioning to a subscription
+          plan
+      - url: https://community.teamviewer.com/English/discussion/143746/end-of-support-for-teamviewer-versions-13-and-14
+        publisher: TeamViewer
+        kind: primary
+        published: 2026-04-23
+        archive: https://web.archive.org/web/20261016184452/https://community.teamviewer.com/English/discussion/143746/end-of-support-for-teamviewer-versions-13-and-14
+        quote: >-
+          An active subscription license will be required to continue using TeamViewer for
+          internet-based remote connectivity.
+      - url: https://community.teamviewer.com/English/discussion/143746/end-of-support-for-teamviewer-versions-13-and-14
+        publisher: TeamViewer
+        kind: primary
+        published: 2026-04-23
+        archive: https://web.archive.org/web/20261016184452/https://community.teamviewer.com/English/discussion/143746/end-of-support-for-teamviewer-versions-13-and-14
+        quote: will begin the end-of-life phase-out process for Versions 13 and 14 on
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
