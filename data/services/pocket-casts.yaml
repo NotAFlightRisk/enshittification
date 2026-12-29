@@ -1,0 +1,189 @@
+service: pocket-casts
+name: Pocket Casts
+company: automattic
+url: https://pocketcasts.com
+wikipedia: https://en.wikipedia.org/wiki/Pocket_Casts
+
+plans:
+  - id: plus-us
+    name: Plus
+    region: US
+    currency: USD
+    billing: month
+    since: 2019-09-18
+    price: 0.99
+    source:
+      url: https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+      publisher: Pocket Casts Support
+      kind: primary
+      published: 2026-11-23
+      archive: https://web.archive.org/web/20261229130703/https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+      quote: >-
+        On September 18, 2019, the subscription was introduced at a price of USD 0.99.
+  - id: plus-annual-us
+    name: Plus (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2019-09-18
+    price: 9.99
+    source:
+      url: https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+      publisher: Pocket Casts Support
+      kind: primary
+      published: 2026-11-23
+      archive: https://web.archive.org/web/20261229130703/https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+      quote: >-
+        On September 18, 2019, the subscription was introduced at a price of USD 9.99.
+
+changes:
+  - id: plus-price-2023
+    date: 2023-01-05
+    date_kind: effective
+    category: price-rise
+    title: Pocket Casts Plus goes from $0.99 to $1.49 a month
+    what_changed: >-
+      Pocket Casts Plus went from $0.99 to $1.49 a month on 5 January 2023, and from $9.99 to $14.99
+      a year. It was the first rise since Plus came out in September 2019.
+    before: $0.99 a month or $9.99 a year
+    after: $1.49 a month or $14.99 a year
+    user_impact: >-
+      Plus subscribers paid about half as much again.
+    severity: 2
+    status: in-force
+    prices:
+      - { plan: plus-us, from: 0.99, to: 1.49 }
+      - { plan: plus-annual-us, from: 9.99, to: 14.99 }
+    sources:
+      - url: https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        publisher: Pocket Casts Support
+        kind: primary
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261229130703/https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        quote: >-
+          On January 5, 2023, the subscription cost was increased to USD 1.49.
+      - url: https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        publisher: Pocket Casts Support
+        kind: primary
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261229130703/https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        quote: >-
+          On January 5, 2023, the subscription cost was increased to USD 14.99.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: plus-price-new-subscribers-2023
+    date: 2023-04-08
+    date_kind: effective
+    category: price-rise
+    title: Pocket Casts Plus goes from $1.49 to $3.99 a month for new subscribers
+    what_changed: >-
+      Pocket Casts Plus went from $1.49 to $3.99 a month for new subscribers on 8 April 2023, and
+      from $14.99 to $39.99 a year. It had already gone up on 5 January that year. Anyone who had
+      Plus before 8 April kept the old rate.
+    before: $1.49 a month or $14.99 a year
+    after: $3.99 a month or $39.99 a year
+    user_impact: >-
+      New subscribers pay over twice as much as the people who joined before them. An older
+      subscriber who turns off auto-renewal and carries on later counts as a new one.
+    company_said: >-
+      Pocket Casts said that Plus "offers an exceptional value that is worth every penny".
+    severity: 1
+    status: in-force
+    prices:
+      - { plan: plus-us, from: 1.49, to: 3.99 }
+      - { plan: plus-annual-us, from: 14.99, to: 39.99 }
+    sources:
+      - url: https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        publisher: Pocket Casts Support
+        kind: primary
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261229130703/https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        quote: >-
+          On April 8, 2023, the subscription cost was raised to USD 3.99 for new subscribers, while existing subscribers continued to pay a legacy rate of USD 1.49.
+      - url: https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        publisher: Pocket Casts Support
+        kind: primary
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261229130703/https://support.pocketcasts.com/knowledge-base/pocket-casts-plus-pricing/
+        quote: >-
+          If auto-renewal is disabled on a subscription, any continuation past the original billing period is detected as a brand-new subscription
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: banner-ads-app-owners
+    date: 2025-09
+    date_kind: reported
+    category: ads
+    title: Pocket Casts shows banner ads to people who'd bought the app
+    question: When did Pocket Casts start showing ads?
+    what_changed: >-
+      Pocket Casts showed banner ads in September 2025 to people who'd paid for the app before it went
+      free in 2019. Staff said the only way to remove them was to subscribe to Plus, at $40 a year,
+      while the CEO of its owner, Automattic, called the ads on lifetime members' accounts a bug.
+    before: No banner ads in the app
+    after: Banner ads, unless you paid $40 a year for Plus
+    user_impact: >-
+      Some people who'd bought the app outright got ads in it, and were pointed to a yearly
+      subscription to be rid of them.
+    company_said: >-
+      Staff said the banner ads help sustain "the continued work and maintenance of the app".
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2025-09-25
+      what: >-
+        Pocket Casts staff said on 25 September 2025 that they'd removed the banner ads, and that
+        people who'd bought the app wouldn't be shown them in future.
+      sources:
+        - url: https://forums.pocketcasts.com/forums/topic/advertisements-are-unnacceptable/page/2/
+          publisher: Pocket Casts Forums
+          kind: primary
+          published: 2025-09-25
+          archive: https://web.archive.org/web/20261229131637/https://forums.pocketcasts.com/forums/topic/advertisements-are-unnacceptable/page/2/
+          quote: >-
+            We have removed the banner ads, and they will not be displayed to app purchasers in the future.
+    sources:
+      - url: https://forums.pocketcasts.com/forums/topic/the-new-advertisements-seriously-suck/
+        publisher: Pocket Casts Forums
+        kind: primary
+        published: 2025-09-09
+        archive: https://web.archive.org/web/20250924120118/https://forums.pocketcasts.com/forums/topic/the-new-advertisements-seriously-suck/
+        quote: >-
+          Right now, the only way to remove the banner ads is to get a Plus subscription.
+      - url: https://forums.pocketcasts.com/forums/topic/the-new-advertisements-seriously-suck/
+        publisher: Pocket Casts Forums
+        kind: primary
+        published: 2025-09-10
+        archive: https://web.archive.org/web/20250924120118/https://forums.pocketcasts.com/forums/topic/the-new-advertisements-seriously-suck/
+        quote: >-
+          the introduction of banner ads helps sustain the continued work and maintenance of the app
+      - url: https://9to5mac.com/2025/09/24/pocket-casts-lifetime-members-being-shown-ads-conflicting-info-from-automattic/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-09-24
+        archive: https://web.archive.org/web/20250924121620/https://9to5mac.com/2025/09/24/pocket-casts-lifetime-members-being-shown-ads-conflicting-info-from-automattic/
+        quote: >-
+          Legacy paid users of the popular podcast app Pocket Casts are being shown ads and directed to pay a subscription of $40 a year in order to remove them.
+      - url: https://9to5mac.com/2025/09/24/pocket-casts-lifetime-members-being-shown-ads-conflicting-info-from-automattic/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-09-24
+        archive: https://web.archive.org/web/20250924121620/https://9to5mac.com/2025/09/24/pocket-casts-lifetime-members-being-shown-ads-conflicting-info-from-automattic/
+        quote: >-
+          who says the ads appearing on lifetime member accounts are a bug, and that the company is working to fix it.
+      - url: https://blog.pocketcasts.com/2019/09/18/major-new-update/
+        publisher: Pocket Casts Blog
+        kind: primary
+        published: 2019-09-18
+        archive: https://web.archive.org/web/20220409215319/https://blog.pocketcasts.com/2019/09/18/major-new-update/
+        quote: >-
+          Pocket Casts has been a paid app since it first launched in 2010.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

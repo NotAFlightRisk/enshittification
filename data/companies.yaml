@@ -173,6 +173,11 @@
   url: https://www.sony.com
   wikipedia: https://en.wikipedia.org/wiki/Sony
 
+- id: automattic
+  name: Automattic
+  url: https://automattic.com
+  wikipedia: https://en.wikipedia.org/wiki/Automattic
+
 - id: pushbullet
   name: Pushbullet
   url: https://www.pushbullet.com
