@@ -538,6 +538,11 @@
   url: https://www.t-mobile.com
   wikipedia: https://en.wikipedia.org/wiki/T-Mobile_US
 
+- id: bt
+  name: BT Group
+  url: https://www.bt.com
+  wikipedia: https://en.wikipedia.org/wiki/BT_Group
+
 - id: verizon
   name: Verizon
   url: https://www.verizon.com
