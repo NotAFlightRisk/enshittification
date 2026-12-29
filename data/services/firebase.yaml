@@ -1,0 +1,227 @@
+service: firebase
+name: Firebase
+company: google
+url: https://firebase.google.com
+wikipedia: https://en.wikipedia.org/wiki/Firebase
+
+changes:
+  - id: cloud-functions-paid-plan
+    date: 2020-08-17
+    date_kind: effective
+    category: paywall
+    title: Firebase takes Cloud Functions out of its free plan
+    question: When did Firebase Cloud Functions start needing the Blaze plan?
+    what_changed: >-
+      From 17 August 2020, anyone deploying Cloud Functions to Node.js 10 had to be on Firebase's
+      pay-as-you-go Blaze plan. Google said the free Spark plan would lose Cloud Functions
+      altogether after 15 March 2021. Until then it had included 125K invocations a month.
+    before: 125K invocations a month on the free Spark plan
+    after: None on Spark. Blaze has 2M a month free, then charges
+    user_impact: >-
+      Free projects needed a billing account to put their code on the new runtime. Blaze has a
+      bigger free allowance, but it charges for anything over that, and for storing each function.
+    company_said: >-
+      Google said an update to how Cloud Functions work meant relying on "additional paid Google
+      services".
+    severity: 2
+    status: in-force
+    related: [google-maps-platform/billing-account-required, firebase/cloud-storage-paid-plan]
+    sources:
+      - url: https://firebase.google.com/support/faq
+        publisher: Firebase Support
+        kind: primary
+        published: 2020-07-06
+        archive: https://web.archive.org/web/20200706094015/https://firebase.google.com/support/faq
+        quote: >-
+          Any Firebase developer who deploys functions to the Node.js 10 runtime after August 17, 2020.
+      - url: https://firebase.google.com/support/faq
+        publisher: Firebase Support
+        kind: primary
+        published: 2020-07-06
+        archive: https://web.archive.org/web/20200706094015/https://firebase.google.com/support/faq
+        quote: >-
+          The Spark plan is going to be unavailable for Cloud Functions after March 15, 2021.
+      - url: https://firebase.google.com/pricing
+        publisher: Firebase
+        kind: pricing-page
+        published: 2020-06-04
+        archive: https://web.archive.org/web/20200604103224/https://firebase.google.com/pricing
+        quote: >-
+          Invocations 125K/month
+      - url: https://firebase.google.com/pricing/
+        publisher: Firebase
+        kind: pricing-page
+        published: 2026-12-15
+        archive: https://web.archive.org/web/20261215233622/https://firebase.google.com/pricing/
+        quote: >-
+          Cloud Functions Invocations Not applicable No-cost up to 2M/month Then $0.40/million
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: dynamic-links-shutdown
+    date: 2023-08
+    date_kind: announced
+    effective: 2027-01-11
+    category: removed-feature
+    title: Firebase Dynamic Links is shutting down, and its links will stop working
+    question: When does Firebase Dynamic Links shut down?
+    what_changed: >-
+      Google said by August 2023 that Firebase Dynamic Links would shut down on 25 August 2025, and
+      its help page now says 11 January 2027. Every link made with it will stop working then, on
+      custom domains as well as page.link ones, and so will the APIs. The page still gave the 2025
+      date on 16 November 2026, more than a year after it had passed.
+    before: Free links that open the right screen in an app, or the right app store
+    after: A 404 error for anyone who taps one
+    user_impact: >-
+      Developers who still use it have to move to another service or build their own links, and
+      anyone who taps an old one after that gets an error. The page.link addresses can't be kept or
+      moved.
+    company_said: >-
+      Google said App Links and Universal Links had moved things on, and that it was sunsetting
+      Dynamic Links "instead of continuing to support a less than ideal experience".
+    severity: 4
+    status: scheduled
+    related: [google-url-shortener/links-shutdown, bing-search-api/apis-retired]
+    sources:
+      - url: https://firebase.google.com/support/dynamic-links-faq
+        publisher: Firebase Support
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221002333/https://firebase.google.com/support/dynamic-links-faq
+        quote: >-
+          On January 11th, 2027, Firebase Dynamic Links will shut down. All links served by Firebase Dynamic Links (both hosted on custom domains and page.link subdomains) will stop working and you will no longer be able to create new links.
+      - url: https://firebase.google.com/support/dynamic-links-faq
+        publisher: Firebase Support
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221002333/https://firebase.google.com/support/dynamic-links-faq
+        quote: >-
+          All links clicked will return a HTTP 404 status response to end users.
+      - url: https://firebase.google.com/pricing
+        publisher: Firebase
+        kind: pricing-page
+        published: 2020-06-04
+        archive: https://web.archive.org/web/20200604103224/https://firebase.google.com/pricing
+        quote: >-
+          Dynamic Links Free
+      - url: https://firebase.google.com/support/dynamic-links-faq
+        publisher: Firebase Support
+        kind: primary
+        published: 2023-08-18
+        archive: https://web.archive.org/web/20230818055830/https://firebase.google.com/support/dynamic-links-faq
+        quote: >-
+          On August 25th, 2025, Firebase Dynamic Links will shut down.
+      - url: https://firebase.google.com/support/dynamic-links-faq
+        publisher: Firebase Support
+        kind: primary
+        published: 2026-11-16
+        archive: https://web.archive.org/web/20261116013004/https://firebase.google.com/support/dynamic-links-faq
+        quote: >-
+          On August 25th, 2025, Firebase Dynamic Links will shut down.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: phone-sign-in-free-texts-end
+    date: 2024-09
+    date_kind: effective
+    category: paywall
+    title: Firebase ends its 10 free sign-in texts a day
+    what_changed: >-
+      From September 2024, Firebase projects had to be linked to a billing account to send sign-in
+      codes by text. The free Spark plan had come with 10 texts a day, and now has none.
+    before: 10 texts a day on the free Spark plan
+    after: A billing account, and a charge for each text sent
+    user_impact: >-
+      Small projects that let people sign in with a phone number had to add a billing account, or
+      take phone sign-in out.
+    company_said: >-
+      Google said it was to "improve the security and service quality of Phone Authentication".
+    severity: 1
+    status: in-force
+    related: [firebase/cloud-storage-paid-plan]
+    sources:
+      - url: https://firebase.google.com/support/faq/
+        publisher: Firebase Support
+        kind: primary
+        published: 2024-10-01
+        archive: https://web.archive.org/web/20241001062455/https://firebase.google.com/support/faq/
+        quote: >-
+          Starting September 2024, to improve the security and service quality of Phone Authentication, Firebase projects must be linked to a Cloud Billing account to enable and use the SMS Service.
+      - url: https://firebase.google.com/pricing/
+        publisher: Firebase
+        kind: pricing-page
+        published: 2024-08-02
+        archive: https://web.archive.org/web/20240802020355/https://firebase.google.com/pricing/
+        quote: >-
+          Phone Auth - All regions 10 SMS sent/day Billed per SMS sent
+      - url: https://firebase.google.com/pricing/
+        publisher: Firebase
+        kind: pricing-page
+        published: 2026-12-15
+        archive: https://web.archive.org/web/20261215233622/https://firebase.google.com/pricing/
+        quote: >-
+          Phone Auth - All regions Not applicable Billed per SMS sent
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: cloud-storage-paid-plan
+    date: 2026-02-03
+    date_kind: effective
+    category: paywall
+    title: Firebase's free plan loses access to Cloud Storage
+    question: When did Firebase Storage stop being free on the Spark plan?
+    what_changed: >-
+      Firebase projects still on the free Spark plan lost access to their Cloud Storage on 3
+      February 2026, and their apps got errors when they tried to use it. Google announced it in
+      September 2024, and new storage buckets had needed the pay-as-you-go Blaze plan since 30
+      October 2024. The old appspot.com ones keep their free allowance on Blaze, with 5 GB stored.
+    before: 5 GB stored on the free Spark plan
+    after: No access to any files without the pay-as-you-go plan
+    user_impact: >-
+      Free projects that kept photos or other files there had to add a billing account to get to
+      them again, even if they never went over the free allowance.
+    company_said: >-
+      Google said it was "taking proactive steps to prevent abuse on our platform", and put the
+      deadline back from October 2025 to give people longer.
+    severity: 2
+    status: in-force
+    related: [firebase/cloud-functions-paid-plan, planetscale/hobby-plan-ends]
+    sources:
+      - url: https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024
+        publisher: Firebase Docs
+        kind: primary
+        published: 2026-03-02
+        archive: https://web.archive.org/web/20260302094026/https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024
+        quote: >-
+          and your Firebase project is still on the Spark pricing plan , you'll lose console access to your bucket and your API calls will start returning 402 and 403 errors.
+      - url: https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024
+        publisher: Firebase Docs
+        kind: primary
+        published: 2026-03-02
+        archive: https://web.archive.org/web/20260302094026/https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024
+        quote: >-
+          to give you more time to prepare and avoid disruptions during the busy end-of-year season, we've now extended the deadline for this requirement to be February 03, 2026
+      - url: https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024
+        publisher: Firebase Docs
+        kind: primary
+        published: 2026-12-14
+        archive: https://web.archive.org/web/20261214114644/https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024
+        quote: >-
+          If your Firebase project is on the Spark pricing plan, you won't have access to any Cloud Storage buckets (including default buckets), and your API calls to buckets will return 402 or 403 errors.
+      - url: https://firebase.google.com/support/releases
+        publisher: Firebase Release Notes
+        kind: primary
+        published: 2024-10-30
+        archive: https://web.archive.org/web/20241201025317/https://firebase.google.com/support/releases
+        quote: >-
+          A Firebase project must now be on the pay-as-you-go Blaze pricing plan to get started with Cloud Storage for Firebase and provision the project's default bucket.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
