@@ -27,7 +27,8 @@ changes:
       date: 2007-12-05
       what: >-
         Facebook made Beacon opt-in the week before 5 December 2007, and that day added a setting to
-        turn it off completely, saying it wouldn't store actions people declined to share.
+        turn it off completely, saying it wouldn't store actions people declined to share. In
+        September 2009 it agreed to shut Beacon down to settle a class-action lawsuit.
       sources:
         - url: https://blog.facebook.com/blog.php?post=7584397130
           publisher: The Facebook Blog
@@ -37,6 +38,14 @@ changes:
           quote: >-
             Last week we changed Beacon to be an opt-in system, and today we're releasing a privacy
             control to turn off Beacon completely.
+        - url: https://www.pcworld.com/article/519590/facebook_will_shut_down_beacon_to_settle_lawsuit.html
+          publisher: PCWorld
+          kind: press
+          published: 2009-09-19
+          archive: https://web.archive.org/web/20261101121831/https://www.pcworld.com/article/519590/facebook_will_shut_down_beacon_to_settle_lawsuit.html
+          quote: >-
+            Facebook has agreed to shut down its much maligned Beacon advertising system in order
+            to settle a class-action lawsuit.
     sources:
       - url: https://www.facebook.com/press/releases.php?p=9166
         publisher: Facebook Press Room
@@ -71,10 +80,13 @@ changes:
         quote: >-
           At first we tried to make it very lightweight so people wouldn't have to touch it for it
           to work.
+    corrections:
+      - date: 2026-12-29
+        what: Added that Facebook agreed in September 2009 to shut Beacon down.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-29
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-29
 
   - id: messaging-moved-to-messenger
     date: 2014-04-09
@@ -140,7 +152,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-29
 
   - id: two-factor-numbers-for-ads
     date: 2018-09-26
