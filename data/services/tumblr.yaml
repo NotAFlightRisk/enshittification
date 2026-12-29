@@ -1,0 +1,81 @@
+service: tumblr
+name: Tumblr
+company: automattic
+url: https://www.tumblr.com
+wikipedia: https://en.wikipedia.org/wiki/Tumblr
+
+changes:
+  - id: ai-sharing-default
+    date: 2024-02-27
+    date_kind: announced
+    category: ai
+    title: Tumblr opts public blogs in to being shared with AI companies
+    question: Does Tumblr use my posts to train AI?
+    what_changed: >-
+      Tumblr's owner, Automattic, said on 27 February 2024 that it would share public posts with
+      select AI companies, except from blogs that opt out. Tumblr's help page describes a "licensed
+      network of content and research partners, including those that train AI models". Mature,
+      deleted and password-protected blogs aren't shared, and blogs hidden from search engines were
+      opted out already. 404 Media reported that deals with OpenAI and Midjourney were imminent, but
+      it wasn't clear if any posts had been sent.
+    user_impact: >-
+      Public posts can go to companies that train AI unless people find the setting and turn it on,
+      once for every blog they have.
+    company_said: >-
+      Automattic said it would work with AI companies "as long as their plans align with what our
+      community cares about: attribution, opt-outs, and control".
+    severity: 1
+    status: in-force
+    related: [wordpress-com/ai-sharing-default, linkedin/ai-training-default]
+    sources:
+      - url: https://automattic.com/2024/02/27/protecting-user-choice/
+        publisher: Automattic
+        kind: primary
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20240301161055/https://automattic.com/2024/02/27/protecting-user-choice/
+        quote: >-
+          We are also working directly with select AI companies
+      - url: https://automattic.com/2024/02/27/protecting-user-choice/
+        publisher: Automattic
+        kind: primary
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20240301161055/https://automattic.com/2024/02/27/protecting-user-choice/
+        quote: >-
+          We will only share public content that’s hosted on WordPress.com and Tumblr, and only from
+          sites that haven’t opted out.
+      - url: https://help.tumblr.com/hc/en-us/articles/115011611747-Privacy-options
+        publisher: Tumblr Help Center
+        kind: primary
+        published: 2024-03-13
+        archive: https://web.archive.org/web/20240313092246/https://help.tumblr.com/hc/en-us/articles/115011611747-Privacy-options
+        quote: >-
+          This option will prevent your blog's content, even when reblogged, from being shared with
+          our licensed network of content and research partners, including those that train AI
+          models.
+      - url: https://help.tumblr.com/hc/en-us/articles/115011611747-Privacy-options
+        publisher: Tumblr Help Center
+        kind: primary
+        published: 2026-04-02
+        archive: https://web.archive.org/web/20260402051626/https://help.tumblr.com/hc/en-us/articles/115011611747-Privacy-options
+        quote: >-
+          If you've already chosen to discourage searching of your blog, we've automatically enabled
+          the "Prevent third-party sharing" option.
+      - url: https://help.tumblr.com/hc/en-us/articles/115011611747-Privacy-options
+        publisher: Tumblr Help Center
+        kind: primary
+        published: 2024-03-13
+        archive: https://web.archive.org/web/20240313092246/https://help.tumblr.com/hc/en-us/articles/115011611747-Privacy-options
+        quote: >-
+          Posts and reblogs of posts from password-protected blogs.
+      - url: https://www.404media.co/tumblr-and-wordpress-to-sell-users-data-to-train-ai-tools/
+        publisher: 404 Media
+        kind: press
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20240301215203/https://www.404media.co/tumblr-and-wordpress-to-sell-users-data-to-train-ai-tools/
+        quote: >-
+          deals between Automattic, the platforms’ parent company, and OpenAI and Midjourney are
+          imminent.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
