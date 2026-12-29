@@ -1,0 +1,109 @@
+service: waves-audio-plugins
+name: Waves plugins
+company: waves-audio
+url: https://www.waves.com
+wikipedia: https://en.wikipedia.org/wiki/Waves_Audio
+
+changes:
+  - id: subscription-only
+    date: 2023-03
+    date_kind: effective
+    category: paywall
+    title: Waves stops selling its plugins and only offers a subscription
+    question: Did Waves go subscription only?
+    what_changed: >-
+      Waves stopped selling its audio plugins in March 2023, and made a subscription the only way to
+      get them. It cost $14.99 a month for 110 plugins or $24.99 for all 220. People who'd already
+      bought some could keep them, but couldn't get updates for them any more.
+    before: Buy a plugin once and keep it
+    after: From $14.99 a month
+    user_impact: >-
+      People who'd bought plugins were stuck on the version they had unless they subscribed, and new
+      customers couldn't buy one at all.
+    company_said: >-
+      Waves said that a subscription would let people use its whole catalogue, with instant updates
+      and new plugins as they came out.
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2023-03-29
+      what: >-
+        Waves said on 29 March 2023, a few days after the change, that it would bring back plugins
+        that people can buy, along with updates for ones they already had. Updates came back on 30
+        March and the plugins went back on sale on 2 April. It apologised, and kept the subscription
+        as an option.
+      sources:
+        - url: https://www.waves.com/news/perpetual-waves-licenses-are-back
+          publisher: Waves
+          kind: primary
+          published: 2023-03-29
+          archive: https://web.archive.org/web/20230406152753/https://www.waves.com/news/perpetual-waves-licenses-are-back
+          quote: >-
+            I want to share with you that we are bringing back the perpetual plugin license model,
+            side-by-side with the new subscriptions.
+        - url: https://www.waves.com/news/perpetual-waves-licenses-are-back
+          publisher: Waves
+          kind: primary
+          published: 2023-03-29
+          archive: https://web.archive.org/web/20230406152753/https://www.waves.com/news/perpetual-waves-licenses-are-back
+          quote: >-
+            Update – April 2, 2023: Plugins & Bundles Are Now Available for Purchase as Perpetual
+            Licenses
+        - url: https://www.waves.com/news/perpetual-waves-licenses-are-back
+          publisher: Waves
+          kind: primary
+          published: 2023-03-29
+          archive: https://web.archive.org/web/20230406152753/https://www.waves.com/news/perpetual-waves-licenses-are-back
+          quote: >-
+            Update – March 30, 2023: Updates for Perpetual Plugins & Bundles Are Available
+        - url: https://www.waves.com/news/perpetual-waves-licenses-are-back
+          publisher: Waves
+          kind: primary
+          published: 2023-03-29
+          archive: https://web.archive.org/web/20230406152753/https://www.waves.com/news/perpetual-waves-licenses-are-back
+          quote: >-
+            I would like to start by apologizing for the frustration we have caused many of you, our
+            loyal customers.
+    sources:
+      - url: https://www.synthtopia.com/content/2023/03/28/waves-end-plugin-sales-moves-to-subscription-only-creative-access/
+        publisher: Synthtopia
+        kind: press
+        published: 2023-03-28
+        archive: https://web.archive.org/web/20230329144053/https://www.synthtopia.com/content/2023/03/28/waves-end-plugin-sales-moves-to-subscription-only-creative-access/
+        quote: Going forward, Waves Creative Access will be the only way to get Waves plugins.
+      - url: https://www.synthtopia.com/content/2023/03/28/waves-end-plugin-sales-moves-to-subscription-only-creative-access/
+        publisher: Synthtopia
+        kind: press
+        published: 2023-03-28
+        archive: https://web.archive.org/web/20230329144053/https://www.synthtopia.com/content/2023/03/28/waves-end-plugin-sales-moves-to-subscription-only-creative-access/
+        quote: >-
+          If you have purchased Waves plugins, you continue to own them, at the latest version you
+          bought or to which you updated.
+      - url: https://www.musicradar.com/news/wave-audio-backtrack-subscription
+        publisher: MusicRadar
+        kind: press
+        published: 2023-03-29
+        archive: https://web.archive.org/web/20230401205317/https://www.musicradar.com/news/wave-audio-backtrack-subscription
+        quote: >-
+          it would be exclusively adopting a subscription-only model that would see existing owners
+          of their software denied access to future updates
+      - url: https://www.soundonsound.com/news/waves-announce-creative-access-subscriptions
+        publisher: Sound on Sound
+        kind: press
+        published: 2023-03-29
+        archive: https://web.archive.org/web/20230329181000/https://www.soundonsound.com/news/waves-announce-creative-access-subscriptions
+        quote: >-
+          Waves Essential is priced at $14.99 per month, or $149.99 per year, and Waves Ultimate
+          will cost $24.99 per month, or $249.99 per year.
+      - url: https://www.soundonsound.com/news/waves-announce-creative-access-subscriptions
+        publisher: Sound on Sound
+        kind: press
+        published: 2023-03-29
+        archive: https://web.archive.org/web/20230329181000/https://www.soundonsound.com/news/waves-announce-creative-access-subscriptions
+        quote: >-
+          The former contains 110 plug-ins, whilst the latter will equip users with the company’s
+          entire collection of 220 plug-ins.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
