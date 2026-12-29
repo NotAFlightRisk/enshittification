@@ -867,3 +867,94 @@ changes:
     updated: 2026-11-22
     sources_checked: 2026-11-22
     status_checked: 2026-11-22
+
+  - id: ai-training-policy
+    date: 2026-09-29
+    date_kind: effective
+    category: ai
+    title: PlayStation's privacy policy lets Sony train AI on players' personal information
+    what_changed: >-
+      Sony's PlayStation privacy policy has said since 29 September 2026 that it can use players'
+      personal information to develop and train AI. The US version before it, last revised in March,
+      didn't mention AI. Sony emailed players about the new policy in December, and said they didn't
+      need to do anything for it to take effect.
+    user_impact: >-
+      The choices Sony lists for players don't include one to opt out of AI training, though the
+      policy says people may have other rights depending on where they live. Sony may collect things
+      like gameplay recordings and the content of messages, but the policy doesn't say which kinds
+      of information can be used for AI.
+    company_said: >-
+      Sony said the new policy combines its regional ones into one, and that it had expanded and
+      clarified parts of it to better explain how it may use personal information, including to
+      develop AI powered tools.
+    severity: 1
+    status: in-force
+    related: [etsy/ai-training-terms, twitch/ai-training-default]
+    sources:
+      - url: https://www.playstation.com/en-us/legal/privacy-policy/
+        publisher: PlayStation
+        kind: primary
+        published: 2026-08
+        archive: https://web.archive.org/web/20261225131354/https://www.playstation.com/en-us/legal/privacy-policy/
+        quote: >-
+          we may use PI to develop and optimise user interfaces, game performance, or new
+          technologies, including developing and training artificial intelligence and machine
+          learning models.
+      - url: https://www.playstation.com/en-us/legal/privacy-policy/
+        publisher: PlayStation
+        kind: primary
+        published: 2026-08
+        archive: https://web.archive.org/web/20261225131354/https://www.playstation.com/en-us/legal/privacy-policy/
+        quote: messages you send and receive, including their content
+      - url: https://www.playstation.com/en-us/legal/privacy-policy/
+        publisher: PlayStation (the policy before)
+        kind: primary
+        published: 2026-03
+        archive: https://web.archive.org/web/20260927140144/https://www.playstation.com/en-us/legal/privacy-policy/
+        quote: >-
+          For example, we may use the information to develop and optimize user interfaces or game
+          performance.
+      - url: https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        publisher: Inven Global
+        kind: press
+        published: 2026-12-24
+        archive: https://web.archive.org/web/20261225131440/https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        quote: >-
+          In an email to PlayStation users, Sony said the updated policy took effect on Sept. 29,
+          2026.
+      - url: https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        publisher: Inven Global
+        kind: press
+        published: 2026-12-24
+        archive: https://web.archive.org/web/20261225131440/https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        quote: >-
+          The list does not include a specific choice or opt-out for the use of personal information
+          to develop and train AI and machine learning models.
+      - url: https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        publisher: Inven Global
+        kind: press
+        published: 2026-12-24
+        archive: https://web.archive.org/web/20261225131440/https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        quote: >-
+          The previous US policy, last revised in March 2026, did not mention AI or machine
+          learning, according to an archived copy.
+      - url: https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        publisher: Inven Global
+        kind: press
+        published: 2026-12-24
+        archive: https://web.archive.org/web/20261225131440/https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai
+        quote: >-
+          That passage does not specify which types of personal information may be used for AI
+          training.
+      - url: https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/
+        publisher: MakeUseOf
+        kind: press
+        published: 2026-12-26
+        archive: https://web.archive.org/web/20261226205910/https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/
+        quote: >-
+          In an email sent on Christmas Eve, Sony reminded everyone that its updated PlayStation
+          Privacy Policy
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
