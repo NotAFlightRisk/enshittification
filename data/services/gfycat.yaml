@@ -18,8 +18,7 @@ changes:
     before: Hosting for GIFs and short clips
     after: No Gfycat, and its content deleted
     user_impact: >-
-      People who hadn't saved their clips from Gfycat in time lost them, and sites that had embedded
-      them were left with broken images.
+      Anyone who hadn't saved their clips from Gfycat in time lost them.
     severity: 4
     status: in-force
     sources:
