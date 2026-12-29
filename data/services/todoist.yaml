@@ -1,0 +1,172 @@
+service: todoist
+name: Todoist
+company: doist
+url: https://www.todoist.com
+wikipedia: https://en.wikipedia.org/wiki/Todoist
+
+plans:
+  - id: pro-us
+    name: Todoist Pro
+    region: US
+    currency: USD
+    billing: month
+    since: 2021-06
+    price: 4
+    incomplete: >-
+      We haven't found when Pro launched at this price, so it's listed from a 2021 pricing page.
+    source:
+      url: https://todoist.com/pricing
+      publisher: Todoist
+      kind: pricing-page
+      published: 2021-06-02
+      archive: https://web.archive.org/web/20210602004445/https://todoist.com/pricing
+      quote: US $3 per month, billed annually US$4 billed monthly
+
+changes:
+  - id: pro-price-2025
+    date: 2025-12-10
+    date_kind: effective
+    category: price-rise
+    title: Todoist Pro goes from $5 to $7 a month
+    what_changed: >-
+      Todoist Pro went from $5 to $7 a month on 10 December 2025, and from $48 to $60 for a year. It
+      starts from each person's next renewal. People who've stayed subscribed since before June
+      2022, or who pay through the App Store, keep their old price, but they don't get the new paid
+      features.
+    before: $5 a month
+    after: $7 a month
+    user_impact: People who pay by the month pay $24 more a year for Pro.
+    company_said: >-
+      Todoist said that the rise would help it to keep investing in the app and working on new
+      features.
+    severity: 2
+    status: in-force
+    prices:
+      - { plan: pro-us, from: 5, to: 7 }
+    sources:
+      - url: https://www.todoist.com/help/articles/todoist-pro-pricing-update-in-2025-bxBvHZuJZ
+        publisher: Todoist
+        kind: primary
+        published: 2025-12-10
+        archive: https://web.archive.org/web/20260411235645/https://www.todoist.com/help/articles/todoist-pro-pricing-update-in-2025-bxBvHZuJZ
+        quote: Starting December 10, 2025 , the Todoist Pro plan costs
+      - url: https://www.todoist.com/help/articles/todoist-pro-pricing-update-in-2025-bxBvHZuJZ
+        publisher: Todoist
+        kind: primary
+        published: 2025-12-10
+        archive: https://web.archive.org/web/20260411235645/https://www.todoist.com/help/articles/todoist-pro-pricing-update-in-2025-bxBvHZuJZ
+        quote: This price update helps us keep investing in Todoist sustainably
+      - url: https://www.todoist.com/help/articles/todoist-pro-legacy-plan-njefgq1UE
+        publisher: Todoist
+        kind: primary
+        published: 2026-07-15
+        archive: https://web.archive.org/web/20260722134951/https://www.todoist.com/help/articles/todoist-pro-legacy-plan-njefgq1UE
+        quote: >-
+          new paid features released after December 10, 2025 won't be incorporated into the Pro
+          Legacy plan
+      - url: https://www.todoist.com/pricing
+        publisher: Todoist
+        kind: pricing-page
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202060820/https://www.todoist.com/pricing
+        quote: US $7 per month billed monthly
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: pro-price-2022
+    date: 2022-06-06
+    date_kind: effective
+    category: price-rise
+    title: Todoist Pro goes from $4 to $5 a month for new subscribers
+    what_changed: >-
+      Todoist Pro went from $4 to $5 a month on 6 June 2022, and from $3 to $4 a month if you pay
+      for a year. People who already subscribed could keep the old price, as long as they didn't
+      cancel or change their plan.
+    before: $4 a month
+    after: $5 a month
+    user_impact: People who signed up from then on paid $12 more a year for Pro.
+    severity: 1
+    status: in-force
+    prices:
+      - { plan: pro-us, from: 4, to: 5 }
+    sources:
+      - url: https://www.todoist.com/help/articles/todoist-pro-legacy-plan-njefgq1UE
+        publisher: Todoist
+        kind: primary
+        published: 2026-07-15
+        archive: https://web.archive.org/web/20260722134951/https://www.todoist.com/help/articles/todoist-pro-legacy-plan-njefgq1UE
+        quote: It dates back to Todoist's June 6, 2022 pricing change
+      - url: https://www.todoist.com/help/articles/todoist-pro-legacy-plan-njefgq1UE
+        publisher: Todoist
+        kind: primary
+        published: 2026-07-15
+        archive: https://web.archive.org/web/20260722134951/https://www.todoist.com/help/articles/todoist-pro-legacy-plan-njefgq1UE
+        quote: >-
+          lets eligible long-term subscribers keep paying for Todoist Pro at the price they had
+          before June 2022
+      - url: https://todoist.com/pricing
+        publisher: Todoist
+        kind: pricing-page
+        published: 2021-06-02
+        archive: https://web.archive.org/web/20210602004445/https://todoist.com/pricing
+        quote: US $3 per month, billed annually US$4 billed monthly
+      - url: https://todoist.com/pricing
+        publisher: Todoist
+        kind: pricing-page
+        published: 2022-07-02
+        archive: https://web.archive.org/web/20220702144650/https://todoist.com/pricing
+        quote: US $4 per month, billed annually US$5 billed monthly
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: free-plan-5-projects
+    date: 2021-04-16
+    date_kind: reported
+    category: paywall
+    title: Todoist cuts its free plan from 80 projects to 5
+    question: How many projects can you have on Todoist for free?
+    what_changed: >-
+      Todoist cut its free plan from 80 active projects to 5, Zapier reported on 16 April 2021.
+      People with more than that kept them, but couldn't add another until they were under the
+      limit. Free users got file uploads and filters at the same time.
+    before: 80 active projects
+    after: 5 active projects
+    user_impact: >-
+      People who use Todoist for free can only have 5 projects on the go at once, unless they pay
+      for Pro.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://zapier.com/blog/free-todoist-account-five-project-limit/
+        publisher: Zapier
+        kind: press
+        published: 2021-04-16
+        archive: https://web.archive.org/web/20210419145506/https://zapier.com/blog/free-todoist-account-five-project-limit/
+        quote: Free users are now limited to five active projects at a time—the old limit was 80.
+      - url: https://zapier.com/blog/free-todoist-account-five-project-limit/
+        publisher: Zapier
+        kind: press
+        published: 2021-04-16
+        archive: https://web.archive.org/web/20210419145506/https://zapier.com/blog/free-todoist-account-five-project-limit/
+        quote: >-
+          Archive or delete a project, however, and you can't add another project to replace it.
+      - url: https://todoist.com/pricing
+        publisher: Todoist
+        kind: pricing-page
+        published: 2021-06-02
+        archive: https://web.archive.org/web/20210602004445/https://todoist.com/pricing
+        quote: 5 active projects 5 collaborators per project
+      - url: https://www.todoist.com/pricing
+        publisher: Todoist
+        kind: pricing-page
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202060820/https://www.todoist.com/pricing
+        quote: 5 personal projects
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

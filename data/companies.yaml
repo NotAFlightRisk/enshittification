@@ -446,6 +446,11 @@
   url: https://www.duolingo.com
   wikipedia: https://en.wikipedia.org/wiki/Duolingo
 
+- id: doist
+  name: Doist
+  url: https://doist.com
+  wikipedia: https://en.wikipedia.org/wiki/Todoist
+
 - id: memrise
   name: Memrise
   url: https://www.memrise.com
