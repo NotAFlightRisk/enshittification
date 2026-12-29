@@ -212,6 +212,11 @@
   url: https://www.weathercompany.com
   wikipedia: https://en.wikipedia.org/wiki/The_Weather_Company
 
+- id: the-new-york-times
+  name: The New York Times
+  url: https://www.nytimes.com
+  wikipedia: https://en.wikipedia.org/wiki/The_New_York_Times
+
 - id: tesla
   name: Tesla
   url: https://www.tesla.com
