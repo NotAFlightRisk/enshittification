@@ -1,0 +1,86 @@
+service: centos
+name: CentOS Linux
+company: red-hat
+url: https://www.centos.org
+wikipedia: https://en.wikipedia.org/wiki/CentOS
+
+changes:
+  - id: centos-8-cut-short
+    date: 2021-12-31
+    date_kind: effective
+    category: removed-feature
+    title: CentOS Linux 8 stops getting updates in 2021 instead of 2029
+    question: When did CentOS 8 reach end of life?
+    what_changed: >-
+      CentOS Linux 8 reached the end of its life on 31 December 2021, though its own site had listed
+      updates until 31 May 2029. The CentOS Project announced it on 8 December 2020, the same day
+      that Red Hat said it was moving all of its investment to CentOS Stream. Stream gets changes
+      just ahead of Red Hat Enterprise Linux, where CentOS Linux was a free rebuild of it. CentOS
+      Linux 7 kept its original end date in 2024.
+    before: Free updates until May 2029
+    after: No updates after December 2021
+    user_impact: >-
+      People who had installed CentOS Linux 8 had about a year to move to CentOS Stream, to Red Hat
+      Enterprise Linux or to something else.
+    company_said: >-
+      The CentOS Project said that moving to Stream removes confusion around what CentOS means, and
+      gives its contributors a lot of influence over the future of Red Hat Enterprise Linux.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.centos.org/centos-linux-eol/
+        publisher: CentOS Project
+        kind: primary
+        published: 2022-01-14
+        archive: https://web.archive.org/web/20220114013132/https://www.centos.org/centos-linux-eol/
+        quote: CentOS Linux 8 will reach End Of Life (EOL) on December 31st, 2021.
+      - url: https://www.centos.org/centos-linux-eol/
+        publisher: CentOS Project
+        kind: primary
+        published: 2022-01-14
+        archive: https://web.archive.org/web/20220114013132/https://www.centos.org/centos-linux-eol/
+        quote: >-
+          There will, however, be no more updates to the CentOS Linux 8 content after that time.
+      - url: https://blog.centos.org/2020/12/future-is-centos-stream/
+        publisher: CentOS Blog
+        kind: primary
+        published: 2020-12-08
+        archive: https://web.archive.org/web/20201211014354/https://blog.centos.org/2020/12/future-is-centos-stream/
+        quote: >-
+          CentOS Linux 8, as a rebuild of RHEL 8, will end at the end of 2021. CentOS Stream
+          continues after that date, serving as the upstream (development) branch of Red Hat
+          Enterprise Linux.
+      - url: https://blog.centos.org/2020/12/future-is-centos-stream/
+        publisher: CentOS Blog
+        kind: primary
+        published: 2020-12-08
+        archive: https://web.archive.org/web/20201211014354/https://blog.centos.org/2020/12/future-is-centos-stream/
+        quote: >-
+          It gives the CentOS contributor community a great deal of influence in the future of RHEL.
+          And it removes confusion around what “CentOS” means in the Linux distribution ecosystem.
+      - url: https://wiki.centos.org/About/Product
+        publisher: CentOS Wiki
+        kind: primary
+        published: 2020-11-01
+        archive: https://web.archive.org/web/20201101131417/https://wiki.centos.org/About/Product
+        quote: November 30th, 2020 June 30th, 2024 May 31st, 2029
+      - url: https://www.redhat.com/en/blog/centos-stream-building-innovative-future-enterprise-linux
+        publisher: Red Hat Blog
+        kind: primary
+        published: 2020-12-08
+        archive: https://web.archive.org/web/20201210232005/https://www.redhat.com/en/blog/centos-stream-building-innovative-future-enterprise-linux
+        quote: >-
+          we’ve informed the CentOS Project Governing Board that we are shifting our investment
+          fully from CentOS Linux to CentOS Stream.
+      - url: https://arstechnica.com/gadgets/2020/12/centos-shifts-from-red-hat-unbranded-to-red-hat-beta/
+        publisher: Ars Technica
+        kind: press
+        published: 2020-12-10
+        archive: https://web.archive.org/web/20201213223824/https://arstechnica.com/gadgets/2020/12/centos-shifts-from-red-hat-unbranded-to-red-hat-beta/
+        quote: >-
+          Current CentOS users will need to migrate either to RHEL itself or to the newer CentOS
+          Stream project
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
