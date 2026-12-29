@@ -1,0 +1,180 @@
+service: scribd
+name: Scribd
+company: scribd
+url: https://www.scribd.com
+crw: https://consumerrights.wiki/w/Scribd
+wikipedia: https://en.wikipedia.org/wiki/Scribd
+
+changes:
+  - id: audiobook-credits
+    date: 2015-09-20
+    date_kind: effective
+    category: paywall
+    title: Scribd puts all but a rotating selection of its audiobooks on a 1-a-month limit
+    what_changed: >-
+      Scribd stopped including all of its audiobooks in its subscription without a limit on 20
+      September 2015. Subscribers got a rotating selection to listen to as much as they liked, and 1
+      credit a month for everything else. Unused credits rolled over, up to 6 of them.
+    before: Unlimited audiobooks for $8.99 a month
+    after: 1 credit a month, plus a rotating selection
+    user_impact: >-
+      Another audiobook from outside the selection cost $8.99, which was as much as the monthly
+      subscription.
+    company_said: >-
+      Scribd said the change would let it carry on growing its audiobook catalogue in a sustainable
+      way.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2018-02-06
+      what: >-
+        Scribd went back to unlimited books and audiobooks for $8.99 a month, and said it was now
+        profitable and stable enough to. It kept some controls, which can limit how many of the most
+        expensive and popular titles its heaviest readers get.
+      sources:
+        - url: https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          publisher: Publishers Weekly
+          kind: press
+          published: 2018-02-06
+          archive: https://web.archive.org/web/20180208214153/https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          quote: >-
+            will again offer readers access to an unlimited number of books and audiobooks for $8.99
+            per month.
+        - url: https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          publisher: Publishers Weekly
+          kind: press
+          published: 2018-02-06
+          archive: https://web.archive.org/web/20180208214153/https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          quote: limit power readers' access to the most expensive and popular titles.
+    related: [scribd/monthly-book-limit]
+    sources:
+      - url: https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/67885-scribd-plans-switch-to-two-tier-audiobook-service.html
+        publisher: Publishers Weekly
+        kind: press
+        published: 2015-08-24
+        archive: https://web.archive.org/web/20150826232052/http://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/67885-scribd-plans-switch-to-two-tier-audiobook-service.html
+        quote: >-
+          Beginning September 20, the e-book subscription service will institute a two-tiered
+          audiobook service.
+      - url: https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/67885-scribd-plans-switch-to-two-tier-audiobook-service.html
+        publisher: Publishers Weekly
+        kind: press
+        published: 2015-08-24
+        archive: https://web.archive.org/web/20150826232052/http://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/67885-scribd-plans-switch-to-two-tier-audiobook-service.html
+        quote: The restricted audiobook titles will be sold at $8.99 per title.
+      - url: https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/67885-scribd-plans-switch-to-two-tier-audiobook-service.html
+        publisher: Publishers Weekly
+        kind: press
+        published: 2015-08-24
+        archive: https://web.archive.org/web/20150826232052/http://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/67885-scribd-plans-switch-to-two-tier-audiobook-service.html
+        quote: allow us to continue to grow our audiobook catalog in a sustainable way
+      - url: https://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        publisher: The eBook Reader
+        kind: press
+        published: 2015-08-22
+        archive: https://web.archive.org/web/20150825220207/http://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        quote: >-
+          Since then audiobooks have been apart of the unlimited monthly plan, but now that’s going
+          to change.
+      - url: https://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        publisher: The eBook Reader
+        kind: press
+        published: 2015-08-22
+        archive: https://web.archive.org/web/20150825220207/http://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        quote: you get one credit per month to apply toward any audiobook in the catalog.
+      - url: https://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        publisher: The eBook Reader
+        kind: press
+        published: 2015-08-22
+        archive: https://web.archive.org/web/20150825220207/http://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        quote: which costs $8.99 per month
+      - url: https://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        publisher: The eBook Reader
+        kind: press
+        published: 2015-08-22
+        archive: https://web.archive.org/web/20150825220207/http://blog.the-ebook-reader.com/2015/08/22/scribds-subscription-service-changing-unlimited-audiobooks-plan/
+        quote: the rollover is capped at six total
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: monthly-book-limit
+    date: 2016-03
+    date_kind: effective
+    category: paywall
+    title: Scribd ends unlimited reading, and caps books at 3 a month and audiobooks at 1
+    question: When did Scribd stop being unlimited?
+    what_changed: >-
+      Scribd limited its subscribers to 3 books and 1 audiobook a month from the middle of March
+      2016, for the same $8.99. A rotating selection picked by its editors stayed unlimited, and so
+      did sheet music and documents.
+    before: Unlimited books for $8.99 a month
+    after: 3 books and 1 audiobook a month, plus unlimited picks, sheet music and documents
+    user_impact: >-
+      People who got through more than that had to stick to the rotating selection. Scribd estimated
+      it would only affect 3% of subscribers in any given month.
+    company_said: >-
+      Scribd said that unlimited reading had attracted a small percentage of very hungry readers,
+      and that it wasn't sustainable in the long run.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2018-02-06
+      what: >-
+        Scribd went back to unlimited books and audiobooks for $8.99 a month, and said it was now
+        profitable and stable enough to. It kept some controls, which can limit how many of the most
+        expensive and popular titles its heaviest readers get.
+      sources:
+        - url: https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          publisher: Publishers Weekly
+          kind: press
+          published: 2018-02-06
+          archive: https://web.archive.org/web/20180208214153/https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          quote: >-
+            will again offer readers access to an unlimited number of books and audiobooks for $8.99
+            per month.
+        - url: https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          publisher: Publishers Weekly
+          kind: press
+          published: 2018-02-06
+          archive: https://web.archive.org/web/20180208214153/https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/75986-scribd-returns-to-unlimited-access-subscription-model.html
+          quote: limit power readers' access to the most expensive and popular titles.
+    related: [scribd/audiobook-credits]
+    sources:
+      - url: https://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        publisher: The Bookseller
+        kind: press
+        published: 2016-02-17
+        archive: https://web.archive.org/web/20160219230131/http://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        quote: >-
+          From mid-March, the monthly Scribd subscription will offer "three premium reads books and
+          one audiobook"
+      - url: https://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        publisher: The Bookseller
+        kind: press
+        published: 2016-02-17
+        archive: https://web.archive.org/web/20160219230131/http://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        quote: Scribd estimated the changes would only affect 3% of subscribers in any given month
+      - url: https://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        publisher: The Bookseller
+        kind: press
+        published: 2016-02-17
+        archive: https://web.archive.org/web/20160219230131/http://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        quote: attracted a small percentage of very hungry readers
+      - url: https://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        publisher: The Bookseller
+        kind: press
+        published: 2016-02-17
+        archive: https://web.archive.org/web/20160219230131/http://www.thebookseller.com/news/scribd-drops-unlimited-subscription-322870
+        quote: The subscription price will remain fixed at $8.99 per month.
+      - url: https://blog.the-ebook-reader.com/2016/02/16/scribd-changing-what-unlimited-means-again/
+        publisher: The eBook Reader
+        kind: press
+        published: 2016-02-16
+        archive: https://web.archive.org/web/20160218052917/http://blog.the-ebook-reader.com/2016/02/16/scribd-changing-what-unlimited-means-again/
+        quote: Access to sheet music and documents remains unlimited.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
