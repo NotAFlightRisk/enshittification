@@ -1,0 +1,90 @@
+service: adblock-plus
+name: Adblock Plus
+company: eyeo
+url: https://adblockplus.org
+wikipedia: https://en.wikipedia.org/wiki/Adblock_Plus
+
+changes:
+  - id: acceptable-ads
+    date: 2011-12-13
+    date_kind: effective
+    category: ads
+    title: Adblock Plus starts letting some ads through unless people turn that off
+    question: Why does Adblock Plus show some ads?
+    what_changed: >-
+      Adblock Plus 2.0 came out on 13 December 2011, and lets some ads through unless people turn
+      that off. They have to meet its rules for what it calls acceptable ads. In 2015 it said that
+      large companies pay 30% of the money that they make from being let through, and that smaller
+      ones don't pay.
+    user_impact: >-
+      People who'd installed it to block ads got some of them back, and have to change a setting to
+      block them all. It stayed off for people who used one of its privacy filter lists.
+    company_said: >-
+      Adblock Plus said that small websites could become unsustainable without it. It's on by
+      default because most people wouldn't turn it on, and advertisers wouldn't be interested unless
+      they did.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://adblockplus.org/releases/adblock-plus-20-released
+        publisher: Adblock Plus
+        kind: primary
+        published: 2011-12-13
+        archive: https://web.archive.org/web/20120107224133/http://adblockplus.org/releases/adblock-plus-20-released
+        quote: Adblock Plus 2.0 released · 2011-12-13 16:59
+      - url: https://adblockplus.org/development-builds/allowing-acceptable-ads-in-adblock-plus
+        publisher: Adblock Plus
+        kind: primary
+        published: 2011-12-05
+        archive: https://web.archive.org/web/20111213034520/https://adblockplus.org/development-builds/allowing-acceptable-ads-in-adblock-plus
+        quote: option is enabled by default for all users but the ones using privacy filter lists
+      - url: https://adblockplus.org/en/acceptable-ads
+        publisher: Adblock Plus
+        kind: primary
+        published: 2011-12-15
+        archive: https://web.archive.org/web/20111215153102/https://adblockplus.org/en/acceptable-ads
+        quote: >-
+          Starting with Adblock Plus 2.0 you can allow some of the advertising that is considered
+          not annoying.
+      - url: https://adblockplus.org/en/acceptable-ads
+        publisher: Adblock Plus
+        kind: primary
+        published: 2011-12-15
+        archive: https://web.archive.org/web/20111215153102/https://adblockplus.org/en/acceptable-ads
+        quote: >-
+          Without this feature we run the danger that increasing Adblock Plus usage will make small
+          websites unsustainable.
+      - url: https://adblockplus.org/en/acceptable-ads
+        publisher: Adblock Plus
+        kind: primary
+        published: 2011-12-15
+        archive: https://web.archive.org/web/20111215153102/https://adblockplus.org/en/acceptable-ads
+        quote: >-
+          If we ask users to enable this feature then most of them won't do it — simply because they
+          never change any settings unless absolutely necessary.
+      - url: https://thenextweb.com/insider/2015/12/16/adblock-plus-reveals-how-its-charging-companies-to-let-ads-through-your-ad-blocker/
+        publisher: The Next Web
+        kind: press
+        published: 2015-12-16
+        archive: https://web.archive.org/web/20151217235726/http://thenextweb.com/insider/2015/12/16/adblock-plus-reveals-how-its-charging-companies-to-let-ads-through-your-ad-blocker/
+        quote: It asks for a whopping 30 percent of the revenues gained from whitelisting
+      - url: https://thenextweb.com/insider/2015/12/16/adblock-plus-reveals-how-its-charging-companies-to-let-ads-through-your-ad-blocker/
+        publisher: The Next Web
+        kind: press
+        published: 2015-12-16
+        archive: https://web.archive.org/web/20151217235726/http://thenextweb.com/insider/2015/12/16/adblock-plus-reveals-how-its-charging-companies-to-let-ads-through-your-ad-blocker/
+        quote: >-
+          only “large entities” need to pay to get on the list while smaller players are able to
+          join the program for free
+      - url: https://adblockplus.org/en/acceptable-ads
+        publisher: Adblock Plus
+        kind: primary
+        published: 2026-10-31
+        archive: https://web.archive.org/web/20261031220612/https://adblockplus.org/en/acceptable-ads
+        quote: >-
+          Acceptable Ads is on by default because we believe the best outcome for users is a web
+          with fewer, better ads
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
