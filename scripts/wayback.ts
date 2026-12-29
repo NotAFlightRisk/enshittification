@@ -1,5 +1,5 @@
 import { request } from 'node:https';
-import { gunzipSync, zstdDecompressSync } from 'node:zlib';
+import { brotliDecompressSync, gunzipSync, zstdDecompressSync } from 'node:zlib';
 import { htmlToText } from '#lib/text.ts';
 
 // The one door to the Wayback Machine: 4s apart, and a minute off after a 429, 5xx or refusal
@@ -78,20 +78,23 @@ export const isSnapshot = (archive: string) =>
 
 const zstd = Buffer.from([0x28, 0xb5, 0x2f, 0xfd]);
 
-/** A capture's bytes, unpacked if the archive sent them gzipped or zstd'd */
-export const unpack = (body: Buffer) =>
+/** A capture's bytes, unpacked if the archive sent them compressed. Only the header gives brotli away */
+export const unpack = (body: Buffer, encoding?: string | null) =>
   body[0] === 0x1f && body[1] === 0x8b
     ? gunzipSync(body)
     : body.subarray(0, 4).equals(zstd)
       ? zstdDecompressSync(body)
-      : body;
+      : encoding === 'br'
+        ? brotliDecompressSync(body)
+        : body;
 
 /** The raw page as captured, without the Wayback toolbar */
 export async function snapshotText(archive: string) {
   const raw = archive.replace(/\/web\/(\d{14})\//, '/web/$1id_/');
   const response = await archived(raw);
   if (!response.ok) throw new Error(`the snapshot answered ${response.status}`);
-  return htmlToText(unpack(Buffer.from(await response.arrayBuffer())).toString('utf8'));
+  const body = Buffer.from(await response.arrayBuffer());
+  return htmlToText(unpack(body, response.headers.get('content-encoding')).toString('utf8'));
 }
 
 /** The newest capture of a URL that answered 200, taken on or after `since`, or nothing */
