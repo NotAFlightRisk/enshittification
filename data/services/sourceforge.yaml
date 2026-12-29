@@ -1,0 +1,164 @@
+service: sourceforge
+name: SourceForge
+company: slashdot-media
+url: https://sourceforge.net
+wikipedia: https://en.wikipedia.org/wiki/SourceForge
+
+changes:
+  - id: devshare-installers
+    date: 2013-07-01
+    date_kind: announced
+    category: ads
+    title: SourceForge puts offers for other software in some projects' installers
+    what_changed: >-
+      SourceForge launched DevShare on 1 July 2013, which added offers for other software to the
+      installers of the open source projects that signed up for it. Developers got a share of the
+      money, and FileZilla was the biggest project in it at launch.
+    user_impact: >-
+      People who downloaded one of those projects went through an installer that offered them
+      software they hadn't asked for.
+    company_said: >-
+      SourceForge called it a transparent, honest and sustainable way for developers to make money
+      from their projects.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2016-02
+      what: >-
+        New owner BIZX ended DevShare in February 2016, days after it bought the site. It said it
+        wanted to restore SourceForge's reputation, and that doing the right thing mattered more
+        than extra short-term profit.
+      sources:
+        - url: https://sourceforge.net/blog/sourceforge-acquisition-and-future-plans/
+          publisher: SourceForge Community Blog
+          kind: primary
+          published: 2016-02-09
+          archive: https://web.archive.org/web/20160302095950/https://sourceforge.net/blog/sourceforge-acquisition-and-future-plans/
+          quote: >-
+            Our first order of business was to terminate the “DevShare” program. As of last week,
+            the DevShare program was completely eliminated.
+        - url: https://sourceforge.net/blog/sourceforge-acquisition-and-future-plans/
+          publisher: SourceForge Community Blog
+          kind: primary
+          published: 2016-02-09
+          archive: https://web.archive.org/web/20160302095950/https://sourceforge.net/blog/sourceforge-acquisition-and-future-plans/
+          quote: >-
+            We want to restore our reputation as a trusted home for open source software, and this
+            was a clear first step towards that. We’re more interested in doing the right thing than
+            making extra short-term profit.
+    related: [sourceforge/gimp-installer-takeover]
+    sources:
+      - url: https://sourceforge.net/blog/today-we-offer-devshare-beta-a-sustainable-way-to-fund-open-source-software/
+        publisher: SourceForge Community Blog
+        kind: primary
+        published: 2013-07-01
+        archive: https://web.archive.org/web/20130806035518/http://sourceforge.net/blog/today-we-offer-devshare-beta-a-sustainable-way-to-fund-open-source-software/
+        quote: >-
+          Today SourceForge it is excited to launch DevShare, a new opt-in, revenue-sharing program
+          aimed at giving developers a better way to monetize their projects in a transparent,
+          honest and sustainable way.
+      - url: https://sourceforge.net/blog/today-we-offer-devshare-beta-a-sustainable-way-to-fund-open-source-software/
+        publisher: SourceForge Community Blog
+        kind: primary
+        published: 2013-07-01
+        archive: https://web.archive.org/web/20130806035518/http://sourceforge.net/blog/today-we-offer-devshare-beta-a-sustainable-way-to-fund-open-source-software/
+        quote: our largest DevShare partner to date
+      - url: https://sourceforge.net/blog/sourceforge-acquisition-and-future-plans/
+        publisher: SourceForge Community Blog
+        kind: primary
+        published: 2016-02-09
+        archive: https://web.archive.org/web/20160302095950/https://sourceforge.net/blog/sourceforge-acquisition-and-future-plans/
+        quote: >-
+          The DevShare program delivered installer bundles as part of the download for participating
+          projects.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: gimp-installer-takeover
+    date: 2015-05-27
+    date_kind: reported
+    category: ads
+    title: SourceForge takes over the GIMP for Windows page and adds ads to its installer
+    question: What happened with SourceForge and GIMP?
+    what_changed: >-
+      SourceForge took over the GIMP for Windows page and put ads in its installer, Ars Technica
+      reported on 27 May 2015. The developer who ran the page was locked out of it. The new
+      installer offered Norton antivirus and MyPCBackup before it downloaded the real one, though
+      people could decline them.
+    user_impact: >-
+      People who got GIMP for Windows from SourceForge were offered other software before it
+      installed.
+    company_said: >-
+      SourceForge said the project had been abandoned for over 18 months, so it stepped in to keep
+      it current. GIMP's developers disputed that.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2015-06-01
+      what: >-
+        SourceForge said on 1 June 2015 that it had stopped adding offers to unmaintained projects
+        because of the bad feedback. It kept them on a few projects where the developer had agreed,
+        or that already had them.
+      sources:
+        - url: https://sourceforge.net/blog/third-party-offers-will-be-presented-with-opt-in-projects-only/
+          publisher: SourceForge Community Blog
+          kind: primary
+          published: 2015-06-01
+          archive: https://web.archive.org/web/20150614172305/http://sourceforge.net/blog/third-party-offers-will-be-presented-with-opt-in-projects-only/
+          quote: >-
+            While we had recently tested presenting easy-to-decline third party offers with a very
+            small number of unmaintained SourceForge projects, we discontinued this practice
+            promptly based on negative community feedback.
+        - url: https://sourceforge.net/blog/third-party-offers-will-be-presented-with-opt-in-projects-only/
+          publisher: SourceForge Community Blog
+          kind: primary
+          published: 2015-06-01
+          archive: https://web.archive.org/web/20150614172305/http://sourceforge.net/blog/third-party-offers-will-be-presented-with-opt-in-projects-only/
+          quote: >-
+            At this time, we present third party offers only with a few projects where it is
+            explicitly approved by the project developer, or if the project is already bundling
+            third party offers.
+    related: [sourceforge/devshare-installers]
+    sources:
+      - url: https://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        publisher: Ars Technica
+        kind: press
+        published: 2015-05-27
+        archive: https://web.archive.org/web/20150603192913/http://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        quote: when he discovered he was locked out of the Gimp-Win account
+      - url: https://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        publisher: Ars Technica
+        kind: press
+        published: 2015-05-27
+        archive: https://web.archive.org/web/20150603192913/http://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        quote: >-
+          it offered during the installation to bundle Norton anti-virus and myPCBackup.com remote
+          backup services with GIMP—before downloading the installer authored by Simončič
+      - url: https://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        publisher: Ars Technica
+        kind: press
+        published: 2015-05-27
+        archive: https://web.archive.org/web/20150603192913/http://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        quote: >-
+          Mirrored projects are sometimes used to deliver easy-to-decline third-party offers, and
+          the original downloads are always available.
+      - url: https://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        publisher: Ars Technica
+        kind: press
+        published: 2015-05-27
+        archive: https://web.archive.org/web/20150603192913/http://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        quote: >-
+          this project was actually abandoned over 18 months ago, and SourceForge has stepped-in to
+          keep this project current.
+      - url: https://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        publisher: Ars Technica
+        kind: press
+        published: 2015-05-27
+        archive: https://web.archive.org/web/20150603192913/http://arstechnica.com/information-technology/2015/05/sourceforge-grabs-gimp-for-windows-account-wraps-installer-in-bundle-pushing-adware/
+        quote: That runs counter to claims by members of the GIMP development community.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

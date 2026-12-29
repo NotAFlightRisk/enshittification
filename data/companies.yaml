@@ -13,6 +13,11 @@
   url: https://www.strava.com
   wikipedia: https://en.wikipedia.org/wiki/Strava
 
+- id: slashdot-media
+  name: Slashdot Media
+  url: https://slashdotmedia.com
+  wikipedia: https://en.wikipedia.org/wiki/Slashdot
+
 - id: reddit
   name: Reddit
   url: https://redditinc.com
