@@ -741,6 +741,11 @@
   url: https://www.uber.com
   wikipedia: https://en.wikipedia.org/wiki/Uber
 
+- id: upwork
+  name: Upwork
+  url: https://www.upwork.com
+  wikipedia: https://en.wikipedia.org/wiki/Upwork
+
 - id: paypal
   name: PayPal
   url: https://www.paypal.com
