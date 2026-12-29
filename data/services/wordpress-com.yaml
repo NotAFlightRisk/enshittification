@@ -1,0 +1,79 @@
+service: wordpress-com
+name: WordPress.com
+company: automattic
+url: https://wordpress.com
+wikipedia: https://en.wikipedia.org/wiki/WordPress.com
+
+changes:
+  - id: ai-sharing-default
+    date: 2024-02-27
+    date_kind: announced
+    category: ai
+    title: WordPress.com opts public sites in to being shared with AI companies
+    question: Does WordPress.com use my blog to train AI?
+    what_changed: >-
+      WordPress.com's owner, Automattic, said on 27 February 2024 that it would share public content
+      with select AI companies, except from sites that opt out. It only covers sites hosted on
+      WordPress.com, and not ones hosted elsewhere that use its Jetpack or WooCommerce plugins. 404
+      Media reported that deals with OpenAI and Midjourney were imminent, but it wasn't clear which
+      posts would go where. WordPress.com's support page now says that it works with partners who
+      license content.
+    user_impact: >-
+      Public posts can go to companies that train AI unless people find the setting and turn it on,
+      once for every site they have.
+    company_said: >-
+      Automattic said it would work with AI companies "as long as their plans align with what our
+      community cares about: attribution, opt-outs, and control".
+    severity: 1
+    status: in-force
+    related: [tumblr/ai-sharing-default, linkedin/ai-training-default]
+    sources:
+      - url: https://automattic.com/2024/02/27/protecting-user-choice/
+        publisher: Automattic
+        kind: primary
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20240301161055/https://automattic.com/2024/02/27/protecting-user-choice/
+        quote: >-
+          We are also working directly with select AI companies
+      - url: https://automattic.com/2024/02/27/protecting-user-choice/
+        publisher: Automattic
+        kind: primary
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20240301161055/https://automattic.com/2024/02/27/protecting-user-choice/
+        quote: >-
+          We will only share public content that’s hosted on WordPress.com and Tumblr, and only from
+          sites that haven’t opted out.
+      - url: https://wordpress.com/support/privacy-settings/make-your-website-public/
+        publisher: WordPress.com Support
+        kind: primary
+        published: 2026-10-26
+        archive: https://web.archive.org/web/20261026215939/https://wordpress.com/support/privacy-settings/make-your-website-public/
+        quote: >-
+          We work with various third-party partners who license content
+      - url: https://wordpress.com/support/privacy-settings/make-your-website-public/
+        publisher: WordPress.com Support
+        kind: primary
+        published: 2026-10-26
+        archive: https://web.archive.org/web/20261026215939/https://wordpress.com/support/privacy-settings/make-your-website-public/
+        quote: >-
+          make sure to update the "Prevent third-party sharing" setting for each site.
+      - url: https://www.404media.co/tumblr-and-wordpress-to-sell-users-data-to-train-ai-tools/
+        publisher: 404 Media
+        kind: press
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20240301215203/https://www.404media.co/tumblr-and-wordpress-to-sell-users-data-to-train-ai-tools/
+        quote: >-
+          The exact types of data from each platform going to each company are not spelled out in
+          documentation we’ve reviewed
+      - url: https://www.404media.co/tumblr-and-wordpress-to-sell-users-data-to-train-ai-tools/
+        publisher: 404 Media
+        kind: press
+        published: 2024-02-27
+        archive: https://web.archive.org/web/20240301215203/https://www.404media.co/tumblr-and-wordpress-to-sell-users-data-to-train-ai-tools/
+        quote: >-
+          deals between Automattic, the platforms’ parent company, and OpenAI and Midjourney are
+          imminent.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
