@@ -441,6 +441,11 @@
   url: https://www.duolingo.com
   wikipedia: https://en.wikipedia.org/wiki/Duolingo
 
+- id: memrise
+  name: Memrise
+  url: https://www.memrise.com
+  wikipedia: https://en.wikipedia.org/wiki/Memrise
+
 - id: ifttt
   name: IFTTT
   url: https://ifttt.com
