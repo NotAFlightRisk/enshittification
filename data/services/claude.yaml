@@ -214,7 +214,7 @@ changes:
           publisher: The Register
           kind: press
           published: 2026-07-01
-          archive: pending
+          archive: https://web.archive.org/web/20261208144712/https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
           quote: >-
             The team has landed stronger mitigations since then and we’ve actually been meaning to
             take this down for a while.
@@ -241,7 +241,7 @@ changes:
         publisher: The Register
         kind: press
         published: 2026-07-01
-        archive: pending
+        archive: https://web.archive.org/web/20261208144712/https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
         quote: >-
           This is an experiment we launched in March that was meant to prevent account abuse from
           unauthorized resellers and protect against distillation
@@ -249,7 +249,7 @@ changes:
         publisher: The Register
         kind: press
         published: 2026-07-01
-        archive: pending
+        archive: https://web.archive.org/web/20261208144712/https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
         quote: >-
           If the base URL has been overridden, the code goes on to check the system timezone and
           whether the hostname matches any entry in a list of known Chinese AI labs, other AI
@@ -258,7 +258,7 @@ changes:
         publisher: The Register
         kind: press
         published: 2026-07-01
-        archive: pending
+        archive: https://web.archive.org/web/20261208144712/https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
         quote: >-
           Asked whether Anthropic disclosed its covert usage tracking mechanism in any of its terms
           of service documents, a company spokesperson pointed to Shihipar's remarks, which did not
@@ -267,7 +267,7 @@ changes:
         publisher: Malwarebytes
         kind: press
         published: 2026-07-07
-        archive: pending
+        archive: https://web.archive.org/web/20261105141913/https://www.malwarebytes.com/blog/news/2026/07/claude-codes-hidden-tracker-was-an-experiment-says-anthropic
         quote: >-
           the encoded signal triggered if the local time zone was set to Asia/Shanghai or
           Asia/Urumqi
