@@ -476,6 +476,11 @@
   url: https://scripps.com
   wikipedia: https://en.wikipedia.org/wiki/E._W._Scripps_Company
 
+- id: dazn
+  name: DAZN Group
+  url: https://dazngroup.com
+  wikipedia: https://en.wikipedia.org/wiki/DAZN_Group
+
 - id: dashlane
   name: Dashlane
   url: https://www.dashlane.com
