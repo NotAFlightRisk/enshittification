@@ -548,6 +548,11 @@
   url: https://www.verizon.com
   wikipedia: https://en.wikipedia.org/wiki/Verizon
 
+- id: vodafone
+  name: Vodafone
+  url: https://www.vodafone.com
+  wikipedia: https://en.wikipedia.org/wiki/Vodafone
+
 - id: att
   name: AT&T
   url: https://www.att.com
