@@ -8,6 +8,11 @@
   url: https://newsroom.spotify.com
   wikipedia: https://en.wikipedia.org/wiki/Spotify
 
+- id: canonical
+  name: Canonical
+  url: https://canonical.com
+  wikipedia: https://en.wikipedia.org/wiki/Canonical_(company)
+
 - id: strava
   name: Strava
   url: https://www.strava.com

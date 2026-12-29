@@ -1,0 +1,89 @@
+service: ubuntu
+name: Ubuntu
+company: canonical
+url: https://ubuntu.com
+wikipedia: https://en.wikipedia.org/wiki/Ubuntu
+
+changes:
+  - id: amazon-search-results
+    date: 2012-10
+    date_kind: effective
+    category: ads
+    title: Ubuntu shows Amazon products when people search their own computer
+    question: When did Ubuntu add Amazon search results?
+    what_changed: >-
+      Ubuntu 12.10 came out in October 2012 with Amazon products in the results of the Dash, the
+      search box for people's own apps and files. What they typed was sent to Ubuntu's server along
+      with their IP address, and it was on unless they turned it off.
+    user_impact: >-
+      Someone who was looking for a file on their computer got links to Amazon products too. The EFF
+      said that anybody on the same Wi-Fi could get a good idea of what they were searching for from
+      the product pictures.
+    company_said: >-
+      Ubuntu's founder, Mark Shuttleworth, said that these were results and not ads, and that Amazon
+      wasn't told what people searched for.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2016-04
+      what: >-
+        Ubuntu 16.04 turned online search in the Dash off by default when it came out in April 2016.
+      sources:
+        - url: https://wiki.ubuntu.com/XenialXerus/ReleaseNotes
+          publisher: Ubuntu Wiki
+          kind: primary
+          published: 2016-04-22
+          archive: https://web.archive.org/web/20160422042026/https://wiki.ubuntu.com/XenialXerus/ReleaseNotes
+          quote: Online searches in the dash are now disabled by default
+        - url: https://www.omgubuntu.co.uk/2016/01/ubuntu-online-search-feature-disabled-16-04
+          publisher: OMG! Ubuntu!
+          kind: press
+          published: 2016-01-08
+          archive: https://web.archive.org/web/20160328144311/http://www.omgubuntu.co.uk/2016/01/ubuntu-online-search-feature-disabled-16-04
+          quote: >-
+            Unity’s controversial online search feature is being disabled by default in Ubuntu 16.04
+            LTS, due for release in April.
+    sources:
+      - url: https://www.markshuttleworth.com/archives/1182
+        publisher: Mark Shuttleworth
+        kind: primary
+        published: 2012-09-23
+        archive: https://web.archive.org/web/20121006143728/http://www.markshuttleworth.com/archives/1182
+        quote: >-
+          The Home lens will show you local things like apps and music, as it always has, as well as
+          results from Amazon. Note – these are not ads, they are results to your search.
+      - url: https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        publisher: EFF
+        kind: press
+        published: 2012-10-29
+        archive: https://web.archive.org/web/20121101095638/https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        quote: >-
+          when you search for something, you not only see local files but also Amazon-affiliated
+          advertisements for products
+      - url: https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        publisher: EFF
+        kind: press
+        published: 2012-10-29
+        archive: https://web.archive.org/web/20121101095638/https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        quote: >-
+          your computer makes a secure HTTPS connection to productsearch.ubuntu.com, sending along
+          your search query and your IP address
+      - url: https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        publisher: EFF
+        kind: press
+        published: 2012-10-29
+        archive: https://web.archive.org/web/20121101095638/https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        quote: >-
+          a passive eavesdropper, such as someone sharing a wireless network with you, will be able
+          to get a good idea of what you're searching for on your own computer based on Amazon
+          product images
+      - url: https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        publisher: EFF
+        kind: press
+        published: 2012-10-29
+        archive: https://web.archive.org/web/20121101095638/https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-data-leaks
+        quote: We are not telling Amazon what you are searching for.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
