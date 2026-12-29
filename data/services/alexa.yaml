@@ -162,6 +162,9 @@ changes:
           recordings associated with your account, but your text transcripts of those recordings
           and any typed requests will be retained for 30 days after your last interaction with
           Alexa in a given chat
+    corrections:
+      - date: 2026-12-29
+        what: Added that Amazon keeps the text transcripts for 30 days.
     added: 2026-11-21
     updated: 2026-12-29
     sources_checked: 2026-11-21
