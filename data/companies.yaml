@@ -567,3 +567,8 @@
   name: eBay
   url: https://www.ebay.com
   wikipedia: https://en.wikipedia.org/wiki/EBay
+
+- id: yelp
+  name: Yelp
+  url: https://www.yelp.com
+  wikipedia: https://en.wikipedia.org/wiki/Yelp
