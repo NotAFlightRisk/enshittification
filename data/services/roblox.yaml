@@ -1,0 +1,103 @@
+service: roblox
+name: Roblox
+company: roblox
+url: https://www.roblox.com
+wikipedia: https://en.wikipedia.org/wiki/Roblox
+
+changes:
+  - id: tickets-removed
+    date: 2016-03-15
+    date_kind: announced
+    effective: 2016-04
+    category: removed-feature
+    title: Roblox gets rid of Tickets, the currency you got for free
+    question: When did Roblox remove Tix?
+    what_changed: >-
+      Roblox said on 15 March 2016 that Tickets, or Tix, would go in 30 days. Players got them for
+      logging in each day, and developers got them when people visited their games. Anything that was
+      only sold for Tickets went over to Robux, at a rate of 17 to 1. People had the 30 days to spend
+      the ones they had, or trade them for Robux.
+    before: Free Tickets for logging in, to spend in the catalog or trade for Robux
+    after: No Tickets, and catalog prices in Robux
+    user_impact: >-
+      Players who didn't buy Robux lost the free currency they'd been getting every day, and any
+      Tickets they hadn't spent stopped working.
+    company_said: >-
+      Roblox said that Tickets confused new users and encouraged people to make extra accounts, and
+      that the reason "is not to make more money". It also said there'd be more free items.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.roblox.com/2016/03/saying-goodbye-to-tickets/
+        publisher: Roblox Blog
+        kind: primary
+        published: 2016-03-15
+        archive: https://web.archive.org/web/20160414235100/http://blog.roblox.com/2016/03/saying-goodbye-to-tickets/
+        quote: >-
+          In the next 30 days, ROBLOX will discontinue Tickets.
+      - url: https://blog.roblox.com/2016/03/saying-goodbye-to-tickets/
+        publisher: Roblox Blog
+        kind: primary
+        published: 2016-03-15
+        archive: https://web.archive.org/web/20160414235100/http://blog.roblox.com/2016/03/saying-goodbye-to-tickets/
+        quote: >-
+          Items with a Ticket price will have their price converted to ROBUX at a rate of 17:1
+      - url: https://progameguides.com/roblox/when-was-tix-discontinued-from-roblox-roblox-tix-removal-explained/
+        publisher: Pro Game Guides
+        kind: press
+        published: 2024-03-18
+        archive: https://web.archive.org/web/20250113013041/https://progameguides.com/roblox/when-was-tix-discontinued-from-roblox-roblox-tix-removal-explained/
+        quote: >-
+          In 2016, Tickets were permanently discontinued on Roblox
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: pre-roll-ads
+    date: 2026-12-15
+    date_kind: effective
+    category: ads
+    title: Roblox starts playing video ads while free games load
+    question: Why does Roblox have ads before games now?
+    what_changed: >-
+      On 15 December 2026, Roblox started showing some people on phones a video ad while a free game
+      loads, which they can skip after 5 seconds. Roblox called it a test, and it's a small percentage
+      of mobile players so far. Every free game is included, and the people who make them can't turn
+      the ads off.
+    before: Ads inside games, if the developer chose to have them
+    after: A video ad before free games too, for some mobile players
+    user_impact: >-
+      Players who get one can't skip it for 5 seconds, though the game carries on loading behind it.
+      Roblox Plus subscribers don't get them, and nor do games that you pay to get into.
+    company_said: >-
+      Roblox told developers that the ads are "a simple, automatic way to earn from players without
+      any extra setup". They get 70% of the money.
+    severity: 1
+    status: test
+    sources:
+      - url: https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/
+        publisher: GamesBeat
+        kind: press
+        published: 2026-12-14
+        archive: https://web.archive.org/web/20261217035155/https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/
+        quote: >-
+          A Roblox representative described the platform’s initial rollout of pre-roll ads as a test.
+      - url: https://www.dexerto.com/roblox/roblox-wont-let-developers-opt-out-of-new-ads-that-could-get-their-games-taken-down-3436864/
+        publisher: Dexerto
+        kind: press
+        published: 2026-12-15
+        archive: https://web.archive.org/web/20261218143655/https://www.dexerto.com/roblox/roblox-wont-let-developers-opt-out-of-new-ads-that-could-get-their-games-taken-down-3436864/
+        quote: >-
+          Every free-to-play game is included, and only Paid Access games and Roblox Plus subscribers avoid the ads.
+      - url: https://www.techspot.com/news/114966-roblox-now-show-pre-roll-video-ads-while.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-12-15
+        archive: https://web.archive.org/web/20261222072311/https://www.techspot.com/news/114966-roblox-now-show-pre-roll-video-ads-while.html
+        quote: >-
+          Players can skip them after five seconds, and the third-party developers who make the games will get 70% of the revenue.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
