@@ -23,6 +23,11 @@
   url: https://www.roku.com
   wikipedia: https://en.wikipedia.org/wiki/Roku,_Inc.
 
+- id: lenovo
+  name: Lenovo
+  url: https://www.lenovo.com
+  wikipedia: https://en.wikipedia.org/wiki/Lenovo
+
 - id: netflix
   name: Netflix
   url: https://about.netflix.com

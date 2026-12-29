@@ -1,0 +1,100 @@
+service: lenovo-laptops
+name: Lenovo laptops
+company: lenovo
+url: https://www.lenovo.com/us/en/laptops/
+wikipedia: https://en.wikipedia.org/wiki/Superfish
+
+changes:
+  - id: superfish-adware
+    date: 2014-09
+    date_kind: effective
+    category: ads
+    title: Lenovo preinstalls Superfish adware on some of its laptops
+    question: When did Lenovo put Superfish on its laptops?
+    what_changed: >-
+      Lenovo shipped some consumer laptops with adware called Superfish already on them, from
+      September 2014 to February 2015. It put ads into the web pages people visited, and it got into
+      encrypted ones by adding its own security certificate to Windows. That certificate wasn't
+      unique to each laptop and its key was easy to get hold of, so attackers could use it to fake a
+      secure site.
+    user_impact: >-
+      People who bought one of the laptops had their web traffic read to show them ads. Sites like
+      banks and email could be faked without the browser giving a warning, and uninstalling
+      Superfish didn't remove the certificate.
+    company_said: >-
+      Lenovo said the goal was to improve the shopping experience, and it apologised for causing any
+      concern.
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2015-01
+      what: >-
+        Lenovo stopped putting Superfish on new laptops in January 2015, and the servers it relied
+        on were switched off the same month. After security researchers wrote about it in February,
+        Lenovo put out a tool that removes the software and its certificate.
+      sources:
+        - url: https://news.lenovo.com/article_display.cfm?article_id=1929
+          publisher: Lenovo Newsroom
+          kind: primary
+          published: 2015-02-19
+          archive: https://web.archive.org/web/20150225012940/http://news.lenovo.com/article_display.cfm?article_id=1929
+          quote: >-
+            We stopped the preloads beginning in January. We shut down the server connections that
+            enable the software (also in January), and we are providing online resources to help
+            users remove this software.
+        - url: https://www.us-cert.gov/ncas/alerts/TA15-051A
+          publisher: US-CERT
+          kind: press
+          published: 2015-02-24
+          archive: https://web.archive.org/web/20150310030007/https://www.us-cert.gov/ncas/alerts/TA15-051A
+          quote: >-
+            Lenovo has provided a tool to uninstall Superfish and remove all associated
+            certificates.
+    sources:
+      - url: https://support.lenovo.com/us/en/product_security/superfish
+        publisher: Lenovo Support
+        kind: primary
+        published: 2015-02-27
+        archive: https://web.archive.org/web/20150227092110/http://support.lenovo.com/us/en/product_security/superfish
+        quote: >-
+          SuperFish was previously included on some consumer notebook products shipped between
+          September 2014 and February 2015
+      - url: https://www.us-cert.gov/ncas/alerts/TA15-051A
+        publisher: US-CERT
+        kind: press
+        published: 2015-02-24
+        archive: https://web.archive.org/web/20150310030007/https://www.us-cert.gov/ncas/alerts/TA15-051A
+        quote: This software intercepts users’ web traffic to provide targeted advertisements.
+      - url: https://www.us-cert.gov/ncas/alerts/TA15-051A
+        publisher: US-CERT
+        kind: press
+        published: 2015-02-24
+        archive: https://web.archive.org/web/20150310030007/https://www.us-cert.gov/ncas/alerts/TA15-051A
+        quote: >-
+          Superfish adware installed on some Lenovo PCs install a non-unique trusted root
+          certification authority (CA) certificate, allowing an attacker to spoof HTTPS traffic.
+      - url: https://www.us-cert.gov/ncas/alerts/TA15-051A
+        publisher: US-CERT
+        kind: press
+        published: 2015-02-24
+        archive: https://web.archive.org/web/20150310030007/https://www.us-cert.gov/ncas/alerts/TA15-051A
+        quote: >-
+          This means websites, such as banking and email, can be spoofed without a warning from the
+          browser.
+      - url: https://www.us-cert.gov/ncas/alerts/TA15-051A
+        publisher: US-CERT
+        kind: press
+        published: 2015-02-24
+        archive: https://web.archive.org/web/20150310030007/https://www.us-cert.gov/ncas/alerts/TA15-051A
+        quote: Simply uninstalling the software does not remove the certificate.
+      - url: https://news.lenovo.com/article_display.cfm?article_id=1929
+        publisher: Lenovo Newsroom
+        kind: primary
+        published: 2015-02-19
+        archive: https://web.archive.org/web/20150225012940/http://news.lenovo.com/article_display.cfm?article_id=1929
+        quote: >-
+          The goal was to improve the shopping experience using their visual discovery techniques.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
