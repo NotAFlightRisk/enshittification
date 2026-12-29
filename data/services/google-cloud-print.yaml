@@ -1,0 +1,65 @@
+service: google-cloud-print
+name: Google Cloud Print
+company: google
+url: https://support.google.com/chrome/a/answer/9633006
+wikipedia: https://en.wikipedia.org/wiki/Google_Cloud_Print
+
+changes:
+  - id: shutdown
+    date: 2020-12-31
+    date_kind: effective
+    category: removed-feature
+    title: Google shuts down Cloud Print
+    question: When did Google Cloud Print shut down?
+    what_changed: >-
+      Google shut down Cloud Print on 31 December 2020, and it stopped working on every kind of
+      device. It had let people print from a phone, Chrome or a Chromebook to their own printer,
+      even when they were somewhere else. Google announced it in November 2019, and told people to
+      find another way to print.
+    user_impact: >-
+      People who printed through it had to set up something else, even if they'd bought a printer
+      that was made to connect to it directly.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.google.com/chrome/a/answer/9633006
+        publisher: Google Chrome Enterprise Help
+        kind: primary
+        published: 2022-03-02
+        archive: https://web.archive.org/web/20220302132347/https://support.google.com/chrome/a/answer/9633006
+        quote: >-
+          Google Cloud Print was deprecated in January of 2021 and is no longer supported. Devices
+          across all operating systems will not be able to print using Google Cloud Print.
+      - url: https://support.google.com/chrome/a/answer/9633006
+        publisher: Google Chrome Enterprise Help
+        kind: primary
+        published: 2021-01-05
+        archive: https://web.archive.org/web/20210105141948/https://support.google.com/chrome/a/answer/9633006
+        quote: >-
+          We recommend that you find an alternative print solution and migrate your print services.
+      - url: https://arstechnica.com/gadgets/2019/11/google-is-killing-google-cloud-print/
+        publisher: Ars Technica
+        kind: press
+        published: 2019-11-22
+        archive: https://web.archive.org/web/20191123135730/https://arstechnica.com/gadgets/2019/11/google-is-killing-google-cloud-print/
+        quote: Cloud Print will die December 31, 2020, at which point it will no longer be supported
+      - url: https://arstechnica.com/gadgets/2019/11/google-is-killing-google-cloud-print/
+        publisher: Ars Technica
+        kind: press
+        published: 2019-11-22
+        archive: https://web.archive.org/web/20191123135730/https://arstechnica.com/gadgets/2019/11/google-is-killing-google-cloud-print/
+        quote: >-
+          You could print from Chrome and Chrome OS, or print from a phone, or even print remotely
+          over the Internet.
+      - url: https://arstechnica.com/gadgets/2019/11/google-is-killing-google-cloud-print/
+        publisher: Ars Technica
+        kind: press
+        published: 2019-11-22
+        archive: https://web.archive.org/web/20191123135730/https://arstechnica.com/gadgets/2019/11/google-is-killing-google-cloud-print/
+        quote: >-
+          Google has a list of hundreds of cloud-ready printer models that connect directly to
+          Google's service, no intermediate computer needed.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
