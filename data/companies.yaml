@@ -498,6 +498,10 @@
   name: PlanetScale
   url: https://planetscale.com
 
+- id: instabridge
+  name: Instabridge
+  url: https://instabridge.com
+
 - id: replit
   name: Replit
   url: https://replit.com
