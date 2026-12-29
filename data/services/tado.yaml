@@ -1,0 +1,92 @@
+service: tado
+name: tado°
+company: tado
+url: https://www.tado.com
+wikipedia: https://de.wikipedia.org/wiki/Tado_(Unternehmen)
+
+changes:
+  - id: api-daily-limit
+    date: 2025-09-13
+    date_kind: reported
+    category: api-restriction
+    title: tado° limits its API to 100 requests a day without a subscription
+    question: Why does tado limit API requests?
+    what_changed: >-
+      tado° said in September 2025 that it would limit its REST API to 100 requests a day without a
+      paid subscription. It phased that in over 6 months. People with Auto-Assist or AI Assist get
+      20,000. There was no limit before, and it's what Home Assistant and people's own scripts use
+      to talk to tado° thermostats.
+    before: No daily limit
+    after: 100 requests a day, or 20,000 with a subscription
+    user_impact: >-
+      People who run their tado° heating from Home Assistant or a script have to check it less
+      often, use the thermostat's local HomeKit or Matter connection, or pay. The local connections
+      don't cover everything, like hot water control.
+    company_said: >-
+      tado° said that the API was never officially supported for third parties, and that a small
+      fraction of very frequent users caused a disproportionately high share of its server costs.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        publisher: tado° Help Center
+        kind: primary
+        published: 2026-01-27
+        archive: https://web.archive.org/web/20260615073939/https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        quote: >-
+          we have implemented the following limits: 100 requests/day
+      - url: https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        publisher: tado° Help Center
+        kind: primary
+        published: 2026-01-27
+        archive: https://web.archive.org/web/20260615073939/https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        quote: >-
+          For Auto-Assist and AI Assist subscribers: 20.000 requests/day
+      - url: https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        publisher: tado° Help Center
+        kind: primary
+        published: 2026-01-27
+        archive: https://web.archive.org/web/20260615073939/https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        quote: >-
+          While never officially supported for third parties, we’ve historically left our REST API
+          open and unrestricted.
+      - url: https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        publisher: tado° Help Center
+        kind: primary
+        published: 2026-01-27
+        archive: https://web.archive.org/web/20260615073939/https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        quote: >-
+          we have experienced a small fraction of very frequent API users creating a
+          disproportionately high share of our server expenses
+      - url: https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        publisher: tado° Help Center
+        kind: primary
+        published: 2025-10-17
+        archive: https://web.archive.org/web/20251017070604/https://help.tado.com/en/articles/12165739-limitation-for-rest-api-usage
+        quote: >-
+          This should still support basic use cases that are not available via tado’s local APIs:
+          HomeKit for V3/V3+ devices or Matter for tado° X devices.
+      - url: https://winfuture.de/news,153583.html
+        publisher: WinFuture
+        kind: press
+        published: 2025-09-13
+        archive: https://web.archive.org/web/20250929143059/https://winfuture.de/news,153583.html
+        quote: Die Einführung der täglichen Nutzungslimits erfolgt schrittweise über sechs Monate
+      - url: https://winfuture.de/news,153583.html
+        publisher: WinFuture
+        kind: press
+        published: 2025-09-13
+        archive: https://web.archive.org/web/20250929143059/https://winfuture.de/news,153583.html
+        quote: >-
+          Für erweiterte Anwendungsfälle wie die Warmwassersteuerung, die über lokale APIs nicht
+          verfügbar sind, bleibt der Cloud-Zugriff weiterhin möglich.
+      - url: https://winfuture.de/news,153583.html
+        publisher: WinFuture
+        kind: press
+        published: 2025-09-13
+        archive: https://web.archive.org/web/20250929143059/https://winfuture.de/news,153583.html
+        quote: ohne Abo sind nur noch 100 Anfragen pro Tag
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

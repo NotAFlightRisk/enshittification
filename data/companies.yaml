@@ -591,6 +591,11 @@
   url: https://www.verizon.com
   wikipedia: https://en.wikipedia.org/wiki/Verizon
 
+- id: tado
+  name: tado°
+  url: https://www.tado.com
+  wikipedia: https://de.wikipedia.org/wiki/Tado_(Unternehmen)
+
 - id: vodafone
   name: Vodafone
   url: https://www.vodafone.com
