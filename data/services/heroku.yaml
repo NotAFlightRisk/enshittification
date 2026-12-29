@@ -17,6 +17,7 @@ changes:
       hobby-dev databases deleted unless their owners moved to a paid plan, such as Eco dynos at $5
       for 1,000 hours a month shared across all of an account's Eco dynos. Heroku also said it would delete
       accounts inactive for over a year, with their storage, from 26 October 2022.
+      It said Enterprise teams' free databases would be moved to Mini plans rather than deleted.
     before: Free dynos, Postgres and Redis
     after: Eco dynos at $5 for 1,000 hours a month
     user_impact: >-
@@ -107,7 +108,18 @@ changes:
         quote: >-
           After offering them for over a decade, Heroku today announced that it will eliminate all
           of its free services — pushing users to paid plans.
+      - url: https://help.heroku.com/RSBRUH58/removal-of-heroku-free-product-plans-faq
+        publisher: Heroku Help
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221161405/https://help.heroku.com/RSBRUH58/removal-of-heroku-free-product-plans-faq
+        quote: >-
+          For Enterprise users, hobby-dev databases that belong to an Enterprise Account or Team
+          will be converted to mini
+    corrections:
+      - date: 2026-12-29
+        what: Added that Heroku said Enterprise teams' free databases would move to Mini plans rather than be deleted.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-29
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-29
