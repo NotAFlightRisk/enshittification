@@ -1,0 +1,155 @@
+service: replit
+name: Replit
+company: replit
+url: https://replit.com
+wikipedia: https://en.wikipedia.org/wiki/Replit
+
+changes:
+  - id: free-hosting-ends
+    date: 2024-01-01
+    date_kind: effective
+    category: paywall
+    title: Replit stops hosting apps for free on repl.co
+    question: When did Replit stop free hosting?
+    what_changed: >-
+      Since 1 January 2024, apps on Replit's free repl.co addresses only load while someone has them
+      open in the editor. Keeping one online now takes a Deployment, and the free kind only covers
+      static sites. Replit announced it on 28 September 2023, and gave people 3 months to move.
+    before: Free hosting that went to sleep after an hour and woke up when somebody visited
+    after: Paid Deployments, or a static site with up to 10 GiB of free traffic
+    user_impact: >-
+      Any app with a server that people were running for free on repl.co had to move to a paid
+      Deployment, or it went offline whenever its editor was closed. Replit reckoned that'd cost
+      most people less than 20 cents a month.
+    company_said: >-
+      Replit said it was "unsatisfied with our legacy hosting product", and that all of the changes
+      were made with "your benefit in mind".
+    severity: 3
+    status: in-force
+    related: [heroku/free-plans-end, glitch/project-hosting-shutdown]
+    sources:
+      - url: https://blog.replit.com/hosting-changes
+        publisher: Replit Blog
+        kind: primary
+        published: 2023-09-28
+        archive: https://web.archive.org/web/20231201231809/https://blog.replit.com/hosting-changes
+        quote: >-
+          On January 1st, 2024, repl.co domains will transition to replit.dev and will only be accessible when someone is in the editor.
+      - url: https://docs.replit.com/updates/2024/01/04/changelog
+        publisher: Replit Docs
+        kind: primary
+        published: 2024-01-04
+        archive: https://web.archive.org/web/20241230145056/https://docs.replit.com/updates/2024/01/04/changelog
+        quote: >-
+          The hosting changes announced in September have now been implemented. Always On has been deprecated in favor of Deployments.
+      - url: https://docs.replit.com/hosting/deploying-http-servers
+        publisher: Replit Docs
+        kind: primary
+        published: 2023-03-29
+        archive: https://web.archive.org/web/20230329201255/https://docs.replit.com/hosting/deploying-http-servers
+        quote: >-
+          The server will stay awake and active until an hour after its last request, after which it will enter a sleeping stage. A sleeping repl will wake as soon as it receives another request
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: effort-based-pricing
+    date: 2025-07-02
+    date_kind: effective
+    category: price-rise
+    title: Replit Agent swaps its price per checkpoint for one that varies
+    question: How does Replit Agent's effort-based pricing work?
+    what_changed: >-
+      On 2 July 2025, Replit started moving existing customers to effort-based pricing for its Agent.
+      It used to charge $0.25 for each checkpoint, and now the price goes by how much work the Agent
+      did. New users had it from 18 June. Replit gave $10 in credits to members who'd used it,
+      and said that the move hadn't met its own standards.
+    before: $0.25 for each checkpoint
+    after: Less than $0.25 for small jobs, and more for bigger ones
+    user_impact: >-
+      Small jobs got cheaper, but there was no longer a set price to go by for the big ones. Some
+      people told The Register their bills shot up when Agent 3 came out that September.
+    company_said: >-
+      Replit said the new pricing would "better reflect the effort" that goes into each request, and
+      that people would pay less for simple ones.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://replit.com/blog/effort-based-pricing
+        publisher: Replit Blog
+        kind: primary
+        published: 2025-06-18
+        archive: https://web.archive.org/web/20260521194135/https://replit.com/blog/effort-based-pricing
+        quote: >-
+          Previously, the Agent charged $0.25 per checkpoint.
+      - url: https://replit.com/blog/effort-based-pricing-recap
+        publisher: Replit Blog
+        kind: primary
+        published: 2025-07-12
+        archive: https://web.archive.org/web/20260521204736/https://replit.com/blog/effort-based-pricing-recap
+        quote: >-
+          After monitoring usage for two weeks, we began rolling this feature out to the remaining users last week on July 2nd.
+      - url: https://www.theregister.com/2025/09/18/replit_agent3_pricing/
+        publisher: The Register
+        kind: press
+        published: 2025-09-18
+        archive: https://web.archive.org/web/20250926200219/https://www.theregister.com/2025/09/18/replit_agent3_pricing/
+        quote: >-
+          But the costs didn't really seem to hit users until Agent 3.
+      - url: https://docs.replit.com/billing/ai-billing
+        publisher: Replit Docs
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216115641/https://docs.replit.com/billing/ai-billing
+        quote: >-
+          Paid modes and confirmed paid work use effort-based pricing based on request complexity.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: free-plan-closes
+    date: 2026-11
+    date_kind: effective
+    category: paywall
+    title: Replit closes its free plan to new users
+    question: Does Replit still have a free plan?
+    what_changed: >-
+      In November 2026, Replit stopped letting new users onto its free Starter plan. Those who are
+      eligible can get a 3-day trial of Core instead, and Core is $20 a month. People who were
+      already on Starter still have it.
+    before: A free plan to start building on
+    after: A 3-day trial for some, and plans from $20 a month
+    user_impact: >-
+      Anyone who's new to Replit, like a student learning to code, gets a few days to try it at
+      most, and then it's a paid plan.
+    severity: 2
+    status: in-force
+    related: [glitch/private-projects-paid, heroku/free-plans-end]
+    sources:
+      - url: https://docs.replit.com/billing/plans/starter-plan
+        publisher: Replit Docs
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202192402/https://docs.replit.com/billing/plans/starter-plan
+        quote: >-
+          the Starter plan is no longer available to new builders. If you’re eligible, you can try Replit with a 3-day free trial of Replit Core after signup.
+      - url: https://docs.replit.com/billing/plans/starter-plan
+        publisher: Replit Docs
+        kind: primary
+        published: 2026-09-15
+        archive: https://web.archive.org/web/20260915024618/https://docs.replit.com/billing/plans/starter-plan
+        quote: >-
+          The Starter plan gives you everything you need to start building on Replit.
+      - url: https://replit.com/pricing
+        publisher: Replit
+        kind: pricing-page
+        published: 2026-12-15
+        archive: https://web.archive.org/web/20261215230429/https://replit.com/pricing
+        quote: >-
+          Core $20 $18 / month, billed annually For personal projects and simple apps.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
