@@ -528,6 +528,11 @@
   url: https://www.att.com
   wikipedia: https://en.wikipedia.org/wiki/AT%26T
 
+- id: comcast
+  name: Comcast
+  url: https://corporate.comcast.com
+  wikipedia: https://en.wikipedia.org/wiki/Comcast
+
 - id: shopify
   name: Shopify
   url: https://www.shopify.com

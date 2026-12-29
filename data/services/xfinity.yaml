@@ -1,0 +1,160 @@
+service: xfinity
+name: Xfinity
+company: comcast
+url: https://www.xfinity.com
+wikipedia: https://en.wikipedia.org/wiki/Xfinity
+
+changes:
+  - id: broadcast-tv-fee
+    date: 2014-01-01
+    date_kind: effective
+    category: price-rise
+    title: Comcast adds a $1.50 Broadcast TV fee, now up to $42 on older cable packages
+    question: When did Comcast start charging a Broadcast TV fee?
+    what_changed: >-
+      Comcast started adding a $1.50 a month Broadcast TV fee to cable bills on 1 January 2014, in
+      some areas first and the rest later that year. It wasn't in the prices it advertised. It was $5
+      in 2016 and as much as $27 in 2022, and people on older packages can now pay $42. Newer
+      packages include it in their price.
+    before: Part of the cost of local channels was in the basic price
+    after: $1.50 a month on top, and up to $42 now on older packages
+    user_impact: >-
+      Cable TV customers paid it on top of their package, and it could go up in the middle of a
+      contract or a promotional price.
+    company_said: >-
+      Comcast said that the cost of carrying broadcast channels had gone up a lot, and that it wanted
+      a separate charge "so they are clear to the customer".
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.nexttv.com/news/comcast-introduce-150-broadcast-tv-fee-356875
+        publisher: Multichannel News
+        kind: press
+        published: 2013-11-22
+        archive: https://web.archive.org/web/20200909181049/https://www.nexttv.com/news/comcast-introduce-150-broadcast-tv-fee-356875
+        quote: >-
+          separating out a $1.50 per month “Broadcast TV Fee” on customer bills, beginning in some markets on Jan. 1.
+      - url: https://www.nexttv.com/news/comcast-introduce-150-broadcast-tv-fee-356875
+        publisher: Multichannel News
+        kind: press
+        published: 2013-11-22
+        archive: https://web.archive.org/web/20200909181049/https://www.nexttv.com/news/comcast-introduce-150-broadcast-tv-fee-356875
+        quote: >-
+          we want to address these increases through a separate itemized charge so they are clear to the customer.
+      - url: https://arstechnica.com/information-technology/2016/12/comcast-raises-controversial-broadcast-tv-and-sports-fees-48-per-year/
+        publisher: Ars Technica
+        kind: press
+        published: 2016-12-12
+        archive: https://web.archive.org/web/20161221004246/http://arstechnica.com/information-technology/2016/12/comcast-raises-controversial-broadcast-tv-and-sports-fees-48-per-year/
+        quote: >-
+          The Broadcast TV fee is moving from $5 a month to $7 a month
+      - url: https://www.phillymag.com/business/2019/01/07/comcast-bill-increased-fees/
+        publisher: Philadelphia Magazine
+        kind: press
+        published: 2019-01-07
+        archive: https://web.archive.org/web/20200622085442/https://www.phillymag.com/business/2019/01/07/comcast-bill-increased-fees/
+        quote: >-
+          Customers under contract and those paying promotional rates are all subject to the fee increases.
+      - url: https://arstechnica.com/tech-policy/2022/11/comcasts-sneaky-broadcast-tv-fee-hits-27-making-a-mockery-of-advertised-rates/
+        publisher: Ars Technica
+        kind: press
+        published: 2022-11-28
+        archive: https://web.archive.org/web/20221204011502/https://arstechnica.com/tech-policy/2022/11/comcasts-sneaky-broadcast-tv-fee-hits-27-making-a-mockery-of-advertised-rates/
+        quote: >-
+          The Comcast "Broadcast TV" fee that isn't included in the company's advertised prices is rising again, tacking as much as $27 onto the monthly bills of cable TV users.
+      - url: https://cordcuttersnews.com/comcast-raises-xfinity-prices-including-broadcast-tv-fees-of-over-42-a-month-for-local-abc-cbs-fox-and-nbc-in-some-areas/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2026-11-24
+        archive: https://web.archive.org/web/20261203100914/https://cordcuttersnews.com/comcast-raises-xfinity-prices-including-broadcast-tv-fees-of-over-42-a-month-for-local-abc-cbs-fox-and-nbc-in-some-areas/
+        quote: >-
+          Legacy TV customers can be paying as much as $42 a month for broadcast TV fees for ABC, CBS, FOX, and NBC on their bills
+      - url: https://cordcuttersnews.com/comcast-raises-xfinity-prices-including-broadcast-tv-fees-of-over-42-a-month-for-local-abc-cbs-fox-and-nbc-in-some-areas/
+        publisher: Cord Cutters News
+        kind: press
+        published: 2026-11-24
+        archive: https://web.archive.org/web/20261203100914/https://cordcuttersnews.com/comcast-raises-xfinity-prices-including-broadcast-tv-fees-of-over-42-a-month-for-local-abc-cbs-fox-and-nbc-in-some-areas/
+        quote: >-
+          The new Xfinity packages include all the fees in a single package.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: data-cap-2016
+    date: 2016-11-01
+    date_kind: effective
+    category: paywall
+    title: Comcast's 1TB data cap starts in 18 more areas, with a charge for going over
+    question: When did Xfinity start its data cap?
+    what_changed: >-
+      Comcast brought its 1TB monthly data cap to 18 more US markets on 1 November 2016, including
+      California, Florida and Michigan. Going over it cost $10 for each 50GB, up to $200 a month, or
+      $50 a month bought unlimited data. New plans have had no cap since June 2025, but older ones
+      still have one, now 1.2TB.
+    before: Comcast had dropped its 250GB cap in 2012
+    after: 1TB a month, then $10 for each 50GB
+    user_impact: >-
+      People who went over 1TB more than 2 times in 12 months had to pay for it. Comcast said that
+      under 1% of its customers used that much, and by 2020 that about 5% were going over 1.2TB.
+    company_said: >-
+      Comcast said its data plan was "based on a principle of fairness", so people who use more pay
+      more.
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://dataplan.xfinity.com/faq/
+        publisher: Xfinity
+        kind: primary
+        published: 2016-11-09
+        archive: https://web.archive.org/web/20161109080440/https://dataplan.xfinity.com/faq/
+        quote: >-
+          If you choose to use more than 1 TB in a month, we will automatically add blocks of 50 GB to your account for an additional fee of $10 each. Your charges, however, will not exceed $200 each month, no matter how much you use.
+      - url: https://dataplan.xfinity.com/faq/
+        publisher: Xfinity
+        kind: primary
+        published: 2016-11-09
+        archive: https://web.archive.org/web/20161109080440/https://dataplan.xfinity.com/faq/
+        quote: >-
+          This data plan is based on a principle of fairness. Those who use more Internet data, pay more.
+      - url: https://www.engadget.com/2016/10/06/comcasts-1tb-data-caps-start-to-roll-out-nationwide/
+        publisher: Engadget
+        kind: press
+        published: 2016-10-06
+        archive: https://web.archive.org/web/20161019135305/https://www.engadget.com/2016/10/06/comcasts-1tb-data-caps-start-to-roll-out-nationwide/
+        quote: >-
+          will roll out to 18 new markets (including California, Michigan, Florida and others listed on its FAQ ) beginning November 1st.
+      - url: https://techcrunch.com/2012/05/17/comcast-kills-its-250gb-data-cap-is-testing-more-flexible-data-plans/
+        publisher: TechCrunch
+        kind: press
+        published: 2012-05-17
+        archive: https://web.archive.org/web/20120605051142/http://techcrunch.com/2012/05/17/comcast-kills-its-250gb-data-cap-is-testing-more-flexible-data-plans
+        quote: >-
+          the 250 GB threshold will disappear completely, and customers will no longer be cut off if they hit the old cap.
+      - url: https://corporate.comcast.com/stories/introducing-our-new-data-plans-more-data-lower-prices-better-packages
+        publisher: Comcast
+        kind: primary
+        published: 2020-07-01
+        archive: https://web.archive.org/web/20250712123528/https://corporate.comcast.com/stories/introducing-our-new-data-plans-more-data-lower-prices-better-packages
+        quote: >-
+          For the roughly five percent of our customers who use more than 1.2 TB in a month
+      - url: https://9to5mac.com/2025/06/26/xfinity-now-includes-unlimited-data-in-all-internet-plans-with-new-pricing/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-06-26
+        archive: https://web.archive.org/web/20250627135558/https://9to5mac.com/2025/06/26/xfinity-now-includes-unlimited-data-in-all-internet-plans-with-new-pricing/
+        quote: >-
+          If you’re a current Xfinity customer, you can keep your existing plan for the time being.
+      - url: https://www.xfinity.com/hub/internet/data-caps
+        publisher: Xfinity
+        kind: primary
+        published: 2026-12-15
+        archive: https://web.archive.org/web/20261215170533/https://www.xfinity.com/hub/internet/data-caps
+        quote: >-
+          If you are on an older, limited data plan, your account is subject to a 1.2 TB (Terabyte) monthly data limit.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
