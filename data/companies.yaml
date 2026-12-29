@@ -58,6 +58,11 @@
   url: https://www.moviepass.com
   wikipedia: https://en.wikipedia.org/wiki/MoviePass
 
+- id: match-group
+  name: Match Group
+  url: https://mtch.com
+  wikipedia: https://en.wikipedia.org/wiki/Match_Group
+
 - id: disney
   name: The Walt Disney Company
   url: https://thewaltdisneycompany.com
