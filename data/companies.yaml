@@ -508,6 +508,11 @@
   name: PlanetScale
   url: https://planetscale.com
 
+- id: jetbrains
+  name: JetBrains
+  url: https://www.jetbrains.com
+  wikipedia: https://en.wikipedia.org/wiki/JetBrains
+
 - id: instabridge
   name: Instabridge
   url: https://instabridge.com

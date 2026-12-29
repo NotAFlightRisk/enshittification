@@ -1,0 +1,185 @@
+service: jetbrains
+name: JetBrains IDEs
+company: jetbrains
+url: https://www.jetbrains.com/ides/
+wikipedia: https://en.wikipedia.org/wiki/JetBrains
+
+changes:
+  - id: subscription-switch
+    date: 2015-11-02
+    date_kind: effective
+    category: paywall
+    title: JetBrains moves its IDEs from one-off licences to subscriptions
+    question: When did JetBrains switch to subscriptions?
+    what_changed: >-
+      On 2 November 2015, JetBrains started selling its IDEs by monthly or yearly subscription, and
+      stopped selling licences that never ran out. It announced this on 3 September 2015, and after a
+      lot of complaints it added a fallback on 18 September. Anyone who pays for 12 months in a row
+      can keep using the version from the start of those 12 months.
+    before: A licence to keep, with a year of updates
+    after: A subscription, with an older version to keep if you pay for a year
+    user_impact: >-
+      New customers have to keep paying to stay on the latest version. If they stop, all they can
+      keep is a version that's a year old by then. Licences that were already bought stayed valid.
+    company_said: >-
+      JetBrains said that it had "failed to properly account for all considerable groups of our
+      customers", and apologised.
+    severity: 2
+    status: in-force
+    related: [1password/subscription-only]
+    sources:
+      - url: https://blog.jetbrains.com/blog/2015/09/03/introducing-jetbrains-toolbox/
+        publisher: JetBrains Blog
+        kind: primary
+        published: 2015-09-03
+        archive: https://web.archive.org/web/20160924194152/https://blog.jetbrains.com/blog/2015/09/03/introducing-jetbrains-toolbox/
+        quote: >-
+          This new distribution model will replace the perpetual licensing model that currently is in place.
+      - url: https://blog.jetbrains.com/blog/2015/09/18/final-update-on-the-jetbrains-toolbox-announcement/
+        publisher: JetBrains Blog
+        kind: primary
+        published: 2015-09-18
+        archive: https://web.archive.org/web/20161110105101/https://blog.jetbrains.com/blog/2015/09/18/final-update-on-the-jetbrains-toolbox-announcement/
+        quote: >-
+          We are moving forward with subscriptions with important adjustments. You will receive a perpetual fallback license once you pay for a year up front or 12 consecutive months.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: price-rise-2025
+    date: 2025-10-01
+    date_kind: effective
+    category: price-rise
+    title: IntelliJ IDEA Ultimate goes from €169 to €199 for the first year
+    what_changed: >-
+      On 1 October 2025, JetBrains raised the price of IntelliJ IDEA Ultimate from €169 to €199 plus
+      VAT for an individual's first year. Companies went from €599 to €719 a user, and from €779 to
+      €979 for the All Products Pack. Its other IDEs and .NET tools went up too.
+    before: €169 for an individual's first year
+    after: €199 for an individual's first year
+    user_impact: >-
+      Developers and companies had to pay more for new subscriptions and renewals, unless they'd
+      paid for up to 3 years up front at the old price.
+    company_said: >-
+      JetBrains said it was "facing rising costs due to inflation" and couldn't keep its prices as
+      they were.
+    severity: 1
+    status: in-force
+    related: [jetbrains/price-rise-2027]
+    sources:
+      - url: https://blog.jetbrains.com/blog/2025/07/31/increased-subscription-pricing-for-ides-net-tools-dotultimate-and-the-all-products-pack/
+        publisher: JetBrains Blog
+        kind: primary
+        published: 2025-07-31
+        archive: https://web.archive.org/web/20250904044240/https://blog.jetbrains.com/blog/2025/07/31/increased-subscription-pricing-for-ides-net-tools-dotultimate-and-the-all-products-pack/
+        quote: >-
+          The new prices will apply to our IDEs, .NET Tools, dotUltimate, and the All Products Pack and will come into effect on October 1, 2025
+      - url: https://www.heise.de/en/news/JetBrains-Price-jump-for-development-environments-from-October-1-10506695.html
+        publisher: heise online
+        kind: press
+        published: 2025-07-31
+        archive: https://web.archive.org/web/20250801083158/https://www.heise.de/en/news/JetBrains-Price-jump-for-development-environments-from-October-1-10506695.html
+        quote: >-
+          the cost of the IDE IntelliJ IDEA Ultimate for individual use will increase from 169 euros to 199 euros (plus VAT) for annual payments
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: code-sharing-default
+    date: 2025-12
+    date_kind: effective
+    category: tracking
+    title: JetBrains collects code data from non-commercial users unless they opt out
+    question: Does JetBrains train AI on my code?
+    what_changed: >-
+      Since version 2025.3.1, out in December 2025, JetBrains IDEs collect detailed data about
+      people's code if they're on a free non-commercial licence. It's on by default and can be
+      turned off in the settings. JetBrains uses it to train its own AI models. Paid licences,
+      trials and free community licences are only included if they opt in.
+    before: No detailed code data collected
+    after: Collected by default on free non-commercial licences
+    user_impact: >-
+      People who code on a free licence have to find the setting and turn it off if they don't want
+      their work used for training. Anything already collected can be kept for a year.
+    company_said: >-
+      JetBrains said most AI models are trained on public code that isn't like real work, and "without
+      such real-world data, our AI tools will fall short".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.jetbrains.com/blog/2025/09/30/detailed-data-sharing-for-better-ai/
+        publisher: JetBrains Blog
+        kind: primary
+        published: 2025-09-30
+        archive: https://web.archive.org/web/20251214202956/https://blog.jetbrains.com/blog/2025/09/30/detailed-data-sharing-for-better-ai/
+        quote: >-
+          Individuals using a free, non-commercial license – data sharing is enabled by default, but you can turn it off at any time in the settings
+      - url: https://blog.jetbrains.com/idea/2025/12/intellij-idea-2025-3-1/
+        publisher: IntelliJ IDEA Blog
+        kind: primary
+        published: 2025-12-18
+        archive: https://web.archive.org/web/20260121224032/https://blog.jetbrains.com/idea/2025/12/intellij-idea-2025-3-1/
+        quote: >-
+          IntelliJ IDEA 2025.3.1 is out with a number of useful fixes.
+      - url: https://www.jetbrains.com/legal/docs/terms/product_data_collection_faq/
+        publisher: JetBrains
+        kind: primary
+        published: 2025-12-16
+        archive: https://web.archive.org/web/20261228192858/https://www.jetbrains.com/legal/docs/terms/product_data_collection_faq/
+        quote: >-
+          This data is used exclusively to improve JetBrains tools and train our own models, like Mellum
+      - url: https://www.theregister.com/2025/10/01/jetbrains_wants_your_code_to_train_ai/
+        publisher: The Register
+        kind: press
+        published: 2025-10-01
+        archive: https://web.archive.org/web/20251016122023/https://www.theregister.com/2025/10/01/jetbrains_wants_your_code_to_train_ai/
+        quote: >-
+          In some cases, such as for non-commercial users, this data sharing will be enabled by default.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: price-rise-2027
+    date: 2026-11-30
+    date_kind: announced
+    effective: 2027-02-01
+    category: price-rise
+    title: JetBrains IDE prices are going up again in February 2027
+    what_changed: >-
+      JetBrains said on 30 November 2026 that its prices go up again on 1 February 2027, 16 months
+      after the last time. IntelliJ IDEA Ultimate goes from $199 to $219 for an individual's first
+      year and from $719 to $785 a user for companies. The All Products Pack goes from $299 to $325,
+      or from $979 to $1,069 for companies.
+    before: $199 for an individual's first year
+    after: $219 for an individual's first year
+    user_impact: >-
+      Developers and companies will pay roughly 8% to 11% more in US dollars. Anyone who renews
+      before then can keep the old price for up to 3 years.
+    company_said: >-
+      JetBrains said "our costs keep going up", and blamed inflation and what it pays for
+      infrastructure and services.
+    severity: 1
+    status: scheduled
+    related: [jetbrains/price-rise-2025]
+    sources:
+      - url: https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/
+        publisher: JetBrains Blog
+        kind: primary
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261130144258/https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/
+        quote: >-
+          If you choose to buy or renew an affected subscription before February 1, 2027, the current price will apply. Individual and commercial subscriptions can be renewed for up to three years.
+      - url: https://thenewstack.io/jetbrains-ide-subscription-price-hikes/
+        publisher: The New Stack
+        kind: press
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261202172913/https://thenewstack.io/jetbrains-ide-subscription-price-hikes/
+        quote: >-
+          an annual commercial subscription to IntelliJ IDEA Ultimate will rise from $719 to $785, an increase of 9.2%, while individual subscriptions will jump 10.1% from $199 to $219
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
