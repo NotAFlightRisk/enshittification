@@ -385,6 +385,11 @@
   url: https://www.cloudflare.com
   wikipedia: https://en.wikipedia.org/wiki/Cloudflare
 
+- id: fastly
+  name: Fastly
+  url: https://www.fastly.com
+  wikipedia: https://en.wikipedia.org/wiki/Fastly
+
 - id: whip-media
   name: Whip Media
   url: https://whipmedia.com
