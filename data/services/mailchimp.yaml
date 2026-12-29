@@ -1,0 +1,112 @@
+service: mailchimp
+name: Mailchimp
+company: intuit
+url: https://mailchimp.com
+wikipedia: https://en.wikipedia.org/wiki/Mailchimp
+
+changes:
+  - id: free-plan-250-contacts
+    date: 2026-01
+    date_kind: reported
+    category: paywall
+    title: Mailchimp halves its free plan again, to 250 contacts
+    question: How many contacts can you have on Mailchimp for free?
+    what_changed: >-
+      Mailchimp cut its free plan in January 2026 from 500 contacts to 250, and from 1,000 emails a
+      month to 500. You can't send more than 250 in a day.
+    before: 500 contacts and 1,000 emails a month
+    after: 250 contacts and 500 emails a month
+    user_impact: >-
+      People with more than 250 contacts can't send any emails until they pay or get their list down
+      to 250.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        publisher: Mailchimp
+        kind: primary
+        published: 2026-02-14
+        archive: https://web.archive.org/web/20260214064224/https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        quote: >-
+          The Free plan includes up to 250 contacts and 500 sends per month, with a daily send limit
+          of 250.
+      - url: https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        publisher: Mailchimp
+        kind: primary
+        published: 2025-11-13
+        archive: https://web.archive.org/web/20251113171404/https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        quote: >-
+          The Free plan includes up to 500 contacts and 1,000 sends per month, with a daily send
+          limit of 500.
+      - url: https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        publisher: Mailchimp
+        kind: primary
+        published: 2026-02-14
+        archive: https://web.archive.org/web/20260214064224/https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        quote: >-
+          If you exceed the 250 contact limit in your Free plan, a hold is placed on sending live
+          emails or test emails until you upgrade to a paid plan or reduce your contact
+      - url: https://emailoctopus.com/blog/mailchimp-pricing-update-2023-the-details-behind-it
+        publisher: EmailOctopus
+        kind: press
+        published: 2026-06-19
+        archive: https://web.archive.org/web/20260715170952/https://emailoctopus.com/blog/mailchimp-pricing-update-2023-the-details-behind-it
+        quote: >-
+          In January 2026, Mailchimp reduced the free plan's contact limit from 500 to just 250, and
+          cut the monthly send allowance from 1,000 to 500 emails.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: free-plan-500-contacts
+    date: 2023-03-10
+    date_kind: effective
+    category: paywall
+    title: Mailchimp cuts its free plan from 2,000 contacts to 500
+    what_changed: >-
+      Mailchimp cut its free plan to 500 contacts and 1,000 emails a month on 10 March 2023. It had
+      been 2,000 contacts and 10,000 emails for accounts made before 29 August 2022, and 500 and
+      2,500 for newer ones.
+    before: 2,000 contacts and 10,000 emails a month
+    after: 500 contacts and 1,000 emails a month
+    user_impact: >-
+      People with more than 500 contacts couldn't send any emails until they paid or got their list
+      down to 500.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        publisher: Mailchimp
+        kind: primary
+        published: 2022-11-02
+        archive: https://web.archive.org/web/20221102115654/https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        quote: >-
+          Accounts on a Free plan that were created before August 29, 2022 include up to 2,000
+          contacts and 10,000 sends per month
+      - url: https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        publisher: Mailchimp
+        kind: primary
+        published: 2022-11-02
+        archive: https://web.archive.org/web/20221102115654/https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        quote: The Free plan includes up to 500 contacts and 2,500 sends per month
+      - url: https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        publisher: Mailchimp
+        kind: primary
+        published: 2023-02-16
+        archive: https://web.archive.org/web/20230216052225/https://mailchimp.com/help/about-mailchimp-pricing-plans/
+        quote: >-
+          The Free plan includes up to 500 contacts and 1,000 sends per month, with a daily send
+          limit of 500.
+      - url: https://communityhub.sage.com/sage-global-solutions/sage-crm/f/announcements/196181/advisory-mailchimp-announces-changes-to-free-plan
+        publisher: Sage
+        kind: press
+        published: 2023-02-08
+        archive: https://web.archive.org/web/20240226020622/https://communityhub.sage.com/sage-global-solutions/sage-crm/f/announcements/196181/advisory-mailchimp-announces-changes-to-free-plan
+        quote: >-
+          On March 10, 2023, there will be new limits on the number of contacts a customer can have
+          in their account and how many emails they send each day and month.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
