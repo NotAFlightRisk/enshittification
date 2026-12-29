@@ -341,6 +341,11 @@
   url: https://discord.com/company
   wikipedia: https://en.wikipedia.org/wiki/Discord
 
+- id: roblox
+  name: Roblox Corporation
+  url: https://corp.roblox.com
+  wikipedia: https://en.wikipedia.org/wiki/Roblox_Corporation
+
 - id: zoom
   name: Zoom Communications
   url: https://www.zoom.com
