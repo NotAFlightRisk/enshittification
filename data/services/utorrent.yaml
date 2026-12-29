@@ -1,0 +1,170 @@
+service: utorrent
+name: uTorrent
+company: bittorrent
+url: https://www.utorrent.com
+wikipedia: https://en.wikipedia.org/wiki/%CE%9CTorrent
+
+changes:
+  - id: ads-in-free-app
+    date: 2012-08-10
+    date_kind: announced
+    category: ads
+    title: uTorrent gets ads in its free app
+    question: When did uTorrent get ads?
+    what_changed: >-
+      uTorrent's owner BitTorrent said in August 2012 that the free app would show ads, as sponsored
+      torrents at the top of people's download lists. It first said that they couldn't be turned
+      off, but added a way to opt out after complaints. They came in late that year, and most people
+      left them on. Since February 2016 BitTorrent has also sold a version without ads.
+    user_impact: >-
+      People using the free app got ads in it, after nearly 7 years with none inside the app itself.
+    company_said: >-
+      BitTorrent called it the next step towards a balance between keeping its lights on and giving
+      people a good experience.
+    severity: 2
+    status: in-force
+    related: [utorrent/epic-scale-miner]
+    sources:
+      - url: https://torrentfreak.com/utorrent-becomes-ad-supported-to-rake-in-millions-120810/
+        publisher: TorrentFreak
+        kind: press
+        published: 2012-08-11
+        archive: https://web.archive.org/web/20120816013718/http://torrentfreak.com/utorrent-becomes-ad-supported-to-rake-in-millions-120810/
+        quote: >-
+          After nearly seven years this is the first time that advertisers will be able to reach
+          millions of uTorrent users directly from within the client itself.
+      - url: https://torrentfreak.com/utorrent-becomes-ad-supported-to-rake-in-millions-120810/
+        publisher: TorrentFreak
+        kind: press
+        published: 2012-08-11
+        archive: https://web.archive.org/web/20120816013718/http://torrentfreak.com/utorrent-becomes-ad-supported-to-rake-in-millions-120810/
+        quote: >-
+          The sponsored torrents will appear in a highly visible spot on top of the list of
+          downloads and will be used to promote content from advertisers.
+      - url: https://torrentfreak.com/utorrent-becomes-ad-supported-to-rake-in-millions-120810/
+        publisher: TorrentFreak
+        kind: press
+        published: 2012-08-11
+        archive: https://web.archive.org/web/20120816013718/http://torrentfreak.com/utorrent-becomes-ad-supported-to-rake-in-millions-120810/
+        quote: >-
+          These new changes mark our next step towards finding that difficult balance between
+          keeping our lights on and providing a positive user experience
+      - url: https://torrentfreak.com/utorrent-makes-ads-optional-following-user-revolt-120815/
+        publisher: TorrentFreak
+        kind: press
+        published: 2012-08-15
+        archive: https://web.archive.org/web/20120817221334/http://torrentfreak.com/utorrent-makes-ads-optional-following-user-revolt-120815/
+        quote: we’ve decided to release the initial version with an opt-out mechanism
+      - url: https://torrentfreak.com/utorrent-serves-over-5-billion-ads-per-month-130521/
+        publisher: TorrentFreak
+        kind: press
+        published: 2013-05-21
+        archive: https://web.archive.org/web/20130608000818/http://torrentfreak.com/utorrent-serves-over-5-billion-ads-per-month-130521
+        quote: >-
+          billions of ad impressions have been served since the change was introduced late last year
+      - url: https://torrentfreak.com/utorrent-serves-over-5-billion-ads-per-month-130521/
+        publisher: TorrentFreak
+        kind: press
+        published: 2013-05-21
+        archive: https://web.archive.org/web/20130608000818/http://torrentfreak.com/utorrent-serves-over-5-billion-ads-per-month-130521
+        quote: the new stats show that not too many of them turned the feature off
+      - url: https://venturebeat.com/2016/02/12/bittorrent-launches-4-95-annual-subscription-to-remove-ads-from-utorrent/
+        publisher: VentureBeat
+        kind: press
+        published: 2016-02-12
+        archive: https://web.archive.org/web/20160216022321/http://venturebeat.com/2016/02/12/bittorrent-launches-4-95-annual-subscription-to-remove-ads-from-utorrent/
+        quote: >-
+          BitTorrent has unveiled a new annual subscription option that removes ads from the
+          torrent-streaming service.
+      - url: https://www.utorrent.com/downloads/win/
+        publisher: uTorrent
+        kind: primary
+        published: 2026-12-17
+        archive: https://web.archive.org/web/20261217233436/https://www.utorrent.com/downloads/win/
+        quote: >-
+          Ad Free : no distractions, use less bandwidth
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: epic-scale-miner
+    date: 2015-01
+    date_kind: effective
+    category: ads
+    title: uTorrent's installer offers people a cryptocurrency miner
+    question: Did uTorrent install a Bitcoin miner?
+    what_changed: >-
+      uTorrent's Windows installer offered Epic Scale, which mines cryptocurrency, to about 6% of
+      its users from mid-January to 6 March 2015. Many of them said that it was installed without
+      asking, which BitTorrent denied. Epic Scale used their computer's processor to do the mining,
+      and slowed it down.
+    user_impact: >-
+      People who ended up with Epic Scale had a slower computer, and some of them found it hard to
+      remove.
+    company_said: >-
+      BitTorrent said that partner offers like this one help pay for its free software, that they're
+      always optional and that it had never done a silent install.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2015-03-06
+      what: >-
+        BitTorrent suspended the offer on 6 March 2015 and made that permanent on 28 March. It
+        apologised, and said it had misjudged how people would take it.
+      sources:
+        - url: https://blog.utorrent.com/2015/03/28/important-update-about-epic-scale-partner-offer/
+          publisher: uTorrent Blog
+          kind: primary
+          published: 2015-03-28
+          archive: https://web.archive.org/web/20150513085350/http://blog.utorrent.com/2015/03/28/important-update-about-epic-scale-partner-offer/
+          quote: >-
+            On that same day, we suspended this offer. We’ve concluded after further review that
+            this suspension will be permanent.
+        - url: https://blog.utorrent.com/2015/03/28/important-update-about-epic-scale-partner-offer/
+          publisher: uTorrent Blog
+          kind: primary
+          published: 2015-03-28
+          archive: https://web.archive.org/web/20150513085350/http://blog.utorrent.com/2015/03/28/important-update-about-epic-scale-partner-offer/
+          quote: >-
+            We acknowledge again that we misjudged how this offer would be received, and we
+            apologize to users who have objected to it or who had trouble uninstalling that
+            software.
+    related: [utorrent/ads-in-free-app]
+    sources:
+      - url: https://blog.utorrent.com/2015/03/08/epic-scale-offer-on-hold-uninstall-instructions/
+        publisher: uTorrent Blog
+        kind: primary
+        published: 2015-03-08
+        archive: https://web.archive.org/web/20150318091345/http://blog.utorrent.com/2015/03/08/epic-scale-offer-on-hold-uninstall-instructions/
+        quote: >-
+          This offer has been made to Windows client installs only, not Mac or Linux machines. It
+          was released to about 6% of our global population between mid-January and March 6th 2015.
+      - url: https://blog.utorrent.com/2015/03/08/epic-scale-offer-on-hold-uninstall-instructions/
+        publisher: uTorrent Blog
+        kind: primary
+        published: 2015-03-08
+        archive: https://web.archive.org/web/20150318091345/http://blog.utorrent.com/2015/03/08/epic-scale-offer-on-hold-uninstall-instructions/
+        quote: >-
+          Our policy is that these offers are strictly optional and we have never done a silent
+          install
+      - url: https://torrentfreak.com/utorrent-quietly-installs-riskware-bitcoin-miner-users-report-150306/
+        publisher: TorrentFreak
+        kind: press
+        published: 2015-03-06
+        archive: https://web.archive.org/web/20150307185053/http://torrentfreak.com/utorrent-quietly-installs-riskware-bitcoin-miner-users-report-150306/
+        quote: >-
+          The Epic Scale tool, which slows down host computers, is reportedly being installed
+          without consent and for some is particularly hard to remove.
+      - url: https://torrentfreak.com/utorrent-quietly-installs-riskware-bitcoin-miner-users-report-150306/
+        publisher: TorrentFreak
+        kind: press
+        published: 2015-03-06
+        archive: https://web.archive.org/web/20150307185053/http://torrentfreak.com/utorrent-quietly-installs-riskware-bitcoin-miner-users-report-150306/
+        quote: >-
+          a piece of software that generates revenue through cryptocurrency mining. To do so, it
+          uses the host computer’s CPU cycles.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
