@@ -2,6 +2,7 @@ service: claude
 name: Claude
 company: anthropic
 url: https://claude.ai
+crw: https://consumerrights.wiki/w/Claude
 wikipedia: https://en.wikipedia.org/wiki/Claude_(AI)
 
 changes:
@@ -172,3 +173,230 @@ changes:
     updated: 2026-12-12
     sources_checked: 2026-12-12
     status_checked: 2026-12-12
+
+  - id: code-hidden-marker
+    date: 2026-03
+    date_kind: effective
+    category: tracking
+    title: Claude Code puts a hidden marker in prompts from some people who use a proxy
+    question: Did Claude Code hide a tracker in its prompts?
+    what_changed: >-
+      Anthropic started an experiment in March 2026 that hid a marker in what Claude Code sends it,
+      for people who go through a proxy or gateway. It flagged whether the computer was set to a
+      Chinese time zone, and whether the proxy's domain was on a list of Chinese AI labs, other AI
+      companies, resellers and gateways. A developer found it, and an Anthropic engineer confirmed
+      it on 30 June.
+    user_impact: >-
+      People who used Claude Code through a proxy could have their requests marked in a way that
+      most of them wouldn't notice. Most people using Claude Code were likely not affected.
+    company_said: >-
+      An Anthropic engineer said it was meant to prevent account abuse by unauthorised resellers and
+      protect against distillation, which is copying an AI model by asking it lots of questions.
+      Asked whether its terms mentioned the marker, the company pointed to those comments, which
+      didn't say.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2026-07
+      what: >-
+        Anthropic removed the code after the developer's post. Its engineer said the team had added
+        stronger protections since, and had been meaning to take it down for a while.
+      sources:
+        - url: https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+          publisher: Ars Technica
+          kind: press
+          published: 2026-07-06
+          archive: https://web.archive.org/web/20260708085301/https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+          quote: >-
+            Anthropic quickly removed a tracker secretly monitoring Claude Code users in China after
+            a security researcher exposed the hidden code
+        - url: https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
+          publisher: The Register
+          kind: press
+          published: 2026-07-01
+          archive: pending
+          quote: >-
+            The team has landed stronger mitigations since then and we’ve actually been meaning to
+            take this down for a while.
+    sources:
+      - url: https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+        publisher: Ars Technica
+        kind: press
+        published: 2026-07-06
+        archive: https://web.archive.org/web/20260708085301/https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+        quote: confirmed that the tracker was added to Claude Code as an “experiment” in March.
+      - url: https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+        publisher: Ars Technica
+        kind: press
+        published: 2026-07-06
+        archive: https://web.archive.org/web/20260708085301/https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+        quote: it was sending information to Anthropic that most users wouldn’t detect
+      - url: https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+        publisher: Ars Technica
+        kind: press
+        published: 2026-07-06
+        archive: https://web.archive.org/web/20260708085301/https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/
+        quote: most users were likely not impacted by the tracking
+      - url: https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
+        publisher: The Register
+        kind: press
+        published: 2026-07-01
+        archive: pending
+        quote: >-
+          This is an experiment we launched in March that was meant to prevent account abuse from
+          unauthorized resellers and protect against distillation
+      - url: https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
+        publisher: The Register
+        kind: press
+        published: 2026-07-01
+        archive: pending
+        quote: >-
+          If the base URL has been overridden, the code goes on to check the system timezone and
+          whether the hostname matches any entry in a list of known Chinese AI labs, other AI
+          companies, account resellers, and gateway domains.
+      - url: https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366
+        publisher: The Register
+        kind: press
+        published: 2026-07-01
+        archive: pending
+        quote: >-
+          Asked whether Anthropic disclosed its covert usage tracking mechanism in any of its terms
+          of service documents, a company spokesperson pointed to Shihipar's remarks, which did not
+          address that question.
+      - url: https://www.malwarebytes.com/blog/news/2026/07/claude-codes-hidden-tracker-was-an-experiment-says-anthropic
+        publisher: Malwarebytes
+        kind: press
+        published: 2026-07-07
+        archive: pending
+        quote: >-
+          the encoded signal triggered if the local time zone was set to Asia/Shanghai or
+          Asia/Urumqi
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: desktop-device-check
+    date: 2026-12-15
+    date_kind: effective
+    category: tracking
+    title: Claude Desktop collects hardware IDs and security settings from some people's computers
+    question: What is Umber Finch in Claude Desktop?
+    what_changed: >-
+      Anthropic ran a test in Claude Desktop from 15 to 27 December 2026 that collected details
+      about people's computers, to help it spot fraud. They included machine IDs, hardware serial
+      numbers, antivirus and disk encryption status, time zone and country, and whether a VPN was in
+      use. The test, named Umber Finch, reached fewer than 10% of Free, Pro, Max and Ultra accounts
+      using the app. A researcher made it public on 27 December, and found no dedicated setting to
+      turn it off.
+    user_impact: >-
+      People on personal plans could have been included, even on a work device, but Team and
+      Enterprise plans weren't. Anthropic said the test didn't read chats, documents or anything
+      they typed, and that it scrambled the IDs before storing them. It also said its code was
+      broader than the test needed, and could have allowed access to data it didn't collect.
+    company_said: >-
+      Anthropic said it was after people who create fake accounts in bulk and resell them, and that
+      it will find ways to be more transparent about similar tests in future.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2026-12-27
+      what: >-
+        Anthropic turned the test off for everybody, removed the code in an update and said it was
+        deleting the data it had collected, except where the law makes it keep some. It also turned
+        off a similar test in its phone apps.
+      sources:
+        - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+          publisher: Claude Help Center
+          kind: primary
+          published: 2026-12-28
+          archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+          quote: >-
+            We've ended the test for everyone, are deleting the data we collected as part of it, and
+            are removing the code from the app.
+        - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+          publisher: Claude Help Center
+          kind: primary
+          published: 2026-12-28
+          archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+          quote: >-
+            We're deleting the data collected during this test, except in limited circumstances
+            where we're legally required to keep it
+        - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+          publisher: Claude Help Center
+          kind: primary
+          published: 2026-12-28
+          archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+          quote: >-
+            Our iOS and Android apps also included code related to a similar test. Those are also
+            turned off and no longer collecting data.
+        - url: https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
+          publisher: The Register
+          kind: press
+          published: 2026-12-28
+          archive: https://web.archive.org/web/20261228234957/https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
+          quote: >-
+            The Windows and macOS versions of Claude Desktop 20.3155.2 no longer contain the Umber
+            Finch device inspection module.
+    related: [claude/code-hidden-marker]
+    sources:
+      - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        publisher: Claude Help Center
+        kind: primary
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        quote: >-
+          The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free,
+          Pro, Max and Ultra accounts using the app.
+      - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        publisher: Claude Help Center
+        kind: primary
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        quote: >-
+          In December 2026, we ran a test designed to help us better identify the accounts behind
+          this activity
+      - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        publisher: Claude Help Center
+        kind: primary
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        quote: >-
+          Machine IDs, hardware serial numbers, and public keys from the computer's security chip
+          (TPM).
+      - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        publisher: Claude Help Center
+        kind: primary
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        quote: >-
+          this code was broader than the test required, and could have allowed for access to data
+          that we did not collect.
+      - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        publisher: Claude Help Center
+        kind: primary
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+        quote: >-
+          These were hashed (converted to a scrambled code) on your computer before the report was
+          sent.
+      - url: https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/
+        publisher: CyberInsider
+        kind: press
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229014527/https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/
+        quote: >-
+          The device check is remotely controlled, and the researcher found no dedicated user-facing
+          setting to disable it.
+      - url: https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/
+        publisher: CyberInsider
+        kind: press
+        published: 2026-12-28
+        archive: https://web.archive.org/web/20261229014527/https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/
+        quote: >-
+          The findings were shared on X on December 27 by a researcher using the alias
+          WildVariable01
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
