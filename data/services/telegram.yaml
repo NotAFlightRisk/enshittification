@@ -1,0 +1,68 @@
+service: telegram
+name: Telegram
+company: telegram
+url: https://telegram.org
+wikipedia: https://en.wikipedia.org/wiki/Telegram_(platform)
+
+changes:
+  - id: sponsored-messages
+    date: 2021-11-18
+    date_kind: announced
+    category: ads
+    title: Telegram brings in ads after promising there'd be none
+    question: Why does Telegram have ads now?
+    what_changed: >-
+      Telegram said on 18 November 2021 that it was launching sponsored messages, which are ads in
+      public channels with 1000 or more members. Its FAQ had promised no ads, forever. They were in
+      test mode at first, and the FAQ now says they may appear in bots, public stories and public
+      search as well. Private chats and groups don't have any.
+    before: No ads from Telegram itself
+    after: Ads that may appear in big public channels, bots, public stories and public search
+    user_impact: >-
+      People can get ads in the big public channels they follow, unless they pay for Telegram
+      Premium.
+    company_said: >-
+      Telegram's founder said the sponsored messages "will be unobtrusive", and that user data
+      wouldn't be used to target them.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://t.me/s/durov/172
+        publisher: Pavel Durov on Telegram
+        kind: primary
+        published: 2021-11-18
+        archive: https://web.archive.org/web/20220113095435/https://t.me/s/durov/172
+        quote: >-
+          Telegram is launching Sponsored Messages – a tool that allows anyone to promote their channels and bots.
+      - url: https://t.me/s/durov/172
+        publisher: Pavel Durov on Telegram
+        kind: primary
+        published: 2021-11-18
+        archive: https://web.archive.org/web/20220113095435/https://t.me/s/durov/172
+        quote: >-
+          Sponsored messages on Telegram are shown only in large public one-to-many channels with 1000+ members
+      - url: https://telegram.org/faq
+        publisher: Telegram FAQ
+        kind: primary
+        published: 2019-03-03
+        archive: https://web.archive.org/web/20190303123113/https://telegram.org/faq
+        quote: >-
+          Telegram is free and will stay free — no ads, no subscription fees, forever.
+      - url: https://telegram.org/faq
+        publisher: Telegram FAQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202013938/https://telegram.org/faq
+        quote: >-
+          ads that may appear in large public channels, bots, public stories and public search, but never in your private chats or groups.
+      - url: https://telegram.org/blog/700-million-and-premium
+        publisher: Telegram Blog
+        kind: primary
+        published: 2022-06-19
+        archive: https://web.archive.org/web/20220619182911/https://telegram.org/blog/700-million-and-premium
+        quote: >-
+          will no longer appear for subscribers of Telegram Premium.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
