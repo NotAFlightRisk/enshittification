@@ -387,7 +387,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: creative-cloud-price-2023
     date: 2023-09-13
@@ -506,7 +506,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: photography-20gb-closed-2025
     date: 2024-12-15
@@ -565,7 +565,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: creative-cloud-pro-price-2025
     date: 2025-05-15
@@ -635,7 +635,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: generative-credits-2025
     date: 2025-06-17
@@ -646,13 +646,14 @@ changes:
       From 17 June 2025, people joining Photography 1TB or a Creative Cloud single-app plan got 25
       generative credits a month, down from 500. Adobe's FAQ no longer says paid members who run out
       can keep generating more slowly, it points them to a Firefly plan instead, and PetaPixel
-      confirmed standard features can be switched off.
+      confirmed standard features can be switched off. By 12 March 2026 Adobe had put everyone
+      on Photography 1TB up to 1,000 credits, while new single-app plans stayed on 25.
     before: 500 credits a month, then slower generations
     after: 25 credits a month for new subscribers, then a Firefly plan
     user_impact: >-
-      Anyone joining a single-app or Photography 1TB plan from 17 June 2025 got 25 credits a month
-      instead of 500, and people on those plans who run out can have standard AI features switched
-      off unless they buy a Firefly plan.
+      Anyone joining a single-app plan from 17 June 2025 gets 25 credits a month instead of 500, and
+      so did people joining Photography 1TB, until it went up in 2026. People on those plans who run out can have standard AI
+      features switched off unless they buy a Firefly plan.
     company_said: >-
       Adobe said credits reflect the additional cost and value of its generative features.
     severity: 2
@@ -714,10 +715,25 @@ changes:
           PetaPixel has independently confirmed that standard Firefly features can be disabled for
           Creative Cloud users without dedicated Firefly plans once they have expended their monthly
           allotment of credits.
+      - url: https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html
+        publisher: Adobe Help Center
+        kind: primary
+        published: 2026-03-12
+        archive: https://web.archive.org/web/20260313052149/https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html
+        quote: Photography 1TB Standard and Premium 1,000 1,000
+      - url: https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html
+        publisher: Adobe Help Center
+        kind: primary
+        published: 2026-11-27
+        archive: https://web.archive.org/web/20261221155152/https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html
+        quote: Audition, Animate, Dreamweaver, XD Standard and Premium 500 25
+    corrections:
+      - date: 2026-12-29
+        what: Added that Photography 1TB later went up to 1,000 credits a month.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2026-12-29
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
 
   - id: animate-discontinued-2026
     date: 2026-02-02
@@ -741,7 +757,8 @@ changes:
       date: 2026-02-04
       what: >-
         Adobe said it was not discontinuing or removing access to Animate after all, and put it in
-        maintenance mode, with security and bug fixes but no new features.
+        maintenance mode, with security and bug fixes but no new features. It did get new features
+        after that, in Animate 27.0 in November 2026.
       sources:
         - url: https://helpx.adobe.com/animate/kb/maintenance-mode.html
           publisher: Adobe Help Center
@@ -757,6 +774,12 @@ changes:
           quote: >-
             Maintenance mode means we will continue to support the application and provide ongoing
             security and bug fixes, but we are no longer adding new features.
+        - url: https://helpx.adobe.com/animate/desktop/introduction-to-animate/release-notes.html
+          publisher: Adobe Help Center
+          kind: primary
+          published: 2026-11-30
+          archive: https://web.archive.org/web/20261203100836/https://helpx.adobe.com/animate/desktop/introduction-to-animate/release-notes.html
+          quote: 'November 2026 (Animate 27.0) Feature updates Turntable: Explore new angles, refine your designs'
     sources:
       - url: https://helpx.adobe.com/animate/kb/end-of-life.html
         publisher: Adobe Help Center
@@ -796,7 +819,10 @@ changes:
         quote: >-
           As technologies evolve, new platforms and paradigms emerge that better serve the needs of
           the users.
+    corrections:
+      - date: 2026-12-29
+        what: Added that Animate got new features again in November 2026.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2026-12-29
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-29
