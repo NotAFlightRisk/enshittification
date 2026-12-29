@@ -1,0 +1,72 @@
+service: airtable
+name: Airtable
+company: bending-spoons
+url: https://airtable.com
+wikipedia: https://en.wikipedia.org/wiki/Airtable
+
+changes:
+  - id: free-plan-cut-2023
+    date: 2023-08-24
+    date_kind: announced
+    category: paywall
+    title: Airtable cuts the limits on its free plan and takes extensions out of it
+    question: What are the limits on the free Airtable plan?
+    what_changed: >-
+      Airtable said on 24 August 2023 that it had cut its free plan from 1,200 records in each base
+      to 1,000, and from 2GB of attachments to 1GB. It also took out extensions and sync
+      integrations, and put rate limits on its API after 1,000 calls a month.
+    before: 1,200 records and 2GB in each base, with 1 type of extension
+    after: 1,000 records and 1GB in each base, no extensions
+    user_impact: >-
+      People who were over the new limits kept their data, but anybody who used extensions needed a
+      paid plan for them.
+    company_said: >-
+      Airtable said that the changes were closer to how people who are just getting started with it
+      use the free plan.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://community.airtable.com/t5/announcements/updates-to-our-pricing-plans/ba-p/162829
+        publisher: Airtable
+        kind: primary
+        published: 2023-08-24
+        archive: https://web.archive.org/web/20240104231953/https://community.airtable.com/t5/announcements/updates-to-our-pricing-plans/ba-p/162829
+        quote: >-
+          Record limits: 1,000 per base Attachment storage space: 1 GB total storage per base API
+          limits: 1,000 API calls per month before rate limits are imposed.
+      - url: https://community.airtable.com/t5/announcements/updates-to-our-pricing-plans/ba-p/162829
+        publisher: Airtable
+        kind: primary
+        published: 2023-08-24
+        archive: https://web.archive.org/web/20240104231953/https://community.airtable.com/t5/announcements/updates-to-our-pricing-plans/ba-p/162829
+        quote: >-
+          Sync integrations and extensions: These will now only be available on paid Airtable plans
+      - url: https://community.airtable.com/t5/announcements/updates-to-our-pricing-plans/ba-p/162829
+        publisher: Airtable
+        kind: primary
+        published: 2023-08-24
+        archive: https://web.archive.org/web/20240104231953/https://community.airtable.com/t5/announcements/updates-to-our-pricing-plans/ba-p/162829
+        quote: none of your data will be removed or deleted from Airtable
+      - url: https://support.airtable.com/docs/airtable-plans
+        publisher: Airtable
+        kind: primary
+        published: 2023-04-07
+        archive: https://web.archive.org/web/20230616044538/https://support.airtable.com/docs/airtable-plans
+        quote: >-
+          Any base within a Free workspace may only contain 1,200 records and 2GB of attachments.
+      - url: https://support.airtable.com/docs/airtable-plans
+        publisher: Airtable
+        kind: primary
+        published: 2023-04-07
+        archive: https://web.archive.org/web/20230616044538/https://support.airtable.com/docs/airtable-plans
+        quote: Users on Free plans are able to add 1 unique extension type per base.
+      - url: https://support.airtable.com/articles/2277136852-airtable-plans-overview
+        publisher: Airtable
+        kind: primary
+        published: 2026-10-20
+        archive: https://web.archive.org/web/20261109034945/https://support.airtable.com/articles/2277136852-airtable-plans-overview
+        quote: 1000 records per base
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
