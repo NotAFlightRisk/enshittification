@@ -152,6 +152,73 @@ changes:
     sources_checked: 2026-11-18
     status_checked: 2026-11-23
 
+  - id: r-all-removed
+    date: 2026-04-02
+    date_kind: effective
+    category: removed-feature
+    title: Reddit removes r/all from its apps and main website
+    question: What happened to r/all on Reddit?
+    what_changed: >-
+      Reddit started taking r/all, its feed of posts from across the site, out of its apps and main
+      website on 2 April 2026. Links to it now go to people's Home feeds. Reddit had announced the
+      plan in December 2025 and tested it from January. The feed still worked on old Reddit.
+    before: r/all showed posts from across Reddit with little filtering
+    after: r/popular, which filters more, or r/all on old Reddit only
+    user_impact: >-
+      People who used r/all to see what was going on outside the communities they follow have to use
+      r/popular, which filters more out, or switch to old Reddit.
+    company_said: >-
+      Reddit said it was part of making the site simpler and improving how it personalises the Home
+      feed.
+    severity: 1
+    status: in-force
+    related: [reddit/old-reddit-login, instagram/ranked-feed]
+    sources:
+      - url: https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        publisher: gHacks
+        kind: press
+        published: 2026-04-05
+        archive: https://web.archive.org/web/20260419224521/https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        quote: with links now redirecting to users' Home feeds instead.
+      - url: https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        publisher: gHacks
+        kind: press
+        published: 2026-04-05
+        archive: https://web.archive.org/web/20260419224521/https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        quote: >-
+          Reddit first announced plans to remove r/all in December 2025. The company began testing
+          the removal in January 2026
+      - url: https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        publisher: gHacks
+        kind: press
+        published: 2026-04-05
+        archive: https://web.archive.org/web/20260419224521/https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        quote: r/all shows the most recent posts from across Reddit with minimal filtering
+      - url: https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        publisher: gHacks
+        kind: press
+        published: 2026-04-05
+        archive: https://web.archive.org/web/20260419224521/https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        quote: It has additional filters compared to r/all.
+      - url: https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        publisher: gHacks
+        kind: press
+        published: 2026-04-05
+        archive: https://web.archive.org/web/20260419224521/https://www.ghacks.net/2026/04/05/reddit-removes-r-all-from-app-and-desktop-but-old-reddit-still-shows-it/
+        quote: >-
+          Users accessing old Reddit through old.reddit.com or with the "Default to old Reddit"
+          setting enabled can still reach r/all
+      - url: https://www.techradar.com/computing/social-media/reddit-is-closing-down-its-unfiltered-r-all-page-of-trending-posts-but-there-is-still-a-way-to-access-it-if-you-know-how
+        publisher: TechRadar
+        kind: press
+        published: 2026-04-04
+        archive: https://web.archive.org/web/20260408134111/https://www.techradar.com/computing/social-media/reddit-is-closing-down-its-unfiltered-r-all-page-of-trending-posts-but-there-is-still-a-way-to-access-it-if-you-know-how
+        quote: are being taken down starting from April 2
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
   - id: old-reddit-login
     date: 2026-06-30
     date_kind: announced
