@@ -6,7 +6,7 @@ wikipedia: https://en.wikipedia.org/wiki/Now_(Sky)
 
 plans:
   - id: entertainment-uk
-    name: Entertainment
+    name: Entertainment & HBO Max, was Entertainment
     region: UK
     currency: GBP
     billing: month
@@ -110,8 +110,10 @@ changes:
     category: price-rise
     title: NOW TV's Entertainment pass goes from £8.99 to £9.99 a month
     what_changed: >-
-      NOW TV's Entertainment pass went from £8.99 to £9.99 a month on 1 September 2020, less
-      than a year after the last rise. Combo customers kept the price they'd signed up at.
+      NOW TV's Entertainment pass went from £8.99 to £9.99 a month on 1 September 2020, less than a
+      year after the last rise. Combo customers kept the price they'd signed up at. It was renamed
+      Entertainment & HBO Max in March 2026 and it's still £9.99, next to a new £7.99 plan without
+      everything from HBO Max.
     before: £8.99 a month
     after: £9.99 a month
     user_impact: Entertainment members in the UK paid £1 a month more.
@@ -130,6 +132,20 @@ changes:
         archive: https://web.archive.org/web/20200810114651/https://help.nowtv.com/article/changes-to-hayu-and-entertainment-passes
         quote: >-
           From 1 September 2020, the Entertainment and hayu Passes will be going up by £1 each , from £8.99 to £9.99 and from £3.99 to £4.99 respectively.
+      - url: https://www.nowtv.com/gb/help/article/levelling-up-entertainment-membership
+        publisher: NOW Help
+        kind: primary
+        published: 2026-03-26
+        archive: https://web.archive.org/web/20260326073741/https://www.nowtv.com/gb/help/article/levelling-up-entertainment-membership
+        quote: >-
+          If you're an existing Entertainment Member, we've automatically updated your membership to NOW Entertainment & HBO Max.
+      - url: https://www.nowtv.com/membership/faqs
+        publisher: NOW
+        kind: primary
+        published: 2026-12-10
+        archive: https://web.archive.org/web/20261210103121/https://www.nowtv.com/membership/faqs
+        quote: >-
+          Our Fully Flexible Entertainment & HBO Max Membership is £9.99 a month, and you can cancel at any time.
     added: 2026-12-29
     updated: 2026-12-29
     sources_checked: 2026-12-29
@@ -143,13 +159,14 @@ changes:
     question: When did NOW start showing ads?
     what_changed: >-
       NOW was bringing ads into on-demand shows and films by March 2021, and from 15 July 2021 members
-      needed Boost to be sure of avoiding them. Its live channels had always had ads. Boost went from
+      needed Boost to be sure of avoiding them. Its live channels already had ads. Boost went from
       £3 to £5 a month for new members on the same day.
     before: Ads on the live channels, none on demand
     after: Ads on demand too on most devices, or £5 a month extra for Boost
     user_impact: >-
-      Entertainment and Cinema members who were paying £9.99 a month had to pay for Boost on top to
-      watch on demand without ads. Anyone who already had Boost kept their price and got no ads.
+      Entertainment members on £9.99 a month had to pay for Boost on top to be sure of no ads on demand,
+      and so did anyone who joined later. NOW gave Boost to its existing Cinema members, and to
+      Entertainment ones who had Kids too, without putting their bill up.
     company_said: >-
       NOW said it wanted to "simplify our membership options providing more value for our members".
     severity: 3
@@ -210,8 +227,9 @@ changes:
     before: 2 screens at once with any membership
     after: 1 screen, 2 with Boost or 3 with Ultra Boost
     user_impact: >-
-      Households that watched 2 things at once had to pay for Boost to carry on, which was £5 a month
-      for anyone joining it after the change and is £6 now.
+      Entertainment and Sports households that watched 2 things at once had to pay for Boost to carry
+      on. It was £5 a month for anyone joining it after the change, and it's £6 now. NOW added it for
+      existing Cinema members without putting their bill up.
     severity: 2
     status: in-force
     regions: [GB]
@@ -223,6 +241,13 @@ changes:
         archive: https://web.archive.org/web/20210623091832/https://www.moneysavingexpert.com/news/2021/06/now-service-price-and-service-changes---what-you-need-to-know/
         quote: >-
           But from 15 July, you'll only be able to watch content on more than one screen at a time if you have Boost.
+      - url: https://www.cordbusters.co.uk/sky-now-big-changes-pricing-plans/
+        publisher: Cord Busters
+        kind: press
+        published: 2021-06-10
+        archive: https://web.archive.org/web/20210610114955/https://www.cordbusters.co.uk/sky-now-big-changes-pricing-plans/
+        quote: >-
+          Currently, members of the Cinema, Entertainment, Kids and Sports plans can watch on up to 2 streams/devices at the same time.
       - url: https://www.cordbusters.co.uk/sky-now-tv-downgrades-boost-tier/
         publisher: Cord Busters
         kind: press
