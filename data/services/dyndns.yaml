@@ -1,0 +1,75 @@
+service: dyndns
+name: DynDNS
+company: oracle
+url: https://account.dyn.com
+wikipedia: https://en.wikipedia.org/wiki/Dyn_(company)
+
+changes:
+  - id: free-hostnames-end
+    date: 2014-04-07
+    date_kind: announced
+    effective: 2014-05-07
+    category: paywall
+    title: DynDNS ends its free hostnames and gives people a month to pay or leave
+    question: Is DynDNS still free?
+    what_changed: >-
+      Dyn said on 7 April 2014 that it would end its free DynDNS hostnames on 7 May. They let people
+      reach a home connection by name even when its IP address changed, and there'd been a free
+      version for 15 years. People could keep theirs by paying for its Remote Access plan, at a
+      discount. Its early donors, who'd been promised free service for life, got to keep it.
+    user_impact: >-
+      People who used one to get to a server at home had a month to pay or move to somebody else's.
+    company_said: >-
+      Dyn said that it had seen more abuse of the free service, and that ending it was the most
+      responsible thing to do for its paying customers.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        publisher: Dyn
+        kind: primary
+        published: 2014-04-07
+        archive: https://web.archive.org/web/20140410181209/http://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        quote: >-
+          That is why with mixed emotions we announced the end of that free hostname program today,
+          officially turning down on May 7th.
+      - url: https://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        publisher: Dyn
+        kind: primary
+        published: 2014-04-07
+        archive: https://web.archive.org/web/20140410181209/http://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        quote: For the last 15 years, all of us at Dyn have taken pride in offering a free version
+      - url: https://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        publisher: Dyn
+        kind: primary
+        published: 2014-04-07
+        archive: https://web.archive.org/web/20140410181209/http://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        quote: >-
+          Our early donors will be unaffected by this change. We promised that group free services
+          for life
+      - url: https://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        publisher: Dyn
+        kind: primary
+        published: 2014-04-07
+        archive: https://web.archive.org/web/20140410181209/http://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/
+        quote: >-
+          so we felt closing this down was the most responsible action we could take to our paying
+          customers
+      - url: https://help.dyn.com/free-user-discontinuation-faqs/
+        publisher: Dyn
+        kind: primary
+        published: 2014-04-07
+        archive: https://web.archive.org/web/20150413133530/https://help.dyn.com/free-user-discontinuation-faqs/
+        quote: >-
+          any free accounts that have not upgraded their accounts to VIP by purchasing an upgrade to
+          Remote Access (DynDNS Pro) will have their DynDNS free services disabled
+      - url: https://www.theregister.com/2014/04/07/dyn_kills_free_dynamic_dns/
+        publisher: The Register
+        kind: press
+        published: 2014-04-07
+        archive: https://web.archive.org/web/20140411225908/http://www.theregister.co.uk/2014/04/07/dyn_kills_free_dynamic_dns
+        quote: it will discontinue its last remaining free services, effective May 7
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
