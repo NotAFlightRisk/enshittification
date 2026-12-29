@@ -652,8 +652,8 @@ changes:
     after: 25 credits a month for new subscribers, then a Firefly plan
     user_impact: >-
       Anyone joining a single-app plan from 17 June 2025 gets 25 credits a month instead of 500, and
-      so did people joining Photography 1TB, until it went up in 2026. People on those plans who run out can have standard AI
-      features switched off unless they buy a Firefly plan.
+      so did people joining Photography 1TB until it went up. People on those plans who run out can
+      have standard AI features switched off unless they buy a Firefly plan.
     company_said: >-
       Adobe said credits reflect the additional cost and value of its generative features.
     severity: 2
