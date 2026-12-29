@@ -1,0 +1,65 @@
+service: nike-adapt
+name: Nike Adapt
+company: nike
+url: https://www.nike.com/help/a/adapt-app
+
+changes:
+  - id: adapt-app-retired
+    date: 2024-08-06
+    date_kind: effective
+    category: removed-feature
+    title: Nike pulls the app for its self-lacing Adapt shoes from both app stores
+    question: What happened to the Nike Adapt app?
+    what_changed: >-
+      Nike retired the app for its self-lacing Adapt shoes on 6 August 2024, and took it off Apple's
+      and Android's app stores worldwide. People who already had it could carry on using it, but
+      couldn't move it to a new phone.
+    user_impact: >-
+      The shoes still work without the app and can be laced by hand, but owners who don't have it
+      lose the lights and can't lace them from a phone. Nike also said that later iOS updates could
+      limit the app, stop it working, or remove it.
+    company_said: >-
+      Nike said it had had a long and successful run with its Adapt shoes, and was no longer making
+      new versions of them.
+    severity: 2
+    status: in-force
+    related: [neato/cloud-shutdown]
+    sources:
+      - url: https://www.nike.com/help/a/adapt-app
+        publisher: Nike Help
+        kind: primary
+        published: 2024-07
+        archive: https://web.archive.org/web/20250128172845/https://www.nike.com/help/a/adapt-app
+        quote: removing it from the Apple and Android app stores, globally, on August 6, 2024.
+      - url: https://www.nike.com/help/a/adapt-app
+        publisher: Nike Help
+        kind: primary
+        published: 2024-07
+        archive: https://web.archive.org/web/20250128172845/https://www.nike.com/help/a/adapt-app
+        quote: >-
+          you won’t be able to move the app to a new device, and future iOS updates may limit or end
+          functionality, or may completely remove the app from your device.
+      - url: https://www.nike.com/help/a/adapt-app
+        publisher: Nike Help
+        kind: primary
+        published: 2024-07
+        archive: https://web.archive.org/web/20250128172845/https://www.nike.com/help/a/adapt-app
+        quote: >-
+          You can manually lace your Adapt shoes without the app, but you’ll lose access to lighting
+          and the ability to lace the shoes using your phone.
+      - url: https://www.nike.com/help/a/adapt-app
+        publisher: Nike Help
+        kind: primary
+        published: 2024-07
+        archive: https://web.archive.org/web/20250128172845/https://www.nike.com/help/a/adapt-app
+        quote: However, we are no longer creating new versions of Adapt shoes.
+      - url: https://hypebeast.com/2024/7/nike-adapt-app-retirement-info
+        publisher: Hypebeast
+        kind: press
+        published: 2024-07-03
+        archive: https://web.archive.org/web/20240707024436/https://hypebeast.com/2024/7/nike-adapt-app-retirement-info
+        quote: the Nike Adapt App will no longer be available.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

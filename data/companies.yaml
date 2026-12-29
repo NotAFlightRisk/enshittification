@@ -341,6 +341,11 @@
   url: https://www.onepeloton.com
   wikipedia: https://en.wikipedia.org/wiki/Peloton_Interactive
 
+- id: nike
+  name: Nike
+  url: https://www.nike.com
+  wikipedia: https://en.wikipedia.org/wiki/Nike,_Inc.
+
 - id: 1password
   name: 1Password
   url: https://1password.com
