@@ -385,6 +385,10 @@
   url: https://www.cloudflare.com
   wikipedia: https://en.wikipedia.org/wiki/Cloudflare
 
+- id: trakt
+  name: Trakt
+  url: https://trakt.tv
+
 - id: whip-media
   name: Whip Media
   url: https://whipmedia.com

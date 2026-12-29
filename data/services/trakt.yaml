@@ -1,0 +1,184 @@
+service: trakt
+name: Trakt
+company: trakt
+url: https://trakt.tv
+
+changes:
+  - id: vip-price-new-members-2024
+    date: 2024-09-05
+    date_kind: reported
+    category: price-rise
+    title: Trakt VIP goes from $30 to $60 a year for new members
+    what_changed: >-
+      Trakt was asking new VIP members for $60 a year by 5 September 2024, after dropping the $30
+      plan that it still sold in the middle of August. Before then, $60 was for a second plan with a
+      producer credit on top. A $6 monthly option had turned up too. Existing members were told
+      they'd keep the price they were on, and did until June 2025.
+    before: VIP for $30 a year
+    after: VIP for $60 a year, or $6 a month
+    user_impact: >-
+      New members pay twice as much a year for VIP, which is what hides the ads.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://trakt.tv/vip
+        publisher: Trakt
+        kind: pricing-page
+        published: 2024-08-17
+        archive: https://web.archive.org/web/20240817155558/https://trakt.tv/vip
+        quote: >-
+          $30 per year
+      - url: https://trakt.tv/vip
+        publisher: Trakt
+        kind: pricing-page
+        published: 2024-09-05
+        archive: https://web.archive.org/web/20240905104502/https://trakt.tv/vip
+        quote: >-
+          $60 per year
+      - url: https://trakt.tv/vip
+        publisher: Trakt
+        kind: pricing-page
+        published: 2024-09-05
+        archive: https://web.archive.org/web/20240905104502/https://trakt.tv/vip
+        quote: >-
+          Your VIP membership hides all advertising
+      - url: https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        publisher: Neowin
+        kind: press
+        published: 2025-05-14
+        archive: https://web.archive.org/web/20250723225712/https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        quote: >-
+          If you’re existing VIP member, nothing changes and you keep your existing pricing.
+      - url: https://forums.trakt.tv/t/upcoming-vip-renewal-pricing-changes-effective-may-20-2025/56649
+        publisher: Trakt Forums
+        kind: primary
+        published: 2025-05-16
+        archive: https://web.archive.org/web/20260415012703/https://forums.trakt.tv/t/upcoming-vip-renewal-pricing-changes-effective-may-20-2025/56649
+        quote: >-
+          We retired the lower cost plan because it just wasn’t sustainable anymore.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: free-limits-2025
+    date: 2025-01-21
+    date_kind: effective
+    category: paywall
+    title: Trakt cuts free watchlists from 1,000 items to 100
+    question: How many items can you have on a free Trakt watchlist?
+    what_changed: >-
+      Trakt cut the limits on free accounts on 21 January 2025, capping watchlists and collections
+      at 100 items each. Watchlists had been allowed 1,000. Free users also went from 5 personal
+      lists of 500 items to 2 lists of 100, though they kept any lists they'd already made. In
+      February 2026 the caps on watchlists and personal lists went up to 250 items.
+    before: A watchlist of 1,000 items and 5 personal lists of 500
+    after: A watchlist of 100 items and 2 personal lists of 100
+    user_impact: >-
+      Free users got a tenth of the watchlist they'd had before, and fewer and shorter lists.
+    company_said: >-
+      Trakt said the limits were about "ensuring the performance and stability of our platform".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://forums.trakt.tv/t/freemium-experience-more-features-for-all-with-usage-limits/41641
+        publisher: Trakt Forums
+        kind: primary
+        published: 2025-01-21
+        archive: https://web.archive.org/web/20260129041412/https://forums.trakt.tv/t/freemium-experience-more-features-for-all-with-usage-limits/41641
+        quote: >-
+          Free users are now limited to 100 items in their watchlists and collections, down from previous limits.
+      - url: https://forums.trakt.tv/t/freemium-experience-more-features-for-all-with-usage-limits/41641
+        publisher: Trakt Forums
+        kind: primary
+        published: 2025-01-21
+        archive: https://web.archive.org/web/20260129041412/https://forums.trakt.tv/t/freemium-experience-more-features-for-all-with-usage-limits/41641
+        quote: >-
+          Free users will see a reduction to 2 personal lists up to 100 items.
+      - url: https://trakt.tv/vip
+        publisher: Trakt
+        kind: pricing-page
+        published: 2024-11-04
+        archive: https://web.archive.org/web/20241104162751/https://trakt.tv/vip
+        quote: >-
+          Add up to 1,000 shows, episodes, and movies you want to watch.
+      - url: https://trakt.tv/vip
+        publisher: Trakt
+        kind: pricing-page
+        published: 2024-11-04
+        archive: https://web.archive.org/web/20241104162751/https://trakt.tv/vip
+        quote: >-
+          Create up to 5 personal lists (with up to 500 items each)
+      - url: https://forums.trakt.tv/t/updating-trakt-limits-for-2026/101592
+        publisher: Trakt Forums
+        kind: primary
+        published: 2026-02-27
+        archive: https://web.archive.org/web/20260227214443/https://forums.trakt.tv/t/updating-trakt-limits-for-2026/101592
+        quote: >-
+          250 Watchlist Items (previously 100)
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: legacy-vip-prices-end
+    date: 2025-06-12
+    date_kind: effective
+    category: price-rise
+    title: Trakt ends the old VIP prices it had promised members could keep
+    question: Why did my Trakt VIP renewal go up to $60?
+    what_changed: >-
+      Trakt ended its legacy VIP prices on 12 June 2025, after first saying 20 May, so renewals from
+      then on are at the standard $60 a year. Some members were paying $30, and the earliest $15.
+      When the price went up
+      for new members the year before, Trakt's co-founder had told existing ones they'd keep theirs
+      for as long as they stayed.
+    before: $15 or $30 a year for members on an old price
+    after: $60 a year at the next renewal
+    user_impact: >-
+      Members on an old price pay 2 to 4 times as much a year to stay on VIP.
+    company_said: >-
+      Trakt said it was for fairness, as it "Aligns all VIP members under the same pricing
+      structure".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://forums.trakt.tv/t/upcoming-vip-renewal-pricing-changes-effective-may-20-2025/56649
+        publisher: Trakt Forums
+        kind: primary
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20260415012703/https://forums.trakt.tv/t/upcoming-vip-renewal-pricing-changes-effective-may-20-2025/56649
+        quote: >-
+          any legacy, promotional, or grandfathered pricing will no longer apply to renewals processed on or after that date.
+      - url: https://forums.trakt.tv/t/upcoming-vip-renewal-pricing-changes-effective-may-20-2025/56649
+        publisher: Trakt Forums
+        kind: primary
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250514092750/https://forums.trakt.tv/t/upcoming-vip-renewal-pricing-changes-effective-may-20-2025/56649
+        quote: >-
+          all VIP renewals will move to a standardized price.
+      - url: https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        publisher: Neowin
+        kind: press
+        published: 2025-05-14
+        archive: https://web.archive.org/web/20250723225712/https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        quote: >-
+          The gist is that pricing is changing across the board to a "standardized price" of $60 a year
+      - url: https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        publisher: Neowin
+        kind: press
+        published: 2025-05-14
+        archive: https://web.archive.org/web/20250723225712/https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        quote: >-
+          As long as you remain an active VIP, you’re grandfathered in at your price point.
+      - url: https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        publisher: Neowin
+        kind: press
+        published: 2025-05-14
+        archive: https://web.archive.org/web/20250723225712/https://www.neowin.net/news/trakt-vip-receives-up-to-300-price-hike-going-back-on-promise-to-honor-legacy-subs/
+        quote: >-
+          This means a Trakt OG on the $15/yr plan keeps their pricing. And it means Trakt VIPs paying $30/yr keep that pricing.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
