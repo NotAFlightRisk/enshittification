@@ -421,6 +421,11 @@
   url: https://www.onepeloton.com
   wikipedia: https://en.wikipedia.org/wiki/Peloton_Interactive
 
+- id: eyeo
+  name: eyeo
+  url: https://eyeo.com
+  wikipedia: https://en.wikipedia.org/wiki/Eyeo
+
 - id: nike
   name: Nike
   url: https://www.nike.com
