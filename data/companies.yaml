@@ -173,6 +173,11 @@
   url: https://www.sony.com
   wikipedia: https://en.wikipedia.org/wiki/Sony
 
+- id: automattic
+  name: Automattic
+  url: https://automattic.com
+  wikipedia: https://en.wikipedia.org/wiki/Automattic
+
 - id: pushbullet
   name: Pushbullet
   url: https://www.pushbullet.com
@@ -389,6 +394,11 @@
   name: Trakt
   url: https://trakt.tv
 
+- id: fastly
+  name: Fastly
+  url: https://www.fastly.com
+  wikipedia: https://en.wikipedia.org/wiki/Fastly
+
 - id: whip-media
   name: Whip Media
   url: https://whipmedia.com
@@ -456,6 +466,11 @@
   url: https://www.echostar.com
   wikipedia: https://en.wikipedia.org/wiki/EchoStar
 
+- id: scripps
+  name: E.W. Scripps
+  url: https://scripps.com
+  wikipedia: https://en.wikipedia.org/wiki/E._W._Scripps_Company
+
 - id: dashlane
   name: Dashlane
   url: https://www.dashlane.com
@@ -517,6 +532,11 @@
   url: https://www.goto.com
   wikipedia: https://en.wikipedia.org/wiki/GoTo_(US_company)
 
+- id: twilio
+  name: Twilio
+  url: https://www.twilio.com
+  wikipedia: https://en.wikipedia.org/wiki/Twilio
+
 - id: t-mobile-us
   name: T-Mobile US
   url: https://www.t-mobile.com
@@ -556,3 +576,8 @@
   name: eBay
   url: https://www.ebay.com
   wikipedia: https://en.wikipedia.org/wiki/EBay
+
+- id: yelp
+  name: Yelp
+  url: https://www.yelp.com
+  wikipedia: https://en.wikipedia.org/wiki/Yelp

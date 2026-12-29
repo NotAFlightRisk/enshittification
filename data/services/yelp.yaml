@@ -1,0 +1,69 @@
+service: yelp
+name: Yelp
+company: yelp
+url: https://www.yelp.com
+wikipedia: https://en.wikipedia.org/wiki/Yelp
+
+changes:
+  - id: free-api-ends
+    date: 2024-07-19
+    date_kind: announced
+    category: api-restriction
+    title: Yelp tells some developers on its free API to pay, with 4 days to reply
+    what_changed: >-
+      On 19 July 2024, Yelp told some developers that it would switch off their free API access if
+      they hadn't replied by 23 July. Those who did were sent prices starting from $229 a month, for
+      1,000 API calls a day. After complaints, Yelp apologised and gave them another 90 days for
+      free.
+    before: Free API access, with up to 25,000 calls a day back in 2014
+    after: Paid plans, quoted at $229 a month and up
+    user_impact: >-
+      Developers of small apps built on the free API had to find the money or do without Yelp's data.
+      The people behind Food Genie and a Mac app called Restaurants both pulled theirs.
+    company_said: >-
+      Yelp said it had ended "free, commercial, unlimited use" of the API in 2019 and had been
+      moving developers to paid plans since then. It apologised for the "abbreviated transition",
+      which it said hit a small percentage of them.
+    severity: 3
+    status: in-force
+    related: [reddit/api-pricing, google-maps-platform/billing-account-required]
+    sources:
+      - url: https://techcrunch.com/2024/08/02/yelps-lack-of-transparency-around-api-charges-angers-developers/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-08-02
+        archive: https://web.archive.org/web/20240828121237/https://techcrunch.com/2024/08/02/yelps-lack-of-transparency-around-api-charges-angers-developers/
+        quote: >-
+          On July 19, Yelp informed select indie developers that they would have to switch to paid accounts, due to high API usage. Developers were given four days to make the change
+      - url: https://techcrunch.com/2024/08/02/yelps-lack-of-transparency-around-api-charges-angers-developers/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-08-02
+        archive: https://web.archive.org/web/20240828121237/https://techcrunch.com/2024/08/02/yelps-lack-of-transparency-around-api-charges-angers-developers/
+        quote: >-
+          Yelp sent a deck of pricing tiers with base pricing starting from $229 per month for a limit of 1,000 API calls per day
+      - url: https://techcrunch.com/2024/08/02/yelps-lack-of-transparency-around-api-charges-angers-developers/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-08-02
+        archive: https://web.archive.org/web/20240828121237/https://techcrunch.com/2024/08/02/yelps-lack-of-transparency-around-api-charges-angers-developers/
+        quote: >-
+          Perkins told TechCrunch that he already pulled Food Genie from the App Store
+      - url: https://techcrunch.com/2014/07/15/yelp-api/
+        publisher: TechCrunch
+        kind: press
+        published: 2014-07-15
+        archive: https://web.archive.org/web/20240224223311/https://techcrunch.com/2014/07/15/yelp-api/
+        quote: >-
+          today it upped the limit on its API for pulling nearby places, ratings, and photos from 100 calls a day to 25,000 without the need for pre-approval
+      - url: https://docs.developer.yelp.com/docs/places-faq
+        publisher: Yelp Developers
+        kind: primary
+        published: 2026-12-29
+        archive: blocked
+        quote: >-
+          These API calls are STRICTLY FOR EVALUATION AND NOT FOR COMMERCIAL DEPLOYMENT
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

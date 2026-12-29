@@ -1,0 +1,76 @@
+service: authy
+name: Authy
+company: twilio
+url: https://www.authy.com
+wikipedia: https://en.wikipedia.org/wiki/Authy
+
+changes:
+  - id: desktop-apps-shutdown
+    date: 2024-07
+    date_kind: effective
+    category: removed-feature
+    title: Authy's desktop apps for Windows, macOS and Linux are shut down
+    question: When did the Authy desktop app stop working?
+    what_changed: >-
+      Twilio logged people out of Authy's Windows, macOS and Linux apps in July 2024, and they
+      couldn't log back in. It had set their end of life for August 2024, then moved it up to 19
+      March. They carried on working after that with a warning, until the logout.
+    before: Authy codes on a phone or a computer
+    after: Authy codes in the mobile apps only
+    user_impact: >-
+      People who got their login codes on a computer had to move to the mobile app. Accounts that
+      hadn't synced to it were gone, and some people who had synced found codes missing. Authy had
+      no export, so moving to a different app meant setting up each login's 2FA again.
+    company_said: >-
+      Twilio said it was ending the desktop apps "to streamline our focus, and provide more value on
+      existing product solutions".
+    severity: 3
+    status: in-force
+    related: [microsoft-authenticator/password-autofill-ends]
+    sources:
+      - url: https://www.twilio.com/en-us/changelog/end-of-life--eol--of-twilio-authy-desktop-apps
+        publisher: Twilio
+        kind: primary
+        published: 2024-02-19
+        archive: https://web.archive.org/web/20240707202537/https://www.twilio.com/en-us/changelog/end-of-life--eol--of-twilio-authy-desktop-apps
+        quote: >-
+          The Authy Desktop apps for Windows, MacOS, and Linux will now reach their End-of-Life (EOL) on March 19, 2024. These apps were previously scheduled to EOL in August 2024.
+      - url: https://www.bleepingcomputer.com/news/security/twilio-kills-off-authy-for-desktop-forcibly-logs-out-all-users/
+        publisher: BleepingComputer
+        kind: press
+        published: 2024-08-01
+        archive: https://web.archive.org/web/20240819080339/https://www.bleepingcomputer.com/news/security/twilio-kills-off-authy-for-desktop-forcibly-logs-out-all-users/
+        quote: >-
+          This ended about thirteen days ago when Twilio forcibly logged all desktop devices out of their Authy accounts and no longer allowed them to log back in with their phone numbers.
+      - url: https://www.bleepingcomputer.com/news/security/twilio-kills-off-authy-for-desktop-forcibly-logs-out-all-users/
+        publisher: BleepingComputer
+        kind: press
+        published: 2024-08-01
+        archive: https://web.archive.org/web/20240819080339/https://www.bleepingcomputer.com/news/security/twilio-kills-off-authy-for-desktop-forcibly-logs-out-all-users/
+        quote: >-
+          have found that their 2FA accounts are gone unless they had previously synced them with a mobile device. However, those who synced their desktop apps with the mobile versions have discovered that some of their tokens did not correctly synchronize
+      - url: https://www.theregister.com/2024/02/15/twilio_authy_eol/
+        publisher: The Register
+        kind: press
+        published: 2024-02-15
+        archive: https://web.archive.org/web/20240226184718/https://www.theregister.com/2024/02/15/twilio_authy_eol/
+        quote: >-
+          since the Authy app lacks an export feature, getting up and running in another application would require re-enabling the 2FA method and re-adding the token in the new application
+      - url: https://www.theregister.com/2024/02/15/twilio_authy_eol/
+        publisher: The Register
+        kind: press
+        published: 2024-02-15
+        archive: https://web.archive.org/web/20240226184718/https://www.theregister.com/2024/02/15/twilio_authy_eol/
+        quote: >-
+          We made this difficult decision to sunset the Twilio Authy desktop apps in order to streamline our focus, and provide more value on existing product solutions.
+      - url: https://www.authy.com/download/
+        publisher: Authy
+        kind: primary
+        published: 2026-12-14
+        archive: https://web.archive.org/web/20261214084844/https://www.authy.com/download/
+        quote: >-
+          Download Authy Mobile
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
