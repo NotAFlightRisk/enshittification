@@ -28,6 +28,11 @@
   url: https://about.netflix.com
   wikipedia: https://en.wikipedia.org/wiki/Netflix
 
+- id: moviepass
+  name: MoviePass
+  url: https://www.moviepass.com
+  wikipedia: https://en.wikipedia.org/wiki/MoviePass
+
 - id: disney
   name: The Walt Disney Company
   url: https://thewaltdisneycompany.com

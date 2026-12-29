@@ -1,0 +1,152 @@
+service: moviepass
+name: MoviePass
+company: moviepass
+url: https://www.moviepass.com
+wikipedia: https://en.wikipedia.org/wiki/MoviePass
+
+changes:
+  - id: three-movies-a-month
+    date: 2018-08-15
+    date_kind: effective
+    category: paywall
+    title: MoviePass goes from a movie a day to 3 a month for the same $9.95
+    question: When did MoviePass stop being unlimited?
+    what_changed: >-
+      MoviePass cut its $9.95 monthly plan from a movie every day to 3 a month on 15 August 2018. At
+      the same time it dropped a planned rise to $14.95 and its extra charges for popular movies,
+      and offered up to $5 off any more tickets.
+    before: A movie every day for $9.95 a month
+    after: 3 movies a month for $9.95
+    user_impact: >-
+      People who saw more than 3 movies a month had to pay for the rest. MoviePass said that was
+      only 15% of its members. The whole service shut down on 14 September 2019.
+    company_said: >-
+      MoviePass said that the new plan would have no impact at all on over 85% of its subscribers,
+      and that it was meant to protect the company's future and prevent abuse.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [moviepass/annual-plans-changed, geforce-now/playtime-cap-everyone]
+    sources:
+      - url: https://www.npr.org/2018/08/06/636065485/moviepass-limiting-subscribers-to-3-movies-per-month
+        publisher: NPR
+        kind: press
+        published: 2018-08-06
+        archive: https://web.archive.org/web/20180807151525/https://www.npr.org/2018/08/06/636065485/moviepass-limiting-subscribers-to-3-movies-per-month
+        quote: >-
+          MoviePass subscribers used to be able to see a movie in theaters every day, if they so
+          chose. Beginning on August 15, the service will instead provide three movies per month.
+      - url: https://www.npr.org/2018/08/06/636065485/moviepass-limiting-subscribers-to-3-movies-per-month
+        publisher: NPR
+        kind: press
+        published: 2018-08-06
+        archive: https://web.archive.org/web/20180807151525/https://www.npr.org/2018/08/06/636065485/moviepass-limiting-subscribers-to-3-movies-per-month
+        quote: The change replaces a previously announced plan to raise prices to $14.95 a month.
+      - url: https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        publisher: TechCrunch
+        kind: press
+        published: 2018-08-06
+        archive: https://web.archive.org/web/20180807181058/https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        quote: the $10 month plan is shifting from unlimited to three movies a month.
+      - url: https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        publisher: TechCrunch
+        kind: press
+        published: 2018-08-06
+        archive: https://web.archive.org/web/20180807181058/https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        quote: only 15 percent of MoviePass members see four or more movies a month
+      - url: https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        publisher: TechCrunch
+        kind: press
+        published: 2018-08-06
+        archive: https://web.archive.org/web/20180807181058/https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        quote: >-
+          we expect that the new subscription model will have no impact whatsoever on over 85
+          percent of our subscribers.
+      - url: https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        publisher: TechCrunch
+        kind: press
+        published: 2018-08-06
+        archive: https://web.archive.org/web/20180807181058/https://techcrunch.com/2018/08/06/moviepass-keeps-plan-at-10-but-limits-subscribers-to-three-movies-a-month/
+        quote: up to a $5.00 discount for any additional movie tickets.
+      - url: https://www.npr.org/2019/09/14/760862605/moviepass-has-officially-shut-down-and-we-dont-know-if-there-will-be-a-sequel
+        publisher: NPR
+        kind: press
+        published: 2019-09-14
+        archive: https://web.archive.org/web/20190916043151/https://www.npr.org/2019/09/14/760862605/moviepass-has-officially-shut-down-and-we-dont-know-if-there-will-be-a-sequel
+        quote: >-
+          the company has officially shut down the service and its future is still undetermined.
+      - url: https://www.npr.org/2019/09/14/760862605/moviepass-has-officially-shut-down-and-we-dont-know-if-there-will-be-a-sequel
+        publisher: NPR
+        kind: press
+        published: 2019-09-14
+        archive: https://web.archive.org/web/20190916043151/https://www.npr.org/2019/09/14/760862605/moviepass-has-officially-shut-down-and-we-dont-know-if-there-will-be-a-sequel
+        quote: >-
+          notified MoviePass subscribers on Friday that it would be interrupting the service
+          effective Saturday.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
+
+  - id: annual-plans-changed
+    date: 2018-08-24
+    date_kind: announced
+    category: paywall
+    title: MoviePass holds people on its $89 annual plan to the monthly limits as well
+    what_changed: >-
+      MoviePass told its annual subscribers on 24 August 2018 that the terms of its monthly plan
+      would apply to them too, which had just gone to 3 movies a month. They'd been able to see a
+      movie a day until then, on a plan that cost $89 a year.
+    before: A movie every day on the $89 annual plan
+    after: 3 movies a month
+    user_impact: >-
+      People who'd already paid for a year got fewer movies for their money. MoviePass said it had
+      offered a refund to a number of them, if the new plan didn't suit.
+    company_said: >-
+      MoviePass said its monthly plan suited its members better, as it kept prices low while
+      offering a wider choice of films.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [moviepass/three-movies-a-month]
+    sources:
+      - url: https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        publisher: Variety
+        kind: press
+        published: 2018-08-24
+        archive: https://web.archive.org/web/20180825113551/https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        quote: >-
+          has pulled the plug on annual subscriptions, telling those subscribers that they will have
+          to adhere to the same terms as monthly subscribers.
+      - url: https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        publisher: Variety
+        kind: press
+        published: 2018-08-24
+        archive: https://web.archive.org/web/20180825113551/https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        quote: >-
+          subscribers to the $89 annual plans had been able to see a movie a day and had not been
+          affected by the recent restrictions imposed on monthly subscribers.
+      - url: https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        publisher: Variety
+        kind: press
+        published: 2018-08-24
+        archive: https://web.archive.org/web/20180825113551/https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        quote: keeping prices low while continually striving to offer a wider selection of films.
+      - url: https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        publisher: Variety
+        kind: press
+        published: 2018-08-24
+        archive: https://web.archive.org/web/20180825113551/https://variety.com/2018/film/news/moviepass-monthly-plans-annual-subscription-1202916738/
+        quote: >-
+          offered a number of our annual subscribers the option for a refund if the new plan doesn't
+          align with their viewing preferences.
+      - url: https://www.npr.org/2018/08/06/636065485/moviepass-limiting-subscribers-to-3-movies-per-month
+        publisher: NPR
+        kind: press
+        published: 2018-08-06
+        archive: https://web.archive.org/web/20180807151525/https://www.npr.org/2018/08/06/636065485/moviepass-limiting-subscribers-to-3-movies-per-month
+        quote: the service will instead provide three movies per month.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
