@@ -1,0 +1,75 @@
+service: geocities
+name: GeoCities
+company: yahoo
+url: https://geocities.yahoo.com
+wikipedia: https://en.wikipedia.org/wiki/GeoCities
+
+changes:
+  - id: shutdown
+    date: 2009-10-26
+    date_kind: effective
+    category: removed-feature
+    title: Yahoo shuts down GeoCities and deletes the websites on it
+    question: When did GeoCities shut down?
+    what_changed: >-
+      Yahoo shut down GeoCities on 26 October 2009, and deleted the websites that people had made on
+      it. It had let anybody make a site for free since 1994, and was once the third most visited
+      domain on the web. Yahoo had said in April that it would close, and suggested that people pay
+      for its web hosting instead.
+    user_impact: >-
+      People who'd made a site there had to move it or lose it, as any files that they hadn't saved
+      by then couldn't be recovered.
+    company_said: >-
+      Yahoo said that it had decided to focus on helping people explore and build relationships
+      online in other ways.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://www.itpro.co.uk/616792/geocities-closes-its-doors-today
+        publisher: IT Pro
+        kind: press
+        published: 2009-10-26
+        archive: https://web.archive.org/web/20091029152202/http://www.itpro.co.uk/616792/geocities-closes-its-doors-today
+        quote: >-
+          any files they have stored using the service will be deleted - and rendered unrecoverable
+          - after today
+      - url: https://www.itpro.co.uk/616792/geocities-closes-its-doors-today
+        publisher: IT Pro
+        kind: press
+        published: 2009-10-26
+        archive: https://web.archive.org/web/20091029152202/http://www.itpro.co.uk/616792/geocities-closes-its-doors-today
+        quote: >-
+          we have decided to focus on helping our customers explore and build relationships online
+          in other ways
+      - url: https://geocities.yahoo.com/
+        publisher: Yahoo GeoCities
+        kind: primary
+        published: 2009-10-27
+        archive: https://web.archive.org/web/20091027213821/http://geocities.yahoo.com/index.php
+        quote: Sorry, GeoCities has closed. The GeoCities service is no longer available
+      - url: https://www.bit-tech.net/news/bits/2009/10/26/yahoo-deletes-geocities-today/1
+        publisher: bit-tech
+        kind: press
+        published: 2009-10-26
+        archive: https://web.archive.org/web/20091028231647/http://www.bit-tech.net/news/bits/2009/10/26/yahoo-deletes-geocities-today/1
+        quote: >-
+          founded back in 1994 - was one of the most common destinations in the early days of the
+          Web, with records showing it was the third most visited domain in the world
+      - url: https://techcrunch.com/2009/04/23/yahoo-quietly-pulls-the-plug-on-geocities/
+        publisher: TechCrunch
+        kind: press
+        published: 2009-04-23
+        archive: https://web.archive.org/web/20090426042347/http://www.techcrunch.com/2009/04/23/yahoo-quietly-pulls-the-plug-on-geocities
+        quote: Yahoo! is encouraging these customers to upgrade to Yahoo!’s paid Web Hosting service
+      - url: https://www.bit-tech.net/news/bits/2009/10/26/yahoo-deletes-geocities-today/1
+        publisher: bit-tech
+        kind: press
+        published: 2009-10-26
+        archive: https://web.archive.org/web/20091028231647/http://www.bit-tech.net/news/bits/2009/10/26/yahoo-deletes-geocities-today/1
+        quote: >-
+          Yahoo is today carrying through on its promise to close self-hosting site Geocities, with
+          around 10 terabytes of data being deleted.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
