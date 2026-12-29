@@ -1,0 +1,76 @@
+service: wd-my-cloud
+name: WD My Cloud
+company: western-digital
+url: https://www.westerndigital.com/support/software/my-cloud-os
+wikipedia: https://en.wikipedia.org/wiki/WD_My_Cloud
+
+changes:
+  - id: remote-access-ends
+    date: 2022-04-15
+    date_kind: effective
+    category: removed-feature
+    title: Western Digital ends remote access on My Cloud drives that can't run its newer software
+    question: When did My Cloud OS 3 lose remote access?
+    what_changed: >-
+      Western Digital ended remote access on 15 April 2022 for My Cloud drives that can't run My
+      Cloud OS 5. They still work on a home network, but not with the My Cloud OS 3 apps, and they
+      don't get security updates any more. In 2013 it was advertising the My Cloud as a cloud of
+      your own, that you could get to from anywhere with no monthly fees. It offered these owners
+      20% off some newer drives.
+    before: Files on the drive from anywhere, with no monthly fee
+    after: Files on the drive from the home network only
+    user_impact: >-
+      People with an early My Cloud, My Cloud Mirror, EX2 or EX4 couldn't get to their files away
+      from home any more, unless they bought a newer drive. Newer models only kept it by updating.
+    company_said: >-
+      Western Digital said that some critical security updates only work on devices that can run My
+      Cloud OS 5.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        publisher: Western Digital
+        kind: primary
+        published: 2022-04-15
+        archive: https://web.archive.org/web/20260927021547/https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        quote: >-
+          On April 15, 2022 , support ended for prior generations of My Cloud OS, including My Cloud
+          OS 3.
+      - url: https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        publisher: Western Digital
+        kind: primary
+        published: 2022-04-15
+        archive: https://web.archive.org/web/20260927021547/https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        quote: If your device isn't compatible with My Cloud OS 5, you can only access it locally.
+      - url: https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        publisher: Western Digital
+        kind: primary
+        published: 2021-12-09
+        archive: https://web.archive.org/web/20211209133824/https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        quote: However, access through the My Cloud OS 3 mobile app or web app will not be possible.
+      - url: https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        publisher: Western Digital
+        kind: primary
+        published: 2021-12-09
+        archive: https://web.archive.org/web/20211209133824/https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos
+        quote: we're sending a 20% discount coupon
+      - url: https://petapixel.com/2021/11/19/western-digital-to-end-support-for-prior-generations-of-my-cloud-os/
+        publisher: PetaPixel
+        kind: press
+        published: 2021-11-19
+        archive: https://web.archive.org/web/20211121151543/https://petapixel.com/2021/11/19/western-digital-to-end-support-for-prior-generations-of-my-cloud-os/
+        quote: >-
+          For those who have legacy, My Cloud OS 3 devices that cannot be upgraded to OS 5, WD has
+          said that they will simply be unable to access them remotely.
+      - url: https://www.wdc.com/en/products/products.aspx?id=1140
+        publisher: Western Digital
+        kind: primary
+        published: 2013-10-04
+        archive: https://web.archive.org/web/20131004044639/http://www.wdc.com/en/products/products.aspx?id=1140
+        quote: >-
+          Use WD’s free apps to upload, access and share from anywhere with your PC, Mac, tablet or
+          smartphone.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29

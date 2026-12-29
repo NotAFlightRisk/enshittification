@@ -531,6 +531,11 @@
   url: https://corporate.walmart.com
   wikipedia: https://en.wikipedia.org/wiki/Walmart
 
+- id: western-digital
+  name: Western Digital
+  url: https://www.westerndigital.com
+  wikipedia: https://en.wikipedia.org/wiki/Western_Digital
+
 - id: siriusxm
   name: SiriusXM
   url: https://www.siriusxm.com
