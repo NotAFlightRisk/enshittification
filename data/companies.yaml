@@ -386,6 +386,11 @@
   url: https://about.gitlab.com
   wikipedia: https://en.wikipedia.org/wiki/GitLab_Inc.
 
+- id: godaddy
+  name: GoDaddy
+  url: https://www.godaddy.com
+  wikipedia: https://en.wikipedia.org/wiki/GoDaddy
+
 - id: telegram
   name: Telegram
   url: https://telegram.org
