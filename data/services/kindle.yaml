@@ -266,7 +266,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-29
 
   - id: download-transfer-removed
     date: 2025-02-26
@@ -276,12 +276,15 @@ changes:
     what_changed: >-
       Amazon took the Download & Transfer via USB option off its website on 26 February 2025, so
       bought Kindle books can no longer be saved to a computer. Books can still be sent to Kindles
-      over Wi-Fi, and ones already on a device keep working.
+      over Wi-Fi, and ones already on a device keep working. The exception, since 20 January 2026,
+      is books their publishers have confirmed are DRM-free, which buyers can download as EPUB and
+      PDF files.
     before: Bought books could be downloaded to a computer and copied to a Kindle over USB
-    after: Bought books can't be downloaded to a computer
+    after: Only books their publishers made DRM-free can be downloaded to a computer
     user_impact: >-
       People who used it to keep copies of the books they'd bought, or to convert them for
-      non-Kindle e-readers, could no longer download them to a computer.
+      non-Kindle e-readers, could no longer download them to a computer, apart from DRM-free ones
+      from 2026.
     severity: 1
     status: in-force
     sources:
@@ -312,10 +315,28 @@ changes:
           Customers can continue reading books previously downloaded on their Kindle device, and
           access new content through the Kindle app, Kindle for web, as well as directly through
           Kindle devices with WiFi capability
+      - url: https://kdp.amazon.com/en_US/help/topic/GDDXGH9VR22ACM8U
+        publisher: Amazon KDP
+        kind: primary
+        published: 2026-12-29
+        archive: https://web.archive.org/web/20261229132014/https://kdp.amazon.com/en_US/help/topic/GDDXGH9VR22ACM8U
+        quote: >-
+          Effective January 20, 2026, verified purchasers can download the EPUB and PDF files of
+          your confirmed DRM-free books.
+      - url: https://kdp.amazon.com/en_US/help/topic/GDDXGH9VR22ACM8U
+        publisher: Amazon KDP
+        kind: primary
+        published: 2026-12-29
+        archive: https://web.archive.org/web/20261229132014/https://kdp.amazon.com/en_US/help/topic/GDDXGH9VR22ACM8U
+        quote: >-
+          Applying DRM limits reader access to Kindle apps and devices only.
+    corrections:
+      - date: 2026-12-29
+        what: Added that buyers can download DRM-free books as EPUB and PDF files since January 2026.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-29
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-29
 
   - id: old-kindles-store-cutoff
     date: 2026-05-20

@@ -78,6 +78,11 @@
   url: https://www.autodesk.com
   wikipedia: https://en.wikipedia.org/wiki/Autodesk
 
+- id: figma
+  name: Figma
+  url: https://www.figma.com
+  wikipedia: https://en.wikipedia.org/wiki/Figma
+
 - id: trimble
   name: Trimble
   url: https://www.trimble.com
@@ -390,6 +395,10 @@
   url: https://www.cloudflare.com
   wikipedia: https://en.wikipedia.org/wiki/Cloudflare
 
+- id: trakt
+  name: Trakt
+  url: https://trakt.tv
+
 - id: fastly
   name: Fastly
   url: https://www.fastly.com
@@ -493,6 +502,11 @@
   name: Instabridge
   url: https://instabridge.com
 
+- id: replit
+  name: Replit
+  url: https://replit.com
+  wikipedia: https://en.wikipedia.org/wiki/Replit
+
 - id: idera
   name: Idera
   url: https://www.idera.com
@@ -542,10 +556,20 @@
   url: https://www.t-mobile.com
   wikipedia: https://en.wikipedia.org/wiki/T-Mobile_US
 
+- id: bt
+  name: BT Group
+  url: https://www.bt.com
+  wikipedia: https://en.wikipedia.org/wiki/BT_Group
+
 - id: verizon
   name: Verizon
   url: https://www.verizon.com
   wikipedia: https://en.wikipedia.org/wiki/Verizon
+
+- id: vodafone
+  name: Vodafone
+  url: https://www.vodafone.com
+  wikipedia: https://en.wikipedia.org/wiki/Vodafone
 
 - id: att
   name: AT&T
