@@ -301,6 +301,11 @@
   url: https://www.yahooinc.com
   wikipedia: https://en.wikipedia.org/wiki/Yahoo
 
+- id: bittorrent
+  name: BitTorrent
+  url: https://www.bittorrent.com
+  wikipedia: https://en.wikipedia.org/wiki/Rainberry,_Inc.
+
 - id: vorwerk
   name: Vorwerk
   url: https://www.vorwerk.com
