@@ -1,0 +1,66 @@
+service: threads
+name: Threads
+company: meta
+url: https://www.threads.com
+wikipedia: https://en.wikipedia.org/wiki/Threads_(social_network)
+
+changes:
+  - id: ads-worldwide
+    date: 2026-01-26
+    date_kind: effective
+    category: ads
+    title: Threads starts rolling out ads to everybody worldwide
+    question: When did Threads start showing ads to everyone?
+    what_changed: >-
+      Meta started bringing ads on Threads to everybody around the world in the week of 26 January
+      2026. It had tested them in the US and Japan a year earlier, and opened Threads to advertisers
+      globally in April 2025. Meta said the rollout would be gradual, and that it might take months
+      to finish.
+    user_impact: >-
+      Threads launched in July 2023. Its ads are personalised to the same level as the ones on
+      Facebook and Instagram.
+    company_said: >-
+      Meta said it would keep the number of ads low at first, but not how often people would see
+      them.
+    severity: 2
+    status: in-force
+    related: [whatsapp/updates-tab-ads, instagram/first-feed-ads]
+    sources:
+      - url: https://techcrunch.com/2026/01/21/threads-rolls-out-ads-to-all-users-worldwide/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-01-21
+        archive: https://web.archive.org/web/20260122213121/https://techcrunch.com/2026/01/21/threads-rolls-out-ads-to-all-users-worldwide/
+        quote: >-
+          Meta on Wednesday announced it's expanding ads on Threads to all users globally. The
+          expansion, which starts next week, will be gradual
+      - url: https://techcrunch.com/2026/01/21/threads-rolls-out-ads-to-all-users-worldwide/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-01-21
+        archive: https://web.archive.org/web/20260122213121/https://techcrunch.com/2026/01/21/threads-rolls-out-ads-to-all-users-worldwide/
+        quote: A year ago, Threads began testing ads in the U.S. and Japan
+      - url: https://techcrunch.com/2026/01/21/threads-rolls-out-ads-to-all-users-worldwide/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-01-21
+        archive: https://web.archive.org/web/20260122213121/https://techcrunch.com/2026/01/21/threads-rolls-out-ads-to-all-users-worldwide/
+        quote: ad delivery initially would remain "low" as the feature scaled to global users
+      - url: https://9to5google.com/2026/01/21/threads-will-start-showing-ads-to-all-users-next-week/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-01-21
+        archive: https://web.archive.org/web/20260121215139/https://9to5google.com/2026/01/21/threads-will-start-showing-ads-to-all-users-next-week/
+        quote: Meta says that ads are coming to Threads "globally" starting the week of January 26.
+      - url: https://9to5google.com/2026/01/21/threads-will-start-showing-ads-to-all-users-next-week/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-01-21
+        archive: https://web.archive.org/web/20260121215139/https://9to5google.com/2026/01/21/threads-will-start-showing-ads-to-all-users-next-week/
+        quote: >-
+          people can expect to see the same level of personalization in Threads ads that they’re
+          used to on other Meta platforms like Facebook and Instagram.
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
