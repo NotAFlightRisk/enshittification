@@ -130,9 +130,8 @@ changes:
     what_changed: >-
       Trakt ended its legacy VIP prices on 12 June 2025, after first saying 20 May, so renewals from
       then on are at the standard $60 a year. Some members were paying $30, and the earliest $15.
-      When the price went up
-      for new members the year before, Trakt's co-founder had told existing ones they'd keep theirs
-      for as long as they stayed.
+      When the price went up for new members the year before, Trakt's co-founder had told existing
+      ones they'd keep theirs for as long as they stayed.
     before: $15 or $30 a year for members on an old price
     after: $60 a year at the next renewal
     user_impact: >-
