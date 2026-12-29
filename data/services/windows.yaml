@@ -525,10 +525,16 @@ changes:
         quote: >-
           In non-EEA markets, Windows is set to open Edge and use Bing whenever you type an internet
           search query into the search box, regardless of what browser you have set as default.
+      - url: https://github.com/da2x/EdgeDeflector
+        publisher: EdgeDeflector
+        kind: primary
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261209025243/https://github.com/da2x/EdgeDeflector
+        quote: Discontinued because Microsoft sabotaged the project
     added: 2026-11-19
-    updated: 2026-11-19
-    sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
 
   - id: windows-11-pro-account
     date: 2022-09-20
@@ -618,11 +624,11 @@ changes:
           When creating an IMAP account, c't was able to sniff the traffic between new Outlook and
           the Microsoft servers. It contained the target server, log-in name and password which were
           sent to those Servers of Microsoft.
-      - url: https://support.microsoft.com/en-us/office/sync-your-account-in-outlook-to-the-microsoft-cloud-985f9e19-d308-4e85-9d1d-0c6f32f8e981
+      - url: https://support.microsoft.com/en-us/outlook/getstarted/sync-your-account-in-outlook-to-the-microsoft-cloud
         publisher: Microsoft Support
         kind: primary
-        published: 2026-05-10
-        archive: https://web.archive.org/web/20260510010508/https://support.microsoft.com/en-us/office/sync-your-account-in-outlook-to-the-microsoft-cloud-985f9e19-d308-4e85-9d1d-0c6f32f8e981
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221155217/https://support.microsoft.com/en-us/outlook/getstarted/sync-your-account-in-outlook-to-the-microsoft-cloud
         quote: >-
           Syncing your account to the Microsoft Cloud means that a copy of your email, calendar, and
           contacts will be synchronized between your email provider and Microsoft data centers.
@@ -661,9 +667,9 @@ changes:
           Microsoft Store through December 31, 2024. After this date the Mail & Calendar applications
           will no longer be supported.
     added: 2026-11-19
-    updated: 2026-11-19
-    sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
 
   - id: start-menu-store-apps
     date: 2024-04-23
