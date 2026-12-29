@@ -469,6 +469,11 @@
   name: Trakt
   url: https://trakt.tv
 
+- id: tomtom
+  name: TomTom
+  url: https://www.tomtom.com
+  wikipedia: https://en.wikipedia.org/wiki/TomTom
+
 - id: fastly
   name: Fastly
   url: https://www.fastly.com

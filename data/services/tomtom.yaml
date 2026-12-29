@@ -1,0 +1,69 @@
+service: tomtom
+name: TomTom
+company: tomtom
+url: https://www.tomtom.com
+wikipedia: https://en.wikipedia.org/wiki/TomTom
+
+changes:
+  - id: lifetime-maps-end
+    date: 2018-01
+    date_kind: reported
+    category: removed-feature
+    title: TomTom ends map updates for 66 sat navs that were sold with lifetime maps
+    question: Did TomTom end lifetime maps?
+    what_changed: >-
+      TomTom told owners in January 2018 that they couldn't renew the maps on 66 of its older sat
+      navs any more, or get new software. Buyers had been promised lifetime maps. It said that
+      lifetime meant the useful life of the device, which is for as long as TomTom supports it.
+      People with a subscription kept getting maps until it ran out.
+    user_impact: >-
+      People with one of these sat navs could carry on using it, but with maps that got more and
+      more out of date.
+    company_said: >-
+      TomTom said that these devices don't have the resources to run its newest maps and software.
+      Its map of Europe had gone from 1.6GB in 2010 to 6.5GB.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.trustedreviews.com/news/tomtom-dropping-map-updates-66-sat-navs-device-affected-3385226
+        publisher: Trusted Reviews
+        kind: press
+        published: 2018-01-30
+        archive: https://web.archive.org/web/20180130195359/http://www.trustedreviews.com/news/tomtom-dropping-map-updates-66-sat-navs-device-affected-3385226
+        quote: >-
+          The change applies to buyers of 66 older models, who were promised ‘lifetime maps’ when
+          they purchased the in-car navigation tool.
+      - url: https://www.tomtom.com/en_gb/obsolete-products/
+        publisher: TomTom
+        kind: primary
+        published: 2018-02-02
+        archive: https://web.archive.org/web/20180202103546/https://www.tomtom.com/en_gb/obsolete-products/
+        quote: >-
+          Lifetime means the useful life of the device, i.e. the period of time TomTom supports your
+          device with updates, services, content or accessories.
+      - url: https://www.tomtom.com/en_gb/obsolete-products/
+        publisher: TomTom
+        kind: primary
+        published: 2018-02-02
+        archive: https://web.archive.org/web/20180202103546/https://www.tomtom.com/en_gb/obsolete-products/
+        quote: >-
+          If you have an active subscription to map updates or TomTom services, you will continue
+          receiving those until the subscription runs out.
+      - url: https://www.tomtom.com/en_gb/obsolete-products/
+        publisher: TomTom
+        kind: primary
+        published: 2018-02-02
+        archive: https://web.archive.org/web/20180202103546/https://www.tomtom.com/en_gb/obsolete-products/
+        quote: in 2010 a map for Europe was 1.6GB, and today it is 6.5GB
+      - url: https://www.which.co.uk/news/2018/01/tomtom-withdraws-lifetime-maps-for-certain-models/
+        publisher: Which?
+        kind: press
+        published: 2018-01-30
+        archive: https://web.archive.org/web/20180130185146/https://www.which.co.uk/news/2018/01/tomtom-withdraws-lifetime-maps-for-certain-models/
+        quote: >-
+          owners of a number of devices manufactured before 2013 will no longer be eligible to
+          receive the periodic updates
+    added: 2026-12-29
+    updated: 2026-12-29
+    sources_checked: 2026-12-29
+    status_checked: 2026-12-29
