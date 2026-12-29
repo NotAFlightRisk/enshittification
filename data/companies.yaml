@@ -28,6 +28,11 @@
   url: https://about.netflix.com
   wikipedia: https://en.wikipedia.org/wiki/Netflix
 
+- id: red-hat
+  name: Red Hat
+  url: https://www.redhat.com
+  wikipedia: https://en.wikipedia.org/wiki/Red_Hat
+
 - id: moviepass
   name: MoviePass
   url: https://www.moviepass.com
