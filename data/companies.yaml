@@ -508,6 +508,11 @@
   url: https://www.atlassian.com
   wikipedia: https://en.wikipedia.org/wiki/Atlassian
 
+- id: waves-audio
+  name: Waves Audio
+  url: https://www.waves.com
+  wikipedia: https://en.wikipedia.org/wiki/Waves_Audio
+
 - id: udio
   name: Udio
   url: https://www.udio.com
