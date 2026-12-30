@@ -1,0 +1,49 @@
+service: miku
+name: Miku
+company: innovative-health-monitoring
+url: https://mikucare.com
+
+changes:
+  - id: monitoring-paywall
+    date: 2023-10-06
+    date_kind: reported
+    category: paywall
+    title: Miku puts most of what its $400 baby monitor does behind a monthly fee
+    question: Does the Miku baby monitor need a subscription?
+    what_changed: >-
+      Miku started charging $9.99 a month for features that came free with its $400 baby monitor,
+      The Register reported on 6 October 2023. That includes breathing monitoring. Without paying,
+      it still works as a camera on the home's own network. The company had been bought by
+      Innovative Health Monitoring the month before.
+    before: Free with the monitor
+    after: $9.99 a month
+    user_impact: >-
+      Parents who'd already paid for the monitor have to pay every month to keep what they bought it
+      for.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.theregister.com/2023/10/06/miku_baby_monitor/
+        publisher: The Register
+        kind: press
+        published: 2023-10-06
+        archive: https://web.archive.org/web/20231011233419/https://www.theregister.com/2023/10/06/miku_baby_monitor/
+        quote: >-
+          The device will still work as a camera if you use it on the local network, but anything
+          else is now behind a paywall.
+      - url: https://www.theregister.com/2023/10/06/miku_baby_monitor/
+        publisher: The Register
+        kind: press
+        published: 2023-10-06
+        archive: https://web.archive.org/web/20231011233419/https://www.theregister.com/2023/10/06/miku_baby_monitor/
+        quote: Miku, you see, was acquired by Innovative Health Monitoring LLC last month.
+      - url: https://mikucare.com/
+        publisher: Miku
+        kind: primary
+        published: 2026-11-12
+        archive: https://web.archive.org/web/20261112211131/https://mikucare.com/
+        quote: Requires $9.99/mo
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
