@@ -1,0 +1,76 @@
+service: apple-support-community
+name: Apple Support Community
+company: apple
+url: https://web.archive.org/web/20261112235331/https://discussions.apple.com/welcome
+
+changes:
+  - id: shut-down
+    date: 2026-11-20
+    date_kind: effective
+    category: removed-feature
+    title: Apple shuts down its Support Community forums and takes the old posts offline
+    question: What happened to the Apple Support Community?
+    what_changed: >-
+      Apple closed the Apple Support Community on 20 November 2026, after 28 years of customers
+      answering each other's questions there. It had stopped taking new posts on 10 November, the
+      day it announced the closure. The forums have since been removed, old posts included, and
+      discussions.apple.com now goes to the main Apple Support page. The French and German ones
+      carried on until 10 December, and were due to be removed on 18 December.
+    before: A forum where Apple's customers could ask each other for help, and search old answers
+    after: Forums and old posts removed, and the address goes to Apple Support
+    user_impact: >-
+      People with an Apple problem have lost the official place to ask other customers about it, and
+      the old threads that a search used to turn up.
+    company_said: >-
+      Apple told MacRumors that it closed the forums after a careful evaluation of strategy and
+      customer needs.
+    severity: 3
+    status: in-force
+    related: [yahoo-answers/shutdown]
+    sources:
+      - url: https://discussions.apple.com/welcome
+        publisher: Apple
+        kind: primary
+        published: 2026-11-10
+        archive: https://web.archive.org/web/20261112235331/https://discussions.apple.com/welcome
+        quote: >-
+          The Apple Support Community will permanently close on November 20, 2026. Starting today,
+          the site will no longer accept new posts and is available in a read-only state.
+      - url: https://www.macrumors.com/2026/11/21/rip-apple-support-community/
+        publisher: MacRumors
+        kind: press
+        published: 2026-11-21
+        archive: https://web.archive.org/web/20261123092339/https://www.macrumors.com/2026/11/21/rip-apple-support-community/
+        quote: >-
+          The discussion forums were placed into a read-only state on November 10 and have now been
+          removed entirely.
+      - url: https://www.macrumors.com/2026/11/21/rip-apple-support-community/
+        publisher: MacRumors
+        kind: press
+        published: 2026-11-21
+        archive: https://web.archive.org/web/20261123092339/https://www.macrumors.com/2026/11/21/rip-apple-support-community/
+        quote: you will be redirected to the main Apple Support page
+      - url: https://www.macrumors.com/2026/11/10/apple-support-community-closing-november-20/
+        publisher: MacRumors
+        kind: press
+        published: 2026-11-10
+        archive: https://web.archive.org/web/20261112122028/https://www.macrumors.com/2026/11/10/apple-support-community-closing-november-20/
+        quote: >-
+          Apple informed MacRumors that it decided to sunset the Apple Support Community after a
+          careful evaluation of strategy and customer needs.
+      - url: https://mashable.com/tech/apple-shutting-down-support-community-forums
+        publisher: Mashable
+        kind: press
+        published: 2026-11-12
+        archive: https://web.archive.org/web/20261122171206/https://mashable.com/tech/apple-shutting-down-support-community-forums
+        quote: Apple shuts down its 28 year old community-run support forum
+      - url: https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/
+        publisher: MacRumors
+        kind: press
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261218004216/https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/
+        quote: will be removed on December 18. The final posts were on December 10.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
