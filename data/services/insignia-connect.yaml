@@ -1,0 +1,51 @@
+service: insignia-connect
+name: Insignia Connect
+company: best-buy
+url: https://www.bestbuy.com
+wikipedia: https://en.wikipedia.org/wiki/Best_Buy
+
+changes:
+  - id: shutdown
+    date: 2019-11-06
+    date_kind: effective
+    category: bricked
+    title: Best Buy switches off the smart features on its Insignia plugs, cameras and freezer
+    question: What happened to Insignia Connect?
+    what_changed: >-
+      Best Buy shut down Insignia Connect, which ran its own-brand smart home gear, on 6 November
+      2019. The security cameras stopped working altogether, and the light switches, freezer and all
+      but one of the plugs lost their app and voice control. Owners could apply for some of their
+      money back as a gift card.
+    user_impact: >-
+      People who'd bought a camera had to replace it. Everything else had to be turned on and off by
+      hand.
+    company_said: >-
+      Best Buy said that the compensation wouldn't be a full refund, and would depend on the
+      product.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        publisher: The Register
+        kind: press
+        published: 2019-11-05
+        archive: https://web.archive.org/web/20191122095153/https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        quote: the camera will be completely useless
+      - url: https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        publisher: The Register
+        kind: press
+        published: 2019-11-05
+        archive: https://web.archive.org/web/20191122095153/https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        quote: As the Insignia Connect platform will be discontinued on November 6, 2019
+      - url: https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        publisher: The Register
+        kind: press
+        published: 2019-11-05
+        archive: https://web.archive.org/web/20191122095153/https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        quote: >-
+          The compensation will not be a full refund of your product, and will be determined by
+          product type.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
