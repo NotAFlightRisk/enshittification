@@ -251,3 +251,65 @@ changes:
     updated: 2026-12-04
     sources_checked: 2026-12-04
     status_checked: 2026-12-04
+
+  - id: upgrade-program-ends
+    date: 2026-07-28
+    date_kind: effective
+    category: removed-feature
+    title: Apple ends the iPhone Upgrade Program in the US and offers a lease
+    question: Is the iPhone Upgrade Program still available?
+    what_changed: >-
+      On 28 July 2026 Apple stopped offering its iPhone Upgrade Program and iPhone Payments in the
+      US, and launched Apple Upgrade, a lease through Klarna. The old program spread the full cost
+      of an iPhone and AppleCare+ over 24 months with no interest. With a lease, people have to pay
+      a purchase fee at the end to own the phone, or else upgrade or give it back, and insurance
+      isn't included.
+    before: The full cost and AppleCare+ over 24 months, with no interest
+    after: A lease, Apple Card instalments, carrier financing or paying in full
+    user_impact: >-
+      Members can't get their next iPhone through the program once they're due one. They have to
+      lease it, use an Apple Card or their carrier's financing, or pay for it in one go.
+    company_said: Apple called the lease a more flexible way to pay for the products people love.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-07-28
+        archive: https://web.archive.org/web/20260902155453/https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        quote: >-
+          With the launch of Apple Upgrade, Apple will no longer offer the iPhone Upgrade Program
+          and iPhone Payments in the United States.
+      - url: https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-07-28
+        archive: https://web.archive.org/web/20260902155453/https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        quote: >-
+          At the end of the lease term, customers can upgrade their device to the latest generation
+      - url: https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-07-28
+        archive: https://web.archive.org/web/20260902155453/https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        quote: >-
+          You will not own your device at the end of your lease, unless you pay the purchase fee.
+      - url: https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        publisher: Apple Newsroom
+        kind: primary
+        published: 2026-07-28
+        archive: https://web.archive.org/web/20260902155453/https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
+        quote: Insurance is not included in your lease
+      - url: https://www.apple.com/shop/iphone/iphone-upgrade-program
+        publisher: Apple
+        kind: pricing-page
+        published: 2026-06-01
+        archive: https://web.archive.org/web/20260601203211/https://www.apple.com/shop/iphone/iphone-upgrade-program
+        quote: >-
+          The full cost of your iPhone and AppleCare+ with Theft and Loss is spread out over 24
+          months with zero percent interest.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
