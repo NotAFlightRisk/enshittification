@@ -1,0 +1,65 @@
+service: apple-watch
+name: Apple Watch
+company: apple
+url: https://www.apple.com/watch/
+wikipedia: https://en.wikipedia.org/wiki/Apple_Watch
+
+changes:
+  - id: walkie-talkie-removed
+    date: 2026-09-14
+    date_kind: effective
+    category: removed-feature
+    title: watchOS 27 removes the Walkie-Talkie app from the Apple Watch
+    question: Why has Walkie-Talkie gone from my Apple Watch?
+    what_changed: >-
+      On 14 September 2026 watchOS 27 came out without Walkie-Talkie, the push-to-talk app the Apple
+      Watch had had since 2018. It goes when a watch is updated, and can't be downloaded again.
+      Anyone still on watchOS 26 or earlier can't start a conversation with a friend who has
+      updated.
+    user_impact: >-
+      People who used it lose it when they update, and those who don't update can only use it with
+      friends who haven't either.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://support.apple.com/en-us/108416
+        publisher: Apple Support
+        kind: primary
+        published: 2026-09-17
+        archive: https://web.archive.org/web/20261212200341/https://support.apple.com/en-us/108416
+        quote: >-
+          With watchOS 27, Walkie-Talkie has been discontinued. After you update your Apple Watch to
+          watchOS 27, the Walkie-Talkie app will no longer appear on your watch, and it's not
+          available to download from the App Store.
+      - url: https://support.apple.com/en-us/108416
+        publisher: Apple Support
+        kind: primary
+        published: 2026-09-17
+        archive: https://web.archive.org/web/20261212200341/https://support.apple.com/en-us/108416
+        quote: >-
+          If you’re using watchOS 26 or earlier, you won’t be able to start a Walkie-Talkie
+          conversation with a friend who has updated to watchOS 27.
+      - url: https://www.macrumors.com/2026/09/21/watchos-27-removes-four-apps-remixes-some/
+        publisher: MacRumors
+        kind: press
+        published: 2026-09-21
+        archive: https://web.archive.org/web/20260921162815/https://www.macrumors.com/2026/09/21/watchos-27-removes-four-apps-remixes-some/
+        quote: Walkie-Talkie launched with watchOS 5 in 2018
+      - url: https://www.macrumors.com/2026/09/21/watchos-27-removes-four-apps-remixes-some/
+        publisher: MacRumors
+        kind: press
+        published: 2026-09-21
+        archive: https://web.archive.org/web/20260921162815/https://www.macrumors.com/2026/09/21/watchos-27-removes-four-apps-remixes-some/
+        quote: >-
+          The push-to-talk feature has disappeared from both the app list and Control Center, with
+          no way to restore it.
+      - url: https://www.macrumors.com/2026/09/14/apple-releases-watchos-27/
+        publisher: MacRumors
+        kind: press
+        published: 2026-09-14
+        archive: https://web.archive.org/web/20260915212106/https://www.macrumors.com/2026/09/14/apple-releases-watchos-27/
+        quote: Apple today released
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
