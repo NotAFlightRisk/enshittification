@@ -551,7 +551,7 @@ changes:
     date_kind: announced
     effective: 2027-04-01
     category: removed-feature
-    title: Docker Hub is retiring Autobuilds, its automatic image builds, on 1 April 2027
+    title: Docker Hub is retiring Autobuilds, its automatic image builds
     what_changed: >-
       Docker said on 6 May 2026 that it would retire Autobuilds, Docker Hub's automatic image
       builds, on 1 April 2027. Existing accounts can use them until then. Docker took them off its
