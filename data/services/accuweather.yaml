@@ -1,0 +1,77 @@
+service: accuweather
+name: AccuWeather
+company: accuweather
+url: https://www.accuweather.com
+wikipedia: https://en.wikipedia.org/wiki/AccuWeather
+
+changes:
+  - id: location-sharing-when-off
+    date: 2017-08-22
+    date_kind: reported
+    category: tracking
+    title: AccuWeather's iPhone app passes on location data even when it's told not to
+    question: Does AccuWeather share your location?
+    what_changed: >-
+      AccuWeather's iPhone app was sending location data to Reveal Mobile, whose data is used for
+      ads, ZDNet reported on 22 August 2017. If people hadn't let it use their location, it sent
+      their Wi-Fi router's name and MAC address instead, which is enough to work out roughly where
+      they are.
+    user_impact: >-
+      People who'd turned location sharing off could still be found to within a few meters, going by
+      ZDNet's own test in New York.
+    company_said: >-
+      AccuWeather said that it planned to use the data to build a better understanding of its
+      audience.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2017-08-24
+      what: >-
+        AccuWeather took it out in an update a few days later. The new version still sent precise
+        GPS coordinates to another firm, Nexage, for ads if people had location sharing on.
+      sources:
+        - url: https://www.zdnet.com/article/accuweather-still-shares-precise-location-with-advertisers-tests-reveal/
+          publisher: ZDNet
+          kind: press
+          published: 2017-08-25
+          archive: https://web.archive.org/web/20170913053100/http://www.zdnet.com/article/accuweather-still-shares-precise-location-with-advertisers-tests-reveal/
+          quote: >-
+            updating its app earlier this week to remove a feature that collected user's location
+            data without their permission
+        - url: https://www.zdnet.com/article/accuweather-still-shares-precise-location-with-advertisers-tests-reveal/
+          publisher: ZDNet
+          kind: press
+          published: 2017-08-25
+          archive: https://web.archive.org/web/20170913053100/http://www.zdnet.com/article/accuweather-still-shares-precise-location-with-advertisers-tests-reveal/
+          quote: >-
+            the updated app, released Thursday, still shares precise geolocation data with a data
+            monetization and advertising firm
+    sources:
+      - url: https://www.zdnet.com/article/accuweather-caught-sending-geo-location-data-even-when-denied-access/
+        publisher: ZDNet
+        kind: press
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170831135545/http://www.zdnet.com/article/accuweather-caught-sending-geo-location-data-even-when-denied-access/
+        quote: >-
+          the app would send the Wi-Fi router name and its unique MAC address to the servers of data
+          monetization firm Reveal Mobile every few hours
+      - url: https://www.zdnet.com/article/accuweather-caught-sending-geo-location-data-even-when-denied-access/
+        publisher: ZDNet
+        kind: press
+        published: 2017-08-22
+        archive: https://web.archive.org/web/20170831135545/http://www.zdnet.com/article/accuweather-caught-sending-geo-location-data-even-when-denied-access/
+        quote: >-
+          AccuWeather plans to use data through Reveal Mobile for audience segmentation and
+          analysis, to build a greater audience understanding
+      - url: https://www.zdnet.com/article/accuweather-still-shares-precise-location-with-advertisers-tests-reveal/
+        publisher: ZDNet
+        kind: press
+        published: 2017-08-25
+        archive: https://web.archive.org/web/20170913053100/http://www.zdnet.com/article/accuweather-still-shares-precise-location-with-advertisers-tests-reveal/
+        quote: >-
+          sending the near-precise location of its iPhone app users to Reveal Mobile, a data
+          monetization firm -- even when location sharing was switched off
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
