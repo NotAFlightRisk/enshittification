@@ -107,7 +107,7 @@
     <section class="panel" aria-label="Before and after">
       <div>
         <h2>Before</h2>
-        <p class="was">{entry.before ?? 'Not recorded'}</p>
+        <p class:was={entry.before}>{entry.before ?? 'Not recorded'}</p>
       </div>
       <div>
         <h2>After</h2>
