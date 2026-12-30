@@ -189,6 +189,7 @@ changes:
       10,000 accounts for it in April 2021.
     severity: 1
     status: in-force
+    related: [docker/autobuilds-retired-2027]
     sources:
       - url: https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
         publisher: Docker Blog
@@ -234,7 +235,7 @@ changes:
     added: 2026-11-24
     updated: 2026-12-01
     sources_checked: 2026-11-24
-    status_checked: 2026-12-01
+    status_checked: 2026-12-30
 
   - id: team-business-price-2022
     date: 2022-10-11
@@ -544,3 +545,62 @@ changes:
     updated: 2026-12-01
     sources_checked: 2026-11-24
     status_checked: 2026-11-24
+
+  - id: autobuilds-retired-2027
+    date: 2026-05-06
+    date_kind: announced
+    effective: 2027-04-01
+    category: removed-feature
+    title: Docker Hub is retiring Autobuilds, its automatic image builds, on 1 April 2027
+    what_changed: >-
+      Docker said on 6 May 2026 that it would retire Autobuilds, Docker Hub's automatic image
+      builds, on 1 April 2027. Existing accounts can use them until then. Docker took them off its
+      free plan in 2021, so it's paying customers who lose them now, and it points them to GitHub
+      Actions or Bitbucket Pipelines instead.
+    user_impact: >-
+      People paying for Docker who build images this way have to move their builds somewhere else,
+      and can only get each repository's settings out through Docker Hub's website.
+    severity: 1
+    status: scheduled
+    related: [docker/autobuilds-free-plan-2021]
+    sources:
+      - url: https://docs.docker.com/docker-hub/release-notes/
+        publisher: Docker Docs
+        kind: primary
+        published: 2026-05-06
+        archive: https://web.archive.org/web/20260718121633/https://docs.docker.com/docker-hub/release-notes/
+        quote: >-
+          Docker Hub Automated Builds is being deprecated. Existing accounts will have access until
+          April 1, 2027. See migration options for guides on migrating to GitHub Actions or
+          Bitbucket Pipelines.
+      - url: https://docs.docker.com/docker-hub/repos/manage/builds/
+        publisher: Docker Docs
+        kind: primary
+        published: 2026-06-10
+        archive: https://web.archive.org/web/20260610102133/https://docs.docker.com/docker-hub/repos/manage/builds/
+        quote: >-
+          It will be fully retired on April 1, 2027. Docker Hub can automatically build images from
+          source code in an external repository and automatically push the built image to your Docker
+          repositories.
+      - url: https://docs.docker.com/docker-hub/repos/manage/builds/
+        publisher: Docker Docs
+        kind: primary
+        published: 2026-06-10
+        archive: https://web.archive.org/web/20260610102133/https://docs.docker.com/docker-hub/repos/manage/builds/
+        quote: "Subscription: Pro Team Business Availability: Deprecated"
+      - url: https://docs.docker.com/docker-hub/repos/manage/builds/migrate/
+        publisher: Docker Docs
+        kind: primary
+        published: 2026-10-05
+        archive: https://web.archive.org/web/20261005221411/https://docs.docker.com/docker-hub/repos/manage/builds/migrate/
+        quote: The only way to extract the configuration is via the Docker Hub web interface.
+      - url: https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        publisher: Docker Blog
+        kind: primary
+        published: 2021-06-07
+        archive: https://web.archive.org/web/20210608001615/https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        quote: we will be discontinuing Autobuilds on the free tier starting from June 18, 2021
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
