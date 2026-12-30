@@ -1,0 +1,78 @@
+service: vercel
+name: Vercel
+company: vercel
+url: https://vercel.com
+wikipedia: https://en.wikipedia.org/wiki/Vercel
+
+changes:
+  - id: hobby-deployments-deleted
+    date: 2026-04-29
+    date_kind: effective
+    category: removed-feature
+    title: Vercel starts deleting free Hobby users' old deployments after 30 days
+    question: Why is Vercel deleting my old deployments?
+    what_changed: >-
+      On 29 April 2026 Vercel started deleting old deployments on its free Hobby plan after 30 days.
+      At first it kept the last 10 production ones whatever their age. On 16 September 2026 it cut
+      that to 3, plus the last 3 of any type, and now deletes the rest straight away if a team is
+      over 10GB. The live site, ones with an alias and the latest preview on an active branch are
+      kept.
+    after: Old ones deleted after 30 days, or straight away over 10GB, with a few kept
+    user_impact: >-
+      People on the free plan have fewer old versions to look at or roll back to, and going over
+      10GB can stop them deploying until they free some up. Pro and Enterprise plans aren't
+      affected.
+    company_said: >-
+      Vercel said it was so that dormant projects stop holding storage that active projects need.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://vercel.com/changelog/hobby-projects-now-default-to-30-day-deployment-retention
+        publisher: Vercel
+        kind: primary
+        published: 2026-04-27
+        archive: https://web.archive.org/web/20261028215340/https://vercel.com/changelog/hobby-projects-now-default-to-30-day-deployment-retention
+        quote: >-
+          Starting April 29th, the maximum retention policy for Hobby plans will be capped at 30
+          days. Deployments outside your retention window will be automatically removed. This
+          excludes your 10 most recent production deployments and any aliased deployments
+      - url: https://vercel.com/changelog/hobby-projects-now-default-to-30-day-deployment-retention
+        publisher: Vercel
+        kind: primary
+        published: 2026-04-27
+        archive: https://web.archive.org/web/20261028215340/https://vercel.com/changelog/hobby-projects-now-default-to-30-day-deployment-retention
+        quote: Pro and Enterprise plans are not affected.
+      - url: https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        publisher: Vercel
+        kind: primary
+        published: 2026-09-16
+        archive: https://web.archive.org/web/20261028232359/https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        quote: >-
+          Each Hobby project now keeps its 3 most recent production deployments, plus its 3 most
+          recent deployments of any type, regardless of age.
+      - url: https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        publisher: Vercel
+        kind: primary
+        published: 2026-09-16
+        archive: https://web.archive.org/web/20261028232359/https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        quote: >-
+          If your team is over the 10GB limit, deployments outside those exceptions are now deleted
+          immediately instead of after 30 days.
+      - url: https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        publisher: Vercel
+        kind: primary
+        published: 2026-09-16
+        archive: https://web.archive.org/web/20261028232359/https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        quote: going over the limit can block you from deploying until you free some up.
+      - url: https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        publisher: Vercel
+        kind: primary
+        published: 2026-09-16
+        archive: https://web.archive.org/web/20261028232359/https://vercel.com/changelog/hobby-projects-now-retain-fewer-deployments-to-free-up-storage
+        quote: >-
+          Deployment Retention for Hobby teams now deletes old deployments sooner, so dormant
+          projects stop holding storage that your active projects need.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30

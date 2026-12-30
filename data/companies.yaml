@@ -775,3 +775,8 @@
   name: Yelp
   url: https://www.yelp.com
   wikipedia: https://en.wikipedia.org/wiki/Yelp
+
+- id: vercel
+  name: Vercel
+  url: https://vercel.com
+  wikipedia: https://en.wikipedia.org/wiki/Vercel
