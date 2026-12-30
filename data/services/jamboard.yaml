@@ -1,0 +1,64 @@
+service: jamboard
+name: Google Jamboard
+company: google
+url: https://workspace.google.com/products/jamboard/
+wikipedia: https://en.wikipedia.org/wiki/Google_Jamboard
+
+changes:
+  - id: shutdown
+    date: 2024-12-31
+    date_kind: effective
+    category: removed-feature
+    title: Google shuts down its Jamboard whiteboard app and the board it sold with it
+    question: What happened to Google Jamboard?
+    what_changed: >-
+      Google shut down its Jamboard whiteboard app on 31 December 2024. It had been view-only since
+      1 October, when the 55-inch board also stopped joining Meet calls and saving to the cloud.
+      Google said that it'd turn people's jams into PDFs, and then delete the originals.
+    user_impact: >-
+      People and schools who used the app were pointed to other companies' whiteboards. The board
+      had cost them $5,000, with a $600 yearly fee on top, though Google said that it'd compensate
+      schools for theirs.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://support.google.com/jamboard/answer/14084927
+        publisher: Google
+        kind: primary
+        published: 2023-09-28
+        archive: https://web.archive.org/web/20250301200046/https://support.google.com/jamboard/answer/14084927
+        quote: >-
+          The Jamboard application reached its end of life on December 31, 2024 across Web, iOS,
+          Android and Google Meet devices.
+      - url: https://support.google.com/jamboard/answer/14084927
+        publisher: Google
+        kind: primary
+        published: 2023-09-28
+        archive: https://web.archive.org/web/20250301200046/https://support.google.com/jamboard/answer/14084927
+        quote: >-
+          You're no longer able to use the device to join Google Meet meetings, and it won't save
+          information to the cloud.
+      - url: https://support.google.com/jamboard/answer/14084927
+        publisher: Google
+        kind: primary
+        published: 2023-09-28
+        archive: https://web.archive.org/web/20250301200046/https://support.google.com/jamboard/answer/14084927
+        quote: Jams will be deleted after PDF conversion is complete.
+      - url: https://arstechnica.com/gadgets/2023/09/5000-google-jamboard-dies-in-2024-cloud-based-apps-will-stop-working-too/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-09-28
+        archive: https://web.archive.org/web/20231107231659/https://arstechnica.com/gadgets/2023/09/5000-google-jamboard-dies-in-2024-cloud-based-apps-will-stop-working-too/
+        quote: a $5,000 digital whiteboard (and its $600-a-year fee)
+      - url: https://arstechnica.com/gadgets/2023/09/5000-google-jamboard-dies-in-2024-cloud-based-apps-will-stop-working-too/
+        publisher: Ars Technica
+        kind: press
+        published: 2023-09-28
+        archive: https://web.archive.org/web/20231107231659/https://arstechnica.com/gadgets/2023/09/5000-google-jamboard-dies-in-2024-cloud-based-apps-will-stop-working-too/
+        quote: >-
+          We will also work directly with educational institutions to compensate them for their
+          Jamboard devices.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
