@@ -258,6 +258,11 @@
   url: https://unity.com
   wikipedia: https://en.wikipedia.org/wiki/Unity_Technologies
 
+- id: 2u
+  name: 2U
+  url: https://2u.com
+  wikipedia: https://en.wikipedia.org/wiki/2U_(company)
+
 - id: sony
   name: Sony
   url: https://www.sony.com

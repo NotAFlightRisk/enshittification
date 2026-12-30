@@ -1,0 +1,59 @@
+service: edx
+name: edX
+company: 2u
+url: https://www.edx.org
+wikipedia: https://en.wikipedia.org/wiki/EdX
+
+changes:
+  - id: graded-work-paywall
+    date: 2018-12-17
+    date_kind: effective
+    category: paywall
+    title: edX puts graded assignments behind a paywall and closes free courses once they end
+    question: Is edX still free?
+    what_changed: >-
+      edX put the graded assignments on most of its courses behind a paywall on 17 December 2018.
+      People taking a course for free can still watch the videos and do the practice questions, but
+      they lose the course once it's over. Before that, many stayed open to everyone in an archive.
+      Courses people had already joined didn't change.
+    user_impact: >-
+      People learning for free can't do the graded work or go back to a course after it ends, unless
+      they pay for the verified track.
+    company_said: >-
+      edX said that it needed a business model that would last, and that financial help was there
+      for people who needed it.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.classcentral.com/report/edx-paywall-graded-assignments/
+        publisher: Class Central
+        kind: press
+        published: 2018-12-17
+        archive: https://web.archive.org/web/20221218093238/https://www.classcentral.com/report/edx-paywall-graded-assignments/
+        quote: >-
+          Graded assignments will be behind a paywall. After the course ends free users won’t be
+          able to access the course content.
+      - url: https://campustechnology.com/articles/2019/01/08/mooc-operator-edx-solidifies-paywall.aspx
+        publisher: Campus Technology
+        kind: press
+        published: 2019-01-08
+        archive: https://web.archive.org/web/20190718113554/https://campustechnology.com/articles/2019/01/08/mooc-operator-edx-solidifies-paywall.aspx
+        quote: >-
+          only verified track customers will be able to get graded assessments and verified
+          certificates
+      - url: https://campustechnology.com/articles/2019/01/08/mooc-operator-edx-solidifies-paywall.aspx
+        publisher: Campus Technology
+        kind: press
+        published: 2019-01-08
+        archive: https://web.archive.org/web/20190718113554/https://campustechnology.com/articles/2019/01/08/mooc-operator-edx-solidifies-paywall.aspx
+        quote: The changes won't affect any courses people have enrolled in prior to Dec. 17, 2018.
+      - url: https://support.edx.org/hc/en-us/articles/360013426573
+        publisher: edX
+        kind: primary
+        published: 2023-10-01
+        archive: https://web.archive.org/web/20231001191615/https://support.edx.org/hc/en-us/articles/360013426573
+        quote: you will have temporary access to course materials except graded assignments
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
