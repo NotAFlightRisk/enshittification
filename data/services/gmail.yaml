@@ -269,3 +269,72 @@ changes:
     updated: 2026-12-23
     sources_checked: 2026-12-23
     status_checked: 2026-12-23
+
+  - id: phone-number-storage-test
+    date: 2026-05-14
+    date_kind: announced
+    category: removed-feature
+    title: Google tests giving new accounts 5GB of free storage unless they add a phone number
+    question: Why does my new Gmail account only have 5GB?
+    what_changed: >-
+      In May 2026 people opening a new Google account found it came with 5GB of free storage, not
+      the usual 15GB, unless they linked and verified a phone number. The space is shared by Gmail,
+      Drive and Photos. Google told Engadget on 14 May that it was a test for new accounts in select
+      regions. Accounts that already existed kept their 15GB, and Engadget noted that most people
+      have to give a number to sign up anyway.
+    before: 15GB free with a new account
+    after: 5GB, or 15GB with a verified phone number
+    user_impact: >-
+      New users in the test who signed up without a phone number got a third of the usual free
+      storage until they added one.
+    company_said: >-
+      Google said the test would help it keep providing a high quality storage service, while
+      encouraging people to improve their account security and data recovery.
+    severity: 1
+    status: test
+    related: [onedrive/free-storage-cut]
+    sources:
+      - url: https://www.engadget.com/2173013/new-google-accounts-may-only-get-5gb-free-storage-unless-you-link-a-phone-number/
+        publisher: Engadget
+        kind: press
+        published: 2026-05-14
+        archive: https://web.archive.org/web/20260525234622/https://www.engadget.com/2173013/new-google-accounts-may-only-get-5gb-free-storage-unless-you-link-a-phone-number/
+        quote: >-
+          Previously, everyone who signed up for a new account got 15GB of storage. Now, you may get
+          stuck with a measly 5GB unless you link and verify your phone number.
+      - url: https://www.engadget.com/2173013/new-google-accounts-may-only-get-5gb-free-storage-unless-you-link-a-phone-number/
+        publisher: Engadget
+        kind: press
+        published: 2026-05-14
+        archive: https://web.archive.org/web/20260525234622/https://www.engadget.com/2173013/new-google-accounts-may-only-get-5gb-free-storage-unless-you-link-a-phone-number/
+        quote: >-
+          We're testing a new storage policy for new accounts created in select regions that will
+          help us continue to provide a high quality storage service to our users, while encouraging
+          users to improve their account security and data recovery.
+      - url: https://www.engadget.com/2173013/new-google-accounts-may-only-get-5gb-free-storage-unless-you-link-a-phone-number/
+        publisher: Engadget
+        kind: press
+        published: 2026-05-14
+        archive: https://web.archive.org/web/20260525234622/https://www.engadget.com/2173013/new-google-accounts-may-only-get-5gb-free-storage-unless-you-link-a-phone-number/
+        quote: >-
+          In most cases, you have no choice but to link a phone number when creating a new Google
+          account
+      - url: https://www.techradar.com/computing/websites-apps/no-google-is-not-ending-its-15gb-of-free-gmail-storage-policy-its-testing-a-5gb-initial-limit-that-jumps-to-the-full-amount-if-you-add-a-phone-number
+        publisher: TechRadar
+        kind: press
+        published: 2026-05-16
+        archive: https://web.archive.org/web/20260611141928/https://www.techradar.com/computing/websites-apps/no-google-is-not-ending-its-15gb-of-free-gmail-storage-policy-its-testing-a-5gb-initial-limit-that-jumps-to-the-full-amount-if-you-add-a-phone-number
+        quote: >-
+          if you've already got a Google account, nothing is going to happen to your 15GB of free
+          storage for Gmail and Google's other services.
+      - url: https://www.pcworld.com/article/3140911/google-quietly-cuts-free-storage-to-5gb-without-a-phone-number.html
+        publisher: PCWorld
+        kind: press
+        published: 2026-05-18
+        archive: https://web.archive.org/web/20260702103906/https://www.pcworld.com/article/3140911/google-quietly-cuts-free-storage-to-5gb-without-a-phone-number.html
+        quote: >-
+          Anyone who doesn’t provide a phone number will only receive 5 GB of free online storage.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
