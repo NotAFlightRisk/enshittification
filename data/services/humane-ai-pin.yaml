@@ -17,8 +17,9 @@ changes:
       servers, as HP agreed to buy its AI technology. Humane announced it on 18 February 2025,
       deleted all remaining customer data from its servers on the shutdown day, and offered refunds
       only for Pins shipped on or after 15 November 2024, with claims due by 27 February.
-      PenumbraOS, an unofficial open-source project, can now get it largely working again, for
-      owners who get a USB dock for it, install the software and bring their own AI service.
+      PenumbraOS, an unofficial and experimental open-source project, can now get it largely working
+      again, for owners who get a USB dock for it, install the software and bring their own AI
+      service.
     user_impact: >-
       All AI Pins lost calls, messages, AI answers and cloud access, leaving only offline features
       like the battery level, and Humane pointed owners to e-waste recycling. Unofficial software
@@ -125,7 +126,7 @@ changes:
         quote: an operating system that turns the pin into a development platform
     corrections:
       - date: 2026-12-30
-        what: Added PenumbraOS, the unofficial software that has got the AI Pin working again.
+        what: Added PenumbraOS, the unofficial software that gets much of the AI Pin working again.
     added: 2026-11-21
     updated: 2026-12-30
     sources_checked: 2026-11-21
