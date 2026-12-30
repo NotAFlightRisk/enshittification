@@ -451,6 +451,11 @@
   url: https://www.docker.com
   wikipedia: https://en.wikipedia.org/wiki/Docker,_Inc.
 
+- id: digital-science
+  name: Digital Science
+  url: https://www.digital-science.com
+  wikipedia: https://en.wikipedia.org/wiki/Digital_Science
+
 - id: gitlab
   name: GitLab
   url: https://about.gitlab.com
