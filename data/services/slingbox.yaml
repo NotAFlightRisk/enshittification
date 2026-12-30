@@ -14,12 +14,14 @@ changes:
     question: When did Slingbox stop working?
     what_changed: >-
       Sling Media said on 9 November 2020 that it was discontinuing all Slingbox products, and that
-      on 9 November 2022 it would take the Slingbox servers offline. It did, and all Slingbox devices
-      and services became inoperable. It said it wouldn't share the firmware's source code or license the
-      software.
+      on 9 November 2022 it would take the Slingbox servers offline. It did, and all Slingbox
+      devices and services became inoperable. It said it wouldn't share the firmware's source code
+      or license the software. A retired engineer's workaround, Slinger, gets some models working
+      without the servers, but he told Light Reading that an update from Dish, Sling's owner, had
+      stopped it working on the Solo and Pro.
     user_impact: >-
       Everyone with a Slingbox, which let people watch their own TV over the internet, was left with
-      a box that no longer worked.
+      a box that no longer worked without a workaround like Slinger.
     company_said: >-
       Sling Media said advances in technology and streaming had changed the TV industry and demand for
       Slingbox had decreased, so it was focusing on products for DISH TV and Sling TV.
@@ -60,7 +62,26 @@ changes:
         quote: >-
           Dish subsidiary Sling Media is discontinuing all Slingbox products and will permanently
           shut down the Slingbox servers on or around November 9th, 2022
+      - url: https://www.lightreading.com/video-broadcast/dish-s-killer-firmware-update-bricks-some-slingbox-models-users-claim
+        publisher: Light Reading
+        kind: press
+        published: 2022-11-18
+        archive: https://web.archive.org/web/20231203182040/https://www.lightreading.com/video-broadcast/dish-s-killer-firmware-update-bricks-some-slingbox-models-users-claim
+        quote: >-
+          said Gerry Dubois, a retired telecom engineer who created Slinger , a workaround that
+          enables Slingbox hardware to work without the Slingbox servers.
+      - url: https://www.lightreading.com/video-broadcast/dish-s-killer-firmware-update-bricks-some-slingbox-models-users-claim
+        publisher: Light Reading
+        kind: press
+        published: 2022-11-18
+        archive: https://web.archive.org/web/20231203182040/https://www.lightreading.com/video-broadcast/dish-s-killer-firmware-update-bricks-some-slingbox-models-users-claim
+        quote: >-
+          "They [Dish] pushed out firmware updates to these older boxes, the Solo the Pro and the
+          ProHD, that basically rendered them unusable,"
+    corrections:
+      - date: 2026-12-30
+        what: Added Slinger, the workaround that keeps some Slingboxes going.
     added: 2026-12-16
-    updated: 2026-12-16
+    updated: 2026-12-30
     sources_checked: 2026-12-16
-    status_checked: 2026-12-16
+    status_checked: 2026-12-30
