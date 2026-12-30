@@ -1,0 +1,45 @@
+service: microsoft-lens
+name: Microsoft Lens
+company: microsoft
+url: https://support.microsoft.com/en-US/lens/retirement-of-microsoft-lens
+wikipedia: https://en.wikipedia.org/wiki/Microsoft_Lens
+
+changes:
+  - id: shutdown
+    date: 2026-01-09
+    date_kind: effective
+    category: removed-feature
+    title: Microsoft shuts down its free Lens scanning app
+    question: What happened to Microsoft Lens?
+    what_changed: >-
+      Microsoft retired its Lens scanning app on 9 January 2026, and gave people until 9 March to
+      make new scans with it. Old scans still open if the app's installed and signed in. It told
+      people to scan with OneDrive instead, which can't save a scan to the phone itself.
+    user_impact: >-
+      People who scanned documents with Lens on their phone need another app, and the one Microsoft
+      recommends only saves to its cloud.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.microsoft.com/en-US/lens/retirement-of-microsoft-lens
+        publisher: Microsoft
+        kind: primary
+        published: 2026-01-09
+        archive: https://web.archive.org/web/20260528030719/https://support.microsoft.com/en-US/lens/retirement-of-microsoft-lens
+        quote: You can continue to scan documents in the app until March 9, 2026.
+      - url: https://www.neowin.net/news/microsoft-lens-has-been-retired/
+        publisher: Neowin
+        kind: press
+        published: 2026-01-10
+        archive: https://web.archive.org/web/20260222092538/https://www.neowin.net/news/microsoft-lens-has-been-retired/
+        quote: Microsoft Lens for Android and iOS is retired as of January 9, 2026
+      - url: https://support.microsoft.com/en-US/lens/retirement-of-microsoft-lens
+        publisher: Microsoft
+        kind: primary
+        published: 2026-01-09
+        archive: https://web.archive.org/web/20260528030719/https://support.microsoft.com/en-US/lens/retirement-of-microsoft-lens
+        quote: OneDrive does not support saving scans locally on your device.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
