@@ -101,13 +101,13 @@ changes:
         publisher: PenumbraOS
         kind: primary
         published: '2026'
-        archive: pending
+        archive: https://web.archive.org/web/20261230043204/https://penumbraos.com/getting-started
         quote: allowing the Ai Pin to largely function as it did before it became defunct
       - url: https://penumbraos.com/getting-started
         publisher: PenumbraOS
         kind: primary
         published: '2026'
-        archive: pending
+        archive: https://web.archive.org/web/20261230043204/https://penumbraos.com/getting-started
         quote: >-
           A dock that connects to the Pin’s debug interface (four metal pads underneath a sticker on
           the bottom of the device), which you can connect to a computer using USB. You can buy one
@@ -116,7 +116,7 @@ changes:
         publisher: PenumbraOS
         kind: primary
         published: '2026'
-        archive: pending
+        archive: https://web.archive.org/web/20261230043204/https://penumbraos.com/getting-started
         quote: PenumbraOS replaces Humane’s cloud services with an LLM you provide.
       - url: https://tech.yahoo.com/wearables/articles/hacker-doing-humane-couldn-t-134257425.html
         publisher: PCMag, via Yahoo Tech
