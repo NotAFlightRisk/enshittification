@@ -1,0 +1,78 @@
+service: xiaomi
+name: Xiaomi phones
+company: xiaomi
+url: https://www.mi.com
+wikipedia: https://en.wikipedia.org/wiki/Xiaomi
+
+changes:
+  - id: browser-incognito-tracking
+    date: 2020-05-01
+    date_kind: reported
+    category: tracking
+    title: Xiaomi's phone browsers send back the sites people visit, even in incognito mode
+    question: Does the Xiaomi browser track you in incognito mode?
+    what_changed: >-
+      Xiaomi's browsers were sending it the addresses of sites people visited, even in incognito
+      mode, XDA reported on 1 May 2020, citing Forbes and security researchers. It was in the
+      browser that comes on Xiaomi's phones, and in Mi Browser Pro and Mint Browser from the Play
+      Store. Xiaomi confirmed that it collected addresses, but said that they went in with anonymous
+      usage statistics.
+    user_impact: >-
+      People using these browsers were sending Xiaomi the sites they visited, and going incognito
+      didn't stop it.
+    company_said: >-
+      Xiaomi said that Forbes had misunderstood it, that the data couldn't identify anyone, and that
+      people had agreed to it.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2020-05-04
+      what: >-
+        Xiaomi put out updates for its browsers with a switch in incognito mode to turn that
+        collection off. It reworded the switch on 21 May 2020, after people took it to mean the
+        opposite.
+      sources:
+        - url: https://blog.mi.com/en/2020/05/02/live-post-evidence-and-statement-in-response-to-media-coverage-on-our-privacy-policy/
+          publisher: Xiaomi
+          kind: primary
+          published: 2020-05-02
+          archive: https://web.archive.org/web/20200523005211/https://blog.mi.com/en/2020/05/02/live-post-evidence-and-statement-in-response-to-media-coverage-on-our-privacy-policy/
+          quote: >-
+            These software updates include an option in incognito mode for all users of both
+            browsers to switch on/off the aggregated data collection.
+        - url: https://www.xda-developers.com/xiaomi-mi-web-browser-pro-mint-collecting-browsing-data-incognito-mode/
+          publisher: XDA Developers
+          kind: press
+          published: 2020-05-01
+          archive: https://web.archive.org/web/20200522055849/https://www.xda-developers.com/xiaomi-mi-web-browser-pro-mint-collecting-browsing-data-incognito-mode/
+          quote: >-
+            the language used for the toggle was misleading, achieving the opposite of what was
+            written
+    sources:
+      - url: https://www.xda-developers.com/xiaomi-mi-web-browser-pro-mint-collecting-browsing-data-incognito-mode/
+        publisher: XDA Developers
+        kind: press
+        published: 2020-05-01
+        archive: https://web.archive.org/web/20200522055849/https://www.xda-developers.com/xiaomi-mi-web-browser-pro-mint-collecting-browsing-data-incognito-mode/
+        quote: >-
+          They allege that the data being sent included a history of all websites visited, including
+          the URLs, all search engine queries, and all the items viewed on Xiaomi’s news feed, along
+          with device metadata.
+      - url: https://blog.mi.com/en/2020/05/02/live-post-evidence-and-statement-in-response-to-media-coverage-on-our-privacy-policy/
+        publisher: Xiaomi
+        kind: primary
+        published: 2020-05-02
+        archive: https://web.archive.org/web/20200523005211/https://blog.mi.com/en/2020/05/02/live-post-evidence-and-statement-in-response-to-media-coverage-on-our-privacy-policy/
+        quote: The URL is collected to identify web pages which load slowly
+      - url: https://blog.mi.com/en/2020/05/02/live-post-evidence-and-statement-in-response-to-media-coverage-on-our-privacy-policy/
+        publisher: Xiaomi
+        kind: primary
+        published: 2020-05-02
+        archive: https://web.archive.org/web/20200523005211/https://blog.mi.com/en/2020/05/02/live-post-evidence-and-statement-in-response-to-media-coverage-on-our-privacy-policy/
+        quote: >-
+          Under incognito mode, user browsing data is not synced, however, aggregate usage
+          statistics data (mentioned in point 1 above) is still collected.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
