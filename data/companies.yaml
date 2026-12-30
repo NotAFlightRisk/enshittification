@@ -582,6 +582,11 @@
   name: Hunter Fan Company
   url: https://www.hunterfan.com
 
+- id: razer
+  name: Razer
+  url: https://www.razer.com
+  wikipedia: https://en.wikipedia.org/wiki/Razer_Inc.
+
 - id: storj
   name: Storj
   url: https://www.storj.io
