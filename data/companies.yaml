@@ -238,6 +238,11 @@
   url: https://newsroom.sonos.com
   wikipedia: https://en.wikipedia.org/wiki/Sonos
 
+- id: outside
+  name: Outside Interactive
+  url: https://www.outsideinc.com
+  wikipedia: https://en.wikipedia.org/wiki/Outside_(company)
+
 - id: lg
   name: LG
   url: https://www.lg.com

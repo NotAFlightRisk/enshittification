@@ -1,0 +1,57 @@
+service: trailforks
+name: Trailforks
+company: outside
+url: https://www.trailforks.com
+wikipedia: https://en.wikipedia.org/wiki/Trailforks
+
+changes:
+  - id: app-free-area
+    date: 2020-08-31
+    date_kind: effective
+    category: paywall
+    title: Trailforks limits the full maps in its free app to a single area
+    question: Is Trailforks still free?
+    what_changed: >-
+      Trailforks limited the full maps in its free app to one area on 31 August 2020, after 5 years
+      of it being free everywhere. Trails outside a square of 60km a side were greyed out unless
+      people paid for Trailforks Pro, which cost $2.99 a month. People could put the square
+      anywhere, and still record their rides outside it. The maps on its website stayed free.
+    before: The whole map
+    after: One area of 60km by 60km
+    user_impact: >-
+      Riders who travel have to pay to use the app's full maps away from home, though the trails
+      were mapped by its own users.
+    company_said: >-
+      Trailforks said that the money would go on more staff and new features, and that people's own
+      local areas should be free because they help to map them.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.pinkbike.com/news/introducing-trailforks-pro.html
+        publisher: Pinkbike
+        kind: primary
+        published: 2020-08-31
+        archive: https://web.archive.org/web/20210417134832/https://www.pinkbike.com/news/introducing-trailforks-pro.html
+        quote: Users still can use the app for free, but will now be limited to a local area.
+      - url: https://www.pinkbike.com/news/introducing-trailforks-pro.html
+        publisher: Pinkbike
+        kind: primary
+        published: 2020-08-31
+        archive: https://web.archive.org/web/20210417134832/https://www.pinkbike.com/news/introducing-trailforks-pro.html
+        quote: The free area is a square with 60km (38 mile) sides
+      - url: https://www.pinkbike.com/news/introducing-trailforks-pro.html
+        publisher: Pinkbike
+        kind: primary
+        published: 2020-08-31
+        archive: https://web.archive.org/web/20210417134832/https://www.pinkbike.com/news/introducing-trailforks-pro.html
+        quote: $2.99 per month for users who sign up afterwards
+      - url: https://www.trailforks.com/pro/faq/
+        publisher: Trailforks
+        kind: primary
+        published: 2025-09-12
+        archive: https://web.archive.org/web/20250912071257/https://www.trailforks.com/pro/faq/
+        quote: Trailforks app has free basic usage of the map in one downloaded region.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
