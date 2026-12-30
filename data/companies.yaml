@@ -113,6 +113,11 @@
   url: https://www.autodesk.com
   wikipedia: https://en.wikipedia.org/wiki/Autodesk
 
+- id: volkswagen
+  name: Volkswagen
+  url: https://www.volkswagen.com
+  wikipedia: https://en.wikipedia.org/wiki/Volkswagen
+
 - id: figma
   name: Figma
   url: https://www.figma.com

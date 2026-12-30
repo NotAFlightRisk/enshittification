@@ -1,0 +1,69 @@
+service: volkswagen
+name: Volkswagen
+company: volkswagen
+url: https://www.volkswagen.com
+wikipedia: https://en.wikipedia.org/wiki/Volkswagen
+
+changes:
+  - id: id3-power-subscription
+    date: 2025-08-14
+    date_kind: announced
+    category: paywall
+    title: Volkswagen charges UK ID.3 owners £16.50 a month for the car's full power
+    question: Do you have to pay a subscription for full power in a Volkswagen ID.3?
+    what_changed: >-
+      In August 2025 it came out that Volkswagen lists the ID.3 Pro and Pro S in the UK with 201bhp,
+      and charges to unlock the 228bhp they can do. It was £16.50 a month, £165 a year or £649 for
+      the life of the car at the time. There's a free month first, which turns into a paid one
+      unless it's cancelled.
+    after: 201bhp, or 228bhp from £16.50 a month
+    user_impact: >-
+      People ordering those models have to pay extra to use power that the car they've bought
+      already has.
+    severity: 1
+    status: in-force
+    regions: [GB]
+    related: [mercedes-benz/acceleration-increase-subscription, bmw/heated-seats-subscription]
+    sources:
+      - url: https://www.autoexpress.co.uk/volkswagen/367566/forget-netflix-volkswagen-locks-horsepower-behind-paid-subscription
+        publisher: Auto Express
+        kind: press
+        published: 2025-08-14
+        archive: https://web.archive.org/web/20250824112953/https://www.autoexpress.co.uk/volkswagen/367566/forget-netflix-volkswagen-locks-horsepower-behind-paid-subscription
+        quote: >-
+          while the Volkswagen ID.3 Pro and Pro S are listed on the configurator as producing
+          201bhp, buyers must pay a subscription fee to reach the car's full potential of 228bhp.
+      - url: https://www.autoexpress.co.uk/volkswagen/367566/forget-netflix-volkswagen-locks-horsepower-behind-paid-subscription
+        publisher: Auto Express
+        kind: press
+        published: 2025-08-14
+        archive: https://web.archive.org/web/20250824112953/https://www.autoexpress.co.uk/volkswagen/367566/forget-netflix-volkswagen-locks-horsepower-behind-paid-subscription
+        quote: This subscription currently stands at £16.50 per month.
+      - url: https://www.autoexpress.co.uk/volkswagen/367566/forget-netflix-volkswagen-locks-horsepower-behind-paid-subscription
+        publisher: Auto Express
+        kind: press
+        published: 2025-08-14
+        archive: https://web.archive.org/web/20250824112953/https://www.autoexpress.co.uk/volkswagen/367566/forget-netflix-volkswagen-locks-horsepower-behind-paid-subscription
+        quote: >-
+          Owners can also choose to select a lifetime subscription for the grand total of £649, with
+          this being attached to the car rather than the individual
+      - url: https://www.volkswagen.co.uk/en/configurator.html/__app/30275.app
+        publisher: Volkswagen UK
+        kind: primary
+        published: 2026-07-10
+        archive: https://web.archive.org/web/20260710071823/https://www.volkswagen.co.uk/en/configurator.html/__app/30275.app
+        quote: >-
+          Paid subscription for one month term starts automatically (after the free trial) unless
+          cancelled.
+      - url: https://www.volkswagen.co.uk/en/configurator.html/__app/30275.app
+        publisher: Volkswagen UK
+        kind: primary
+        published: 2026-07-10
+        archive: https://web.archive.org/web/20260710071823/https://www.volkswagen.co.uk/en/configurator.html/__app/30275.app
+        quote: >-
+          Engine power is 150kW as standard, 170kW if you activate the optional power upgrade for a
+          fee.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
