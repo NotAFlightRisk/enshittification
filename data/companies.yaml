@@ -183,6 +183,11 @@
   url: https://www.plex.tv
   wikipedia: https://en.wikipedia.org/wiki/Plex
 
+- id: wix
+  name: Wix
+  url: https://www.wix.com
+  wikipedia: https://en.wikipedia.org/wiki/Wix.com
+
 - id: bitwarden
   name: Bitwarden
   url: https://bitwarden.com
