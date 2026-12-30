@@ -5,6 +5,59 @@ url: https://www.paypal.com
 wikipedia: https://en.wikipedia.org/wiki/PayPal
 
 changes:
+  - id: instant-transfer-fee-2018
+    date: 2018-11-07
+    date_kind: effective
+    category: price-rise
+    title: PayPal's instant transfer fee goes from a flat $0.25 to 1%, up to $10
+    what_changed: >-
+      On 7 November 2018 PayPal's fee for moving money to a debit card instantly went from a flat
+      $0.25 to 1% of it, up to $10. It's for personal accounts in the US. The normal transfer to a
+      bank account stayed free.
+    before: $0.25 a transfer
+    after: 1%, up to $10
+    user_impact: >-
+      Moving a lot of money quickly used to cost the same as moving a little, and now it costs up to
+      $10.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [paypal/instant-transfer-fee-2021, venmo/instant-transfer-fee-2018]
+    sources:
+      - url: https://www.paypal.com/us/webapps/mpp/ua/upcoming-policies-full
+        publisher: PayPal
+        kind: primary
+        published: 2018-11-07
+        archive: https://web.archive.org/web/20181115124739/https://www.paypal.com/us/webapps/mpp/ua/upcoming-policies-full
+        quote: >-
+          For personal accounts, we are changing the fee charged for our faster withdrawal option to
+          an eligible debit card linked to your PayPal account to 1% of the transferred amount, with
+          a maximum fee of $10.00.
+      - url: https://www.paypal.com/us/webapps/mpp/ua/upcoming-policies-full
+        publisher: PayPal
+        kind: primary
+        published: 2018-11-07
+        archive: https://web.archive.org/web/20181115124739/https://www.paypal.com/us/webapps/mpp/ua/upcoming-policies-full
+        quote: >-
+          PayPal is making a change to its User Agreement that will be effective as to all PayPal
+          users in the U.S. on November 7, 2018.
+      - url: https://www.paypal.com/us/webapps/mpp/paypal-fees
+        publisher: PayPal
+        kind: pricing-page
+        published: 2018-10-04
+        archive: https://web.archive.org/web/20181004064809/https://www.paypal.com/us/webapps/mpp/paypal-fees
+        quote: Instant Transfer with eligible linked debit card $0.25 per transfer
+      - url: https://www.paypal.com/us/webapps/mpp/paypal-fees
+        publisher: PayPal
+        kind: pricing-page
+        published: 2018-10-04
+        archive: https://web.archive.org/web/20181004064809/https://www.paypal.com/us/webapps/mpp/paypal-fees
+        quote: Transfers made using your linked bank account are always free
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
   - id: refund-fees
     date: 2019-10-11
     date_kind: effective
@@ -108,6 +161,59 @@ changes:
     sources_checked: 2026-12-27
     status_checked: 2026-12-27
 
+  - id: instant-transfer-fee-2021
+    date: 2021-08-02
+    date_kind: effective
+    category: price-rise
+    title: PayPal's instant transfer fee goes from 1% to 1.5%, and the most it can take to $15
+    what_changed: >-
+      On 2 August 2021 PayPal's fee for moving money from a US personal account to a bank or debit
+      card instantly went from 1% to 1.5%. The most it can take went from $10 to $15, and it gained
+      a $0.25 minimum. The normal transfer to a US bank account stayed free.
+    before: 1%, up to $10
+    after: 1.5%, from $0.25 up to $15
+    user_impact: People who needed their money straight away usually paid half as much again.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [paypal/instant-transfer-fee-2018, paypal/instant-transfer-fee-2022, venmo/instant-transfer-fee-2021]
+    sources:
+      - url: https://www.paypal.com/us/webapps/mpp/paypal-fees
+        publisher: PayPal
+        kind: primary
+        published: 2021-08-02
+        archive: https://web.archive.org/web/20210810104723/https://www.paypal.com/us/webapps/mpp/paypal-fees
+        quote: >-
+          Instant Withdrawal limits apply 1.50% of amount transferred Minimum and Maximum fees apply
+      - url: https://www.paypal.com/us/webapps/mpp/paypal-fees
+        publisher: PayPal
+        kind: primary
+        published: 2021-08-02
+        archive: https://web.archive.org/web/20210810104723/https://www.paypal.com/us/webapps/mpp/paypal-fees
+        quote: Currency Minimum Fee Maximum Fee US dollar 0.25 USD 15.00 USD
+      - url: https://www.paypal.com/us/webapps/mpp/paypal-fees
+        publisher: PayPal
+        kind: primary
+        published: 2021-05-31
+        archive: https://web.archive.org/web/20210713085435/https://www.paypal.com/us/webapps/mpp/paypal-fees
+        quote: Effective August 2, 2021, we are changing our prices.
+      - url: https://www.paypal.com/us/webapps/mpp/paypal-fees
+        publisher: PayPal
+        kind: primary
+        published: 2021-05-31
+        archive: https://web.archive.org/web/20210713085435/https://www.paypal.com/us/webapps/mpp/paypal-fees
+        quote: Instant Withdrawal limits apply 1.00% of amount transferred Maximum fees apply
+      - url: https://www.paypal.com/us/webapps/mpp/paypal-fees
+        publisher: PayPal
+        kind: primary
+        published: 2021-05-31
+        archive: https://web.archive.org/web/20210713085435/https://www.paypal.com/us/webapps/mpp/paypal-fees
+        quote: Currency Maximum Fee US dollar 10.00 USD
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
   - id: instant-transfer-fee-2022
     date: 2022-06-17
     date_kind: effective
@@ -128,7 +234,7 @@ changes:
     severity: 1
     status: in-force
     regions: [US]
-    related: [venmo/instant-transfer-fee-2022]
+    related: [paypal/instant-transfer-fee-2021, venmo/instant-transfer-fee-2022]
     sources:
       - url: https://newsroom.paypal-corp.com/2020-04-20-Upcoming-Changes-to-PayPal-and-Venmo-Instant-Transfer-Pricing
         publisher: PayPal Newsroom
