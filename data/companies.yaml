@@ -133,6 +133,11 @@
   url: https://www.trimble.com
   wikipedia: https://en.wikipedia.org/wiki/Trimble_Inc.
 
+- id: grindr
+  name: Grindr
+  url: https://www.grindr.com
+  wikipedia: https://en.wikipedia.org/wiki/Grindr
+
 - id: ixl-learning
   name: IXL Learning
   url: https://www.ixl.com
