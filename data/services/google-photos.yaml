@@ -71,7 +71,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: library-api-cut
     date: 2025-03-31
@@ -144,7 +144,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: unlimited-plan-ends
     date: 2026-03-31
