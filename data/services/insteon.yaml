@@ -124,7 +124,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: hub-subscription
     date: 2022-08-01
@@ -229,4 +229,4 @@ changes:
     added: 2026-11-26
     updated: 2026-11-26
     sources_checked: 2026-11-26
-    status_checked: 2026-11-26
+    status_checked: 2026-12-30
