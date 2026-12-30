@@ -28,8 +28,9 @@ changes:
     reversed:
       date: 2025-04-10
       what: >-
-        Broadcom brought back a free vSphere Hypervisor 8 with ESXi 8.0 Update 3e, downloadable
-        free of charge from the Broadcom Support portal.
+        Broadcom brought back a free vSphere Hypervisor 8 with ESXi 8.0 Update 3e, downloadable free
+        of charge from the Broadcom Support portal. Version 9 came out in June 2025 without a free
+        version, so the free one stops at 8.
       sources:
         - url: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html
           publisher: Broadcom TechDocs
@@ -47,6 +48,20 @@ changes:
           quote: >-
             Broadcom makes available the VMware vSphere Hypervisor version 8, an entry-level
             hypervisor. You can download it free of charge from the Broadcom Support portal.
+        - url: https://virtualizationreview.com/articles/2026/12/22/vmware-brought-back-free-esxi-then-left-version-9-behind.aspx
+          publisher: Virtualization Review
+          kind: press
+          published: 2026-12-22
+          archive: https://web.archive.org/web/20261230013910/https://virtualizationreview.com/articles/2026/12/22/vmware-brought-back-free-esxi-then-left-version-9-behind.aspx
+          quote: There is no free version of their bare-metal ESX 9 hypervisor
+        - url: https://virtualizationreview.com/articles/2026/12/22/vmware-brought-back-free-esxi-then-left-version-9-behind.aspx
+          publisher: Virtualization Review
+          kind: press
+          published: 2026-12-22
+          archive: https://web.archive.org/web/20261230013910/https://virtualizationreview.com/articles/2026/12/22/vmware-brought-back-free-esxi-then-left-version-9-behind.aspx
+          quote: >-
+            Interestingly enough, Broadcom dropped the "i" from ESXi and went back to calling their
+            hypervisor ESX starting with release 9.0 in June 2025.
     sources:
       - url: https://www.theregister.com/2024/02/13/broadcom_ends_free_esxi_vsphere/
         publisher: The Register
@@ -72,7 +87,10 @@ changes:
         quote: >-
           the VMWare User Group "advantage" licensing persists, as do trialware versions of the
           product
+    corrections:
+      - date: 2026-12-30
+        what: Added that Broadcom doesn't offer a free version of ESX 9.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
