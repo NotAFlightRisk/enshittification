@@ -193,6 +193,11 @@
   url: https://www.magicleap.com
   wikipedia: https://en.wikipedia.org/wiki/Magic_Leap
 
+- id: instacart
+  name: Instacart
+  url: https://www.instacart.com
+  wikipedia: https://en.wikipedia.org/wiki/Instacart
+
 - id: hp
   name: HP
   url: https://www.hp.com
