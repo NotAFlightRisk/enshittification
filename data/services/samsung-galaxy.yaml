@@ -1,0 +1,84 @@
+service: samsung-galaxy
+name: Samsung Galaxy
+company: samsung
+url: https://www.samsung.com/us/smartphones/
+wikipedia: https://en.wikipedia.org/wiki/Samsung_Galaxy
+
+changes:
+  - id: ads-in-built-in-apps
+    date: 2020-06-30
+    date_kind: reported
+    category: ads
+    title: Samsung puts ads in the apps that come with its Galaxy phones
+    question: Does Samsung still show ads in its phone apps?
+    what_changed: >-
+      By June 2020 Samsung was showing ads in many of the apps that come with its Galaxy phones,
+      Android Police reported. There were banners in Samsung Health and Samsung Pay, and ads in
+      Weather, Music and the $1,380 Galaxy Z Flip's phone app. They were still there in 2021 on the
+      $1,199 Galaxy S21 Ultra.
+    after: Ads in Samsung's own apps, on phones up to $1,380
+    user_impact: >-
+      People who'd paid for a Galaxy phone could see ads in its own apps for weather, payments and
+      health, with no way to turn them all off.
+    company_said: >-
+      Samsung said that it values feedback from its users when it confirmed that the ads would go.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2021-10-01
+      what: >-
+        Samsung stopped showing ads in Samsung Pay, Health, Weather and Themes, having confirmed in
+        August 2021 that it would. Samsung Pay kept a section for special offers.
+      sources:
+        - url: https://9to5google.com/2021/10/01/samsung-ads-apps-removed-october/
+          publisher: 9to5Google
+          kind: press
+          published: 2021-10-01
+          archive: https://web.archive.org/web/20211003211825/https://9to5google.com/2021/10/01/samsung-ads-apps-removed-october/
+          quote: As of today, Samsung Pay, Weather, and Health have officially stopped serving ads.
+        - url: https://www.engadget.com/samsung-removes-ads-pay-health-weather-203218433.html
+          publisher: Engadget
+          kind: press
+          published: 2021-10-01
+          archive: https://web.archive.org/web/20211003205254/https://www.engadget.com/samsung-removes-ads-pay-health-weather-203218433.html
+          quote: >-
+            you won’t see the company advertise things to you in Samsung Pay, Weather, Theme and
+            Health
+        - url: https://www.theverge.com/2021/8/18/22630332/samsung-ads-default-stock-apps-weather-pay-theme-confirmed
+          publisher: The Verge
+          kind: press
+          published: 2021-08-18
+          archive: https://web.archive.org/web/20210819173530/https://www.theverge.com/2021/8/18/22630332/samsung-ads-default-stock-apps-weather-pay-theme-confirmed
+          quote: >-
+            Samsung has confirmed that it will stop showing ads in default apps including Samsung
+            Weather, Samsung Pay, and Samsung Theme.
+    related: [samsung-tvs/menu-ads-old-tvs, family-hub/cover-screen-ads]
+    sources:
+      - url: https://www.androidpolice.com/2020/06/30/ads-are-taking-over-samsungs-galaxy-smartphones-and-im-fed-up/
+        publisher: Android Police
+        kind: press
+        published: 2020-06-30
+        archive: https://web.archive.org/web/20200702234630/https://www.androidpolice.com/2020/06/30/ads-are-taking-over-samsungs-galaxy-smartphones-and-im-fed-up/
+        quote: Samsung Health and Samsung Pay have banners for promotional ads.
+      - url: https://www.androidpolice.com/2020/06/30/ads-are-taking-over-samsungs-galaxy-smartphones-and-im-fed-up/
+        publisher: Android Police
+        kind: press
+        published: 2020-06-30
+        archive: https://web.archive.org/web/20200702234630/https://www.androidpolice.com/2020/06/30/ads-are-taking-over-samsungs-galaxy-smartphones-and-im-fed-up/
+        quote: Samsung's ads can not (at least not fully).
+      - url: https://www.androidpolice.com/2020/06/30/ads-are-taking-over-samsungs-galaxy-smartphones-and-im-fed-up/
+        publisher: Android Police
+        kind: press
+        published: 2020-06-30
+        archive: https://web.archive.org/web/20200702234630/https://www.androidpolice.com/2020/06/30/ads-are-taking-over-samsungs-galaxy-smartphones-and-im-fed-up/
+        quote: Samsung had put an ad from DirectTV in the stock dialer app.
+      - url: https://www.theverge.com/2021/8/18/22630332/samsung-ads-default-stock-apps-weather-pay-theme-confirmed
+        publisher: The Verge
+        kind: press
+        published: 2021-08-18
+        archive: https://web.archive.org/web/20210819173530/https://www.theverge.com/2021/8/18/22630332/samsung-ads-default-stock-apps-weather-pay-theme-confirmed
+        quote: which showed ads in its default apps
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
