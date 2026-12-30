@@ -352,7 +352,7 @@ changes:
     added: 2026-11-18
     updated: 2026-11-19
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-30
 
   - id: car-thing-bricked
     date: 2024-12-09
@@ -426,15 +426,16 @@ changes:
     date: 2025-05-15
     date_kind: effective
     category: api-restriction
-    title: Spotify only opens its full Web API to companies with 250,000 monthly users
+    title: Spotify stops individual developers applying for extended access to its Web API
     what_changed: >-
-      From 15 May 2025, Spotify only lifted its Web API's 25-user limit for registered
-      organisations with at least 250,000 monthly users. Individuals couldn't apply, while apps
-      that already had extended access kept it. Spotify dropped the 250,000 minimum in December
-      2026, but an app still needs a registered business behind it.
+      From 15 May 2025, Spotify only took applications for extended Web API access from
+      organisations, not individuals. Without it, a new app could have 25 users at most.
+      Organisations also had to be legally registered and have at least 250,000 monthly active
+      users, though apps that already had extended access kept it. Spotify dropped the 250,000
+      minimum in December 2026, but applicants still need a registered business.
     user_impact: >-
-      People building Spotify apps on their own, and small companies, couldn't open a new app to
-      more than 25 users, which Spotify later cut to 5.
+      People building Spotify apps on their own couldn't open a new one to more than 25 users,
+      which Spotify later cut to 5, and neither could small companies until December 2026.
     company_said: >-
       Spotify said the new criteria would put its resources into integrations that fit its platform
       strategy, and that less than 1% of developers should be affected.
