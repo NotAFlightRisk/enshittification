@@ -272,6 +272,7 @@ changes:
     company_said: Apple called the lease a more flexible way to pay for the products people love.
     severity: 1
     status: in-force
+    regions: [US]
     sources:
       - url: https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
         publisher: Apple Newsroom
@@ -309,6 +310,9 @@ changes:
         quote: >-
           The full cost of your iPhone and AppleCare+ with Theft and Loss is spread out over 24
           months with zero percent interest.
+    corrections:
+      - date: 2026-12-30
+        what: Changed where this happened from everywhere to the US.
     added: 2026-12-30
     updated: 2026-12-30
     sources_checked: 2026-12-30
