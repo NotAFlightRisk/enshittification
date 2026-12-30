@@ -198,13 +198,17 @@ changes:
     what_changed: >-
       In March 2023 HP printer owners reported firmware updates blocking the third-party ink
       cartridges with non-HP chips they'd been using. Complaints included the OfficeJet 7740 and
-      OfficeJet Pro 6970, and HP's Dynamic Security page says its updates can
-      block cartridges with a non-HP chip, including ones that work today.
+      OfficeJet Pro 6970, and HP's Dynamic Security page says its updates can block cartridges with
+      a non-HP chip, including ones that work today. HP settled a class action over blocked toner
+      cartridges in March 2025, denying it did anything wrong and agreeing to keep letting people
+      decline these updates. One in January 2026 seemed to extend the block, and affected at least
+      11 printer models, TechSpot reported.
     before: Some third-party cartridges with non-HP chips worked
     after: Some blocked after firmware updates
     user_impact: >-
       Owners who'd used third-party cartridges for years found them blocked after an update, and
-      some said they'd have to buy HP ink instead.
+      some said they'd have to buy HP ink instead. HP says most of its printers can be set to ask
+      before updating, but not ones signed up to Instant Ink.
     company_said: >-
       HP said it uses dynamic security to protect the quality of its customer experience, the
       integrity of its printing systems and its intellectual property.
@@ -260,7 +264,47 @@ changes:
         quote: >-
           I saw a few desperate users online say they'd have to buy HP ink if they couldn't find
           another solution.
+      - url: https://support.hp.com/us-en/document/ish_7470520-7449625-16
+        publisher: HP Support
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221155219/https://support.hp.com/us-en/document/ish_7470520-7449625-16
+        quote: >-
+          Most HP printers can be configured to receive updates either automatically or with a
+          notification that allows you to choose whether to update or not.
+      - url: https://support.hp.com/us-en/document/ish_7470520-7449625-16
+        publisher: HP Support
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221155219/https://support.hp.com/us-en/document/ish_7470520-7449625-16
+        quote: >-
+          Please note that enrolling your printer in certain HP programs such as Instant Ink or
+          using services such as HP ePrint will require configuring the printer to accept automatic
+          online firmware updates.
+      - url: https://www.theregister.com/2025/03/19/hp_printer_lawsuit_settled/
+        publisher: The Register
+        kind: press
+        published: 2025-03-19
+        archive: https://web.archive.org/web/20250321182209/https://www.theregister.com/2025/03/19/hp_printer_lawsuit_settled
+        quote: >-
+          HP agrees under the Settlement to continue making certain disclosures about its use of
+          Dynamic Security, and to continue to provide printer users with the option to either
+          install or decline to install firmware updates that include Dynamic Security.
+      - url: https://www.techspot.com/news/111672-hp-ink-blocking-firmware-clashes-new-global-sustainability.html
+        publisher: TechSpot
+        kind: press
+        published: 2026-03-13
+        archive: https://web.archive.org/web/20260314092245/https://www.techspot.com/news/111672-hp-ink-blocking-firmware-clashes-new-global-sustainability.html
+        quote: >-
+          HP's firmware version 2602A/B, released on January 29, 2026, appears to extend the
+          company's long-standing Dynamic Security feature, which disables third-party cartridges
+          that use non-HP chips. The update affected at least 11 printer models
+    corrections:
+      - date: 2026-12-30
+        what: >-
+          Added the 2025 settlement, the January 2026 update, and that most HP printers can be set
+          to ask before updating.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
