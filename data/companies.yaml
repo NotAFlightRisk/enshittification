@@ -411,6 +411,11 @@
   url: https://www.gm.com
   wikipedia: https://en.wikipedia.org/wiki/General_Motors
 
+- id: honda
+  name: Honda
+  url: https://global.honda
+  wikipedia: https://en.wikipedia.org/wiki/Honda
+
 - id: bmw
   name: BMW Group
   url: https://www.bmwgroup.com
