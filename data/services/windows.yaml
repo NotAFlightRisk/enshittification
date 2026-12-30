@@ -861,17 +861,20 @@ changes:
     question: When did Windows 11 remove Windows Mixed Reality?
     what_changed: >-
       Microsoft began releasing Windows 11 version 24H2 on 1 October 2024 without Windows Mixed
-      Reality, so Windows MR headsets don't work on it. Microsoft had announced it in December 2023,
-      along with the end of the Mixed Reality Portal app and Windows Mixed Reality for SteamVR. It
-      said existing
-      headsets would keep working with Steam through November 2026 for people who stayed on version
-      23H2, though 23H2 Home and Pro stopped getting updates in November 2025.
+      Reality, so Windows MR headsets stopped working on it. Microsoft had announced it in December
+      2023, along with the end of the Mixed Reality Portal app and Windows Mixed Reality for
+      SteamVR. It said existing headsets would keep working with Steam through November 2026 for
+      people who stayed on version 23H2, though 23H2 Home and Pro stopped getting updates in
+      November 2025. In August 2025 a Microsoft employee released Oasis, a free unofficial driver
+      that gets them working with SteamVR again on PCs with an Nvidia graphics card, and later a
+      newer AMD one.
     before: Windows MR headsets work on Windows 11 version 23H2
-    after: Windows MR headsets don't work on version 24H2 or later
+    after: Windows MR headsets don't work on version 24H2 or later without an unofficial driver
     user_impact: >-
-      Owners of Windows MR headsets from Acer, Asus, Dell, HP, Lenovo and Samsung (UploadVR estimated
-      around 80,000 SteamVR users had one) couldn't use them at all once they installed Windows 11
-      24H2, not even on Steam.
+      Owners of Windows MR headsets from Acer, Asus, Dell, HP, Lenovo and Samsung (UploadVR
+      estimated around 80,000 SteamVR users had one) couldn't use them at all once they installed
+      Windows 11 24H2, not even on Steam, until the Oasis driver came out almost a year later. It
+      doesn't work with Intel graphics cards or older AMD ones.
     severity: 4
     status: in-force
     sources:
@@ -931,10 +934,41 @@ changes:
         quote: >-
           In August 3.49% of SteamVR users were using a Windows MR headset, which we estimate to be
           around 80,000 people.
+      - url: https://www.uploadvr.com/oasis-steamvr-driver-revives-windows-mr-headsets-on-windows-11/
+        publisher: UploadVR
+        kind: press
+        published: 2025-09-02
+        archive: https://web.archive.org/web/20250902152140/https://www.uploadvr.com/oasis-steamvr-driver-revives-windows-mr-headsets-on-windows-11/
+        quote: >-
+          A lone Microsoft employee released an unofficial SteamVR driver for Windows MR headsets,
+          called Oasis, re-enabling their use on Windows 11.
+      - url: https://www.uploadvr.com/oasis-steamvr-driver-revives-windows-mr-headsets-on-windows-11/
+        publisher: UploadVR
+        kind: press
+        published: 2025-09-02
+        archive: https://web.archive.org/web/20250902152140/https://www.uploadvr.com/oasis-steamvr-driver-revives-windows-mr-headsets-on-windows-11/
+        quote: >-
+          The only notable limitation of Oasis is that it solely supports Nvidia graphics cards. AMD
+          and Intel GPUs will not work.
+      - url: https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/
+        publisher: Steam
+        kind: primary
+        published: 2025-08-29
+        archive: https://web.archive.org/web/20261108134606/https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/
+        quote: Support with AMD Graphics Card REQUIRES an RDNA card (5000 series or newer)
+      - url: https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/
+        publisher: Steam
+        kind: primary
+        published: 2025-08-29
+        archive: https://web.archive.org/web/20261108134606/https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/
+        quote: There is no support for INTEL GRAPHICS CARDS due to limitations in the Intel drivers.
+    corrections:
+      - date: 2026-12-30
+        what: Added the free unofficial driver that got the headsets working again on some PCs.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: windows-10-new-pc-ads
     date: 2024-11-20
