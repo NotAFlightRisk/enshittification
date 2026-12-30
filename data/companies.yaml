@@ -308,6 +308,11 @@
   url: https://www.samsung.com
   wikipedia: https://en.wikipedia.org/wiki/Samsung_Electronics
 
+- id: oneplus
+  name: OnePlus
+  url: https://www.oneplus.com
+  wikipedia: https://en.wikipedia.org/wiki/OnePlus
+
 - id: photobucket
   name: Photobucket
   url: https://photobucket.com
