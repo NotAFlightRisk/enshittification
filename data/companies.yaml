@@ -564,6 +564,11 @@
   url: https://www.shutterflyinc.com
   wikipedia: https://en.wikipedia.org/wiki/Shutterfly
 
+- id: ancestry
+  name: Ancestry
+  url: https://www.ancestry.com
+  wikipedia: https://en.wikipedia.org/wiki/Ancestry.com
+
 - id: suno
   name: Suno
   url: https://suno.com

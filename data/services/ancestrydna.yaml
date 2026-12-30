@@ -1,0 +1,102 @@
+service: ancestrydna
+name: AncestryDNA
+company: ancestry
+url: https://www.ancestry.com/dna/
+wikipedia: https://en.wikipedia.org/wiki/Ancestry.com
+
+changes:
+  - id: matches-behind-membership
+    date: 2024-02-05
+    date_kind: reported
+    category: paywall
+    title: AncestryDNA puts match trees and most shared matches behind a membership
+    question: Do you need a membership to see your AncestryDNA matches?
+    what_changed: >-
+      By 5 February 2024 people with an AncestryDNA test and no membership could only see 3 shared
+      matches, and none of their matches' family trees. It applied to tests people had already
+      bought. The list of matches itself stayed free, and AncestryDNA Plus, at $29.99 for 6 months,
+      brought back everything but the trees. Those need a full Ancestry membership.
+    before: Included with the price of the test
+    after: 3 shared matches and no family trees, unless you pay for a membership
+    user_impact: >-
+      People who'd paid for a test lost the tools for working out how they're related to their
+      matches, unless they paid again.
+    severity: 3
+    status: in-force
+    related: [ancestrydna/parent-tools-paywall]
+    sources:
+      - url: https://dna-explained.com/2024/02/05/ancestrys-thrulines-and-shared-matches-now-require-a-subscription/
+        publisher: DNAeXplained
+        kind: press
+        published: 2024-02-05
+        archive: https://web.archive.org/web/20240210170328/https://dna-explained.com/2024/02/05/ancestrys-thrulines-and-shared-matches-now-require-a-subscription/
+        quote: >-
+          Effective now, if you purchase or purchased (in the past) a DNA test and you don’t have a
+          subscription with Ancestry, or your subscription expires, you will be able to view 3
+          shared matches and no trees.
+      - url: https://www.geneamusings.com/2024/02/access-to-some-ancestrydna-features-has.html
+        publisher: Genea-Musings
+        kind: press
+        published: 2024-02-05
+        archive: https://web.archive.org/web/20240206003826/https://www.geneamusings.com/2024/02/access-to-some-ancestrydna-features-has.html
+        quote: >-
+          you can subscribe to an AncestryDNA Plus™ membership ($29.99 for a renewable six-month
+          subscription) and gain all the AncestryDNA functionality you had before, but probably not
+          access to Matches family trees
+      - url: https://help.ancestry.com/hc/en-us/articles/53933348722195-AncestryDNA-and-Memberships
+        publisher: Ancestry
+        kind: primary
+        published: 2026-10-19
+        archive: https://web.archive.org/web/20261019183804/https://help.ancestry.com/hc/en-us/articles/53933348722195-AncestryDNA-and-Memberships
+        quote: >-
+          The match relationship tools mentioned above are now part of Ancestry family history
+          memberships
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
+  - id: parent-tools-paywall
+    date: 2023-09-27
+    date_kind: reported
+    category: paywall
+    title: AncestryDNA charges $29.99 every 6 months for tools that came with its tests
+    what_changed: >-
+      In September 2023 Ancestry moved some AncestryDNA tools behind a new subscription, AncestryDNA
+      Plus, which costs $29.99 for 6 months and renews by itself. They include the ones that split
+      your matches and ethnicity by parent, and the chromosome painter, which had come with the
+      price of the test. A full Ancestry membership covers them too.
+    before: Included with the price of the test
+    after: $29.99 for 6 months, or a full Ancestry membership
+    user_impact: People who'd only bought a test had to pay $59.98 a year to keep using them.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://dna-explained.com/2023/09/27/ancestry-updates-ethnicity-introduces-new-features-pushes-some-behind-paywall/
+        publisher: DNAeXplained
+        kind: press
+        published: 2023-09-27
+        archive: https://web.archive.org/web/20231001205109/https://dna-explained.com/2023/09/27/ancestry-updates-ethnicity-introduces-new-features-pushes-some-behind-paywall/
+        quote: >-
+          The subscription price is $29.99 for six months, not a year, and the subscription
+          automatically renews.
+      - url: https://dna-explained.com/2023/09/27/ancestry-updates-ethnicity-introduces-new-features-pushes-some-behind-paywall/
+        publisher: DNAeXplained
+        kind: press
+        published: 2023-09-27
+        archive: https://web.archive.org/web/20231001205109/https://dna-explained.com/2023/09/27/ancestry-updates-ethnicity-introduces-new-features-pushes-some-behind-paywall/
+        quote: >-
+          access to several DNA features now costs you $59.98 per year in addition to the price of
+          your original DNA test
+      - url: https://dna-explained.com/2023/09/27/ancestry-updates-ethnicity-introduces-new-features-pushes-some-behind-paywall/
+        publisher: DNAeXplained
+        kind: press
+        published: 2023-09-27
+        archive: https://web.archive.org/web/20231001205109/https://dna-explained.com/2023/09/27/ancestry-updates-ethnicity-introduces-new-features-pushes-some-behind-paywall/
+        quote: >-
+          Ethnicity Chromosome Painter Yes Was included, now behind paywall Matches by parent Yes
+          Was included, now behind paywall
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
