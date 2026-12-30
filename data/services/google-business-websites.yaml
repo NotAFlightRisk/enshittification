@@ -1,0 +1,40 @@
+service: google-business-websites
+name: Google Business Profile websites
+company: google
+url: https://www.google.com/business/
+wikipedia: https://en.wikipedia.org/wiki/Google_Business_Profile
+
+changes:
+  - id: shutdown
+    date: 2024-03-05
+    date_kind: effective
+    category: removed-feature
+    title: Google switches off the websites that businesses made with their Google profile
+    question: What happened to Google Business Profile websites?
+    what_changed: >-
+      Google switched off every website made with a Google Business Profile on 5 March 2024. The old
+      addresses sent people to the business's profile until 10 June, and after that they got a "Page
+      not found" error.
+    user_impact: >-
+      Any business that still wanted a website had to make a new one with something else, and put
+      its address on their profile. Any Google ads that pointed to the old one were interrupted too.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.google.com/business/answer/14368911
+        publisher: Google
+        kind: primary
+        published: 2024-03-05
+        archive: https://web.archive.org/web/20240306190053/https://support.google.com/business/answer/14368911?hl=en
+        quote: >-
+          As of March 5, 2024, websites made with Google Business Profiles are no longer available
+      - url: https://support.google.com/business/answer/14368911
+        publisher: Google
+        kind: primary
+        published: 2024-03-05
+        archive: https://web.archive.org/web/20240306190053/https://support.google.com/business/answer/14368911?hl=en
+        quote: Your customers will only be redirected to your Business Profile until June 10, 2024.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
