@@ -686,6 +686,11 @@
   url: https://www.synology.com
   wikipedia: https://en.wikipedia.org/wiki/Synology
 
+- id: scopely
+  name: Scopely
+  url: https://www.scopely.com
+  wikipedia: https://en.wikipedia.org/wiki/Scopely
+
 - id: zwift
   name: Zwift
   url: https://www.zwift.com

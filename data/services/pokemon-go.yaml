@@ -1,0 +1,80 @@
+service: pokemon-go
+name: Pokémon GO
+company: scopely
+url: https://pokemongo.com
+wikipedia: https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go
+
+changes:
+  - id: remote-raid-pass-price-2023
+    date: 2023-04-06
+    date_kind: effective
+    category: price-rise
+    title: >-
+      Pokémon GO nearly doubles the price of a Remote Raid Pass and caps remote raids at 5 a day
+    question: When did Pokémon GO raise the price of Remote Raid Passes?
+    what_changed: >-
+      On 6 April 2023 a Remote Raid Pass went from 100 to 195 PokéCoins, and a pack of 3 from 300 to
+      525. The same day Pokémon GO stopped players joining more than 5 remote raids a day, outside
+      of special events. It raised that to 10 in May 2025. Niantic, which ran the game then,
+      announced it on 30 March 2023.
+    before: 100 PokéCoins, or 300 for 3
+    after: 195 PokéCoins, or 525 for 3
+    user_impact: >-
+      Players who raid from home had to pay a lot more for it, and could do it less. That included
+      people who can't easily get to a raid, like those with mobility issues.
+    company_said: >-
+      The Pokémon GO team said the passes had come to dominate the game in a way it never intended,
+      and that the change was necessary for the game's long-term health.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://pokemongolive.com/post/remote-raid-passes-update-2023
+        publisher: Pokémon GO
+        kind: primary
+        published: 2023-03-30
+        archive: https://web.archive.org/web/20230413180721/https://pokemongolive.com/post/remote-raid-passes-update-2023
+        quote: The price of single Remote Raid Passes will increase to 195 PokéCoins.
+      - url: https://pokemongolive.com/post/remote-raid-passes-update-2023
+        publisher: Pokémon GO
+        kind: primary
+        published: 2023-03-30
+        archive: https://web.archive.org/web/20230413180721/https://pokemongolive.com/post/remote-raid-passes-update-2023
+        quote: The price of the Remote Raid Pass three-pack will increase to 525 PokéCoins.
+      - url: https://pokemongolive.com/post/remote-raid-passes-update-2023
+        publisher: Pokémon GO
+        kind: primary
+        published: 2023-03-30
+        archive: https://web.archive.org/web/20230413180721/https://pokemongolive.com/post/remote-raid-passes-update-2023
+        quote: Trainers will be able to participate in a maximum of five Remote Raids per day.
+      - url: https://techcrunch.com/2023/03/30/pokemon-go-will-raise-the-price-of-remote-raid-passes/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-03-30
+        archive: https://web.archive.org/web/20230401203612/https://techcrunch.com/2023/03/30/pokemon-go-will-raise-the-price-of-remote-raid-passes/
+        quote: >-
+          But the feature also made the game more accessible to people who may have mobility issues
+          or other limitations that prevent them from going out to catch ’em all.
+      - url: https://www.gamespot.com/articles/niantic-raises-prices-of-pokemon-go-remote-raid-passes-implements-daily-limit/1100-6512867/
+        publisher: GameSpot
+        kind: press
+        published: 2023-03-31
+        archive: https://web.archive.org/web/20230414153105/https://www.gamespot.com/articles/niantic-raises-prices-of-pokemon-go-remote-raid-passes-implements-daily-limit/1100-6512867/
+        quote: single Remote Raid Passes will increase to 195 PokeCoins (around $2), up from 100.
+      - url: https://www.gamespot.com/articles/niantic-raises-prices-of-pokemon-go-remote-raid-passes-implements-daily-limit/1100-6512867/
+        publisher: GameSpot
+        kind: press
+        published: 2023-03-31
+        archive: https://web.archive.org/web/20230414153105/https://www.gamespot.com/articles/niantic-raises-prices-of-pokemon-go-remote-raid-passes-implements-daily-limit/1100-6512867/
+        quote: >-
+          Remote Raid Pass three-packs will now cost 525 PokeCoins (around $5), up from 300
+          PokeCoins
+      - url: https://pokemongo.com/news/shadow-raid-max-battle-update
+        publisher: Pokémon GO
+        kind: primary
+        published: 2025-05-07
+        archive: https://web.archive.org/web/20261017204529/https://pokemongo.com/news/shadow-raid-max-battle-update
+        quote: the daily Remote Raid limit will increase from five to 10.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
