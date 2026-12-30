@@ -1,0 +1,63 @@
+service: hyundai
+name: Hyundai cars
+company: hyundai
+url: https://www.hyundaiusa.com
+wikipedia: https://en.wikipedia.org/wiki/Hyundai_Motor_Company
+
+changes:
+  - id: driving-data-verisk
+    date: 2024-07-26
+    date_kind: reported
+    category: tracking
+    title: Hyundai shared driving data from its connected cars with the data broker Verisk
+    question: Did Hyundai sell driving data?
+    what_changed: >-
+      Hyundai shared driving data from its connected cars with the data broker Verisk, US senators
+      Ron Wyden and Ed Markey said on 26 July 2024. Verisk paid Hyundai $1,043,315.69, or 61 cents a
+      car. The senators said that anyone who turned on their car's internet connection was put into
+      the Driving Score scheme without being told.
+    user_impact: >-
+      Drivers with a connected Hyundai had their driving scored by a company that sold driving data
+      to insurers, and the senators said that they weren't told.
+    company_said: >-
+      Hyundai said that the letter got its policies wrong, that drivers agreed to it when they opted
+      into Bluelink, and that insurers only got a score once the driver had said yes.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2024-03
+      what: >-
+        Hyundai said that it stopped offering Drive Score in mid-March 2024, and that the data was
+        no longer being shared because Verisk had dropped the feature.
+      sources:
+        - url: https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+          publisher: Motor1
+          kind: press
+          published: 2024-07-30
+          archive: https://web.archive.org/web/20240903173907/https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+          quote: >-
+            As of mid-March, Hyundai has taken the step to no longer offer Drive Score as part of
+            its Bluelink-connected car system, and customer data is no longer being shared as Verisk
+            has discontinued the feature.
+    regions: [US]
+    sources:
+      - url: https://www.wyden.senate.gov/news/press-releases/wyden-investigation-reveals-new-details-about-automakers-sharing-of-driver-information-with-data-brokers-wyden-and-markey-urge-ftc-to-crack-down-on-disclosures-of-americans-data-without-drivers-consent
+        publisher: US Senator Ron Wyden
+        kind: press
+        published: 2024-07-26
+        archive: https://web.archive.org/web/20240910000400/https://www.wyden.senate.gov/news/press-releases/wyden-investigation-reveals-new-details-about-automakers-sharing-of-driver-information-with-data-brokers-wyden-and-markey-urge-ftc-to-crack-down-on-disclosures-of-americans-data-without-drivers-consent
+        quote: >-
+          Hyundai shared data from 1.7 million cars with Verisk, which paid Hyundai $1,043,315.69,
+          or 61 cents per car
+      - url: https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+        publisher: Motor1
+        kind: press
+        published: 2024-07-30
+        archive: https://web.archive.org/web/20240903173907/https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+        quote: >-
+          automatically enrolling those drivers in the automaker’s Driving Score program “without
+          telling them,” according to the US Senators
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
