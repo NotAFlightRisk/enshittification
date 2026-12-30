@@ -1,0 +1,71 @@
+service: deviantart
+name: DeviantArt
+company: wix
+url: https://www.deviantart.com
+wikipedia: https://en.wikipedia.org/wiki/DeviantArt
+
+changes:
+  - id: ai-datasets-default
+    date: 2022-11-11
+    date_kind: effective
+    category: ai
+    title: DeviantArt leaves everyone's art open to AI training unless they opt out
+    question: Can AI be trained on DeviantArt art?
+    what_changed: >-
+      DeviantArt left everyone's art open to AI training by default when it launched its DreamUp
+      image generator on 11 November 2022. Artists had to opt out if they didn't want other
+      companies to use their work. Keeping it out of DreamUp's own training meant filling in a form
+      as well.
+    user_impact: >-
+      Artists who didn't want their work used had to opt out themselves. Some threatened to delete
+      all of it.
+    company_said: >-
+      DeviantArt said that AI models had already been trained on its artists' work without anyone's
+      permission, and that it wouldn't add their art to a training set itself.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2022-11-11
+      what: >-
+        DeviantArt marked all of its art as not authorised for AI datasets a few hours later. It's
+        only a label, so it relies on whoever's collecting the art to respect it.
+      sources:
+        - url: https://www.deviantart.com/team/journal/A-New-Standard-for-Opting-Out-of-AI-Datasets-934500371
+          publisher: DeviantArt
+          kind: primary
+          published: 2022-11-11
+          archive: https://web.archive.org/web/20221119061431/https://www.deviantart.com/team/journal/A-New-Standard-for-Opting-Out-of-AI-Datasets-934500371
+          quote: all deviations are automatically labeled as NOT authorized for use in AI datasets
+        - url: https://arstechnica.com/information-technology/2022/11/deviantart-upsets-artists-with-its-new-ai-art-generator-dreamup/
+          publisher: Ars Technica
+          kind: press
+          published: 2022-11-11
+          archive: https://web.archive.org/web/20221130093643/https://arstechnica.com/information-technology/2022/11/deviantart-upsets-artists-with-its-new-ai-art-generator-dreamup/
+          quote: a label that dataset scrapers will have to voluntarily honor to be effective
+    sources:
+      - url: https://arstechnica.com/information-technology/2022/11/deviantart-upsets-artists-with-its-new-ai-art-generator-dreamup/
+        publisher: Ars Technica
+        kind: press
+        published: 2022-11-11
+        archive: https://web.archive.org/web/20221130093643/https://arstechnica.com/information-technology/2022/11/deviantart-upsets-artists-with-its-new-ai-art-generator-dreamup/
+        quote: >-
+          DeviantArt launched an initiative that ostensibly lets artists opt out of AI image
+          training but also made everyone's art opt-in by default
+      - url: https://arstechnica.com/information-technology/2022/11/deviantart-upsets-artists-with-its-new-ai-art-generator-dreamup/
+        publisher: Ars Technica
+        kind: press
+        published: 2022-11-11
+        archive: https://web.archive.org/web/20221130093643/https://arstechnica.com/information-technology/2022/11/deviantart-upsets-artists-with-its-new-ai-art-generator-dreamup/
+        quote: each artist must fill out a form that requires human review first
+      - url: https://www.deviantart.com/team/journal/A-New-Standard-for-Opting-Out-of-AI-Datasets-934500371
+        publisher: DeviantArt
+        kind: primary
+        published: 2022-11-11
+        archive: https://web.archive.org/web/20221119061431/https://www.deviantart.com/team/journal/A-New-Standard-for-Opting-Out-of-AI-Datasets-934500371
+        quote: >-
+          DeviantArt did not, does not, and will not use deviations submitted to DeviantArt to add
+          to third-party AI models or training sets
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
