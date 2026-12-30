@@ -1,0 +1,102 @@
+service: philips-hue
+name: Philips Hue
+company: signify
+url: https://www.philips-hue.com
+wikipedia: https://en.wikipedia.org/wiki/Philips_Hue
+
+changes:
+  - id: third-party-bulbs-blocked
+    date: 2015-12-12
+    date_kind: reported
+    category: lock-out
+    title: A Philips Hue update stops other brands' bulbs being added to the bridge
+    question: Does Philips Hue work with other brands of bulb?
+    what_changed: >-
+      In December 2015 a software update to the Philips Hue bridge stopped people adding bulbs from
+      other brands that Philips hadn't approved. Home Assistant found that ones already paired still
+      worked, but couldn't be added back if they ever had to be paired again. Hue uses ZigBee, a
+      standard that other bulb makers use too, so people had been mixing cheaper bulbs in with their
+      Hue ones.
+    before: Other brands' ZigBee bulbs could join the bridge
+    after: Only Philips bulbs and ones it had approved could join
+    user_impact: >-
+      Hue owners couldn't add the cheaper bulbs they'd planned on, and risked losing any they
+      already had if they had to pair them again.
+    company_said: >-
+      Philips said that it had made the change in good faith, but had underestimated the impact on
+      customers.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2015-12-21
+      what: >-
+        Philips said on 16 December 2015 that it would undo the update, and finished rolling out the
+        version that does on 21 December. It warned that the old problems with other brands' bulbs,
+        like not dimming properly, would still be there.
+      sources:
+        - url: https://www.developers.meethue.com/documentation/friends-hue-update
+          publisher: Philips Hue
+          kind: primary
+          published: 2015-12-21
+          archive: https://web.archive.org/web/20151223063515/http://www.developers.meethue.com/documentation/friends-hue-update
+          quote: The rollout is now completed worldwide.
+        - url: https://www.developers.meethue.com/documentation/friends-hue-update
+          publisher: Philips Hue
+          kind: primary
+          published: 2015-12-21
+          archive: https://web.archive.org/web/20151223063515/http://www.developers.meethue.com/documentation/friends-hue-update
+          quote: >-
+            we have decided to reverse the software upgrade so that lights from other brands
+            continue to work as they did before with the Philips Hue system
+        - url: https://www.developers.meethue.com/content/friends-hue-program-update
+          publisher: Philips Hue
+          kind: primary
+          published: 2015-12-16
+          archive: https://web.archive.org/web/20151218030524/http://www.developers.meethue.com/content/friends-hue-program-update
+          quote: >-
+            All compatibility issues that were present previously will remain, such as lights not
+            dimming to off
+        - url: https://www.developers.meethue.com/content/friends-hue-program-update
+          publisher: Philips Hue
+          kind: primary
+          published: 2015-12-16
+          archive: https://web.archive.org/web/20151218030524/http://www.developers.meethue.com/content/friends-hue-program-update
+          quote: Worldwide roll out will be completed by end of day Monday, 21 December.
+    related: [synology/third-party-drives-blocked, hp-printers/dynamic-security-2016]
+    sources:
+      - url: https://home-assistant.io/blog/2015/12/12/philips-hue-blocks-3rd-party-bulbs/
+        publisher: Home Assistant
+        kind: press
+        published: 2015-12-12
+        archive: https://web.archive.org/web/20151227080708/https://home-assistant.io/blog/2015/12/12/philips-hue-blocks-3rd-party-bulbs/
+        quote: you can still use your existing paired 3rd party light bulbs
+      - url: https://home-assistant.io/blog/2015/12/12/philips-hue-blocks-3rd-party-bulbs/
+        publisher: Home Assistant
+        kind: press
+        published: 2015-12-12
+        archive: https://web.archive.org/web/20151227080708/https://home-assistant.io/blog/2015/12/12/philips-hue-blocks-3rd-party-bulbs/
+        quote: You cannot pair new 3rd party light bulbs
+      - url: https://techcrunch.com/2015/12/15/philips-hue-drm-update-blocks-third-party-light-bulbs/
+        publisher: TechCrunch
+        kind: press
+        published: 2015-12-15
+        archive: https://web.archive.org/web/20151217004908/http://techcrunch.com/2015/12/15/philips-hue-drm-update-blocks-third-party-light-bulbs/
+        quote: Third-party bulbs would work in the Hue apps and Hue-compatible apps.
+      - url: https://techcrunch.com/2015/12/15/philips-hue-drm-update-blocks-third-party-light-bulbs/
+        publisher: TechCrunch
+        kind: press
+        published: 2015-12-15
+        archive: https://web.archive.org/web/20151217004908/http://techcrunch.com/2015/12/15/philips-hue-drm-update-blocks-third-party-light-bulbs/
+        quote: Untested bulbs can’t join a bridge anymore.
+      - url: https://www.developers.meethue.com/content/friends-hue-program-update
+        publisher: Philips Hue
+        kind: primary
+        published: 2015-12-16
+        archive: https://web.archive.org/web/20151218030524/http://www.developers.meethue.com/content/friends-hue-program-update
+        quote: >-
+          We underestimated the impact this would have upon the small number of our customers who
+          currently use uncertified lights from other brands
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30

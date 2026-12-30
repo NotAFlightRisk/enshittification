@@ -756,6 +756,11 @@
   url: https://www.tado.com
   wikipedia: https://de.wikipedia.org/wiki/Tado_(Unternehmen)
 
+- id: signify
+  name: Signify
+  url: https://www.signify.com
+  wikipedia: https://en.wikipedia.org/wiki/Signify
+
 - id: vodafone
   name: Vodafone
   url: https://www.vodafone.com
