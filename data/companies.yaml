@@ -123,6 +123,11 @@
   url: https://www.trimble.com
   wikipedia: https://en.wikipedia.org/wiki/Trimble_Inc.
 
+- id: ixl-learning
+  name: IXL Learning
+  url: https://www.ixl.com
+  wikipedia: https://en.wikipedia.org/wiki/IXL_Learning
+
 - id: bungie
   name: Bungie
   url: https://www.bungie.net

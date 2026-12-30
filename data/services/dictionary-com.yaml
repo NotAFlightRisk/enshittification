@@ -1,0 +1,74 @@
+service: dictionary-com
+name: Dictionary.com
+company: ixl-learning
+url: https://www.dictionary.com
+wikipedia: https://en.wikipedia.org/wiki/Dictionary.com
+
+changes:
+  - id: paid-apps-and-word-lists-deleted
+    date: 2025-05
+    date_kind: effective
+    category: bricked
+    title: Dictionary.com drops its paid ad-free apps and deletes accounts and saved word lists
+    question: What happened to my saved words on Dictionary.com?
+    what_changed: >-
+      Around May 2025 people started finding that Dictionary.com had deleted every account in its
+      apps, along with the words they'd saved. It also took away the ways to use it without ads,
+      including for people who'd already paid, and its premium apps were pulled from the App Store
+      and Google Play. The offline dictionaries it used to sell went as well.
+    before: Paid apps with no ads, accounts and saved words
+    after: A free app with ads
+    user_impact: >-
+      People lost word lists that some had built up over years, with no warning, and those who'd
+      paid to get rid of ads got them back. Dictionary.com says that it doesn't give refunds for
+      purchases it has discontinued.
+    company_said: >-
+      Dictionary.com told a customer it was part of an update to improve the design, speed and
+      functionality of the app, and that the lists couldn't be recovered.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-17
+        archive: https://web.archive.org/web/20250919201752/https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        quote: >-
+          The company deleted all accounts, as well as the only ways to use Dictionary.com without
+          seeing ads —even if you previously paid for an ad-free experience.
+      - url: https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-17
+        archive: https://web.archive.org/web/20250919201752/https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        quote: >-
+          Reports of Dictionary.com accounts being deleted and the apps not working as expected, and
+          with much of its content removed, started appearing online about two months ago
+      - url: https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-17
+        archive: https://web.archive.org/web/20250919201752/https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        quote: Dictionary.com’s premium apps were removed from Google Play and Apple's App Store.
+      - url: https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-17
+        archive: https://web.archive.org/web/20250919201752/https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        quote: its free apps used to let you buy a downloadable dictionary as a one-time purchase
+      - url: https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        publisher: Ars Technica
+        kind: press
+        published: 2025-07-17
+        archive: https://web.archive.org/web/20250919201752/https://arstechnica.com/gadgets/2025/07/dictionary-com-devastated-paid-users-by-abruptly-deleting-saved-words-lists/
+        quote: No refunds, no warnings
+      - url: https://help.dictionary.com/android-iphone-app-purchases/can-i-receive-a-refund-for-a-purchase-in-the-dictionary-com-iphone-app-via-the-app-store/
+        publisher: Dictionary.com Help
+        kind: primary
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261230023038/https://help.dictionary.com/android-iphone-app-purchases/can-i-receive-a-refund-for-a-purchase-in-the-dictionary-com-iphone-app-via-the-app-store/
+        quote: Discontinued apps or in-app purchases are also not eligible for a refund.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
