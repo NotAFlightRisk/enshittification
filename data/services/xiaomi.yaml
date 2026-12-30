@@ -12,11 +12,11 @@ changes:
     title: Xiaomi's phone browsers send back the sites people visit, even in incognito mode
     question: Does the Xiaomi browser track you in incognito mode?
     what_changed: >-
-      Xiaomi's browsers were sending it the addresses of sites people visited, even in incognito
-      mode, XDA reported on 1 May 2020, citing Forbes and security researchers. It was in the
-      browser that comes on Xiaomi's phones, and in Mi Browser Pro and Mint Browser from the Play
-      Store. Xiaomi confirmed that it collected addresses, but said that they went in with anonymous
-      usage statistics.
+      Xiaomi's browsers were sending it the sites people visited, even in incognito mode, XDA
+      reported on 1 May 2020, citing Forbes and security researchers. It was in the browser that
+      comes on Xiaomi's phones, and in Mi Browser Pro and Mint Browser from the Play Store. Xiaomi
+      confirmed that it collected addresses, but said that they went in with anonymous usage
+      statistics.
     user_impact: >-
       People using these browsers were sending Xiaomi the sites they visited, and going incognito
       didn't stop it.
