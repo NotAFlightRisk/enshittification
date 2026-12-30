@@ -23,7 +23,10 @@ changes:
     status: reversed
     reversed:
       date: 2018-10
-      what: Photobucket let free accounts host images on other sites again, with a watermark on them.
+      what: >-
+        Photobucket let free accounts host images on other sites again, with a watermark on them. It
+        ended free accounts in 2023, though, and hosting on Groupsy (its new name) needs a paid plan
+        again.
       sources:
         - url: https://blog.photobucket.com/articles/free-hosting
           publisher: Photobucket
@@ -33,6 +36,27 @@ changes:
           quote: >-
             Over the past month, we’ve introduced a subtle, removable watermark to images hosted on
             other websites from Photobucket free accounts.
+        - url: https://my.photobucket.com/expired
+          publisher: Photobucket
+          kind: primary
+          published: 2023-07-09
+          archive: https://web.archive.org/web/20230709054813/https://my.photobucket.com/expired
+          quote: Hosted images will be unavailable
+        - url: https://support.photobucket.com/hc/en-us/articles/51294217632276-Hosting-your-Images
+          publisher: Photobucket
+          kind: primary
+          published: 2026-12-08
+          archive: https://web.archive.org/web/20261208010013/https://support.photobucket.com/hc/en-us/articles/51294217632276-Hosting-your-Images
+          quote: >-
+            The image appears directly on the page, and viewers are not redirected to Groupsy to
+            view it. This feature requires a paid plan.
+        - url: https://support.photobucket.com/hc/en-us/articles/52350892672148-Groupsy-by-Photobucket-FAQ
+          publisher: Photobucket
+          kind: primary
+          published: 2026-12-05
+          archive: https://web.archive.org/web/20261205182741/https://support.photobucket.com/hc/en-us/articles/52350892672148-Groupsy-by-Photobucket-FAQ
+          quote: Photobucket is now Groupsy. Same company, same team, just a new name and look.
+    related: [photobucket/free-accounts-deactivated]
     sources:
       - url: https://photobucket.com/terms
         publisher: Photobucket
@@ -51,10 +75,13 @@ changes:
           The new policy will be particularly annoying to longtime users who have relied on
           Photobucket's 14-year-old service to host the images they use to place images on forums
           or in blog posts.
+    corrections:
+      - date: 2026-12-30
+        what: Added that hosting images on other sites needs a paid plan again.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: free-hosting-bandwidth-cap
     date: 2019-05-22
@@ -96,7 +123,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-24
     sources_checked: 2026-11-22
-    status_checked: 2026-11-24
+    status_checked: 2026-12-30
 
   - id: free-account-250-image-limit
     date: 2020-10-01
@@ -106,7 +133,9 @@ changes:
     what_changed: >-
       From 1 October 2020, Photobucket blurred every photo in a free account past its first 250
       uploads unless the owner paid for a plan. The blurred photos weren't deleted, and owners could
-      still download them, or delete older ones to bring the rest back into view.
+      still download them, or delete older ones to bring the rest back into view. Those accounts
+      ended in 2023, and its newer free plan hides all but the 50 most recent photos and videos in
+      each Group unless the owner upgrades.
     user_impact: >-
       Free members with more than 250 photos could only see the oldest 250 on Photobucket, with the
       rest blurred until they paid or deleted older ones, though they could still download them.
@@ -131,10 +160,29 @@ changes:
         quote: >-
           Beginning October 1st, any images that are over the free limit will be temporarily
           unavailable to you unless you upgrade your account to one of our subscription plans.
+      - url: https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        publisher: Photobucket
+        kind: primary
+        published: 2026-11-20
+        archive: https://web.archive.org/web/20261120223415/https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        quote: >-
+          You can view your 50 most recent photos and videos in each Group. Older content stays
+          stored and is not visible unless you upgrade.
+      - url: https://my.photobucket.com/expired
+        publisher: Photobucket
+        kind: primary
+        published: 2023-07-09
+        archive: https://web.archive.org/web/20230709054813/https://my.photobucket.com/expired
+        quote: >-
+          Photobucket no longer supports free accounts so we’ve had to unfortunately deactivate your
+          account.
+    corrections:
+      - date: 2026-12-30
+        what: Added that these free accounts ended in 2023, and what today's free plan shows.
     added: 2026-11-24
-    updated: 2026-11-24
+    updated: 2026-12-30
     sources_checked: 2026-11-24
-    status_checked: 2026-11-24
+    status_checked: 2026-12-30
 
   - id: free-accounts-deactivated
     date: 2023-06
@@ -145,8 +193,10 @@ changes:
     what_changed: >-
       Photobucket was deactivating free accounts by June 2023, emailing free users that it no longer
       supported them. Its help centre had said by 16 February 2023 that it was ending free accounts,
-      and that an account not on a paid plan by the end of a 7-day free trial would lose access to its
-      photos, though they wouldn't be deleted.
+      and that an account not on a paid plan by the end of a 7-day free trial would lose access to
+      its photos, though they wouldn't be deleted. It has a free plan again, but only for people
+      when they first sign up, with up to 3 Groups that each show the 50 most recent photos and
+      videos. Older ones stay stored but hidden unless they upgrade.
     before: A free Photobucket account
     after: Pay, or lose access to photos and hosted images
     user_impact: >-
@@ -188,7 +238,30 @@ changes:
         published: 2026-08-11
         archive: https://web.archive.org/web/20260812225337/https://support.photobucket.com/hc/en-us/articles/19626379105300-My-account-is-deactivated
         quote: The account is locked because there is no active subscription.
+      - url: https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        publisher: Photobucket
+        kind: primary
+        published: 2026-11-20
+        archive: https://web.archive.org/web/20261120223415/https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        quote: This plan is available only when you first sign up.
+      - url: https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        publisher: Photobucket
+        kind: primary
+        published: 2026-11-20
+        archive: https://web.archive.org/web/20261120223415/https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        quote: Organize your content with up to 3 Groups
+      - url: https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        publisher: Photobucket
+        kind: primary
+        published: 2026-11-20
+        archive: https://web.archive.org/web/20261120223415/https://support.photobucket.com/hc/en-us/articles/41903275412884-Free-Plan
+        quote: >-
+          You can view your 50 most recent photos and videos in each Group. Older content stays
+          stored and is not visible unless you upgrade.
+    corrections:
+      - date: 2026-12-30
+        what: Added that there's a free plan again, for new sign-ups only.
     added: 2026-11-24
-    updated: 2026-11-24
+    updated: 2026-12-30
     sources_checked: 2026-11-24
-    status_checked: 2026-11-24
+    status_checked: 2026-12-30
