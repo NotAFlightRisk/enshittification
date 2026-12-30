@@ -386,6 +386,11 @@
   url: https://www.dropbox.com/about
   wikipedia: https://en.wikipedia.org/wiki/Dropbox
 
+- id: mixcloud
+  name: Mixcloud
+  url: https://www.mixcloud.com
+  wikipedia: https://en.wikipedia.org/wiki/Mixcloud
+
 - id: couchsurfing
   name: Couchsurfing
   url: https://www.couchsurfing.com
