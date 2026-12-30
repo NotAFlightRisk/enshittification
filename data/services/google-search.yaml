@@ -13,20 +13,23 @@ changes:
     title: Google puts AI Overviews in Search results for everyone in the US, with no off switch
     question: Can you turn off AI Overviews in Google Search?
     what_changed: >-
-      Google started rolling out AI Overviews, AI-generated summaries in search results, to
-      everyone in the US on 14 May 2024. By May 2025 they were in more than 200 countries and
-      territories. Google's help page says they're a core feature that can't be turned off, though
-      the Web filter shows only links after you search.
+      Google started rolling out AI Overviews, AI-generated summaries in search results, to everyone
+      in the US on 14 May 2024. By May 2025 they were in more than 200 countries and territories.
+      Google's help page says they're a core feature that can't be turned off, though the Web filter
+      shows only links after you search. In December 2026 Google said that K-12 schools, and parents
+      using Family Link, would be able to pick a version of Search without them, AI Mode or Lens in
+      the coming months.
     user_impact: >-
       Searchers in the US, and then in more than 200 countries and territories, got AI-generated
       summaries in their results that they can't turn off, though picking the Web filter after a
-      search shows only links.
+      search shows only links. That's due to change for K-12 school accounts and children's
+      accounts.
     company_said: >-
       Google said that with AI Overviews, people use Search more and are more satisfied with their
       results.
     severity: 2
     status: in-force
-    related: [google-search/ai-overviews-ads]
+    related: [google-search/ai-overviews-ads, google-search/k12-search-needs-ai]
     sources:
       - url: https://blog.google/products/search/generative-ai-google-search-may-2024/
         publisher: The Keyword (Google)
@@ -67,10 +70,31 @@ changes:
         quote: >-
           Features cannot be turned off. However, you can select the Web filter after you perform a
           search. This filter displays only text-based links without features like AI Overviews.
+      - url: https://blog.google/products-and-platforms/products/education/ai-products-controls/
+        publisher: Google
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216180009/https://blog.google/products-and-platforms/products/education/ai-products-controls/
+        quote: >-
+          In the coming months, K-12 school administrators globally can choose a version of Search
+          that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images,
+          Videos, News, and Books tabs.
+      - url: https://blog.google/products-and-platforms/products/education/ai-products-controls/
+        publisher: Google
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216180009/https://blog.google/products-and-platforms/products/education/ai-products-controls/
+        quote: >-
+          Parents will also be able to do the same at home for their kids’ accounts through Family
+          Link.
+    corrections:
+      - date: 2026-12-30
+        what: >-
+          Added the version of Search without AI Overviews that schools and parents are due to get.
     added: 2026-11-20
-    updated: 2026-12-01
+    updated: 2026-12-30
     sources_checked: 2026-11-20
-    status_checked: 2026-12-07
+    status_checked: 2026-12-30
 
   - id: ai-overviews-ads
     date: 2024-10-03
