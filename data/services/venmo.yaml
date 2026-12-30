@@ -25,6 +25,7 @@ changes:
       their money in 30 minutes or less.
     severity: 2
     status: in-force
+    regions: [US]
     related: [venmo/instant-transfer-fee-2021, venmo/instant-transfer-fee-2022]
     sources:
       - url: https://techcrunch.com/2018/10/12/venmo-bumps-up-instant-transfer-fee-to-1-percent-of-the-total-amount/
@@ -51,6 +52,9 @@ changes:
         quote: >-
           At launch, the fee was a flat $0.25, but Venmo bumped it up to 1% of the transferred
           amount last October. Now, the minimum fee is $0.25 and the maximum fee is $10.
+    corrections:
+      - date: 2026-12-30
+        what: Changed where this happened from everywhere to the US.
     added: 2026-12-30
     updated: 2026-12-30
     sources_checked: 2026-12-30
@@ -74,6 +78,7 @@ changes:
       marks it as a sale. Payments between friends stayed free.
     severity: 2
     status: in-force
+    regions: [US]
     related: [venmo/seller-fee-2024]
     sources:
       - url: https://www.foxbusiness.com/markets/venmo-adding-raising-fees
@@ -99,6 +104,9 @@ changes:
         quote: >-
           Receive payments in your personal Venmo account that are identified by the sender as for
           goods and services 2.99%
+    corrections:
+      - date: 2026-12-30
+        what: Changed where this happened from everywhere to the US.
     added: 2026-12-30
     updated: 2026-12-30
     sources_checked: 2026-12-30
@@ -119,6 +127,7 @@ changes:
       People who needed their money straight away paid half as much again on most transfers.
     severity: 2
     status: in-force
+    regions: [US]
     related: [venmo/instant-transfer-fee-2018, venmo/instant-transfer-fee-2022]
     sources:
       - url: https://www.fool.com/the-ascent/personal-finance/articles/venmo-to-raise-fees-for-instant-transfers/
@@ -145,6 +154,9 @@ changes:
         quote: >-
           slow transfers, which typically take around one to three business days, will remain free
           on the app.
+    corrections:
+      - date: 2026-12-30
+        what: Changed where this happened from everywhere to the US.
     added: 2026-12-30
     updated: 2026-12-30
     sources_checked: 2026-12-30
@@ -169,6 +181,7 @@ changes:
       PayPal, which owns Venmo, said it was to be more in line with the value it provides.
     severity: 1
     status: in-force
+    regions: [US]
     related: [venmo/instant-transfer-fee-2018, venmo/instant-transfer-fee-2021]
     sources:
       - url: https://techcrunch.com/2022/04/21/paypal-venmo-increase-instant-transfer-fees/
@@ -198,6 +211,9 @@ changes:
         published: 2026-10-08
         archive: https://web.archive.org/web/20261008031845/https://venmo.com/legal/fees
         quote: Electronic withdrawal (Instant Transfer) 1.75% (min. $0.25 / max. $25)
+    corrections:
+      - date: 2026-12-30
+        what: Changed where this happened from everywhere to the US.
     added: 2026-12-30
     updated: 2026-12-30
     sources_checked: 2026-12-30
@@ -220,6 +236,7 @@ changes:
       business profile to pay the lower fee.
     severity: 2
     status: in-force
+    regions: [US]
     related: [venmo/seller-fee-2021]
     sources:
       - url: https://nwida.org/venmo-raises-fees
@@ -252,6 +269,9 @@ changes:
         published: 2026-10-08
         archive: https://web.archive.org/web/20261008031845/https://venmo.com/legal/fees
         quote: Receive payments in your charity profile 1.9% + $0.10
+    corrections:
+      - date: 2026-12-30
+        what: Changed where this happened from everywhere to the US.
     added: 2026-12-30
     updated: 2026-12-30
     sources_checked: 2026-12-30
