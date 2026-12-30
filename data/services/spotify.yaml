@@ -363,8 +363,12 @@ changes:
     what_changed: >-
       Spotify ended Car Thing on 9 December 2024, after which its $90 in-car player no longer
       worked. Owners were told in May 2024, with no automatic refund or credit, and Spotify later
-      asked them to contact customer service by 14 January 2025 about refund options.
-    user_impact: Every Car Thing stopped working, and Spotify didn't open-source the software.
+      asked them to contact customer service by 14 January 2025 about refund options. Unofficial
+      firmware such as Nocturne and Mira can now get it controlling Spotify again, through a phone
+      or computer, for owners who install it.
+    user_impact: >-
+      Every Car Thing stopped working, and Spotify didn't open-source the software, though
+      unofficial firmware can bring one back for owners willing to install it.
     company_said: Spotify said it was discontinuing Car Thing to streamline its product offerings.
     severity: 5
     status: in-force
@@ -385,10 +389,38 @@ changes:
         quote: >-
           Customers who bought the Car Thing are receiving emails warning that it will stop working
           altogether as of December 9th.
+      - url: https://www.notebookcheck.net/Abandoned-Spotify-Car-Thing-revived-by-free-firmware-that-restores-original-functionality-and-then-some.1085973.0.html
+        publisher: Notebookcheck
+        kind: press
+        published: 2025-08-13
+        archive: https://web.archive.org/web/20260427000756/https://www.notebookcheck.net/Abandoned-Spotify-Car-Thing-revived-by-free-firmware-that-restores-original-functionality-and-then-some.1085973.0.html
+        quote: >-
+          After Spotify mercilessly killed the Car Thing, an enthusiast modding community has
+          revived the diminutive audio streaming device with a new firmware that has feature parity
+          with the original Car Thing functionality.
+      - url: https://www.bgr.com/2234417/spotify-car-thing-resurrected-thanks-to-community-firmware-wizards/
+        publisher: BGR
+        kind: press
+        published: 2026-08-16
+        archive: https://web.archive.org/web/20261121160724/https://www.bgr.com/2234417/spotify-car-thing-resurrected-thanks-to-community-firmware-wizards/
+        quote: >-
+          some hardware tinkerers created Mira , custom firmware for dead Car Things to bring them
+          back.
+      - url: https://www.bgr.com/2234417/spotify-car-thing-resurrected-thanks-to-community-firmware-wizards/
+        publisher: BGR
+        kind: press
+        published: 2026-08-16
+        archive: https://web.archive.org/web/20261121160724/https://www.bgr.com/2234417/spotify-car-thing-resurrected-thanks-to-community-firmware-wizards/
+        quote: >-
+          Setup will require you to tether Car Thing to your PC or phone to connect via Bluetooth to
+          access Spotify.
+    corrections:
+      - date: 2026-12-30
+        what: Added the unofficial firmware that has got Car Thing working again.
     added: 2026-11-18
-    updated: 2026-11-19
+    updated: 2026-12-30
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-30
 
   - id: premium-price-2026
     date: 2026-01-15
