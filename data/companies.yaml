@@ -805,6 +805,10 @@
   url: https://www.paypal.com
   wikipedia: https://en.wikipedia.org/wiki/PayPal
 
+- id: early-warning
+  name: Early Warning Services
+  url: https://www.earlywarning.com
+
 - id: ebay
   name: eBay
   url: https://www.ebay.com
