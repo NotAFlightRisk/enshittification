@@ -456,6 +456,11 @@
   url: https://www.zoom.com
   wikipedia: https://en.wikipedia.org/wiki/Zoom_Communications
 
+- id: best-buy
+  name: Best Buy
+  url: https://www.bestbuy.com
+  wikipedia: https://en.wikipedia.org/wiki/Best_Buy
+
 - id: withings
   name: Withings
   url: https://www.withings.com
