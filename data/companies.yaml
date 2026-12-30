@@ -616,6 +616,11 @@
   url: https://www.dashlane.com
   wikipedia: https://en.wikipedia.org/wiki/Dashlane
 
+- id: notion
+  name: Notion Labs
+  url: https://www.notion.com
+  wikipedia: https://en.wikipedia.org/wiki/Notion_(productivity_software)
+
 - id: echelon
   name: Echelon Fitness
   url: https://echelonfit.com
