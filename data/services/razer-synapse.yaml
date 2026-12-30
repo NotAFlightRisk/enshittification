@@ -1,0 +1,64 @@
+service: razer-synapse
+name: Razer Synapse
+company: razer
+url: https://www.razer.com/synapse-3
+wikipedia: https://en.wikipedia.org/wiki/Razer_Inc.
+
+changes:
+  - id: account-required
+    date: 2012-11-08
+    date_kind: reported
+    category: lock-out
+    title: Razer makes people sign in to an account before they can set up their mouse
+    question: Do you need an account to use Razer Synapse?
+    what_changed: >-
+      Razer made people sign up for an account and go online to set up its mice in Synapse 2.0,
+      BetaNews reported on 8 November 2012. There was no way to skip the login. An offline mode was
+      there, but only once the mouse had been registered.
+    user_impact: >-
+      Without an account, a new Razer mouse was just a basic plug-and-play one, with no way to
+      change its buttons or macros.
+    company_said: >-
+      Razer said that Synapse was a service on top of what the mouse already did, and that nobody
+      had to use it.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2019-05-17
+      what: >-
+        Razer added a guest login to Synapse 3, the newer version, which works without an account or
+        an internet connection.
+      sources:
+        - url: https://www.tomshardware.com/uk/news/razer-synapse-3-removes-login-requirement,39344.html
+          publisher: Tom's Hardware
+          kind: press
+          published: 2019-05-17
+          archive: https://web.archive.org/web/20200804094744/https://www.tomshardware.com/uk/news/razer-synapse-3-removes-login-requirement,39344.html
+          quote: >-
+            can now choose to log in as a guest for greater privacy control, and still have access
+            to all major app features
+    sources:
+      - url: https://betanews.com/2012/11/08/razer-synapse-2-0-is-a-good-idea-gone-wrong/
+        publisher: BetaNews
+        kind: press
+        published: 2012-11-08
+        archive: https://web.archive.org/web/20121110213001/http://betanews.com/2012/11/08/razer-synapse-2-0-is-a-good-idea-gone-wrong/
+        quote: >-
+          It is necessary to create an account and be connected to the Internet to configure the
+          mouse on your local system.
+      - url: https://betanews.com/2012/11/08/razer-synapse-2-0-is-a-good-idea-gone-wrong/
+        publisher: BetaNews
+        kind: press
+        published: 2012-11-08
+        archive: https://web.archive.org/web/20121110213001/http://betanews.com/2012/11/08/razer-synapse-2-0-is-a-good-idea-gone-wrong/
+        quote: Razer Synapse 2.0 is not compulsory software
+      - url: https://www.techdirt.com/articles/20121105/17594020942.shtml
+        publisher: Techdirt
+        kind: press
+        published: 2012-11-08
+        archive: https://web.archive.org/web/20121111044209/http://www.techdirt.com/articles/20121105/17594020942.shtml
+        quote: you can't access the offline portion until you've registered your new hardware
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
