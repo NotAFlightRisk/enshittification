@@ -569,6 +569,11 @@
   url: https://suno.com
   wikipedia: https://en.wikipedia.org/wiki/Suno_AI
 
+- id: soundcloud
+  name: SoundCloud
+  url: https://soundcloud.com
+  wikipedia: https://en.wikipedia.org/wiki/SoundCloud
+
 - id: brilliant-nextgen
   name: Brilliant NextGen
   url: https://www.brilliant.tech
