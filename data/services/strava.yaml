@@ -38,8 +38,8 @@ changes:
     before: Full segment leaderboards and route building free
     after: Top 10 free, full leaderboards and route building with a $59.99 a year subscription
     user_impact: >-
-      Free Strava users lost full segment leaderboards and could no longer create or edit routes,
-      including features some had used free since Strava launched in 2009.
+      Free Strava users lost full segment leaderboards and could no longer create routes, including
+      features some had used free since Strava launched in 2009.
     company_said: >-
       Strava's founders said it was not yet a profitable company, and the features they moved were
       especially complex and expensive to maintain.
@@ -87,10 +87,13 @@ changes:
           In their blog, Gainey and Horvath write that Strava is “not yet a profitable company.” The
           post also explains that the features that they chose to move to the paid version were
           “especially complex and expensive to maintain.”
+    corrections:
+      - date: 2026-12-30
+        what: It said free users could no longer edit routes either, which the sources don't say.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: subscription-price-2023
     date: 2023-01-06
