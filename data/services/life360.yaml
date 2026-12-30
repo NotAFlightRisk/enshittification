@@ -1,0 +1,65 @@
+service: life360
+name: Life360
+company: life360
+url: https://www.life360.com
+wikipedia: https://en.wikipedia.org/wiki/Life360
+
+changes:
+  - id: location-data-sales
+    date: 2021-12-06
+    date_kind: reported
+    category: tracking
+    title: Life360 sells the location of the families that use its app
+    question: Does Life360 sell your location?
+    what_changed: >-
+      Life360 was selling its users' precise location to data brokers, The Markup reported on 6
+      December 2021. That included children's. There was a setting to turn it off, but the prompt
+      that asks for people's location didn't mention it. In January 2022 it said that it'd stop
+      selling precise data to anyone but Allstate's Arity. Its current policy still says that it
+      gives precise location to some partners to make money from, but that it doesn't sell the data
+      of anyone it knows is under 18.
+    user_impact: >-
+      Families who hadn't turned it off could have their whereabouts passed on, sometimes within 20
+      minutes of being recorded.
+    company_said: >-
+      Life360 said that data is an important part of its business model, and lets it keep the main
+      service free.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://themarkup.org/privacy/2021/12/06/the-popular-family-safety-app-life360-is-selling-precise-location-data-on-its-tens-of-millions-of-user
+        publisher: The Markup
+        kind: press
+        published: 2021-12-06
+        archive: https://web.archive.org/web/20211215110229/https://themarkup.org/privacy/2021/12/06/the-popular-family-safety-app-life360-is-selling-precise-location-data-on-its-tens-of-millions-of-user
+        quote: >-
+          the app is selling data on kids’ and families’ whereabouts to approximately a dozen data
+          brokers
+      - url: https://themarkup.org/privacy/2021/12/06/the-popular-family-safety-app-life360-is-selling-precise-location-data-on-its-tens-of-millions-of-user
+        publisher: The Markup
+        kind: press
+        published: 2021-12-06
+        archive: https://web.archive.org/web/20211215110229/https://themarkup.org/privacy/2021/12/06/the-popular-family-safety-app-life360-is-selling-precise-location-data-on-its-tens-of-millions-of-user
+        quote: >-
+          Users can disable the sale of their location data in the privacy settings, though that
+          setting is not disclosed in or part of the prompt.
+      - url: https://themarkup.org/privacy/2022/01/27/life360-says-it-will-stop-selling-precise-location-data
+        publisher: The Markup
+        kind: press
+        published: 2022-01-27
+        archive: https://web.archive.org/web/20220210153520/https://themarkup.org/privacy/2022/01/27/life360-says-it-will-stop-selling-precise-location-data
+        quote: Life360 will phase out all of its location data deals, except with Allstate’s Arity
+      - url: https://www.life360.com/privacy_policy/
+        publisher: Life360
+        kind: primary
+        published: 2026-11-09
+        archive: blocked
+        quote: >-
+          we also disclose certain information, including precise geolocation data, movement data,
+          and other information, about your use of our Services to select business partners for
+          their own uses, including to combine with other information to derive insights and
+          analytics and use for their own monetization purposes
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
