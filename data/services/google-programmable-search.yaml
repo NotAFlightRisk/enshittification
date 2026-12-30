@@ -1,0 +1,58 @@
+service: google-programmable-search
+name: Google Programmable Search
+company: google
+url: https://programmablesearchengine.google.com
+wikipedia: https://en.wikipedia.org/wiki/Google_Programmable_Search_Engine
+
+changes:
+  - id: full-web-search-ends
+    date: 2026-01-20
+    date_kind: announced
+    effective: 2027-01-01
+    category: api-restriction
+    title: >-
+      Google closes its Custom Search API and stops custom search engines covering the whole web
+    question: Is the Google Custom Search API being shut down?
+    what_changed: >-
+      Google said on 20 January 2026 that people using its Custom Search JSON API have until 1
+      January 2027 to move to something else, when it's being discontinued. It's closed to new
+      customers. Custom search engines set to search the entire web have the same deadline, and can
+      only cover 50 domains after it.
+    before: The entire web
+    after: 50 domains
+    user_impact: >-
+      Anyone whose app or site gets its results from the API has to move it to something else. It
+      came with 100 free searches a day. For the whole web, they have to contact Google.
+    severity: 4
+    status: scheduled
+    sources:
+      - url: https://developers.google.com/custom-search/v1/overview
+        publisher: Google
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221004719/https://developers.google.com/custom-search/v1/overview
+        quote: >-
+          Existing Custom Search JSON API customers have until January 1, 2027 to transition to an
+          alternative solution.
+      - url: https://developers.google.com/custom-search/v1/overview
+        publisher: Google
+        kind: primary
+        published: 2026-12-21
+        archive: https://web.archive.org/web/20261221004719/https://developers.google.com/custom-search/v1/overview
+        quote: Custom Search JSON API provides 100 search queries per day for free.
+      - url: https://programmablesearchengine.googleblog.com/2026/01/updates-to-our-web-search-products.html
+        publisher: Google
+        kind: primary
+        published: 2026-01-20
+        archive: https://web.archive.org/web/20261205001548/https://programmablesearchengine.googleblog.com/2026/01/updates-to-our-web-search-products.html
+        quote: your transition to an alternative solution needs to be completed by January 1, 2027
+      - url: https://programmablesearchengine.googleblog.com/2026/01/updates-to-our-web-search-products.html
+        publisher: Google
+        kind: primary
+        published: 2026-01-20
+        archive: https://web.archive.org/web/20261205001548/https://programmablesearchengine.googleblog.com/2026/01/updates-to-our-web-search-products.html
+        quote: you can designate a maximum number of 50 domains for site-specific searches
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
