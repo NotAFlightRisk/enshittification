@@ -339,7 +339,7 @@ changes:
     company_said: Spotify said the changes were meant to create a more secure platform.
     severity: 1
     status: in-force
-    related: [spotify/developer-mode-limits]
+    related: [spotify/developer-mode-limits, spotify/web-api-companies-only]
     sources:
       - url: https://developer.spotify.com/blog/2024-11-27-changes-to-the-web-api
         publisher: Spotify for Developers
@@ -352,7 +352,7 @@ changes:
     added: 2026-11-18
     updated: 2026-11-19
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-30
 
   - id: car-thing-bricked
     date: 2024-12-09
@@ -420,6 +420,91 @@ changes:
     added: 2026-11-18
     updated: 2026-12-30
     sources_checked: 2026-11-18
+    status_checked: 2026-12-30
+
+  - id: web-api-companies-only
+    date: 2025-05-15
+    date_kind: effective
+    category: api-restriction
+    title: Spotify stops individual developers applying for extended access to its Web API
+    what_changed: >-
+      From 15 May 2025, Spotify only took applications for extended Web API access from
+      organisations, not individuals. Without it, a new app could have 25 users at most.
+      Organisations also had to be legally registered and have at least 250,000 monthly active
+      users, though apps that already had extended access kept it. Spotify dropped the 250,000
+      minimum in December 2026, but applicants still need a registered business.
+    user_impact: >-
+      People building Spotify apps on their own couldn't open a new one to more than 25 users,
+      which Spotify later cut to 5, and neither could small companies until December 2026.
+    company_said: >-
+      Spotify said the new criteria would put its resources into integrations that fit its platform
+      strategy, and that less than 1% of developers should be affected.
+    severity: 1
+    status: in-force
+    related: [spotify/developer-mode-limits, spotify/web-api-endpoints-cut]
+    sources:
+      - url: https://developer.spotify.com/blog/2025-04-15-updating-the-criteria-for-web-api-extended-access
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2025-04-15
+        archive: https://web.archive.org/web/20250525130930/https://developer.spotify.com/blog/2025-04-15-updating-the-criteria-for-web-api-extended-access
+        quote: >-
+          Starting May 15, 2025, extended Web API access will be reserved for apps with
+          established, scalable, and impactful use cases that help drive our platform
+          strategy forward and promote artists and creator discovery. Developers
+          previously granted extended access and actively using the Web API in compliance
+          with our Developer Terms will remain unaffected by this change.
+      - url: https://developer.spotify.com/blog/2025-04-15-updating-the-criteria-for-web-api-extended-access
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2025-04-15
+        archive: https://web.archive.org/web/20250525130930/https://developer.spotify.com/blog/2025-04-15-updating-the-criteria-for-web-api-extended-access
+        quote: >-
+          only a small portion of developers (less than 1%) should be impacted
+      - url: https://developer.spotify.com/documentation/web-api/concepts/quota-modes
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2025-07-02
+        archive: https://web.archive.org/web/20250702200730/https://developer.spotify.com/documentation/web-api/concepts/quota-modes
+        quote: >-
+          as of May 15th 2025, Spotify only accepts applications only from organizations
+          (not individuals)
+      - url: https://developer.spotify.com/documentation/web-api/concepts/quota-modes
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2025-07-02
+        archive: https://web.archive.org/web/20250702200730/https://developer.spotify.com/documentation/web-api/concepts/quota-modes
+        quote: >-
+          Established Business Entity (legally registered business or organisation)
+          Operating an active, and Launched Service Maintaining a minimum of active users
+          (at least 250k MAUs)
+      - url: https://developer.spotify.com/documentation/web-api/concepts/quota-modes
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2025-07-02
+        archive: https://web.archive.org/web/20250702200730/https://developer.spotify.com/documentation/web-api/concepts/quota-modes
+        quote: >-
+          Up to 25 authenticated Spotify users can use an app that is in development mode
+      - url: https://developer.spotify.com/personal/documentation/web-api/references/changes/december-2026
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2026-12
+        archive: https://web.archive.org/web/20261230042523/https://developer.spotify.com/personal/documentation/web-api/references/changes/december-2026
+        quote: >-
+          The requirement for 250,000 monthly active users has been removed. Applicants
+          need a registered business, Know Your Business (KYB) verification, and approval
+          for their integration.
+      - url: https://developer.spotify.com/personal/documentation/web-api/concepts/access-tiers
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2026-12
+        archive: https://web.archive.org/web/20261230042552/https://developer.spotify.com/personal/documentation/web-api/concepts/access-tiers
+        quote: >-
+          The app owner and up to five other Spotify users you add in User Management .
+          All Spotify users.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
     status_checked: 2026-12-30
 
   - id: premium-price-2026
@@ -491,7 +576,8 @@ changes:
       have Premium, with 5 users per app and 1 app per developer. New apps also got a smaller set
       of endpoints from 11 February, and existing apps had to follow from 9 March, though they kept
       any users and apps they already had. In July 2026 Spotify raised the limit to 25 apps per
-      developer.
+      developer. In December 2026 it renamed Development Mode the Personal tier and brought back
+      some of the endpoints it had cut, but the Premium rule and the 5-user limit stayed.
     user_impact: >-
       Developers with personal or hobby apps on Spotify's API had to pay for Premium to keep them
       working, and new apps could have 5 users at most.
@@ -500,7 +586,7 @@ changes:
       its scale those risks needed more structured controls.
     severity: 1
     status: in-force
-    related: [spotify/web-api-endpoints-cut]
+    related: [spotify/web-api-endpoints-cut, spotify/web-api-companies-only]
     sources:
       - url: https://developer.spotify.com/blog/2026-02-06-update-on-developer-access-and-platform-security
         publisher: Spotify for Developers
@@ -530,10 +616,37 @@ changes:
         quote: >-
           Existing apps are grandfathered: If you already have multiple Client IDs or more than 5
           users, you will retain them.
+      - url: https://developer.spotify.com/personal/documentation/web-api/references/changes/december-2026
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2026-12
+        archive: https://web.archive.org/web/20261230042523/https://developer.spotify.com/personal/documentation/web-api/references/changes/december-2026
+        quote: >-
+          Development Mode → Personal tier - Apps previously in Development Mode are now
+          in the Personal tier.
+      - url: https://developer.spotify.com/personal/documentation/web-api/references/changes/december-2026
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2026-12
+        archive: https://web.archive.org/web/20261230042523/https://developer.spotify.com/personal/documentation/web-api/references/changes/december-2026
+        quote: >-
+          The [REVERTED] entries below identify endpoints previously marked as removed in
+          the February 2026 changelog that are available again in Personal.
+      - url: https://developer.spotify.com/personal/documentation/web-api/concepts/access-tiers
+        publisher: Spotify for Developers
+        kind: primary
+        published: 2026-12
+        archive: https://web.archive.org/web/20261230042552/https://developer.spotify.com/personal/documentation/web-api/concepts/access-tiers
+        quote: >-
+          The app owner and up to five other Spotify users you add in User Management .
+          All Spotify users. What you need The app owner needs Spotify Premium.
+    corrections:
+      - date: 2026-12-30
+        what: Added the Personal tier rename and the endpoints Spotify brought back in December 2026.
     added: 2026-11-23
-    updated: 2026-11-23
+    updated: 2026-12-30
     sources_checked: 2026-11-23
-    status_checked: 2026-11-23
+    status_checked: 2026-12-30
 
   - id: premium-early-access-india
     date: 2026-08-28
