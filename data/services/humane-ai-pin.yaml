@@ -17,9 +17,12 @@ changes:
       servers, as HP agreed to buy its AI technology. Humane announced it on 18 February 2025,
       deleted all remaining customer data from its servers on the shutdown day, and offered refunds
       only for Pins shipped on or after 15 November 2024, with claims due by 27 February.
+      PenumbraOS, an unofficial open-source project, can now get it largely working again, for
+      owners who get a USB dock for it, install the software and bring their own AI service.
     user_impact: >-
       All AI Pins lost calls, messages, AI answers and cloud access, leaving only offline features
-      like the battery level, and Humane pointed owners to e-waste recycling.
+      like the battery level, and Humane pointed owners to e-waste recycling. Unofficial software
+      can now bring much of it back, for owners willing to install it.
     company_said: >-
       Humane said it was winding down the consumer AI Pin because its business priorities had
       shifted.
@@ -85,7 +88,45 @@ changes:
         quote: >-
           In October, the company, which long charged customers $699 for its AI Pin, dropped the
           price by $200.
+      - url: https://penumbraos.com/
+        publisher: PenumbraOS
+        kind: primary
+        published: '2026'
+        archive: https://web.archive.org/web/20261230042719/https://penumbraos.com/
+        quote: >-
+          It provides an exploit and a series of tools, including a custom Humane-like API server, to
+          restore core functionality through the original apps on the device.
+      - url: https://penumbraos.com/getting-started
+        publisher: PenumbraOS
+        kind: primary
+        published: '2026'
+        archive: pending
+        quote: allowing the Ai Pin to largely function as it did before it became defunct
+      - url: https://penumbraos.com/getting-started
+        publisher: PenumbraOS
+        kind: primary
+        published: '2026'
+        archive: pending
+        quote: >-
+          A dock that connects to the Pin’s debug interface (four metal pads underneath a sticker on
+          the bottom of the device), which you can connect to a computer using USB. You can buy one
+          from GoinGhost or build your own
+      - url: https://penumbraos.com/getting-started
+        publisher: PenumbraOS
+        kind: primary
+        published: '2026'
+        archive: pending
+        quote: PenumbraOS replaces Humane’s cloud services with an LLM you provide.
+      - url: https://tech.yahoo.com/wearables/articles/hacker-doing-humane-couldn-t-134257425.html
+        publisher: PCMag, via Yahoo Tech
+        kind: press
+        published: 2025-06-16
+        archive: https://web.archive.org/web/20251217045803/https://tech.yahoo.com/wearables/articles/hacker-doing-humane-couldn-t-134257425.html
+        quote: an operating system that turns the pin into a development platform
+    corrections:
+      - date: 2026-12-30
+        what: Added PenumbraOS, the unofficial software that has got the AI Pin working again.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-30
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-30
