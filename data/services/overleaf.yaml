@@ -1,0 +1,44 @@
+service: overleaf
+name: Overleaf
+company: digital-science
+url: https://www.overleaf.com
+wikipedia: https://en.wikipedia.org/wiki/Overleaf
+
+changes:
+  - id: free-compile-timeout
+    date: 2023-10-27
+    date_kind: effective
+    category: paywall
+    title: Overleaf cuts how long a free project can take to compile
+    question: Why does Overleaf say that my compile timed out?
+    what_changed: >-
+      Overleaf started cutting the time that a free project can take to compile on 27 October 2023,
+      to a third of what it was. New accounts got the shorter limit first. It moved free projects to
+      faster servers around the same time, so more gets done before the time's up.
+    user_impact: >-
+      People with a big or slow document have to change it to fit the limit, or pay for a plan with
+      a longer one.
+    company_said: >-
+      Overleaf said that its servers had become a significant part of its running costs, and that
+      both changes together would be better for the vast majority of its free users.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.overleaf.com/blog/changes-to-free-compile-timeouts-and-servers
+        publisher: Overleaf
+        kind: primary
+        published: 2023-09-18
+        archive: https://web.archive.org/web/20231128032101/https://www.overleaf.com/blog/changes-to-free-compile-timeouts-and-servers
+        quote: We’re reducing it from one minute to twenty seconds
+      - url: https://www.overleaf.com/blog/changes-to-free-compile-timeouts-and-servers
+        publisher: Overleaf
+        kind: primary
+        published: 2023-09-18
+        archive: https://web.archive.org/web/20231128032101/https://www.overleaf.com/blog/changes-to-free-compile-timeouts-and-servers
+        quote: >-
+          some free users with larger or slower-compiling projects will need to either adjust their
+          projects to fit within the new timeout or consider upgrading
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
