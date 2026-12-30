@@ -1,0 +1,68 @@
+service: spectrum-home-security
+name: Spectrum Home Security
+company: charter
+url: https://www.spectrum.com
+wikipedia: https://en.wikipedia.org/wiki/Spectrum_(brand)
+
+changes:
+  - id: shutdown
+    date: 2020-02-05
+    date_kind: effective
+    category: bricked
+    title: Spectrum shuts its home security service, and its alarms won't work with any other
+    question: What happened to Spectrum Home Security?
+    what_changed: >-
+      Charter set 5 February 2020 as the last day of its Spectrum Home Security service, and only
+      told customers that December. The security devices they'd bought for it couldn't be moved to
+      another alarm company, though thermostats and lights could be. There were no refunds. It
+      pointed people to Ring and Abode, who gave them some free kit if they paid for a year of
+      monitoring.
+    user_impact: >-
+      People who wanted to keep an alarm service had to get new kit for it. One customer said that
+      he'd spent around $900 on his cameras and sensors.
+    company_said: >-
+      Charter said that it was aiming for a smooth transition, and that only a small percentage of
+      its customers used it.
+    severity: 4
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://arstechnica.com/information-technology/2020/01/smart-homes-will-turn-dumb-overnight-as-charter-kills-security-service/
+        publisher: Ars Technica
+        kind: press
+        published: 2020-01-17
+        archive: https://web.archive.org/web/20200121174326/https://arstechnica.com/information-technology/2020/01/smart-homes-will-turn-dumb-overnight-as-charter-kills-security-service/
+        quote: >-
+          security devices they've purchased will stop working once the service is shut down on
+          February 5
+      - url: https://arstechnica.com/information-technology/2020/01/smart-homes-will-turn-dumb-overnight-as-charter-kills-security-service/
+        publisher: Ars Technica
+        kind: press
+        published: 2020-01-17
+        archive: https://web.archive.org/web/20200121174326/https://arstechnica.com/information-technology/2020/01/smart-homes-will-turn-dumb-overnight-as-charter-kills-security-service/
+        quote: Charter is not providing refunds.
+      - url: https://www.theverge.com/2020/1/13/21063596/spectrum-home-security-discontinued-service-charter-cable-cost-refund
+        publisher: The Verge
+        kind: press
+        published: 2020-01-13
+        archive: https://web.archive.org/web/20200114175409/https://www.theverge.com/2020/1/13/21063596/spectrum-home-security-discontinued-service-charter-cable-cost-refund
+        quote: >-
+          A number of suppliers that provide the equipment and network service necessary for your
+          system to function will be shutting down their networks or ceasing operations
+      - url: https://gizmodo.com/spectrum-kills-home-security-business-refuses-refunds-1840931761
+        publisher: Gizmodo
+        kind: press
+        published: 2020-01-10
+        archive: https://web.archive.org/web/20200113055736/https://gizmodo.com/spectrum-kills-home-security-business-refuses-refunds-1840931761
+        quote: >-
+          he’d spent around $900 installing cameras and sensors in and around his Cheviot Hills home
+      - url: https://gizmodo.com/spectrum-kills-home-security-business-refuses-refunds-1840931761
+        publisher: Gizmodo
+        kind: press
+        published: 2020-01-10
+        archive: https://web.archive.org/web/20200113055736/https://gizmodo.com/spectrum-kills-home-security-business-refuses-refunds-1840931761
+        quote: customers were only notified that the service would be ended last month
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30

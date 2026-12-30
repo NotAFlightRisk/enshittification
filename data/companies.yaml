@@ -38,6 +38,11 @@
   url: https://www.roku.com
   wikipedia: https://en.wikipedia.org/wiki/Roku,_Inc.
 
+- id: charter
+  name: Charter Communications
+  url: https://corporate.charter.com
+  wikipedia: https://en.wikipedia.org/wiki/Charter_Communications
+
 - id: lenovo
   name: Lenovo
   url: https://www.lenovo.com
