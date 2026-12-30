@@ -103,6 +103,11 @@
   url: https://www.linksys.com
   wikipedia: https://en.wikipedia.org/wiki/Linksys
 
+- id: electrolux
+  name: Electrolux
+  url: https://www.electroluxgroup.com
+  wikipedia: https://en.wikipedia.org/wiki/Electrolux
+
 - id: bitly
   name: Bitly
   url: https://bitly.com
