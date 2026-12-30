@@ -1,0 +1,86 @@
+service: grindr
+name: Grindr
+company: grindr
+url: https://www.grindr.com
+wikipedia: https://en.wikipedia.org/wiki/Grindr
+
+changes:
+  - id: hiv-status-sharing
+    date: 2018-04-02
+    date_kind: reported
+    category: tracking
+    title: Grindr passes people's HIV status on to outside companies
+    question: Did Grindr share people's HIV status?
+    what_changed: >-
+      Grindr was sending people's HIV status and GPS location to outside companies, BuzzFeed News
+      reported on 2 April 2018. Apptimize and Localytics were paid to help it improve the app. A
+      Norwegian researcher said that it all went together, so it could be used to work out who
+      somebody was.
+    user_impact: >-
+      People who'd put their HIV status on their profile for other people on Grindr had it passed on
+      to companies that they hadn't been told about.
+    company_said: >-
+      Grindr said that this was standard practice for apps, that it had never sold people's HIV
+      status or shared it with advertisers, and that it had been unfairly singled out.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2018-04-02
+      what: >-
+        Grindr said the same day that it'd stop. The BBC understood that it had already ended it
+        with Apptimize, and was winding it down with Localytics. In September 2026 it agreed to pay
+        £26m to settle a UK claim about how it shared data before 2020, without admitting that it
+        had done anything wrong.
+      sources:
+        - url: https://arstechnica.com/tech-policy/2018/04/grindr-stops-sharing-users-hiv-status-with-third-parties/
+          publisher: Ars Technica
+          kind: press
+          published: 2018-04-03
+          archive: https://web.archive.org/web/20180430162442/https://arstechnica.com/tech-policy/2018/04/grindr-stops-sharing-users-hiv-status-with-third-parties/
+          quote: >-
+            responded to public outcry over the issue by saying the company would stop the practice
+        - url: https://www.bbc.com/news/technology-43624328
+          publisher: BBC News
+          kind: press
+          published: 2018-04-03
+          archive: https://web.archive.org/web/20180418061448/http://www.bbc.com/news/technology-43624328
+          quote: >-
+            had already stopped sharing information with Apptimize, and was in the process of
+            winding down its work with Localytics
+        - url: https://www.theguardian.com/business/2026/sep/07/grindr-settle-uk-lawsuit-dating-app-ad
+          publisher: The Guardian
+          kind: press
+          published: 2026-09-07
+          archive: https://web.archive.org/web/20260910152417/https://www.theguardian.com/business/2026/sep/07/grindr-settle-uk-lawsuit-dating-app-ad
+          quote: Grindr will pay £26m to settle a lawsuit brought by thousands of users in the UK
+        - url: https://www.theguardian.com/business/2026/sep/07/grindr-settle-uk-lawsuit-dating-app-ad
+          publisher: The Guardian
+          kind: press
+          published: 2026-09-07
+          archive: https://web.archive.org/web/20260910152417/https://www.theguardian.com/business/2026/sep/07/grindr-settle-uk-lawsuit-dating-app-ad
+          quote: The settlement includes no findings or admission of liability.
+    sources:
+      - url: https://arstechnica.com/tech-policy/2018/04/grindr-stops-sharing-users-hiv-status-with-third-parties/
+        publisher: Ars Technica
+        kind: press
+        published: 2018-04-03
+        archive: https://web.archive.org/web/20180430162442/https://arstechnica.com/tech-policy/2018/04/grindr-stops-sharing-users-hiv-status-with-third-parties/
+        quote: >-
+          the app sends highly personal information—including GPS location, sexual preferences, and
+          HIV status—to two companies: Apptimize and Localytics
+      - url: https://www.bbc.com/news/technology-43624328
+        publisher: BBC News
+        kind: press
+        published: 2018-04-03
+        archive: https://web.archive.org/web/20180418061448/http://www.bbc.com/news/technology-43624328
+        quote: The HIV status is linked to all the other information.
+      - url: https://www.bbc.com/news/technology-43624328
+        publisher: BBC News
+        kind: press
+        published: 2018-04-03
+        archive: https://web.archive.org/web/20180418061448/http://www.bbc.com/news/technology-43624328
+        quote: unfairly, we’ve been singled out
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
