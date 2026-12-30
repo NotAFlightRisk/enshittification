@@ -481,6 +481,11 @@
   url: https://www.snap.com
   wikipedia: https://en.wikipedia.org/wiki/Snap_Inc.
 
+- id: pinterest
+  name: Pinterest
+  url: https://www.pinterest.com
+  wikipedia: https://en.wikipedia.org/wiki/Pinterest
+
 - id: openai
   name: OpenAI
   url: https://openai.com
