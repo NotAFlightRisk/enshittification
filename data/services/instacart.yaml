@@ -1,0 +1,76 @@
+service: instacart
+name: Instacart
+company: instacart
+url: https://www.instacart.com
+wikipedia: https://en.wikipedia.org/wiki/Instacart
+
+changes:
+  - id: price-tests
+    date: 2025-12
+    date_kind: reported
+    category: price-rise
+    title: Instacart shows people different prices for the same groceries at the same shop
+    question: Does Instacart charge people different prices?
+    what_changed: >-
+      Instacart was showing people different prices for the same item at the same shop, Consumer
+      Reports and others found in December 2025. Its pricing tests changed what each person saw
+      without telling them, and the gap was as much as 23%.
+    user_impact: >-
+      A basket of the same shopping cost about 7% more or less depending on who bought it, which
+      could come to more than $1,000 a year.
+    company_said: >-
+      Instacart said that the tests were short, random and only for 10 retailers, and that they
+      weren't based on demand or on anyone's personal data.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2025-12-22
+      what: >-
+        Instacart ended the tests straight away, and said that everyone buying the same item from
+        the same shop at the same time now sees the same price. Retailers can still charge more on
+        Instacart than in store, and vary it by branch.
+      sources:
+        - url: https://company.instacart.com/updates/ending-item-price-tests-on-instacart
+          publisher: Instacart
+          kind: primary
+          published: 2025-12-22
+          archive: https://web.archive.org/web/20260606133733/https://company.instacart.com/updates/ending-item-price-tests-on-instacart
+          quote: effective immediately, Instacart is ending all item price tests on our platform
+        - url: https://company.instacart.com/updates/ending-item-price-tests-on-instacart
+          publisher: Instacart
+          kind: primary
+          published: 2025-12-22
+          archive: https://web.archive.org/web/20260606133733/https://company.instacart.com/updates/ending-item-price-tests-on-instacart
+          quote: >-
+            retail partners may choose to vary the price of items on a store-by-store basis on
+            Instacart
+    regions: [US]
+    sources:
+      - url: https://www.cbsnews.com/news/instacart-price-discrepancies-investigation/
+        publisher: CBS News
+        kind: press
+        published: 2025-12-18
+        archive: https://web.archive.org/web/20260114235159/https://www.cbsnews.com/news/instacart-price-discrepancies-investigation/
+        quote: >-
+          identical grocery items on Instacart could differ in price by as much as 23% from one
+          customer to the next
+      - url: https://www.cnbc.com/2025/12/22/instacart-ai-pricing-tests-increased-costs.html
+        publisher: CNBC
+        kind: press
+        published: 2025-12-22
+        archive: https://web.archive.org/web/20260114224248/https://www.cnbc.com/2025/12/22/instacart-ai-pricing-tests-increased-costs.html
+        quote: >-
+          The total cost for the same basket of goods at a single store varied by about 7%, which
+          can result in more than $1,000 in extra annual costs for customers.
+      - url: https://company.instacart.com/updates/ending-item-price-tests-on-instacart
+        publisher: Instacart
+        kind: primary
+        published: 2025-12-22
+        archive: https://web.archive.org/web/20260606133733/https://company.instacart.com/updates/ending-item-price-tests-on-instacart
+        quote: >-
+          were never based on supply or demand, personal data, demographics, or individual shopping
+          behavior
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
