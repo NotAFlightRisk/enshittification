@@ -1,0 +1,49 @@
+service: mixcloud
+name: Mixcloud
+company: mixcloud
+url: https://www.mixcloud.com
+wikipedia: https://en.wikipedia.org/wiki/Mixcloud
+
+changes:
+  - id: free-upload-limit
+    date: 2022-12-01
+    date_kind: effective
+    category: paywall
+    title: Mixcloud limits free accounts to 10 published shows
+    question: How many shows can you upload to Mixcloud for free?
+    what_changed: >-
+      Mixcloud limited free accounts to 10 published shows on 1 December 2022. There's a separate
+      limit of 10 tracks. Everything uploaded before then counts too. Anyone already over the limit
+      has to pay for Pro or move their older shows into drafts, where nobody can hear them, before
+      they can publish another. Until then, what's already up stays up.
+    user_impact: >-
+      DJs and radio hosts with years of free uploads can't add a new one without paying, or hiding
+      enough of the old ones to make room.
+    company_said: >-
+      Mixcloud said that its royalty and hosting costs had gone up, and that it wasn't making a
+      profit.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://5mag.net/news/mixcloud-imposes-dj-mix-limits-amid-lack-of-profitability/
+        publisher: 5 Magazine
+        kind: press
+        published: 2022-12-16
+        archive: https://web.archive.org/web/20230102212828/https://5mag.net/news/mixcloud-imposes-dj-mix-limits-amid-lack-of-profitability/
+        quote: As of December 1, "basic tier" accounts are limited to 10 public mixes.
+      - url: https://5mag.net/news/mixcloud-imposes-dj-mix-limits-amid-lack-of-profitability/
+        publisher: 5 Magazine
+        kind: press
+        published: 2022-12-16
+        archive: https://web.archive.org/web/20230102212828/https://5mag.net/news/mixcloud-imposes-dj-mix-limits-amid-lack-of-profitability/
+        quote: royalty and hosting costs have risen
+      - url: https://help.mixcloud.com/hc/en-us/articles/6617808567708
+        publisher: Mixcloud
+        kind: primary
+        published: 2024-01-02
+        archive: https://web.archive.org/web/20240102060901/https://help.mixcloud.com/hc/en-us/articles/6617808567708
+        quote: a total of 10 shows and 10 tracks, including any content before December 1st, 2022
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30

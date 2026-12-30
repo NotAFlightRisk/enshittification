@@ -1,0 +1,55 @@
+service: under-armour-healthbox
+name: Under Armour HealthBox
+company: under-armour
+url: https://www.underarmour.com
+wikipedia: https://en.wikipedia.org/wiki/Under_Armour
+
+changes:
+  - id: record-app-shutdown
+    date: 2020-03-31
+    date_kind: effective
+    category: bricked
+    title: Under Armour ends the app that its $400 HealthBox fitness kit depends on
+    question: What happened to the Under Armour HealthBox?
+    what_changed: >-
+      Under Armour shut down its Record app on 31 March 2020, after pulling it from the app stores
+      on New Year's Eve. The scale, wristband and heart monitor that it sold as the HealthBox all
+      depended on it. It moved people to MapMyFitness, which doesn't cover steps, sleep, weight or
+      resting heart rate.
+    user_impact: >-
+      People who'd paid $400 for the set lost much of what it was for. They could export their
+      workouts, but not their weight history.
+    company_said: >-
+      Under Armour said that it had emailed everyone registered with the app on 20 or 21 December.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://arstechnica.com/information-technology/2020/01/smart-scale-goes-dumb-as-under-armour-pulls-the-plug-on-connected-tech/
+        publisher: Ars Technica
+        kind: press
+        published: 2020-01-21
+        archive: https://web.archive.org/web/20200128234337/https://arstechnica.com/information-technology/2020/01/smart-scale-goes-dumb-as-under-armour-pulls-the-plug-on-connected-tech/
+        quote: which will completely stop working as of March 31
+      - url: https://arstechnica.com/information-technology/2020/01/smart-scale-goes-dumb-as-under-armour-pulls-the-plug-on-connected-tech/
+        publisher: Ars Technica
+        kind: press
+        published: 2020-01-21
+        archive: https://web.archive.org/web/20200128234337/https://arstechnica.com/information-technology/2020/01/smart-scale-goes-dumb-as-under-armour-pulls-the-plug-on-connected-tech/
+        quote: >-
+          Record users cannot capture weight or other historical data to carry forward with them
+      - url: https://arstechnica.com/information-technology/2020/01/smart-scale-goes-dumb-as-under-armour-pulls-the-plug-on-connected-tech/
+        publisher: Ars Technica
+        kind: press
+        published: 2020-01-21
+        archive: https://web.archive.org/web/20200128234337/https://arstechnica.com/information-technology/2020/01/smart-scale-goes-dumb-as-under-armour-pulls-the-plug-on-connected-tech/
+        quote: all registered users were contacted by email on Dec. 20 or 21
+      - url: https://www.engadget.com/2020-01-21-under-armour-healthbox-devices-lose-functionality.html
+        publisher: Engadget
+        kind: press
+        published: 2020-01-21
+        archive: https://web.archive.org/web/20200122115142/https://www.engadget.com/2020-01-21-under-armour-healthbox-devices-lose-functionality.html
+        quote: the hardware has lost much of its reason for being
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30

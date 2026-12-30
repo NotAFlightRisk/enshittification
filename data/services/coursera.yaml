@@ -1,0 +1,55 @@
+service: coursera
+name: Coursera
+company: coursera
+url: https://www.coursera.org
+wikipedia: https://en.wikipedia.org/wiki/Coursera
+
+changes:
+  - id: free-auditing-ends
+    date: 2025-08-08
+    date_kind: announced
+    category: paywall
+    title: Coursera stops people auditing whole courses for free and offers the first module instead
+    question: Can you still audit Coursera courses for free?
+    what_changed: >-
+      Coursera said on 8 August 2025 that it was replacing free auditing with a preview of a
+      course's first module. Until then, people could watch the videos for most courses without
+      paying, though not do the graded work. The preview does include graded work, and Coursera kept
+      certain courses on things like mental health and refugee support free.
+    before: The videos for most courses
+    after: The first module
+    user_impact: >-
+      People who learned on Coursera for free have to pay, or apply for financial aid, to get past
+      the first module of most courses.
+    company_said: >-
+      Coursera said that its early tests of the preview led to more people finishing their courses,
+      and that it would support the platform's long-term growth.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://blog.coursera.org/introducing-courseras-new-course-preview-experience/
+        publisher: Coursera
+        kind: primary
+        published: 2025-08-08
+        archive: https://web.archive.org/web/20251211232522/https://blog.coursera.org/introducing-courseras-new-course-preview-experience/
+        quote: >-
+          This new model replaces our audit experience and gives learners the ability to preview the
+          first module of nearly every course on Coursera for free.
+      - url: https://blog.coursera.org/introducing-courseras-new-course-preview-experience/
+        publisher: Coursera
+        kind: primary
+        published: 2025-08-08
+        archive: https://web.archive.org/web/20251211232522/https://blog.coursera.org/introducing-courseras-new-course-preview-experience/
+        quote: stronger engagement and completions among our learners
+      - url: https://www.classcentral.com/report/coursera-preview-mode-paywall/
+        publisher: Class Central
+        kind: press
+        published: 2025-07-28
+        archive: https://web.archive.org/web/20251112074630/https://www.classcentral.com/report/coursera-preview-mode-paywall/
+        quote: >-
+          learners retained access to video content for most courses, even as certificates and
+          graded assignments required payment
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30

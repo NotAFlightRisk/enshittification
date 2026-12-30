@@ -1,0 +1,66 @@
+service: honda
+name: Honda cars
+company: honda
+url: https://automobiles.honda.com
+wikipedia: https://en.wikipedia.org/wiki/Honda
+
+changes:
+  - id: driving-data-verisk
+    date: 2024-07-26
+    date_kind: reported
+    category: tracking
+    title: Honda shared driving data from its Driver Feedback app scheme with the data broker Verisk
+    question: Did Honda sell driving data?
+    what_changed: >-
+      Honda shared driving data from 97,000 cars with the data broker Verisk, US senators Ron Wyden
+      and Ed Markey said on 26 July 2024. Verisk paid Honda $25,920, or 26 cents a car. It came from
+      drivers who'd joined Driver Feedback in Honda's app between 2020 and 2024, and the senators
+      said that they hadn't given informed consent.
+    user_impact: >-
+      Drivers who signed up for tips on their driving also had it passed to a company that sold
+      driving data to insurers.
+    company_said: >-
+      Honda said that drivers opted in, and that nothing identifying them went to an insurer unless
+      they opted in a second time.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2024-04
+      what: Verisk shut down the product that scored drivers in April 2024.
+      sources:
+        - url: https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+          publisher: Motor1
+          kind: press
+          published: 2024-07-30
+          archive: https://web.archive.org/web/20240903173907/https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+          quote: >-
+            In April, Verisk shut down the product that scored drivers on their driving habits based
+            on data from internet-connected cars.
+    regions: [US]
+    sources:
+      - url: https://www.wyden.senate.gov/news/press-releases/wyden-investigation-reveals-new-details-about-automakers-sharing-of-driver-information-with-data-brokers-wyden-and-markey-urge-ftc-to-crack-down-on-disclosures-of-americans-data-without-drivers-consent
+        publisher: US Senator Ron Wyden
+        kind: press
+        published: 2024-07-26
+        archive: https://web.archive.org/web/20240910000400/https://www.wyden.senate.gov/news/press-releases/wyden-investigation-reveals-new-details-about-automakers-sharing-of-driver-information-with-data-brokers-wyden-and-markey-urge-ftc-to-crack-down-on-disclosures-of-americans-data-without-drivers-consent
+        quote: >-
+          Honda shared data from 97,000 cars with the data broker Verisk, which paid Honda $25,920,
+          or 26 cents per car
+      - url: https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+        publisher: Motor1
+        kind: press
+        published: 2024-07-30
+        archive: https://web.archive.org/web/20240903173907/https://www.motor1.com/news/728428/automakers-sold-data-cheap/
+        quote: >-
+          Without that clear second opt-in by the customer, no identifiable consumer information was
+          shared with any insurance company.
+      - url: https://www.mozillafoundation.org/en/privacynotincluded/articles/your-driving-data-for-the-price-of-a-gumball-what-we-learned-from-two-us-senators-bonkers-new-letter-to-the-ftc/
+        publisher: Mozilla Foundation
+        kind: press
+        published: 2024-07-30
+        archive: https://web.archive.org/web/20250519123930/https://www.mozillafoundation.org/en/privacynotincluded/articles/your-driving-data-for-the-price-of-a-gumball-what-we-learned-from-two-us-senators-bonkers-new-letter-to-the-ftc/
+        quote: it did so without obtaining informed consent from consumers
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
