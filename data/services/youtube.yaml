@@ -110,6 +110,73 @@ changes:
     sources_checked: 2026-11-18
     status_checked: 2026-11-23
 
+  - id: partner-program-threshold-2018
+    date: 2018-02-20
+    date_kind: effective
+    category: lock-out
+    title: YouTube stops channels under 1,000 subscribers or 4,000 watch hours earning money
+    question: When did YouTube stop small channels making money from ads?
+    what_changed: >-
+      On 20 February 2018 YouTube stopped channels with fewer than 1,000 subscribers or 4,000 watch
+      hours in the past 12 months earning any more money. It announced it on 16 January 2018, when
+      the same bar came in for new channels. Until then a channel needed 10,000 views to join the
+      Partner Program. Channels that were cut off still got what they'd already earned.
+    before: 10,000 views
+    after: 1,000 subscribers and 4,000 watch hours in a year
+    user_impact: >-
+      Small channels that had been earning from ads couldn't earn any more until they reached the
+      new bar. YouTube said it was a significant number of channels, though 99% of them made less
+      than $100 in the last year.
+    company_said: >-
+      YouTube said the bar would help it spot creators who contribute positively, send more ad money
+      to them and keep it away from bad actors.
+    severity: 2
+    status: in-force
+    related: [youtube/partner-program-threshold-2027, youtube/ads-on-non-partner-videos]
+    sources:
+      - url: https://blog.youtube/news-and-events/additional-changes-to-youtube-partner/
+        publisher: YouTube Blog
+        kind: primary
+        published: 2018-01-16
+        archive: https://web.archive.org/web/20200804032251/https://blog.youtube/news-and-events/additional-changes-to-youtube-partner
+        quote: >-
+          On that date, channels with fewer than 1,000 subs or 4,000 watch hours will no longer be
+          able to earn money on YouTube.
+      - url: https://blog.youtube/news-and-events/additional-changes-to-youtube-partner/
+        publisher: YouTube Blog
+        kind: primary
+        published: 2018-01-16
+        archive: https://web.archive.org/web/20200804032251/https://blog.youtube/news-and-events/additional-changes-to-youtube-partner
+        quote: >-
+          Though these changes will affect a significant number of channels, 99% of those affected
+          were making less than $100 per year in the last year
+      - url: https://blog.youtube/news-and-events/additional-changes-to-youtube-partner/
+        publisher: YouTube Blog
+        kind: primary
+        published: 2018-01-16
+        archive: https://web.archive.org/web/20200804032251/https://blog.youtube/news-and-events/additional-changes-to-youtube-partner
+        quote: >-
+          Any of the channels who no longer meet this threshold will be paid what they’ve already
+          earned based on our AdSense policies.
+      - url: https://www.theverge.com/2018/1/16/16899068/youtube-new-monetization-rules-announced-4000-hours
+        publisher: The Verge
+        kind: press
+        published: 2018-01-16
+        archive: https://web.archive.org/web/20180203052118/https://www.theverge.com/2018/1/16/16899068/youtube-new-monetization-rules-announced-4000-hours
+        quote: >-
+          Previously, the standard for joining YouTube’s Partner Program was 10,000 public views —
+          without any specific requirement for annual viewing hours.
+      - url: https://support.google.com/youtube/answer/72851
+        publisher: YouTube Help
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216072839/https://support.google.com/youtube/answer/72851
+        quote: Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
   - id: community-contributions-end
     date: 2020-09-28
     date_kind: effective
@@ -800,3 +867,68 @@ changes:
     updated: 2026-11-19
     sources_checked: 2026-11-18
     status_checked: 2026-11-23
+
+  - id: partner-program-threshold-2027
+    date: 2026-08-10
+    date_kind: announced
+    effective: 2027-02-01
+    category: lock-out
+    title: YouTube doubles the watch hours or Shorts views new creators need to earn from ads
+    question: How many watch hours do you need to monetise YouTube in 2027?
+    what_changed: >-
+      On 10 August 2026 YouTube said new creators will need twice the watch hours or Shorts views to
+      share ad and Premium money from 1 February 2027. That's 8,000 watch hours in a year, up from
+      4,000. Channels already in the Partner Program will stay in, but will only get ad and
+      subscription money from Shorts while their last 90 days of Shorts views are over a new line.
+      The bars for fan funding and shopping don't change.
+    before: 4,000 watch hours in a year
+    after: 8,000 watch hours in a year
+    user_impact: >-
+      New creators will have to get twice as far before YouTube shares any ad money with them from
+      videos or Shorts, and smaller channels already in the program will lose their ad money from
+      Shorts when their Shorts views fall below the new line, though not from longer videos.
+    company_said: >-
+      YouTube said it was keeping pace with its own growth, and that the changes let it invest in
+      new incentive programs for creators.
+    severity: 2
+    status: scheduled
+    related: [youtube/partner-program-threshold-2018, youtube/ads-on-non-partner-videos]
+    sources:
+      - url: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+        publisher: YouTube Blog
+        kind: primary
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20261203052059/https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+        quote: >-
+          New creators applying for YPP will need 8,000 qualified watch hours in the last 365 days,
+          or 20 million qualified Shorts views in the last 90 days.
+      - url: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+        publisher: YouTube Blog
+        kind: primary
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20261203052059/https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+        quote: >-
+          Beginning February 1, 2027, creators who have 10 million qualified Shorts views over the
+          last 90 days will be eligible for ads and subscription revenue sharing on Shorts.
+      - url: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+        publisher: YouTube Blog
+        kind: primary
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20261203052059/https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+        quote: This update won't impact creators already in YPP.
+      - url: https://support.google.com/youtube/answer/72851
+        publisher: YouTube Help
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216072839/https://support.google.com/youtube/answer/72851
+        quote: Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months
+      - url: https://support.google.com/youtube/answer/72851
+        publisher: YouTube Help
+        kind: primary
+        published: 2026-12-16
+        archive: https://web.archive.org/web/20261216072839/https://support.google.com/youtube/answer/72851
+        quote: Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
