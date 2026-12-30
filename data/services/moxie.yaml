@@ -1,0 +1,96 @@
+service: moxie
+name: Moxie
+company: embodied
+url: https://moxierobot.com
+
+changes:
+  - id: embodied-shuts-down
+    date: 2024-12-09
+    date_kind: reported
+    category: bricked
+    title: The company behind Moxie shuts down, and its $800 robots for children lose their cloud
+    question: What happened to the Moxie robot?
+    what_changed: >-
+      Embodied, which made the $800 Moxie robot for children aged 5 to 10, said in December 2024
+      that it was closing after its funding fell through. Moxie can't do much without the cloud, so
+      Embodied warned that it could stop working within days, and said it couldn't refund most
+      owners. On 30 December it emailed them OpenMoxie, free software that runs the robot from their
+      own computer, as long as the robot got its last update before the servers went off just over a
+      month later. People have since found a way to get it onto robots that missed the update too.
+      New owners brought Moxie back in 2025, but they've since said that they're closing too.
+    before: A robot that talks and plays with children, run from the cloud
+    after: No cloud service from Embodied, so it needs OpenMoxie running on the owner's own computer
+    user_impact: >-
+      Families who'd paid $800 or more for a Moxie had to set up software on their own computer to
+      keep it going, and Embodied said that it couldn't refund most of them.
+    company_said: >-
+      Embodied said that a lead investor had pulled out at the last minute, and that it couldn't
+      offer refunds because of its finances.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://arstechnica.com/gadgets/2024/12/startup-will-brick-800-emotional-support-robot-for-kids-without-refunds/
+        publisher: Ars Technica
+        kind: press
+        published: 2024-12-10
+        archive: https://web.archive.org/web/20241215221553/https://arstechnica.com/gadgets/2024/12/startup-will-brick-800-emotional-support-robot-for-kids-without-refunds/
+        quote: its product, an $800 robot for kids ages 5 to 10, will soon be bricked
+      - url: https://arstechnica.com/gadgets/2024/12/startup-will-brick-800-emotional-support-robot-for-kids-without-refunds/
+        publisher: Ars Technica
+        kind: press
+        published: 2024-12-10
+        archive: https://web.archive.org/web/20241215221553/https://arstechnica.com/gadgets/2024/12/startup-will-brick-800-emotional-support-robot-for-kids-without-refunds/
+        quote: >-
+          We don’t know the exact date when services will cease. It is likely to happen within days.
+      - url: https://arstechnica.com/gadgets/2024/12/startup-will-brick-800-emotional-support-robot-for-kids-without-refunds/
+        publisher: Ars Technica
+        kind: press
+        published: 2024-12-10
+        archive: https://web.archive.org/web/20241215221553/https://arstechnica.com/gadgets/2024/12/startup-will-brick-800-emotional-support-robot-for-kids-without-refunds/
+        quote: to offer most Moxie owners refunds due to its
+      - url: https://aftermath.site/moxie-robot-ai-dying-llm-embodied
+        publisher: Aftermath
+        kind: press
+        published: 2024-12-09
+        archive: https://web.archive.org/web/20241211004409/https://aftermath.site/moxie-robot-ai-dying-llm-embodied
+        quote: >-
+          In a Closing FAQ emailed to users and posted on their website, Embodied made it clear that
+          Moxie was likely to stop working within days.
+      - url: https://pirg.org/articles/moxie-robot-open-source/
+        publisher: PIRG
+        kind: press
+        published: 2025-08-22
+        archive: https://web.archive.org/web/20261211143116/https://pirg.org/articles/moxie-robot-open-source/
+        quote: The email to all Moxie owners with the instructions went out on December 30, 2024.
+      - url: https://pirg.org/articles/moxie-robot-open-source/
+        publisher: PIRG
+        kind: press
+        published: 2025-08-22
+        archive: https://web.archive.org/web/20261211143116/https://pirg.org/articles/moxie-robot-open-source/
+        quote: >-
+          (It lasted just over a month.) Miss the update, and your Moxie became an expensive
+          paperweight.
+      - url: https://pirg.org/articles/moxie-robot-open-source/
+        publisher: PIRG
+        kind: press
+        published: 2025-08-22
+        archive: https://web.archive.org/web/20261211143116/https://pirg.org/articles/moxie-robot-open-source/
+        quote: >-
+          has figured out how to flash OpenMoxie to any robot, even one that didn’t hit the update
+          deadline
+      - url: https://www.technologyreview.com/2026/08/17/1141568/moxie-when-kids-robot-best-friend-dies/
+        publisher: MIT Technology Review
+        kind: press
+        published: 2026-08-17
+        archive: https://web.archive.org/web/20260902013510/https://www.technologyreview.com/2026/08/17/1141568/moxie-when-kids-robot-best-friend-dies/
+        quote: Then, in 2025, a new investor brought Moxie back from the dead.
+      - url: https://www.technologyreview.com/2026/08/17/1141568/moxie-when-kids-robot-best-friend-dies/
+        publisher: MIT Technology Review
+        kind: press
+        published: 2026-08-17
+        archive: https://web.archive.org/web/20260902013510/https://www.technologyreview.com/2026/08/17/1141568/moxie-when-kids-robot-best-friend-dies/
+        quote: new owners sent out a message announcing that their company too was folding
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30

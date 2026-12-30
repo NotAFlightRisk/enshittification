@@ -515,6 +515,10 @@
   name: Happiest Baby
   url: https://www.happiestbaby.com
 
+- id: embodied
+  name: Embodied
+  url: https://moxierobot.com
+
 - id: cloudflare
   name: Cloudflare
   url: https://www.cloudflare.com
