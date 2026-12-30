@@ -1,0 +1,258 @@
+service: venmo
+name: Venmo
+company: paypal
+url: https://venmo.com
+wikipedia: https://en.wikipedia.org/wiki/Venmo
+
+changes:
+  - id: instant-transfer-fee-2018
+    date: 2018-10-12
+    date_kind: announced
+    category: price-rise
+    title: Venmo's instant transfer fee goes from a flat $0.25 to 1%
+    question: When did Venmo start charging a percentage for instant transfers?
+    what_changed: >-
+      On 12 October 2018 Venmo told users that moving money to their bank instantly with a debit
+      card would cost 1% of it, not a flat $0.25. The least it takes is $0.25 and the most is $10.
+      The normal transfer, which takes a few days, stayed free.
+    before: $0.25 a transfer
+    after: 1%, from $0.25 up to $10
+    user_impact: >-
+      Anyone moving more than $25 at a time pays more, and the biggest transfers went from $0.25 to
+      $10.
+    company_said: >-
+      PayPal, which owns Venmo, said the change reflected the value of a service that gets people
+      their money in 30 minutes or less.
+    severity: 2
+    status: in-force
+    related: [venmo/instant-transfer-fee-2021, venmo/instant-transfer-fee-2022]
+    sources:
+      - url: https://techcrunch.com/2018/10/12/venmo-bumps-up-instant-transfer-fee-to-1-percent-of-the-total-amount/
+        publisher: TechCrunch
+        kind: press
+        published: 2018-10-12
+        archive: https://web.archive.org/web/20181101015243/https://techcrunch.com/2018/10/12/venmo-bumps-up-instant-transfer-fee-to-1-percent-of-the-total-amount/
+        quote: >-
+          used to be just $0.25, but the company shared in an email to users late Friday that the
+          fee is increasing to 1 percent of the transferred amount
+      - url: https://techcrunch.com/2018/10/12/venmo-bumps-up-instant-transfer-fee-to-1-percent-of-the-total-amount/
+        publisher: TechCrunch
+        kind: press
+        published: 2018-10-12
+        archive: https://web.archive.org/web/20181101015243/https://techcrunch.com/2018/10/12/venmo-bumps-up-instant-transfer-fee-to-1-percent-of-the-total-amount/
+        quote: >-
+          if you’re transferring any more than $25 in the future via this method, you’re going to
+          end up paying Venmo more
+      - url: https://techcrunch.com/2019/08/12/venmo-launches-instant-transfers-to-bank-accounts/
+        publisher: TechCrunch
+        kind: press
+        published: 2019-08-12
+        archive: https://web.archive.org/web/20190825231105/https://techcrunch.com/2019/08/12/venmo-launches-instant-transfers-to-bank-accounts/
+        quote: >-
+          At launch, the fee was a flat $0.25, but Venmo bumped it up to 1% of the transferred
+          amount last October. Now, the minimum fee is $0.25 and the maximum fee is $10.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
+  - id: seller-fee-2021
+    date: 2021-07-20
+    date_kind: effective
+    category: price-rise
+    title: Venmo starts taking 1.9% plus $0.10 from payments marked as goods and services
+    question: When did Venmo start charging for goods and services?
+    what_changed: >-
+      Since 20 July 2021 Venmo has taken a fee from anyone who gets a payment that the sender has
+      marked as for goods and services. It started at 1.9% plus $0.10. Until then those payments
+      were free to receive, unless they came from a credit card. The payments are covered by Venmo's
+      Purchase Protection Program.
+    before: Free to receive
+    after: 1.9% plus $0.10
+    user_impact: >-
+      People selling things now and then on an ordinary account lose some of the money if the buyer
+      marks it as a sale. Payments between friends stayed free.
+    severity: 2
+    status: in-force
+    related: [venmo/seller-fee-2024]
+    sources:
+      - url: https://www.foxbusiness.com/markets/venmo-adding-raising-fees
+        publisher: Fox Business
+        kind: press
+        published: 2021-06-29
+        archive: https://web.archive.org/web/20210928222705/https://www.foxbusiness.com/markets/venmo-adding-raising-fees
+        quote: >-
+          users who receive payments that are identified by senders as for goods and services will
+          be charged a seller transaction fee of 1.9% + $0.10.
+      - url: https://www.foxbusiness.com/markets/venmo-adding-raising-fees
+        publisher: Fox Business
+        kind: press
+        published: 2021-06-29
+        archive: https://web.archive.org/web/20210928222705/https://www.foxbusiness.com/markets/venmo-adding-raising-fees
+        quote: >-
+          Such transactions have thus far been free on Venmo except for credit card transactions
+      - url: https://venmo.com/legal/fees
+        publisher: Venmo
+        kind: pricing-page
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008031845/https://venmo.com/legal/fees
+        quote: >-
+          Receive payments in your personal Venmo account that are identified by the sender as for
+          goods and services 2.99%
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
+  - id: instant-transfer-fee-2021
+    date: 2021-08-02
+    date_kind: effective
+    category: price-rise
+    title: Venmo's instant transfer fee goes from 1% to 1.5%, and the most it can take to $15
+    what_changed: >-
+      On 2 August 2021 Venmo's fee for moving money to a bank instantly went from 1% to 1.5%. The
+      most it could take went from $10 to $15, and the least stayed at $0.25. The normal transfer
+      stayed free.
+    before: 1%, from $0.25 up to $10
+    after: 1.5%, from $0.25 up to $15
+    user_impact: >-
+      People who needed their money straight away paid half as much again on most transfers.
+    severity: 2
+    status: in-force
+    related: [venmo/instant-transfer-fee-2018, venmo/instant-transfer-fee-2022]
+    sources:
+      - url: https://www.fool.com/the-ascent/personal-finance/articles/venmo-to-raise-fees-for-instant-transfers/
+        publisher: The Motley Fool
+        kind: press
+        published: 2021-06-28
+        archive: https://web.archive.org/web/20210904154028/https://www.fool.com/the-ascent/personal-finance/articles/venmo-to-raise-fees-for-instant-transfers/
+        quote: >-
+          The current fee for instant transfers is 1%, with a minimum fee of $0.25 and a maximum of
+          $10. This will change on August 2, 2021, when the new rate goes into effect.
+      - url: https://www.fool.com/the-ascent/personal-finance/articles/venmo-to-raise-fees-for-instant-transfers/
+        publisher: The Motley Fool
+        kind: press
+        published: 2021-06-28
+        archive: https://web.archive.org/web/20210904154028/https://www.fool.com/the-ascent/personal-finance/articles/venmo-to-raise-fees-for-instant-transfers/
+        quote: >-
+          The new instant transfer fee will be 1.5%, with a minimum fee of $0.25 and a maximum fee
+          of $15.
+      - url: https://www.foxbusiness.com/markets/venmo-adding-raising-fees
+        publisher: Fox Business
+        kind: press
+        published: 2021-06-29
+        archive: https://web.archive.org/web/20210928222705/https://www.foxbusiness.com/markets/venmo-adding-raising-fees
+        quote: >-
+          slow transfers, which typically take around one to three business days, will remain free
+          on the app.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
+  - id: instant-transfer-fee-2022
+    date: 2022-05-23
+    date_kind: effective
+    category: price-rise
+    title: Venmo's instant transfer fee goes from 1.5% to 1.75%, and the most it can take to $25
+    question: How much is the Venmo instant transfer fee?
+    what_changed: >-
+      On 23 May 2022 Venmo's fee for moving money to a bank instantly went from 1.5% to 1.75%. The
+      most it can take went from $15 to $25, and the least stayed at $0.25. The normal transfer is
+      still free.
+    before: 1.5%, from $0.25 up to $15
+    after: 1.75%, from $0.25 up to $25
+    user_impact: >-
+      People who need their money straight away pay more, and the biggest transfers cost up to $10
+      more each.
+    company_said: >-
+      PayPal, which owns Venmo, said it was to be more in line with the value it provides.
+    severity: 1
+    status: in-force
+    related: [venmo/instant-transfer-fee-2018, venmo/instant-transfer-fee-2021]
+    sources:
+      - url: https://techcrunch.com/2022/04/21/paypal-venmo-increase-instant-transfer-fees/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-04-21
+        archive: https://web.archive.org/web/20220501215306/https://techcrunch.com/2022/04/21/paypal-venmo-increase-instant-transfer-fees/
+        quote: >-
+          users will pay 1.75% of the transfer amount, with a minimum fee of $0.25 and a maximum fee
+          of $25.
+      - url: https://techcrunch.com/2022/04/21/paypal-venmo-increase-instant-transfer-fees/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-04-21
+        archive: https://web.archive.org/web/20220501215306/https://techcrunch.com/2022/04/21/paypal-venmo-increase-instant-transfer-fees/
+        quote: >-
+          was 1.5% of the transfer amount, with a minimum fee of $0.25 and a maximum fee of $15.
+      - url: https://techcrunch.com/2022/04/21/paypal-venmo-increase-instant-transfer-fees/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-04-21
+        archive: https://web.archive.org/web/20220501215306/https://techcrunch.com/2022/04/21/paypal-venmo-increase-instant-transfer-fees/
+        quote: The new pricing change will go in effect on May 23 for Venmo customers
+      - url: https://venmo.com/legal/fees
+        publisher: Venmo
+        kind: pricing-page
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008031845/https://venmo.com/legal/fees
+        quote: Electronic withdrawal (Instant Transfer) 1.75% (min. $0.25 / max. $25)
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
+
+  - id: seller-fee-2024
+    date: 2024-07-01
+    date_kind: effective
+    category: price-rise
+    title: Venmo's fee on goods and services payments to ordinary accounts goes up to 2.99%
+    question: What does Venmo take from goods and services payments?
+    what_changed: >-
+      On 1 July 2024 Venmo's fee on a payment marked as for goods and services went from 1.9% plus
+      $0.10 to 2.99%. That's for people selling from an ordinary account. Business and charity
+      profiles stayed on 1.9% plus $0.10.
+    before: 1.9% plus $0.10
+    after: 2.99%
+    user_impact: >-
+      People who sell things from their own account lose more of most sales, or have to set up a
+      business profile to pay the lower fee.
+    severity: 2
+    status: in-force
+    related: [venmo/seller-fee-2021]
+    sources:
+      - url: https://nwida.org/venmo-raises-fees
+        publisher: National Wireless Independent Dealer Association
+        kind: press
+        published: 2024-05-24
+        archive: https://web.archive.org/web/20240909051833/https://nwida.org/venmo-raises-fees
+        quote: >-
+          Effective July 1, 2024, Venmo is raising transaction fees for receiving payments tagged by
+          the sender as a goods and services purchase to 2.99% per transaction.
+      - url: https://nwida.org/venmo-raises-fees
+        publisher: National Wireless Independent Dealer Association
+        kind: press
+        published: 2024-05-24
+        archive: https://web.archive.org/web/20240909051833/https://nwida.org/venmo-raises-fees
+        quote: >-
+          The previous fee, was 1.9% + $.10, which will remain for receiving payments into business
+          or charity profiles.
+      - url: https://venmo.com/legal/fees
+        publisher: Venmo
+        kind: pricing-page
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008031845/https://venmo.com/legal/fees
+        quote: >-
+          Receive payments in your personal Venmo account that are identified by the sender as for
+          goods and services 2.99%
+      - url: https://venmo.com/legal/fees
+        publisher: Venmo
+        kind: pricing-page
+        published: 2026-10-08
+        archive: https://web.archive.org/web/20261008031845/https://venmo.com/legal/fees
+        quote: Receive payments in your charity profile 1.9% + $0.10
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
