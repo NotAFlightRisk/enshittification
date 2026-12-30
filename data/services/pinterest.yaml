@@ -1,0 +1,75 @@
+service: pinterest
+name: Pinterest
+company: pinterest
+url: https://www.pinterest.com
+wikipedia: https://en.wikipedia.org/wiki/Pinterest
+
+changes:
+  - id: ai-training-policy
+    date: 2025-04-30
+    date_kind: effective
+    category: ai
+    title: Pinterest's privacy policy says it trains AI on Pins of any age unless people opt out
+    question: Does Pinterest use your Pins to train AI?
+    what_changed: >-
+      Since 30 April 2025 Pinterest's privacy policy has said it can use information to train its
+      machine learning models, regardless of when Pins were posted. That includes Pinterest Canvas,
+      its image generator, which it uses in ads. Pinterest told Futurism that nothing had changed
+      about how it trains Canvas.
+    user_impact: >-
+      What people save or upload in public on Pinterest can be used to train its image generator
+      unless they find the setting and turn it off. Under-18s are opted out.
+    company_said: Pinterest said people can easily opt out by adjusting their profile settings.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://policy.pinterest.com/en/privacy-policy
+        publisher: Pinterest
+        kind: primary
+        published: 2025-04-30
+        archive: https://web.archive.org/web/20250505174736/https://policy.pinterest.com/en/privacy-policy
+        quote: >-
+          using information to train, develop and improve our technology such as our machine
+          learning models, regardless of when Pins were posted.
+      - url: https://help.pinterest.com/en/article/manage-genai-settings
+        publisher: Pinterest Help
+        kind: primary
+        published: 2026-11-21
+        archive: https://web.archive.org/web/20261121112207/https://help.pinterest.com/en/article/manage-genai-settings
+        quote: >-
+          We train Pinterest Canvas on certain publicly available data that users save or upload to
+          the platform.
+      - url: https://help.pinterest.com/en/article/manage-genai-settings
+        publisher: Pinterest Help
+        kind: primary
+        published: 2026-11-21
+        archive: https://web.archive.org/web/20261121112207/https://help.pinterest.com/en/article/manage-genai-settings
+        quote: >-
+          If you're under 18, you'll automatically be opted out of this setting and unable to opt
+          in.
+      - url: https://help.pinterest.com/en/article/manage-genai-settings
+        publisher: Pinterest Help
+        kind: primary
+        published: 2026-11-21
+        archive: https://web.archive.org/web/20261121112207/https://help.pinterest.com/en/article/manage-genai-settings
+        quote: >-
+          we use Pinterest Canvas, our image generation foundation model, to make ads more engaging
+          for advertisers
+      - url: https://petapixel.com/2025/03/10/pinterest-to-train-ai-models-on-user-content/
+        publisher: PetaPixel
+        kind: press
+        published: 2025-03-10
+        archive: https://web.archive.org/web/20250314004208/https://petapixel.com/2025/03/10/pinterest-to-train-ai-models-on-user-content/
+        quote: Pinterest’s privacy policy will be updated on April 30, 2025.
+      - url: https://petapixel.com/2025/03/10/pinterest-to-train-ai-models-on-user-content/
+        publisher: PetaPixel
+        kind: press
+        published: 2025-03-10
+        archive: https://web.archive.org/web/20250314004208/https://petapixel.com/2025/03/10/pinterest-to-train-ai-models-on-user-content/
+        quote: >-
+          “Nothing has changed about our use of user data to train Pinterest Canvas, our GenAI
+          model,” Pinterest tells the online news outlet.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
