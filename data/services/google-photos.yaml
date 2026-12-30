@@ -209,3 +209,75 @@ changes:
     updated: 2026-12-12
     sources_checked: 2026-12-12
     status_checked: 2026-12-12
+
+  - id: drive-desktop-backup-ends
+    date: 2026-08-10
+    date_kind: effective
+    category: removed-feature
+    title: Google Drive's desktop app stops backing up computers to Google Photos
+    question: Why did Google Drive stop backing up to Google Photos?
+    what_changed: >-
+      On 10 August 2026 Google Drive's desktop app stopped backing up folders on a computer to
+      Google Photos. New folders couldn't be added from 15 June. Google's replacement runs in the
+      browser, needs a Chromium one like Chrome or Edge, and only backs up while a Google Photos tab
+      or its web app is open. Photos already backed up weren't affected.
+    before: Backed up in the background by Drive's desktop app
+    after: Backed up while a Google Photos tab or web app is open
+    user_impact: >-
+      People who backed up their computer's photos this way had to set their folders up again in the
+      browser, and keep Google Photos open for new photos to back up.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://support.google.com/photos/answer/6193313?hl=en&co=GENIE.Platform%3DDesktop
+        publisher: Google Photos Help
+        kind: primary
+        published: 2026-11-29
+        archive: https://web.archive.org/web/20261129155041/https://support.google.com/photos/answer/6193313?hl=en&co=GENIE.Platform%3DDesktop
+        quote: >-
+          Important: Google Drive for desktop ends support for Google Photos backup on August 10,
+          2026.
+      - url: https://support.google.com/photos/answer/6193313?hl=en&co=GENIE.Platform%3DDesktop
+        publisher: Google Photos Help
+        kind: primary
+        published: 2026-11-29
+        archive: https://web.archive.org/web/20261129155041/https://support.google.com/photos/answer/6193313?hl=en&co=GENIE.Platform%3DDesktop
+        quote: >-
+          Important: To automatically back up folders, you must use a Chromium-based browser such as
+          Chrome or Edge.
+      - url: https://support.google.com/photos/answer/6193313?hl=en&co=GENIE.Platform%3DDesktop
+        publisher: Google Photos Help
+        kind: primary
+        published: 2026-11-29
+        archive: https://web.archive.org/web/20261129155041/https://support.google.com/photos/answer/6193313?hl=en&co=GENIE.Platform%3DDesktop
+        quote: >-
+          If you close the tab, the photos and videos in the selected folders won’t back up
+          automatically.
+      - url: https://www.androidauthority.com/google-photos-drive-desktop-backup-killed-3665001/
+        publisher: Android Authority
+        kind: press
+        published: 2026-05-08
+        archive: https://web.archive.org/web/20260613055334/https://www.androidauthority.com/google-photos-drive-desktop-backup-killed-3665001/
+        quote: >-
+          From June 15, you won’t be able to set up new backup folders for Google Photos via the
+          Drive desktop app.
+      - url: https://www.bgr.com/2233667/google-photos-change-backups-august/
+        publisher: BGR
+        kind: press
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20260811181002/https://www.bgr.com/2233667/google-photos-change-backups-august/
+        quote: >-
+          Using Google Drive as the middleman ensured that the backup process happened in the
+          background.
+      - url: https://www.bgr.com/2233667/google-photos-change-backups-august/
+        publisher: BGR
+        kind: press
+        published: 2026-08-10
+        archive: https://web.archive.org/web/20260811181002/https://www.bgr.com/2233667/google-photos-change-backups-august/
+        quote: >-
+          any new content added to these folders after August 10 will no longer back up to Google
+          Photos via Google Drive.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
