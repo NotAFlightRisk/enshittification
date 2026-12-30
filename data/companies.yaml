@@ -98,6 +98,11 @@
   url: https://news.adobe.com
   wikipedia: https://en.wikipedia.org/wiki/Adobe_Inc.
 
+- id: accuweather
+  name: AccuWeather
+  url: https://www.accuweather.com
+  wikipedia: https://en.wikipedia.org/wiki/AccuWeather
+
 - id: linksys
   name: Linksys
   url: https://www.linksys.com
