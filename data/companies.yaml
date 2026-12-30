@@ -188,6 +188,11 @@
   url: https://web.archive.org/web/20250226161747/https://humane.com/
   wikipedia: https://en.wikipedia.org/wiki/Humane_Inc.
 
+- id: magic-leap
+  name: Magic Leap
+  url: https://www.magicleap.com
+  wikipedia: https://en.wikipedia.org/wiki/Magic_Leap
+
 - id: hp
   name: HP
   url: https://www.hp.com
