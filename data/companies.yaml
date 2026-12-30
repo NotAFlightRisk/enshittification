@@ -416,6 +416,11 @@
   url: https://www.bmwgroup.com
   wikipedia: https://en.wikipedia.org/wiki/BMW
 
+- id: hyundai
+  name: Hyundai
+  url: https://www.hyundai.com
+  wikipedia: https://en.wikipedia.org/wiki/Hyundai_Motor_Company
+
 - id: nissan
   name: Nissan
   url: https://www.nissan-global.com/EN/
