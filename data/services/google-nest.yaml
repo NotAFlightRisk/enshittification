@@ -453,7 +453,8 @@ changes:
       from the Nest and Home apps on 25 October 2025. They still run their schedules on the device,
       but can't be controlled from a phone or with Google Assistant. Google emailed eligible owners
       offers of $130 off a 4th gen model in the US, $160 off in Canada or 50% off a tado° thermostat
-      in Europe.
+      in Europe. In November 2025 a project called No Longer Evil put out experimental, unofficial
+      firmware that brings remote control back, through its own site instead of Google's apps.
     user_impact: >-
       Owners of the 2011 and 2012 models and the 2014 European one lost app control, notifications,
       Home/Away Assist and third-party assistants, and linked Nest Protects no longer ran the
@@ -490,10 +491,29 @@ changes:
           In a clear attempt to ease customer anger, Google is offering a $130 discount on the
           fourth-gen Nest Learning Thermostat in the US, $160 off the same device in Canada, and 50
           percent savings on the Tado Smart Thermostat X in Europe
+      - url: https://9to5google.com/2025/11/03/google-nest-thermostat-old-revive-project/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-11-03
+        archive: https://web.archive.org/web/20251105135931/https://9to5google.com/2025/11/03/google-nest-thermostat-old-revive-project/
+        quote: >-
+          After installing the new firmware, the Nest Thermostat no longer communicates with
+          Google’s servers and can instead be controlled via “ nolongerevil.com .” This includes
+          temperature and mode adjustments, real-time status, and more.
+      - url: https://www.tomshardware.com/software/no-longer-evil-thermostat-heats-your-home-better-by-removing-google-revive-sunsetted-hardware-gain-more-precise-control-open-source
+        publisher: Tom's Hardware
+        kind: press
+        published: 2025-11-09
+        archive: https://web.archive.org/web/20251215213946/https://www.tomshardware.com/software/no-longer-evil-thermostat-heats-your-home-better-by-removing-google-revive-sunsetted-hardware-gain-more-precise-control-open-source
+        quote: >-
+          it is still in testing, and flashing this experimental firmware could brick your device
+    corrections:
+      - date: 2026-12-30
+        what: Added the unofficial firmware that brings remote control back.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2026-12-30
     sources_checked: 2026-11-20
-    status_checked: 2026-12-07
+    status_checked: 2026-12-30
 
   - id: aware-price-2025
     date: 2025-07-16
