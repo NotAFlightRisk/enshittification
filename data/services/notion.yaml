@@ -1,0 +1,94 @@
+service: notion
+name: Notion
+company: notion
+url: https://www.notion.com
+wikipedia: https://en.wikipedia.org/wiki/Notion_(productivity_software)
+
+changes:
+  - id: ai-add-on-ends
+    date: 2025-05-13
+    date_kind: effective
+    category: paywall
+    title: Notion stops selling its $10 AI add-on and puts Notion AI in its $20 Business plan
+    question: Can you still get Notion AI on the Free or Plus plan?
+    what_changed: >-
+      On 13 May 2025 Notion stopped selling its $10 a month AI add-on to new users on its Free and
+      Plus plans. They now get a trial, and need Business or higher for the rest. Business went from
+      $15 to $20 per person a month the same day. People who already had the add-on could keep it,
+      and students, teachers and a mobile-only plan for 1 person can still get the AI. Databases
+      synced from other apps went to Business too, on 13 August 2025.
+    before: A $10 a month add-on for Free and Plus
+    after: A trial, or Business from $20 a month
+    user_impact: >-
+      Most people on Free or Plus who want Notion AI now have to move to a plan made for businesses.
+      Those who were syncing databases from other apps had 90 days to upgrade before they stopped
+      syncing.
+    company_said: >-
+      Notion said Business and Enterprise prices were going up because of the extra features on
+      them, including Notion AI.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.notion.com/help/2025-pricing-changes
+        publisher: Notion Help Center
+        kind: primary
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250531214015/https://www.notion.com/help/2025-pricing-changes
+        quote: >-
+          Notion AI is included in Business and Enterprise Plans. It’s no longer available as an
+          add-on to any new users on the Free or Plus Plan.
+      - url: https://www.notion.com/help/2025-pricing-changes
+        publisher: Notion Help Center
+        kind: primary
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250531214015/https://www.notion.com/help/2025-pricing-changes
+        quote: >-
+          You can trial Notion AI, but you’ll need to upgrade to the Business Plan or higher to have
+          permanent access to Notion AI features.
+      - url: https://www.notion.com/help/2025-pricing-changes
+        publisher: Notion Help Center
+        kind: primary
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250531214015/https://www.notion.com/help/2025-pricing-changes
+        quote: >-
+          By August 13, 2025, you’ll need to upgrade to the Business Plan or higher to create new
+          synced databases. Otherwise, databases will no longer sync.
+      - url: https://www.notion.com/help/2025-pricing-changes
+        publisher: Notion Help Center
+        kind: primary
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250531214015/https://www.notion.com/help/2025-pricing-changes
+        quote: >-
+          Business and Enterprise Plan prices are increasing as a result of additional features
+          being offered on those plans, including Notion AI
+      - url: https://www.notion.com/help/2025-pricing-changes
+        publisher: Notion Help Center
+        kind: primary
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250531214015/https://www.notion.com/help/2025-pricing-changes
+        quote: The mobile-only Plus + AI (1 member limit) plan will continue to be available.
+      - url: https://www.engadget.com/ai/notion-ai-can-transcribe-conversations-and-write-reports-but-itll-cost-you-130018464.html
+        publisher: Engadget
+        kind: press
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250609050211/https://www.engadget.com/ai/notion-ai-can-transcribe-conversations-and-write-reports-but-itll-cost-you-130018464.html
+        quote: >-
+          Instead of a separate $10 per month plan, unlimited access to Notion AI is now part of the
+          company's Business plan
+      - url: https://www.engadget.com/ai/notion-ai-can-transcribe-conversations-and-write-reports-but-itll-cost-you-130018464.html
+        publisher: Engadget
+        kind: press
+        published: 2025-05-13
+        archive: https://web.archive.org/web/20250609050211/https://www.engadget.com/ai/notion-ai-can-transcribe-conversations-and-write-reports-but-itll-cost-you-130018464.html
+        quote: >-
+          which is increasing from $15 per month and per member to $20 per month and per member.
+      - url: https://www.notion.com/pricing
+        publisher: Notion
+        kind: pricing-page
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202011424/https://www.notion.com/pricing
+        quote: Business Recommended $20 per seat / month
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
