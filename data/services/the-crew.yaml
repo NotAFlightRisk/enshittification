@@ -13,13 +13,15 @@ changes:
     title: Ubisoft shuts down The Crew's servers, and the game stops working on every platform
     question: When did The Crew shut down?
     what_changed: >-
-      Ubisoft shut down The Crew's servers on 1 April 2024, and the online-only game can no longer
-      be played on any platform. Ubisoft announced it on 14 December 2023, when it took the
+      Ubisoft shut down The Crew's servers on 1 April 2024, after which the online-only game
+      couldn't be played on any platform. Ubisoft announced it on 14 December 2023, when it took the
       game and its virtual currency packs off sale, and pointed recent buyers to their store's
       refund policy. By 12 April 2024 it had also revoked the game's licence for people who owned it
-      on Ubisoft Connect.
+      on Ubisoft Connect. In September 2025 fans released The Crew Unlimited, an unofficial server
+      emulator that lets people who already have a copy play it again.
     user_impact: >-
-      All owners lost access to The Crew on every platform, including its single-player campaign.
+      Every owner lost access to The Crew on every platform, including its single-player campaign,
+      until fans revived it for people who already had a copy.
     company_said: >-
       Ubisoft said shutting it down had become a necessity due to upcoming server infrastructure
       and licensing constraints.
@@ -67,7 +69,27 @@ changes:
         quote: >-
           The publisher has revoked its licence for those who owned it on Ubisoft Connect, almost
           destroying fan ambitions to revive the game in both an offline and online format.
+      - url: https://www.pcgamer.com/games/racing/mad-lad-fans-have-revived-the-crew-after-ubisoft-killed-it-no-one-will-ever-be-able-to-take-this-away-from-you-now/
+        publisher: PC Gamer
+        kind: press
+        published: 2025-09-15
+        archive: https://web.archive.org/web/20250916215651/https://www.pcgamer.com/games/racing/mad-lad-fans-have-revived-the-crew-after-ubisoft-killed-it-no-one-will-ever-be-able-to-take-this-away-from-you-now/
+        quote: >-
+          The good folks at The Crew Unlimited have been beavering away at a fanmade revival of the
+          game for over a year and a half: a server emulator with both offline and online modes
+      - url: https://www.pcgamer.com/games/racing/mad-lad-fans-have-revived-the-crew-after-ubisoft-killed-it-no-one-will-ever-be-able-to-take-this-away-from-you-now/
+        publisher: PC Gamer
+        kind: press
+        published: 2025-09-15
+        archive: https://web.archive.org/web/20250916215651/https://www.pcgamer.com/games/racing/mad-lad-fans-have-revived-the-crew-after-ubisoft-killed-it-no-one-will-ever-be-able-to-take-this-away-from-you-now/
+        quote: >-
+          There is, of course, one issue: you need to already have a copy of The Crew for it to
+          work.
+    corrections:
+      - date: 2026-12-30
+        what: >-
+          Added the fan-made server emulator that made the game playable again in September 2025.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-30
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-30
