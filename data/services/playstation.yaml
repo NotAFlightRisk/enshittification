@@ -308,7 +308,8 @@ changes:
       date: 2021-04-19
       what: >-
         Sony's Jim Ryan said it had made the wrong decision and would keep the store running on PS3
-        and Vita, though PSP purchases would still end on 2 July 2021 as planned.
+        and Vita, though PSP purchases would still end on 2 July 2021 as planned. On 1 July 2026
+        Sony said both stores would close after all, by July 2027.
       sources:
         - url: https://blog.playstation.com/2021/04/19/playstation-store-on-ps3-and-ps-vita-will-continue-operations/
           publisher: PlayStation Blog
@@ -319,6 +320,22 @@ changes:
             So today I’m happy to say that we will be keeping the PlayStation Store operational for
             PS3 and PS Vita devices. PSP commerce functionality will retire on July 2, 2021 as
             planned.
+        - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+          publisher: PlayStation Blog
+          kind: primary
+          published: 2026-07-01
+          archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+          quote: >-
+            we wanted to let you know we will be closing the PlayStation Store on PS3, as well as on
+            PS Vita.
+        - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+          publisher: PlayStation Blog
+          kind: primary
+          published: 2026-07-01
+          archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+          quote: >-
+            In all other countries, PlayStation Store on PS3 and PS Vita will close in July 2027.
+    related: [playstation/ps3-vita-stores-close-2027]
     sources:
       - url: https://blog.playstation.com/2021/04/19/playstation-store-on-ps3-and-ps-vita-will-continue-operations/
         publisher: PlayStation Blog
@@ -354,10 +371,13 @@ changes:
         quote: >-
           The only thing that’s really changing here is you won’t be able to buy new digital games
           and content unless the games have cross-buy support.
+    corrections:
+      - date: 2026-12-30
+        what: Added that Sony said in July 2026 that both stores will close after all.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: studiocanal-removal-2022
     date: 2022-08-31
@@ -535,7 +555,8 @@ changes:
       date: 2023-12-21
       what: >-
         Sony updated the notice on 21 December 2023 to say that, due to updated licensing
-        arrangements, the removal planned for 31 December was no longer happening.
+        arrangements, the removal planned for 31 December was no longer happening. It said its new
+        agreement with Warner Bros. meant buyers would keep access for at least the next 30 months.
       sources:
         - url: https://www.playstation.com/en-us/legal/psvideocontent/
           publisher: PlayStation (US)
@@ -545,6 +566,15 @@ changes:
           quote: >-
             Due to updated licensing arrangements, the Discovery content removal planned for
             December 31, 2023 is no longer occurring.
+        - url: https://www.pushsquare.com/news/2023/12/turns-out-you-wont-lose-access-to-those-discovery-tv-shows-on-playstation-after-all
+          publisher: Push Square
+          kind: press
+          published: 2023-12-21
+          archive: https://web.archive.org/web/20231221192514/https://www.pushsquare.com/news/2023/12/turns-out-you-wont-lose-access-to-those-discovery-tv-shows-on-playstation-after-all
+          quote: >-
+            we’ve worked with Warner Bros to update our licensing agreements, ensuring that
+            consumers will be able to access their previously purchased content for at least the
+            next 30 months.
     related: [playstation/studiocanal-removal-2022, playstation/studiocanal-removal-2026]
     sources:
       - url: https://www.playstation.com/en-us/legal/psvideocontent/
@@ -570,10 +600,13 @@ changes:
         published: 2023-12-05
         archive: https://web.archive.org/web/20231206151055/https://arstechnica.com/gadgets/2023/12/playstation-is-erasing-1318-seasons-of-discovery-shows-from-customer-libraries/
         quote: No refunds mentioned
+    corrections:
+      - date: 2026-12-30
+        what: Added that the new licensing deal only promised access for at least 30 months.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-30
 
   - id: helldivers-2-psn-link
     date: 2024-05-03
@@ -726,6 +759,91 @@ changes:
     updated: 2026-11-22
     sources_checked: 2026-11-22
     status_checked: 2026-12-11
+
+  - id: ps3-vita-stores-close-2027
+    date: 2026-07-01
+    date_kind: announced
+    effective: 2027-07
+    category: removed-feature
+    title: Sony is closing the PS3 and PS Vita stores after all, by July 2027
+    question: When will the PS3 and PS Vita stores close?
+    what_changed: >-
+      Sony said on 1 July 2026 that it will close the PlayStation Store on PS3 and PS Vita in July
+      2027. PS3's was set to go sooner in some countries, from August 2026 in Mexico, Honduras and
+      Nicaragua, and from late 2026 in more of Latin America and the Middle East. Nothing new can be
+      bought on them after that, but Sony says games already bought can still be downloaded for the
+      foreseeable future. It had dropped the same plan in 2021.
+    before: Games and add-ons to buy on the console
+    after: Only downloads of what was already bought
+    user_impact: >-
+      PS3 and Vita owners won't be able to buy anything new from the console's own store, though
+      they can keep downloading what they've bought for now.
+    company_said: >-
+      Sony said the PS3 and PS Vita can't support updates to its store at the level required,
+      including newer payment processing standards.
+    severity: 1
+    status: scheduled
+    related: [playstation/ps3-vita-store-closure]
+    sources:
+      - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        quote: >-
+          After nearly two decades of supporting the PS3 console generation, we wanted to let you
+          know we will be closing the PlayStation Store on PS3, as well as on PS Vita.
+      - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        quote: >-
+          That means new content purchases will no longer be possible once the PlayStation Store
+          closes on these devices. To ease the transition, players will still be able to download
+          previously purchased content after the closing date for the foreseeable future.
+      - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        quote: >-
+          As the PlayStation Store continues to evolve to support modern commerce systems, including
+          updated payment processing standards, PS3 and PS Vita are no longer able to support these
+          updates at the level required.
+      - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        quote: >-
+          Mexico, Honduras, Nicaragua – PlayStation Store on PS3 will close starting August 2026.
+      - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        quote: >-
+          Additional Latin American and Middle Eastern countries – PlayStation Store on PS3 will
+          close starting late 2026.
+      - url: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2026-07-01
+        archive: https://web.archive.org/web/20260702194240/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+        quote: In all other countries, PlayStation Store on PS3 and PS Vita will close in July 2027.
+      - url: https://blog.playstation.com/2021/04/19/playstation-store-on-ps3-and-ps-vita-will-continue-operations/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2021-04-19
+        archive: https://web.archive.org/web/20210420145507/https://blog.playstation.com/2021/04/19/playstation-store-on-ps3-and-ps-vita-will-continue-operations/
+        quote: >-
+          So today I’m happy to say that we will be keeping the PlayStation Store operational for
+          PS3 and PS Vita devices.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
 
   - id: disc-production-ends
     date: 2026-07-01
