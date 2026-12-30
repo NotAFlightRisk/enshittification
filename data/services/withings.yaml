@@ -12,10 +12,9 @@ changes:
     title: Withings puts syncing to Apple Health and Health Connect behind Withings+ for new users
     what_changed: >-
       Withings accounts created after 13 October 2026 need Withings+, at $99.50 a year in the US, to
-      sync automatically to Apple Health and Health Connect. Accounts that already existed keep
-      free syncing, even with new devices, and anyone can still export their data by hand as CSV or
-      PDF.
-    before: Free automatic syncing to Apple Health and Health Connect
+      sync to Apple Health and Health Connect. Accounts that already existed keep free syncing,
+      even with new devices, and anyone can still export their data by hand as CSV or PDF.
+    before: Free syncing to Apple Health and Health Connect
     after: $99.50 a year or $9.95 a month for new accounts
     user_impact: >-
       People who set up a Withings account after 13 October 2026 have to pay for Withings+ to keep
@@ -70,7 +69,10 @@ changes:
           However, once the trial lapses, automatic syncing will pause. The silver lining for new and
           future Withings users is that their data isn’t completely held hostage (yet). All users can
           still manually export their historical health records as CSV or PDF without a subscription.
+    corrections:
+      - date: 2026-12-30
+        what: Dropped "automatic", as Withings says syncing with Apple Health means opening both apps.
     added: 2026-11-22
-    updated: 2026-12-01
+    updated: 2026-12-30
     sources_checked: 2026-11-22
-    status_checked: 2026-12-01
+    status_checked: 2026-12-30
