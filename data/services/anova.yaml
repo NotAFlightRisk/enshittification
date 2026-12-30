@@ -1,0 +1,75 @@
+service: anova
+name: Anova
+company: electrolux
+url: https://anovaculinary.com
+wikipedia: https://en.wikipedia.org/wiki/Anova_Culinary
+
+changes:
+  - id: app-subscription
+    date: 2024-08-21
+    date_kind: effective
+    category: paywall
+    title: Anova starts charging new customers $1.99 a month for its sous vide app
+    question: Do you have to pay for the Anova app?
+    what_changed: >-
+      On 21 August 2024 Anova began charging new customers $1.99 a month or $9.99 a year for the app
+      that controls its sous vide cookers. Until then the app was free. Anyone who had already
+      downloaded it and made an account can go on using it for nothing.
+    before: Free with a cooker
+    after: $1.99 a month or $9.99 a year for new customers
+    user_impact: >-
+      New customers who buy a cooker have to pay again to control it from their phone. The cookers
+      still work without the app, just with fewer features.
+    company_said: >-
+      Anova said each cook through the app costs it money, and the fee would let it maintain and
+      improve the app.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        publisher: Anova
+        kind: primary
+        published: 2024-08-15
+        archive: https://web.archive.org/web/20240822235222/https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        quote: >-
+          Only new customers will have to pay for a subscription. Existing customers who have an
+          account with us before August 21st, 2024, will not be charged a subscription fee.
+      - url: https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        publisher: Anova
+        kind: primary
+        published: 2024-08-15
+        archive: https://web.archive.org/web/20240822235222/https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        quote: The subscription will cost $1.99 per month or $9.99 per year USD.
+      - url: https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        publisher: Anova
+        kind: primary
+        published: 2024-08-15
+        archive: https://web.archive.org/web/20240822235222/https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        quote: >-
+          you must have downloaded our app AND made an account in the app before August 21st, 2024.
+          In the event you are an existing user, you will be grandfathered in to free usage of the
+          app.
+      - url: https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        publisher: Anova
+        kind: primary
+        published: 2024-08-15
+        archive: https://web.archive.org/web/20240822235222/https://anovaculinary.com/blogs/blog/update-existing-users-grandfathered-in-new-users-will-pay-a-small-app-subscription-fee
+        quote: Unfortunately, each connected cook costs us money.
+      - url: https://www.engadget.com/home/kitchen-tech/anova-will-charge-customers-to-use-its-sous-vide-app-because-everything-must-be-a-subscription-151906912.html
+        publisher: Engadget
+        kind: press
+        published: 2024-08-20
+        archive: https://web.archive.org/web/20240901165848/https://www.engadget.com/home/kitchen-tech/anova-will-charge-customers-to-use-its-sous-vide-app-because-everything-must-be-a-subscription-151906912.html
+        quote: >-
+          These cookers can be used without the app, but that turns them into bare-bones sous vide
+          machines
+      - url: https://www.engadget.com/home/kitchen-tech/anova-will-charge-customers-to-use-its-sous-vide-app-because-everything-must-be-a-subscription-151906912.html
+        publisher: Engadget
+        kind: press
+        published: 2024-08-20
+        archive: https://web.archive.org/web/20240901165848/https://www.engadget.com/home/kitchen-tech/anova-will-charge-customers-to-use-its-sous-vide-app-because-everything-must-be-a-subscription-151906912.html
+        quote: you won’t be able to remotely control the device without paying the piper.
+    added: 2026-12-30
+    updated: 2026-12-30
+    sources_checked: 2026-12-30
+    status_checked: 2026-12-30
