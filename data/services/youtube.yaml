@@ -108,7 +108,7 @@ changes:
     added: 2026-11-18
     updated: 2026-11-18
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: partner-program-threshold-2018
     date: 2018-02-20
@@ -357,7 +357,7 @@ changes:
     added: 2026-11-18
     updated: 2026-11-18
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: premium-family-price-2022
     date: 2022-10-20
@@ -437,7 +437,7 @@ changes:
     added: 2026-11-18
     updated: 2026-11-19
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: premium-price-2023
     date: 2023-07-19
@@ -587,7 +587,7 @@ changes:
     added: 2026-11-18
     updated: 2026-11-19
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: longer-unskippable-tv-ads
     date: 2024-09
@@ -598,7 +598,8 @@ changes:
       YouTube started showing more, and longer, unskippable ads on TVs at the start of September
       2024, along with ads on paused videos. Most were 30-second ads in place of back-to-back
       15-second ones, and a source told Tubefilter that YouTube was also offering advertisers
-      60-second unskippable ads for TVs.
+      60-second unskippable ads for TVs. Google's help page for advertisers now says unskippable
+      ads are 60 seconds or shorter, while YouTube's page for creators says up to 30 seconds on TVs.
     user_impact: Viewers without Premium watching on a TV got longer ad breaks they couldn't skip.
     company_said: >-
       YouTube said its data showed 79% of viewers would rather sit through one longer ad break than
@@ -615,10 +616,25 @@ changes:
         quote: >-
           So, we reached out to YouTube, which confirms more unskippable ad formats debuted
           alongside pause-vertising at the beginning of September.
+      - url: https://support.google.com/google-ads/answer/2375464?hl=en
+        publisher: Google Ads Help
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: Non-skippable in-stream ads are 60 seconds or shorter
+      - url: https://support.google.com/youtube/answer/2467968?hl=en
+        publisher: YouTube Help
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: On TVs only, may be 30 seconds.
+    corrections:
+      - date: 2026-12-31
+        what: Added the lengths that Google's and YouTube's help pages give for unskippable ads now.
     added: 2026-11-18
-    updated: 2026-11-19
+    updated: 2026-12-31
     sources_checked: 2026-11-18
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: family-plan-household-pauses
     date: 2025-09-02

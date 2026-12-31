@@ -544,7 +544,7 @@ changes:
     added: 2026-11-24
     updated: 2026-12-01
     sources_checked: 2026-11-24
-    status_checked: 2026-11-24
+    status_checked: 2026-12-31
 
   - id: autobuilds-retired-2027
     date: 2026-05-06
