@@ -426,20 +426,21 @@ changes:
     date: 2023-05-23
     date_kind: announced
     category: paywall
-    title: Netflix starts charging US and UK members to share outside their household
+    title: Netflix starts charging members to share outside their household
     question: When did Netflix start charging for password sharing?
     what_changed: >-
       Netflix started emailing US members who shared their account outside their household on 23
-      May 2023, offering to add an extra member for $7.99 a month. It started the same day in the
-      UK, where an extra member cost £4.99. In the US only Standard and Premium could add extra
-      members, so Basic and Standard with ads couldn't.
+      May 2023, offering to add an extra member for $7.99 a month. It did the same that day in more
+      than 100 other countries, including the UK, where an extra member cost £4.99. Canada, New
+      Zealand, Portugal and Spain had got it that February, and almost everywhere else did that
+      July. In the US only Standard and Premium could add extra members, so Basic and Standard with
+      ads couldn't.
     user_impact: >-
       Members could pay for an extra member outside their home, $7.99 a month in the US and £4.99 in
       the UK, while Basic and Standard with ads accounts in the US couldn't add one.
     company_said: Netflix said a Netflix account is for use by one household.
     severity: 3
     status: in-force
-    regions: [US, GB]
     sources:
       - url: https://about.netflix.com/en/news/update-on-sharing-may-us
         publisher: Netflix Newsroom
@@ -483,11 +484,37 @@ changes:
         quote: >-
           Buy an extra member. You can share your Netflix account with someone who doesn’t live with
           you for £4.99/month more.
+      - url: https://www.thestar.com.my/tech/tech-news/2023/05/24/netflix-updates-policy-on-user-account-sharing
+        publisher: Reuters, on The Star
+        kind: press
+        published: 2023-05-24
+        archive: pending
+        quote: >-
+          expanded its crackdown on password sharing to the United States and more than 100 other
+          countries
+      - url: https://about.netflix.com/en/news/an-update-on-sharing
+        publisher: Netflix
+        kind: primary
+        published: 2023-02-08
+        archive: pending
+        quote: >-
+          we’re now ready to roll them out more broadly in the coming months, starting today in
+          Canada, New Zealand, Portugal and Spain
+      - url: https://techcrunch.com/2023/07/19/netflix-gains-nearly-6m-subscribers-as-paid-sharing-soars/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-07-19
+        archive: pending
+        quote: >-
+          The company added that today it’s rolling out paid sharing to “almost all the remaining
+          countries,” including Croatia, Kenya, Indonesia and India.
     corrections:
       - date: 2026-11-21
         what: Added the UK, where paid sharing started the same day as the US.
+      - date: 2026-12-31
+        what: Added the rest of the world, as it only listed the US and UK.
     added: 2026-11-19
-    updated: 2026-11-21
+    updated: 2026-12-31
     sources_checked: 2026-11-21
     status_checked: 2026-12-07
 
