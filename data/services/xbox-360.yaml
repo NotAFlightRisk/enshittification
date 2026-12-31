@@ -19,9 +19,9 @@ changes:
     before: Games, add-ons, films and TV to buy
     after: Nothing new to buy on the console
     user_impact: >-
-      People need a newer Xbox or a Windows PC to watch the films and TV that they bought on it. The
-      Video Game History Foundation said that a lot of games and add-ons were left with no legal way
-      to buy them.
+      People need a newer Xbox, a Windows PC or (for some films) Movies Anywhere to watch what they
+      bought on it. The Video Game History Foundation said that a lot of games and add-ons were left
+      with no legal way to get them.
     severity: 2
     status: in-force
     related: [nintendo-eshop/wii-u-3ds-purchases-end, playstation/ps3-vita-stores-close-2027]
