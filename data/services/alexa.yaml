@@ -179,7 +179,8 @@ changes:
       The Verge reported on 9 October 2025 that full-screen ads tagged sponsored were showing up on
       Echo Show smart displays, even between photos in Photo Frame mode. Unlike some earlier ads on
       the Show, they can't be turned off. By December 2026 Amazon's own help page said the Echo Show
-      shows ads marked Sponsored that can't be turned off, only skipped with a swipe.
+      shows ads marked Sponsored that can't be turned off, only skipped with a swipe. Its UK help
+      page says the same, and it sells display ads for the Echo Show's home screen in Germany too.
     user_impact: >-
       Echo Show owners saw the ads on the home screen with no setting to switch them off, only a
       swipe to skip.
@@ -188,7 +189,7 @@ changes:
       content and products, and that they can swipe to skip an ad or give feedback.
     severity: 2
     status: in-force
-    regions: [US]
+    regions: [US, GB, DE]
     sources:
       - url: https://www.theverge.com/report/797672/amazon-echo-show-ads-alexa-plus
         publisher: The Verge
@@ -221,10 +222,39 @@ changes:
         quote: >-
           These ads are marked with Sponsored at the bottom of the screen. You can't turn off these ads,
           but you can skip an ad by swiping from right to the left on the screen.
+      - url: https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=TqC5ruU7Qjys2SnYt8
+        publisher: Amazon Customer Service (UK)
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          These ads are marked with Sponsored at the bottom of the screen. You can't turn off these ads,
+          but you can skip an ad by swiping from right to the left on the screen.
+      - url: https://advertising.amazon.com/resources/whats-new/managed-service-ads-on-new-alexa-homescreen
+        publisher: Amazon Ads
+        kind: primary
+        published: 2025-07-24
+        archive: pending
+        quote: >-
+          Managed service advertisers in US, UK, and DE can now use Component Based Creatives for
+          display ads on the new Alexa+ powered Echo Show Devices (and on the original classic Alexa
+          devices)
+      - url: https://advertising.amazon.com/resources/ad-specs/alexa-display-ads/home-screen
+        publisher: Amazon Ads
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          Ads display full screen on the Echo Show home screen, in rotation with other content such
+          as weather, recipes, sports, or news.
+    corrections:
+      - date: 2026-12-31
+        what: >-
+          Added the UK and Germany, which the entry had left out.
     added: 2026-11-21
-    updated: 2026-12-11
+    updated: 2026-12-31
     sources_checked: 2026-11-21
-    status_checked: 2026-12-11
+    status_checked: 2026-12-31
 
   - id: echo-show-autoplay-video-ads
     date: 2026-09-30
