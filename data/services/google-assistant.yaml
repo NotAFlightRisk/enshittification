@@ -351,7 +351,7 @@ changes:
     what_changed: >-
       Google said on 20 November 2026 that Gemini for Home would fully replace Google Assistant on
       speakers and smart displays on 2 August 2027. Owners in the countries Gemini for Home has
-      reached can upgrade for free before then, and Google said every device it supports today works
+      reached can upgrade before then, and Google said every device it supports today works
       with the change.
     user_impact: >-
       People using Assistant on speakers and smart displays will have it replaced by Gemini for Home
@@ -393,7 +393,10 @@ changes:
         quote: >-
           On August 2nd, 2027, the Gemini for Home voice assistant will replace Google Assistant on
           smart speakers and smart displays, the company says.
+    corrections:
+      - date: 2026-12-31
+        what: Took out that the upgrade is free, as neither source says so.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-31
     sources_checked: 2026-11-21
-    status_checked: 2026-12-15
+    status_checked: 2026-12-31
