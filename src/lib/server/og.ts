@@ -391,7 +391,7 @@ export async function drawPage(page: string) {
   fonts ??= fontFiles.map(([name, file, weight]) => ({
     name,
     data: readFileSync(
-      resolve(`node_modules/@fontsource/${file}/files/${file}-latin-${weight}-normal.woff`)
+      resolve(`node_modules/@fontsource/${file}/files/${file}-latin-${weight}-normal.woff2`)
     ),
     weight,
     style: 'normal'
