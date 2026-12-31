@@ -466,6 +466,7 @@ changes:
       to be interested in.
     severity: 2
     status: in-force
+    where: Everywhere but the EU, the UK and South Korea
     related: [instagram/eu-uk-ai-training]
     sources:
       - url: https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/
@@ -499,7 +500,10 @@ changes:
         quote: >-
           The new policy applies globally, except for users in South Korea, the United Kingdom, and
           the European Union, where privacy laws prevent this type of data collection.
+    corrections:
+      - date: 2026-12-31
+        what: It said everywhere, and it leaves out the EU, the UK and South Korea.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-31
     sources_checked: 2026-11-21
     status_checked: 2026-12-12

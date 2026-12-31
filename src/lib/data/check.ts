@@ -71,6 +71,7 @@ const keys = {
     'status',
     'reversed',
     'regions',
+    'where',
     'prices',
     'related',
     'sources',
@@ -272,6 +273,9 @@ function change(value: unknown, path: Path, flag: Flag, plans: Set<string>) {
     if (!Array.isArray(list) || !list.length || !list.every(isRegion))
       flag(at('regions'), 'should be a list of two-letter country codes, like [US, GB]');
   }
+  text(value.where, at('where'), flag);
+  if (value.where !== undefined && value.regions !== undefined)
+    flag(at('where'), 'goes in place of "regions", not next to it');
   if (value.prices !== undefined) {
     if (!Array.isArray(value.prices)) flag(at('prices'), 'should be a list of plan, from and to');
     else

@@ -66,7 +66,7 @@ changes:
     date: 2026-03-30
     date_kind: effective
     category: removed-feature
-    title: Nissan shuts the app for every Leaf built up to May 2019
+    title: Nissan shuts the app for Leafs in Europe built up to May 2019
     question: When did the Nissan Leaf app stop working?
     what_changed: >-
       Nissan shut down the NissanConnect EV app on 30 March 2026, for Leafs built up to May 2019 and
@@ -82,6 +82,7 @@ changes:
       ongoing development plans".
     severity: 2
     status: in-force
+    where: Europe
     related: [nissan/nissanconnect-ev-2g]
     sources:
       - url: https://www.nissan.com.cy/ownership/maintenance-page.html
@@ -123,7 +124,24 @@ changes:
         archive: https://web.archive.org/web/20260419182103/https://www.electrifying.com/blog/article/nissan-pulling-plug-on-pre-2019-leaf-app
         quote: >-
           the locator that reminds you where you’ve parked
+      - url: https://www.nissan.co.uk/ownership/maintenance-page.html
+        publisher: Nissan UK
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          As of March 30, 2026, no models will support the app.
+      - url: https://www.nissan.ie/ownership/maintenance-page.html
+        publisher: Nissan Ireland
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          e-NV200 vehicles (produced up until 2022) will cease operation from 30th March 2026
+    corrections:
+      - date: 2026-12-31
+        what: Nissan's notices were for Europe, and it said everywhere.
     added: 2026-12-27
-    updated: 2026-12-27
+    updated: 2026-12-31
     sources_checked: 2026-12-27
     status_checked: 2026-12-27

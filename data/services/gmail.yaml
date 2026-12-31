@@ -292,6 +292,7 @@ changes:
       encouraging people to improve their account security and data recovery.
     severity: 1
     status: test
+    where: Only some regions
     related: [onedrive/free-storage-cut]
     sources:
       - url: https://www.engadget.com/2173013/new-google-accounts-may-only-get-5gb-free-storage-unless-you-link-a-phone-number/
@@ -334,7 +335,10 @@ changes:
         archive: https://web.archive.org/web/20260702103906/https://www.pcworld.com/article/3140911/google-quietly-cuts-free-storage-to-5gb-without-a-phone-number.html
         quote: >-
           Anyone who doesn’t provide a phone number will only receive 5 GB of free online storage.
+    corrections:
+      - date: 2026-12-31
+        what: It said everywhere, and the test was only in some regions.
     added: 2026-12-30
-    updated: 2026-12-30
+    updated: 2026-12-31
     sources_checked: 2026-12-30
     status_checked: 2026-12-30

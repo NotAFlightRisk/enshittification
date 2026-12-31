@@ -89,7 +89,7 @@
         <dt>Where</dt>
         <dd>
           {#if !data.regions}
-            Everywhere
+            {entry.where ?? 'Everywhere'}
           {:else if data.regions.length <= 4}
             {listOf(data.regions)}
           {:else}

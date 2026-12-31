@@ -5,7 +5,7 @@ import { absolute } from '#lib/site.ts';
 
 const columns = {
   changes:
-    'service id date date_kind effective category severity status title what_changed user_impact regions url sources',
+    'service id date date_kind effective category severity status title what_changed user_impact regions where url sources',
   sources: 'service change url publisher kind published archive quote',
   prices: 'service plan name region currency billing date price change source',
   services: 'service name company url wikipedia crw changes',

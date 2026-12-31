@@ -20,6 +20,7 @@ changes:
       Samsung said that the home screen is where people start to look for something to watch.
     severity: 1
     status: in-force
+    where: Europe
     sources:
       - url: https://www.advanced-television.com/2026/02/24/279863/
         publisher: Advanced Television
@@ -41,8 +42,11 @@ changes:
         published: 2026-02-24
         archive: https://web.archive.org/web/20260224132155/https://www.advanced-television.com/2026/02/24/279863/
         quote: We know the home screen is where viewers’ content discovery journey begins
+    corrections:
+      - date: 2026-12-31
+        what: It said everywhere, and Samsung launched it in Europe.
     added: 2026-12-29
-    updated: 2026-12-29
+    updated: 2026-12-31
     sources_checked: 2026-12-29
     status_checked: 2026-12-29
 
