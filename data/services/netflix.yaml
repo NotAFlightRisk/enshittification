@@ -615,8 +615,8 @@ changes:
     what_changed: >-
       Netflix said on 18 July 2024 that the US and France were next for phasing out its Basic plan, a
       year after it stopped offering it to new US members. It had started on Canada and the UK
-      earlier that month. Within days its US help page said the plan had been discontinued, and by
-      December 2026 so did the pages for Germany, Italy, Spain, Australia, Japan, Mexico and Brazil.
+      earlier that month. Within days its US help page said the plan had been discontinued. The
+      pages for Germany, Italy, Spain, Australia, Japan, Mexico and Brazil say the same now.
     before: Basic, without ads, $11.99 a month
     after: Standard with ads $6.99 or Standard $15.49 a month
     user_impact: >-

@@ -179,8 +179,8 @@ changes:
       The Verge reported on 9 October 2025 that full-screen ads tagged sponsored were showing up on
       Echo Show smart displays, even between photos in Photo Frame mode. Unlike some earlier ads on
       the Show, they can't be turned off. By December 2026 Amazon's own help page said the Echo Show
-      shows ads marked Sponsored that can't be turned off, only skipped with a swipe. Its UK help
-      page says the same, and it sells display ads for the Echo Show's home screen in Germany too.
+      shows ads marked Sponsored that can't be turned off, only skipped with a swipe. Amazon
+      sells full-screen display ads for the Echo Show's home screen in the UK and Germany too.
     user_impact: >-
       Echo Show owners saw the ads on the home screen with no setting to switch them off, only a
       swipe to skip.
@@ -219,14 +219,6 @@ changes:
         kind: primary
         published: 2026-12-11
         archive: https://web.archive.org/web/20261211023544/https://www.amazon.com/gp/help/customer/display.html?nodeId=TqC5ruU7Qjys2SnYt8
-        quote: >-
-          These ads are marked with Sponsored at the bottom of the screen. You can't turn off these ads,
-          but you can skip an ad by swiping from right to the left on the screen.
-      - url: https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=TqC5ruU7Qjys2SnYt8
-        publisher: Amazon Customer Service (UK)
-        kind: primary
-        published: 2026-12-31
-        archive: pending
         quote: >-
           These ads are marked with Sponsored at the bottom of the screen. You can't turn off these ads,
           but you can skip an ad by swiping from right to the left on the screen.
