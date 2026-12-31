@@ -118,6 +118,7 @@ export interface Change {
   status: Status;
   reversed?: { date: string; what: string; sources: Source[] };
   regions?: string[];
+  where?: string;
   prices?: PriceMove[];
   related?: string[];
   sources: Source[];

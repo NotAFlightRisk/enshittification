@@ -440,13 +440,13 @@ changes:
     date: 2024-09-25
     date_kind: effective
     category: paywall
-    title: Disney+ starts charging US and UK subscribers to share outside their household
+    title: Disney+ starts charging subscribers to share outside their household
     question: When did Disney+ start charging for password sharing?
     what_changed: >-
       Disney started charging US subscribers to share Disney+ outside their household on 25
       September 2024, at $6.99 a month on Basic and $9.99 on Premium. The same week it reached the
       UK, at £3.99 on Standard with Ads and £4.99 on Standard and Premium, as part of a rollout
-      across Canada, Costa Rica, Guatemala, Europe and Asia-Pacific. Each account could add only one
+      across Canada, Latin America, Europe and Asia-Pacific. Each account could add only one
       Extra Member, and in the US bundle subscribers and people billed through a partner couldn't add
       any at first, though by June 2026 some bundles with Hulu could. In the UK it went up to £4.99
       on Standard with Ads and £5.99 on Standard and Premium on 30 September 2025.
@@ -457,7 +457,7 @@ changes:
     company_said: Disney said a Disney+ subscription is meant to be used within one household.
     severity: 3
     status: in-force
-    regions: [US, GB]
+    where: The US, Canada, Latin America, Europe and Asia-Pacific
     sources:
       - url: https://thewaltdisneycompany.com/paid-sharing-disney-explainer/
         publisher: The Walt Disney Company
@@ -516,13 +516,23 @@ changes:
         quote: >-
           The Extra Member option now costs £4.99 monthly for Standard with Ads subscribers (up
           from £3.99), and £5.99 monthly for both Standard and Premium tiers (up from £4.99).
+      - url: https://thewaltdisneycompany.com/paid-sharing-disney-explainer/
+        publisher: The Walt Disney Company
+        kind: primary
+        published: 2024-12-11
+        archive: pending
+        quote: >-
+          now available in the United States, Canada, Latin America, Europe, and the Asia-Pacific
+          region
     corrections:
       - date: 2026-11-21
         what: Added the UK, where paid sharing arrived the same week as the US.
       - date: 2026-12-29
         what: Added the UK price rise in September 2025, and that some US bundles can now have an Extra Member.
+      - date: 2026-12-31
+        what: Listed everywhere that has it, not only the US and UK.
     added: 2026-11-19
-    updated: 2026-12-29
+    updated: 2026-12-31
     sources_checked: 2026-11-21
     status_checked: 2026-12-29
 

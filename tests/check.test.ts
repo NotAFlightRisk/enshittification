@@ -69,6 +69,14 @@ describe('check', () => {
     expect(found).toEqual([expect.stringContaining('two-letter country codes')]);
   });
 
+  it('takes a place in words, but not on top of a list of countries', () => {
+    const swap = (to: string) => problems((text) => text.replace('regions: [US]', to));
+    expect(swap('where: Everywhere but the EU')).toEqual([]);
+    expect(swap('regions: [US]\n    where: Everywhere but the EU')).toEqual([
+      expect.stringContaining('in place of "regions"')
+    ]);
+  });
+
   it('refuses two price moves for one plan on the same day', () => {
     const found = problems((text) =>
       text.replace(

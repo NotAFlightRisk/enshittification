@@ -109,6 +109,7 @@ changes:
       products, including by training generative AI.
     severity: 1
     status: in-force
+    where: Everywhere but the EEA and Switzerland at first
     related: [linkedin/eu-uk-ai-training]
     sources:
       - url: https://www.linkedin.com/blog/member/trust-and-safety/updates-to-our-terms-of-service-2024
@@ -169,8 +170,11 @@ changes:
         archive: https://web.archive.org/web/20260213215202/https://www.bbc.com/news/articles/cy89x4y1pmgo
         quote: >-
           quietly saw users around the world opted into their data being used to train its AI models
+    corrections:
+      - date: 2026-12-31
+        what: It said everywhere, and it left out the EEA and Switzerland at first.
     added: 2026-11-23
-    updated: 2026-11-23
+    updated: 2026-12-31
     sources_checked: 2026-11-23
     status_checked: 2026-12-30
 
@@ -255,6 +259,7 @@ changes:
       Microsoft for its ads, unless they turned the setting off.
     severity: 1
     status: in-force
+    where: Everywhere but the EEA, Switzerland and the UK
     sources:
       - url: https://www.linkedin.com/help/linkedin/answer/a8059228
         publisher: LinkedIn Help
@@ -289,7 +294,10 @@ changes:
         quote: >-
           As of November 3, 2025, we can share additional data about members in your region with our
           Affiliate Microsoft
+    corrections:
+      - date: 2026-12-31
+        what: It said everywhere, and it leaves out the EEA, Switzerland and the UK.
     added: 2026-11-23
-    updated: 2026-11-23
+    updated: 2026-12-31
     sources_checked: 2026-11-23
     status_checked: 2026-12-30
