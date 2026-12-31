@@ -1,0 +1,117 @@
+service: humble-bundle
+name: Humble Bundle
+company: ziff-davis
+url: https://www.humblebundle.com
+wikipedia: https://en.wikipedia.org/wiki/Humble_Bundle
+
+changes:
+  - id: charity-minimum-cut
+    date: 2021-07
+    date_kind: effective
+    category: removed-feature
+    title: Humble Bundle stops people giving all of their money to charity
+    question: When did Humble Bundle stop letting you give 100% to charity?
+    what_changed: >-
+      Humble Bundle put a minimum on its own cut of most bundles in July 2021, usually from 15% to
+      30%, so people can't set it to 0 any more. The sliders had let them send everything they paid
+      to charity for the 10 years before. It had backed off from a stricter limit that spring, after
+      complaints.
+    before: Up to 100% to charity
+    after: Humble keeps a cut of most bundles, usually 15% to 30%
+    user_impact: >-
+      People who bought bundles as a way to donate now give Humble a share of it. The minimum is
+      different for each bundle, and is shown as a grey section on the slider. Humble said it would
+      still do some bundles where everything goes to charity.
+    company_said: >-
+      Humble Bundle said that "the PC storefront landscape has changed significantly" since 2010,
+      and that the change let it "invest in more exciting content".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.humblebundle.com/changes-coming-to-humble-bundle-sliders/
+        publisher: Humble Bundle
+        kind: primary
+        published: 2021-07-01
+        archive: https://web.archive.org/web/20261102094834/https://blog.humblebundle.com/changes-coming-to-humble-bundle-sliders/
+        quote: >-
+          This change comes after ten years of having the option to lower Humble’s percentage to
+          zero.
+      - url: https://blog.humblebundle.com/changes-coming-to-humble-bundle-sliders/
+        publisher: Humble Bundle
+        kind: primary
+        published: 2021-07-01
+        archive: https://web.archive.org/web/20261102094834/https://blog.humblebundle.com/changes-coming-to-humble-bundle-sliders/
+        quote: In mid-July, we’ll be rolling out a new iteration of sliders
+      - url: https://www.engadget.com/humble-bundle-donation-cap-july-204446045.html
+        publisher: Engadget
+        kind: press
+        published: 2021-07-01
+        archive: https://web.archive.org/web/20210702054927/https://www.engadget.com/humble-bundle-donation-cap-july-204446045.html
+        quote: still takes away the option to donate everything they spend on charity
+      - url: https://pcgamer.com/despite-backlash-humble-bundle-is-reintroducing-a-cap-on-charity-splits
+        publisher: PC Gamer
+        kind: press
+        published: 2021-07-02
+        archive: https://web.archive.org/web/20210702143615/https://www.pcgamer.com/despite-backlash-humble-bundle-is-reintroducing-a-cap-on-charity-splits/
+        quote: >-
+          Where before you could give 100% of your payment to charity, there will now be a hard
+          minimum Humble split of between 15-30%
+      - url: https://support.humblebundle.com/hc/en-us/articles/204387088-Pay-What-You-Want-and-Contribution-Sliders
+        publisher: Humble Bundle
+        kind: primary
+        published: 2026-10-28
+        archive: https://web.archive.org/web/20261028000335/https://support.humblebundle.com/hc/en-us/articles/204387088-Pay-What-You-Want-and-Contribution-Sliders
+        quote: which cannot be lowered below the pre-determined percentage amount
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
+
+  - id: choice-mac-linux-ends
+    date: 2022-02-01
+    date_kind: effective
+    category: removed-feature
+    title: Humble Choice takes the Mac and Linux games out of its subscription's library
+    what_changed: >-
+      Humble Choice stopped offering the Mac and Linux versions of the games in its DRM-free
+      library, the Humble Trove, on 1 February 2022. Subscribers were told by email, and had until
+      the end of January to download them. The library moved into a new Humble app at the same time,
+      which is Windows only.
+    before: DRM-free games for Windows, Mac and Linux
+    after: A library for Windows only, through the Humble app
+    user_impact: >-
+      Subscribers on a Mac or Linux lost the versions that run on their computers, apart from the
+      ones they'd already downloaded. Many of the Windows versions stayed.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://gamedeveloper.com/game-platforms/upcoming-humble-bundle-subscription-changes-axe-mac-and-linux-support
+        publisher: Game Developer
+        kind: press
+        published: 2022-01-14
+        archive: https://web.archive.org/web/20231213164650/https://www.gamedeveloper.com/game-platforms/upcoming-humble-bundle-subscription-changes-axe-mac-and-linux-support
+        quote: >-
+          Starting on February 1, Humble Choice's subscription library will no longer allow its
+          subscribers to download Mac or Linux versions of the games hosted within.
+      - url: https://gamedeveloper.com/game-platforms/upcoming-humble-bundle-subscription-changes-axe-mac-and-linux-support
+        publisher: Game Developer
+        kind: press
+        published: 2022-01-14
+        archive: https://web.archive.org/web/20231213164650/https://www.gamedeveloper.com/game-platforms/upcoming-humble-bundle-subscription-changes-axe-mac-and-linux-support
+        quote: current subscribers were notified via email
+      - url: https://www.gamingonlinux.com/2022/01/humble-bundle-decides-you-need-another-launcher-for-parts-of-humble-choice
+        publisher: GamingOnLinux
+        kind: press
+        published: 2022-01-11
+        archive: https://web.archive.org/web/20241221150026/https://www.gamingonlinux.com/2022/01/humble-bundle-decides-you-need-another-launcher-for-parts-of-humble-choice/
+        quote: it will also require the Humble app
+      - url: https://support.humblebundle.com/hc/en-us/articles/115008249667-Humble-Choice-Perk-Humble-app-and-the-Vault
+        publisher: Humble Bundle
+        kind: primary
+        published: 2023-11-07
+        archive: https://web.archive.org/web/20261217060912/https://support.humblebundle.com/hc/en-us/articles/115008249667-Humble-Choice-Perk-Humble-app-and-the-Vault
+        quote: The Humble app is only available for Windows PC.
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
