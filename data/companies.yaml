@@ -874,6 +874,11 @@
   url: https://www.signify.com
   wikipedia: https://en.wikipedia.org/wiki/Signify
 
+- id: remarkable
+  name: reMarkable
+  url: https://remarkable.com
+  wikipedia: https://en.wikipedia.org/wiki/ReMarkable
+
 - id: vodafone
   name: Vodafone
   url: https://www.vodafone.com

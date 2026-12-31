@@ -1,0 +1,97 @@
+service: remarkable
+name: reMarkable
+company: remarkable
+url: https://remarkable.com
+wikipedia: https://en.wikipedia.org/wiki/ReMarkable
+
+changes:
+  - id: connect-subscription
+    date: 2021-10-12
+    date_kind: effective
+    category: paywall
+    title: reMarkable puts handwriting conversion and unlimited cloud sync behind a subscription
+    question: When did reMarkable start charging a subscription?
+    what_changed: >-
+      reMarkable launched its Connect subscription on 12 October 2021, and people who bought a
+      tablet after that needed it for more than basic note-taking. The $8 a month plan had
+      handwriting conversion, screen sharing, sending by email, and Google Drive and Dropbox.
+      Without a plan, files left unopened for 50 days stopped syncing.
+    before: Included with the tablet
+    after: $8 a month for new buyers, or $5 for just the cloud storage
+    user_impact: >-
+      New buyers who wanted more than basic notes had to pay every month for it, though signing up
+      with the order took $100 off the tablet. Existing owners got Connect for free, and reMarkable
+      said that would last for as long as it was able to.
+    company_said: >-
+      reMarkable called Connect "an ever-expanding universe of powerful tools for your reMarkable
+      paper tablet".
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2022-09-20
+      what: >-
+        reMarkable made handwriting conversion, screen sharing, sending by email, and Google Drive,
+        Dropbox and OneDrive free for everyone. Unlimited cloud storage stayed in Connect, which
+        dropped to $2.99 a month.
+      sources:
+        - url: https://support.remarkable.com/hc/en-us/articles/4573254347421-Changes-to-Connect
+          publisher: reMarkable
+          kind: primary
+          published: 2022-09-20
+          archive: https://web.archive.org/web/20220927021747/https://support.remarkable.com/hc/en-us/articles/4573254347421-Changes-to-Connect
+          quote: >-
+            give all users access to every feature on the reMarkable paper tablet, regardless of
+            their subscription status
+        - url: https://support.remarkable.com/hc/en-us/articles/4573254347421-Changes-to-Connect
+          publisher: reMarkable
+          kind: primary
+          published: 2022-09-20
+          archive: https://web.archive.org/web/20220927021747/https://support.remarkable.com/hc/en-us/articles/4573254347421-Changes-to-Connect
+          quote: The changes to Connect take effect on September 20, 2022.
+        - url: https://gizmodo.com/remarkable-e-ink-tablet-lowers-subscription-fees-1849557564
+          publisher: Gizmodo
+          kind: press
+          published: 2022-09-20
+          archive: https://web.archive.org/web/20220923153357/https://gizmodo.com/remarkable-e-ink-tablet-lowers-subscription-fees-1849557564
+          quote: Features previously locked behind subscriptions as of last year
+    sources:
+      - url: https://gizmodo.com/remarkables-e-ink-tablet-now-requires-a-subscription-to-1847856223
+        publisher: Gizmodo
+        kind: press
+        published: 2021-10-13
+        archive: https://web.archive.org/web/20211018112450/https://gizmodo.com/remarkables-e-ink-tablet-now-requires-a-subscription-to-1847856223
+        quote: came into effect for new users of the company’s E Ink tablets starting yesterday
+      - url: https://gizmodo.com/remarkables-e-ink-tablet-now-requires-a-subscription-to-1847856223
+        publisher: Gizmodo
+        kind: press
+        published: 2021-10-13
+        archive: https://web.archive.org/web/20211018112450/https://gizmodo.com/remarkables-e-ink-tablet-now-requires-a-subscription-to-1847856223
+        quote: not for files that haven’t been opened or accessed in 50 days
+      - url: https://remarkable.com/blog/introducing-connect-a-new-chapter-for-remarkable
+        publisher: reMarkable
+        kind: primary
+        published: 2021-10-12
+        archive: https://web.archive.org/web/20211013164726/https://remarkable.com/blog/introducing-connect-a-new-chapter-for-remarkable
+        quote: Current owners will be given full access to this new service
+      - url: https://remarkable.com/blog/introducing-connect-a-new-chapter-for-remarkable
+        publisher: reMarkable
+        kind: primary
+        published: 2021-10-12
+        archive: https://web.archive.org/web/20211013164726/https://remarkable.com/blog/introducing-connect-a-new-chapter-for-remarkable
+        quote: an ever-expanding universe of powerful tools for your reMarkable paper tablet
+      - url: https://support.remarkable.com/hc/en-us/articles/4406217575441-Information-about-Connect
+        publisher: reMarkable
+        kind: primary
+        published: 2021-10-26
+        archive: https://web.archive.org/web/20211026173747/https://support.remarkable.com/hc/en-us/articles/4406217575441-Information-about-Connect
+        quote: you'll be given a $100 discount on your device
+      - url: https://support.remarkable.com/hc/en-us/articles/4406217575441-Information-about-Connect
+        publisher: reMarkable
+        kind: primary
+        published: 2021-10-26
+        archive: https://web.archive.org/web/20211026173747/https://support.remarkable.com/hc/en-us/articles/4406217575441-Information-about-Connect
+        quote: New customers who purchased a reMarkable paper tablet after October 12, 2021
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
