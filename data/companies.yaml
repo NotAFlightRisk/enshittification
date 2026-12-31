@@ -546,6 +546,11 @@
   url: https://www.nike.com
   wikipedia: https://en.wikipedia.org/wiki/Nike,_Inc.
 
+- id: disqus
+  name: Disqus
+  url: https://disqus.com
+  wikipedia: https://en.wikipedia.org/wiki/Disqus
+
 - id: 1password
   name: 1Password
   url: https://1password.com
