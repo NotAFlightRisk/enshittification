@@ -516,6 +516,11 @@
   url: https://www.bestbuy.com
   wikipedia: https://en.wikipedia.org/wiki/Best_Buy
 
+- id: whirlpool
+  name: Whirlpool
+  url: https://www.whirlpoolcorp.com
+  wikipedia: https://en.wikipedia.org/wiki/Whirlpool_Corporation
+
 - id: withings
   name: Withings
   url: https://www.withings.com
