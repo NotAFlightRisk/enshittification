@@ -13,12 +13,13 @@ changes:
     question: What happened to the Microsoft Band?
     what_changed: >-
       Microsoft shut down the app and website for its Band fitness trackers on 31 May 2019, and
-      deleted the health data stored there that people hadn't exported. The Band still counts steps,
-      tracks sleep and sets alarms by itself. It can't be set up again if it's ever reset, though.
+      deleted all of the health data stored there. The Band still counts steps, tracks sleep and
+      sets alarms by itself. It can't be set up again if it's ever reset, though.
     user_impact: >-
-      Owners lost everything that needed the phone app or the cloud. People with a warranty, or
-      who'd synced a Band between 1 December 2018 and 1 March 2019, could claim $79.99 for a Band 1
-      or $175 for a Band 2 until 30 August 2019.
+      Owners lost everything that needed the phone app or the cloud, though they could export their
+      data until the end of May. People with a warranty, or who'd synced a Band between 1 December
+      2018 and 1 March 2019, could claim $79.99 for a Band 1 or $175 for a Band 2 until 30 August
+      2019.
     company_said: >-
       Microsoft said that "functionality will be limited to what's available on the Band device".
     severity: 3
