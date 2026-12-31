@@ -1,0 +1,60 @@
+service: disqus
+name: Disqus
+company: disqus
+url: https://disqus.com
+wikipedia: https://en.wikipedia.org/wiki/Disqus
+
+changes:
+  - id: pay-to-remove-ads
+    date: 2017-04-25
+    date_kind: reported
+    category: paywall
+    title: Disqus charges bigger sites $10 a month to turn off the ads in their comments
+    what_changed: >-
+      Disqus said on 25 April 2017 that it had launched Disqus Plus, which charges bigger sites $10
+      a month to turn off the ads in their comments. That had always been free. Small sites that
+      aren't commercial could still do it for nothing, and Disqus said that they were over 95% of
+      its network.
+    before: Free to turn ads off
+    after: $10 a month for bigger sites
+    user_impact: >-
+      Blogs and businesses that didn't count as small could pay, have the ads, or move their
+      comments elsewhere. Kinsta said the $10 was for a whole organisation, not each site.
+    company_said: >-
+      Disqus said that ads support the free version, but that they're "not the right fit for all
+      publishers".
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.disqus.com/announcing-disqus-plus-and-disqus-pro-new-plans-more-options-for-publishers
+        publisher: Disqus
+        kind: primary
+        published: 2017-04-25
+        archive: https://web.archive.org/web/20170427003450/https://blog.disqus.com/announcing-disqus-plus-and-disqus-pro-new-plans-more-options-for-publishers
+        quote: >-
+          Disqus Plus is available for $10 per month and gives publishers the ability to opt out of
+          advertising.
+      - url: https://blog.disqus.com/announcing-disqus-plus-and-disqus-pro-new-plans-more-options-for-publishers
+        publisher: Disqus
+        kind: primary
+        published: 2017-04-25
+        archive: https://web.archive.org/web/20170427003450/https://blog.disqus.com/announcing-disqus-plus-and-disqus-pro-new-plans-more-options-for-publishers
+        quote: >-
+          For smaller, non-commercial publishers who make us over 95% of our network, Disqus Plus
+          will be available as a free option.
+      - url: https://kinsta.com/blog/disqus-ads/
+        publisher: Kinsta
+        kind: press
+        published: 2017-02-13
+        archive: https://web.archive.org/web/20170214050955/https://kinsta.com/blog/disqus-ads/
+        quote: This is something that has always been free to disable in this past
+      - url: https://blog.disqus.com/our-plans-for-2017
+        publisher: Disqus
+        kind: primary
+        published: 2017-01-04
+        archive: https://web.archive.org/web/20170130013628/https://blog.disqus.com/our-plans-for-2017
+        quote: The basic version of Disqus is supported by advertising.
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
