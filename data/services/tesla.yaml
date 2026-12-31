@@ -385,20 +385,21 @@ changes:
     date: 2026-02-14
     date_kind: effective
     category: removed-feature
-    title: Tesla stops selling Full Self-Driving outright in the US, leaving a subscription
+    title: Tesla stops selling Full Self-Driving outright, leaving a subscription
     question: When did Tesla stop selling FSD?
     what_changed: >-
-      Tesla stopped selling Full Self-Driving as a one-time purchase on 14 February 2026, leaving a
-      $99 a month subscription in the US. Electrek had reported on 14 January that Elon Musk said it
-      would, when it cost $8,000 upfront.
-    before: $8,000 to buy, or $99 a month
-    after: $99 a month only
+      Tesla stopped selling Full Self-Driving as a one-time purchase in the US on 14 February 2026,
+      leaving a $99 a month subscription there. Electrek had reported on 14 January that Elon Musk
+      said it would, when it cost $8,000 upfront. Since April 2026 new customers in Australia and New
+      Zealand can only subscribe too.
+    before: $8,000 to buy in the US, or $99 a month
+    after: $99 a month in the US, with no way to buy it
     user_impact: >-
       New buyers could no longer pay once for Full Self-Driving that stayed with the car, and had to
       keep paying monthly instead, while cars it was already bought for kept it.
     severity: 2
     status: in-force
-    regions: [US]
+    regions: [US, AU, NZ]
     sources:
       - url: https://electrek.co/2026/10/21/tesla-fsd-subscriptions-1-74-million-musk-pay-package/
         publisher: Electrek
@@ -438,10 +439,29 @@ changes:
         quote: >-
           Counting people who bought FSD outright isn’t wrong on its own. Those cars do have the
           software.
+      - url: https://thedriven.io/2026/02/13/tesla-fsd-to-be-availably-only-by-subscription-in-australia-from-april/
+        publisher: The Driven
+        kind: press
+        published: 2026-02-13
+        archive: pending
+        quote: >-
+          From April 2026, customers who order a new Tesla will no longer be able to purchase FSD
+          Supervised for life of the car.
+      - url: https://thedriven.io/2026/06/07/tesla-to-release-most-advanced-version-of-its-fsd-supervised-in-australia/
+        publisher: The Driven
+        kind: press
+        published: 2026-06-07
+        archive: pending
+        quote: >-
+          This means that the $10,100 outright purchase of the option is no longer available to new
+          customers.
+    corrections:
+      - date: 2026-12-31
+        what: Added Australia and New Zealand, which the entry had left out.
     added: 2026-11-25
-    updated: 2026-11-25
+    updated: 2026-12-31
     sources_checked: 2026-11-25
-    status_checked: 2026-11-25
+    status_checked: 2026-12-31
 
   - id: autopilot-not-standard
     date: 2026-01-23
