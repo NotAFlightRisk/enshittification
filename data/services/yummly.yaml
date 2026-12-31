@@ -1,0 +1,64 @@
+service: yummly
+name: Yummly
+company: whirlpool
+url: https://www.yummly.com
+wikipedia: https://en.wikipedia.org/wiki/Yummly
+
+changes:
+  - id: smart-thermometer-app-ends
+    date: 2024-12-18
+    date_kind: effective
+    category: bricked
+    title: Yummly's shutdown ends the app that its Smart Thermometer needs
+    question: What happened to the Yummly Smart Thermometer?
+    what_changed: >-
+      Whirlpool ended the app for its Yummly Smart Thermometer on 18 December 2024, and shut the
+      rest of Yummly down by 20 December. The thermometer needs the app to show a temperature.
+      People could download some of their saved recipes before it closed, but not all at once.
+    user_impact: >-
+      People who'd bought the thermometer were left without the app that it needs to show a
+      temperature.
+    company_said: >-
+      Yummly told owners to contact customer support, with their purchase receipt, to "learn about
+      available options".
+    severity: 4
+    status: in-force
+    related: [insignia-connect/shutdown]
+    sources:
+      - url: https://help.yummly.com/hc/en-us/categories/360002376231-Smart-Thermometer
+        publisher: Yummly
+        kind: primary
+        published: 2024-12-21
+        archive: https://web.archive.org/web/20241221010004/https://help.yummly.com/hc/en-us/categories/360002376231-Smart-Thermometer
+        quote: the Yummly Smart Thermometer app will no longer be functional
+      - url: https://help.yummly.com/hc/en-us/categories/360002376231-Smart-Thermometer
+        publisher: Yummly
+        kind: primary
+        published: 2024-12-21
+        archive: https://web.archive.org/web/20241221010004/https://help.yummly.com/hc/en-us/categories/360002376231-Smart-Thermometer
+        quote: Recipes must be downloaded one at a time, as bulk saving is not supported.
+      - url: https://help.yummly.com/hc/en-us/articles/360042692151-Do-I-need-to-use-the-Yummly-app-with-the-Smart-Thermometer
+        publisher: Yummly
+        kind: primary
+        published: 2020-10-23
+        archive: https://web.archive.org/web/20241201210952/https://help.yummly.com/hc/en-us/articles/360042692151-Do-I-need-to-use-the-Yummly-app-with-the-Smart-Thermometer
+        quote: the Smart Thermometer requires and works with the Yummly app to display temperature
+      - url: https://www.kitchenaid.com/recipes.html
+        publisher: KitchenAid
+        kind: primary
+        published: 2025-01-14
+        archive: https://web.archive.org/web/20250114204924/https://www.kitchenaid.com/recipes.html
+        quote: >-
+          As of December 18, 2024, the Yummly ® Smart Thermometer app will no longer be functional.
+      - url: https://techissuestoday.com/the-end-of-an-era-as-yummly-smart-thermometer-cooks-its-final-meal/
+        publisher: TechIssuesToday
+        kind: press
+        published: 2024-11-19
+        archive: https://web.archive.org/web/20241120033057/https://techissuestoday.com/the-end-of-an-era-as-yummly-smart-thermometer-cooks-its-final-meal/
+        quote: >-
+          Whirlpool-owned Yummly is officially pulling the plug on its Smart Thermometer app this
+          December.
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
