@@ -1,0 +1,73 @@
+service: nintendo-eshop
+name: Nintendo eShop
+company: nintendo
+url: https://www.nintendo.com/us/store/
+wikipedia: https://en.wikipedia.org/wiki/Nintendo_eShop
+
+changes:
+  - id: wii-u-3ds-purchases-end
+    date: 2023-03-27
+    date_kind: effective
+    category: removed-feature
+    title: Nintendo stops selling Wii U and 3DS games in the eShop
+    question: When did the 3DS eShop close?
+    what_changed: >-
+      Nintendo closed the Wii U and 3DS eShop to purchases on 27 March 2023, after announcing it in
+      February 2022. Most free downloads went too, demos included, and online play ended on 8 April
+      2024. People can still redownload games they already own, but Nintendo only says that'll last
+      for the foreseeable future.
+    before: Games, add-ons and demos to download
+    after: Redownloads, updates and a few free themes
+    user_impact: Physical copies are the only way left to buy a Wii U or 3DS game.
+    company_said: >-
+      Nintendo said it was "part of the natural lifecycle for any product line as it becomes less
+      used by consumers over time", and that besides the ones on Switch Online, it had "no plans to
+      offer classic content in other ways".
+    severity: 1
+    status: in-force
+    related: [playstation/ps3-vita-stores-close-2027]
+    sources:
+      - url: https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation
+        publisher: Nintendo
+        kind: primary
+        published: 2025-12-02
+        archive: https://web.archive.org/web/20251202024027/https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation
+        quote: >-
+          As of March 27, 2023 at 5:00 PM Pacific Time, it is no longer possible to make purchases
+          in Nintendo eShop
+      - url: https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation
+        publisher: Nintendo
+        kind: primary
+        published: 2025-12-02
+        archive: https://web.archive.org/web/20251202024027/https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation
+        quote: It is also no longer possible to download free content, including game demos.
+      - url: https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation
+        publisher: Nintendo
+        kind: primary
+        published: 2025-12-02
+        archive: https://web.archive.org/web/20251202024027/https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation
+        quote: it will still be possible to redownload games and DLC and receive software updates
+      - url: https://gameinformer.com/2022/02/16/nintendo-will-end-eshop-purchases-for-wii-u-and-3ds-next-year
+        publisher: Game Informer
+        kind: press
+        published: 2022-02-16
+        archive: https://web.archive.org/web/20220216153648/https://www.gameinformer.com/2022/02/16/nintendo-will-end-eshop-purchases-for-wii-u-and-3ds-next-year
+        quote: the only way to purchase games on both the Wii U and 3DS will be physically
+      - url: https://gameinformer.com/2022/02/16/nintendo-will-end-eshop-purchases-for-wii-u-and-3ds-next-year
+        publisher: Game Informer
+        kind: press
+        published: 2022-02-16
+        archive: https://web.archive.org/web/20220216153648/https://www.gameinformer.com/2022/02/16/nintendo-will-end-eshop-purchases-for-wii-u-and-3ds-next-year
+        quote: >-
+          is part of the natural lifecycle for any product line as it becomes less used by consumers
+          over time
+      - url: https://www.nintendolife.com/news/2022/02/nintendo-is-closing-the-3ds-and-wii-u-eshops-and-has-no-plans-to-offer-classic-content-in-other-ways
+        publisher: Nintendo Life
+        kind: press
+        published: 2022-02-16
+        archive: https://web.archive.org/web/20220221230947/https://www.nintendolife.com/news/2022/02/nintendo-is-closing-the-3ds-and-wii-u-eshops-and-has-no-plans-to-offer-classic-content-in-other-ways
+        quote: We currently have no plans to offer classic content in other ways.
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
