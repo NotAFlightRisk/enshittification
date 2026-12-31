@@ -21,8 +21,8 @@ changes:
     user_impact: >-
       Pocket users had to export their saved articles by 12 November 2025 or lose them, apps built
       on Pocket's API could no longer load people's lists or save, tag or delete articles, Kobo
-      eReaders that showed people's Pocket saves lost Pocket on 8 July, and annual Premium
-      subscribers got a prorated refund.
+      eReaders that showed people's Pocket saves lost Pocket on 8 July (they work with Instapaper
+      now), and annual Premium subscribers got a prorated refund.
     company_said: >-
       Mozilla said the way people use the web had evolved, so it was putting its resources into
       projects that better matched their browsing habits.
@@ -135,7 +135,16 @@ changes:
         quote: >-
           We made the difficult decision to shut down Pocket on July 8, 2025, with only the Pocket
           Web data export page live until November 6, 2025.
+      - url: https://help.kobo.com/hc/en-us/articles/360017763753-Use-the-Pocket-App-with-your-Kobo-eReader
+        publisher: Kobo Help
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: Instapaper is now available on Kobo eReaders!
+    corrections:
+      - date: 2026-12-31
+        what: Added that Kobo eReaders now work with Instapaper.
     added: 2026-11-26
-    updated: 2026-11-26
+    updated: 2026-12-31
     sources_checked: 2026-11-26
-    status_checked: 2026-11-26
+    status_checked: 2026-12-31

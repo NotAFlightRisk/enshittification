@@ -419,7 +419,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-31
 
   - id: plus-collection-ends
     date: 2023-02-01
@@ -901,7 +901,7 @@ changes:
     added: 2026-11-22
     updated: 2026-11-22
     sources_checked: 2026-11-22
-    status_checked: 2026-11-22
+    status_checked: 2026-12-31
 
   - id: studiocanal-removal-2026
     date: 2026-09-01
