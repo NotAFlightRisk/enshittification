@@ -93,13 +93,13 @@ changes:
         publisher: 9to5Google
         kind: press
         published: 2023-09-16
-        archive: https://web.archive.org/web/20250722214713/https://9to5google.com/2023/09/16/google-domains-stopped-selling/
+        archive: https://web.archive.org/web/20261221155750/https://9to5google.com/2023/09/16/google-domains-stopped-selling/
         quote: >-
           Google Domains somewhat quietly stopped selling domains to new and existing customers on
           September 7.
     added: 2026-11-23
     updated: 2026-11-23
-    sources_checked: 2026-11-23
+    sources_checked: 2026-12-31
     status_checked: 2026-12-31
 
   - id: dynamic-dns-ends
