@@ -383,7 +383,13 @@ async function rasterise(svg: string, width?: number) {
   wasm ??= initWasm(readFileSync(resolve('node_modules/@resvg/resvg-wasm/index_bg.wasm')));
   await wasm;
   const fitTo = width ? { mode: 'width' as const, value: width } : undefined;
-  return Buffer.from(new Resvg(svg, { fitTo }).render().asPng());
+  const resvg = new Resvg(svg, { fitTo });
+  const image = resvg.render();
+  const png = Buffer.from(image.asPng());
+  // resvg hangs on to its memory until it's told to let go
+  image.free();
+  resvg.free();
+  return png;
 }
 
 export async function drawPage(page: string) {
