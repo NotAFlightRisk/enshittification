@@ -240,7 +240,7 @@ changes:
     title: Audible makes people still on an Audible account merge it into an Amazon one
     what_changed: >-
       Audible said by November 2026 that anyone signing in with an Audible account must merge it
-      into an Amazon one by 12 January 2027 to keep listening. Its UK site gives the same deadline.
+      into an Amazon one by 12 January 2027 to keep listening.
       Bought titles, credits, memberships and listening history move across, but free or included
       titles have to be added again, downloads may need redoing, pre-orders have to be cancelled and
       placed again, and anyone with more than one active membership has to cancel one first.
@@ -254,7 +254,7 @@ changes:
       login for Amazon and Audible.
     severity: 2
     status: scheduled
-    regions: [US, GB]
+    regions: [US]
     related: [fitbit/google-account-required]
     sources:
       - url: https://www.audible.com/ep/accountmerge
@@ -306,19 +306,7 @@ changes:
         quote: >-
           Merging your accounts gives you the latest security and recovery protections, plus one
           login for Amazon and Audible.
-      - url: https://www.audible.co.uk/ep/accountmerge
-        publisher: Audible UK
-        kind: primary
-        published: 2026-12-31
-        archive: pending
-        quote: >-
-          To give your account the latest security and recovery protections, you must merge your
-          Audible account to an Amazon one by January 12, 2027 to keep listening without
-          interruption.
-    corrections:
-      - date: 2026-12-31
-        what: Added the UK, which the entry had left out.
     added: 2026-12-05
-    updated: 2026-12-31
+    updated: 2026-12-05
     sources_checked: 2026-12-05
-    status_checked: 2026-12-31
+    status_checked: 2026-12-05
