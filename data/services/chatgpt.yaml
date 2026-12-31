@@ -14,7 +14,9 @@ changes:
     what_changed: >-
       OpenAI started testing ads in ChatGPT on 9 February 2026, for logged-in adults in the US on
       the Free tier and the $8 a month Go plan. It had announced the plan on 16 January, and by
-      August 2026 ads had launched in the UK, Mexico, Brazil, Japan and South Korea too.
+      August 2026 ads had launched in the UK, Mexico, Brazil, Japan and South Korea too. By the end
+      of October 2026 they had spread to countries across Europe, Latin America, Asia, the Middle
+      East and Africa.
     before: No ads on Free or Go
     after: Sponsored ads under some answers for logged-in adults on Free and Go
     user_impact: >-
@@ -26,7 +28,8 @@ changes:
       and investment, that ads help fund that work, and that advertisers don't get people's chats.
     severity: 2
     status: in-force
-    regions: [US, GB, MX, BR, JP, KR]
+    regions:
+      [DZ, AR, AU, AT, AZ, BH, BD, BE, BO, BR, BG, KH, CA, CL, CO, CR, HR, CY, CZ, DK, DO, EC, EG, SV, EE, FI, FR, DE, GR, GT, HU, IS, IN, ID, IQ, IE, IL, IT, JP, JO, KZ, KE, KR, KW, LV, LB, LI, LT, LU, MY, MT, MX, MA, NL, NZ, NG, 'NO', OM, PK, PA, PY, PE, PH, PL, PT, PR, QA, RO, SA, RS, SG, SK, SI, ZA, ES, LK, SE, CH, TW, TH, TN, TR, UA, AE, GB, US, UY, UZ, VN]
     sources:
       - url: https://openai.com/index/testing-ads-in-chatgpt/
         publisher: OpenAI
@@ -84,10 +87,44 @@ changes:
           giving people expanded access to messaging, image creation, file uploads and memory for $8
           USD/month. In the coming weeks, we’re also planning to start testing ads in the U.S. for
           the free and Go tiers
+      - url: https://openai.com/index/chatgpt-ads-expands-26-new-countries/
+        publisher: OpenAI
+        kind: primary
+        published: 2026-10-21
+        archive: pending
+        quote: >-
+          Today, we’re expanding ChatGPT Ads to 26 additional countries, extending availability to
+          89 countries worldwide.
+      - url: https://www.cnbc.com/2026/10/21/openai-chatgpt-ads-26-countries.html
+        publisher: CNBC
+        kind: press
+        published: 2026-10-21
+        archive: pending
+        quote: >-
+          The company's free users and Go subscribers in countries including Argentina, Peru,
+          Nigeria, South Africa and Ukraine will start to see ads within ChatGPT.
+      - url: https://openai.com/index/chatgpt-ads-expands-across-europe/
+        publisher: OpenAI
+        kind: primary
+        published: 2026-08-18
+        archive: pending
+        quote: >-
+          Next week, ChatGPT Ads will expand to 31 European countries, including Germany, France,
+          Spain, Italy, Sweden, Norway, Denmark, the Netherlands, and Austria.
+      - url: https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country
+        publisher: OpenAI Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          Check the country list to see whether self-service access is available in your country.
+    corrections:
+      - date: 2026-12-31
+        what: Added the countries that have got ads since August.
     added: 2026-12-03
-    updated: 2026-12-03
+    updated: 2026-12-31
     sources_checked: 2026-12-03
-    status_checked: 2026-12-03
+    status_checked: 2026-12-31
 
   - id: codex-shared-usage
     date: 2026-12-14
