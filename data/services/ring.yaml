@@ -448,7 +448,8 @@ changes:
       Ring turned Search Party on by default for outdoor cameras ahead of its planned November 2025
       launch, so they use AI to look for dogs reported missing nearby. PCWorld reported on 23 October
       2025 that the setting was already on in the app. Owners whose camera spots a possible match are asked
-      whether to share the video, and can turn it off in the app's Control Center.
+      whether to share the video, and can turn it off in the app's Control Center. It was due in
+      the UK with Neighbours in October 2026, and Ring's help page lists the UK now.
     after: Outdoor cameras scan for lost dogs unless you turn it off
     user_impact: >-
       Ring owners' outdoor cameras joined searches for other people's lost dogs unless they found the
@@ -458,6 +459,7 @@ changes:
       share with a neighbour looking for their dog.
     severity: 1
     status: in-force
+    regions: [US]
     sources:
       - url: https://www.pcworld.com/article/2951106/rings-ai-powered-pet-finder-is-coming-and-youre-already-signed-up.html
         publisher: PCWorld
@@ -486,7 +488,34 @@ changes:
         archive: https://web.archive.org/web/20260209195740/https://www.engadget.com/big-tech/heres-how-to-disable-rings-creepy-search-party-feature-185420455.html
         quote: >-
           many Ring users are looking for a way to disable the feature, as it's enabled by default.
+      - url: https://ring.com/support/articles/pkhj7/search-party
+        publisher: Ring
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          Search Party is available to users in the United States (US) and United Kingdom (UK).
+      - url: https://www.t3.com/home-living/smart-home/rings-new-feature-helps-neighbours-share-local-alerts-and-safety-updates-and-its-entirely-free
+        publisher: T3
+        kind: press
+        published: 2026-09-16
+        archive: pending
+        quote: >-
+          Neighbours will launch in the UK in October, making the UK the first country outside the
+          US to get the feature.
+      - url: https://www.t3.com/home-living/smart-home/rings-new-feature-helps-neighbours-share-local-alerts-and-safety-updates-and-its-entirely-free
+        publisher: T3
+        kind: press
+        published: 2026-09-16
+        archive: pending
+        quote: >-
+          The launch will also include Search Party for Dogs
+    corrections:
+      - date: 2026-12-31
+        what: >-
+          Changed where this happened from everywhere to the US, and added when the UK got Search
+          Party.
     added: 2026-11-23
-    updated: 2026-11-23
+    updated: 2026-12-31
     sources_checked: 2026-11-23
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
