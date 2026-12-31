@@ -256,14 +256,15 @@ changes:
     date: 2026-07-28
     date_kind: effective
     category: removed-feature
-    title: Apple ends the iPhone Upgrade Program in the US and offers a lease
+    title: Apple ends the iPhone Upgrade Program and offers a lease in the US
     question: Is the iPhone Upgrade Program still available?
     what_changed: >-
       On 28 July 2026 Apple stopped offering its iPhone Upgrade Program and iPhone Payments in the
       US, and launched Apple Upgrade, a lease through Klarna. The old program spread the full cost
       of an iPhone and AppleCare+ over 24 months with no interest. With a lease, people have to pay
       a purchase fee at the end to own the phone, or else upgrade or give it back, and insurance
-      isn't included.
+      isn't included. The UK's program had already ended by 30 January, and Apple offers a credit
+      account there without AppleCare in it.
     before: The full cost and AppleCare+ over 24 months, with no interest
     after: A lease, Apple Card instalments, carrier financing or paying in full
     user_impact: >-
@@ -272,7 +273,7 @@ changes:
     company_said: Apple called the lease a more flexible way to pay for the products people love.
     severity: 1
     status: in-force
-    regions: [US]
+    regions: [US, GB]
     sources:
       - url: https://www.apple.com/newsroom/2026/07/apple-upgrade-launches-in-the-united-states/
         publisher: Apple Newsroom
@@ -310,10 +311,28 @@ changes:
         quote: >-
           The full cost of your iPhone and AppleCare+ with Theft and Loss is spread out over 24
           months with zero percent interest.
+      - url: https://9to5mac.com/2026/01/30/apple-discontinues-iphone-upgrade-program-in-the-uk/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-01-30
+        archive: pending
+        quote: >-
+          Apple has discontinued the iPhone Upgrade Program in the UK, according to changes made to
+          its website
+      - url: https://9to5mac.com/2026/01/30/apple-discontinues-iphone-upgrade-program-in-the-uk/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-01-30
+        archive: pending
+        quote: >-
+          Unlike the iPhone Upgrade Program, it does not bundle AppleCare.
     corrections:
       - date: 2026-12-30
         what: Changed where this happened from everywhere to the US.
+      - date: 2026-12-31
+        what: >-
+          Added the UK, where the program had ended by 30 January 2026.
     added: 2026-12-30
-    updated: 2026-12-30
+    updated: 2026-12-31
     sources_checked: 2026-12-30
-    status_checked: 2026-12-30
+    status_checked: 2026-12-31

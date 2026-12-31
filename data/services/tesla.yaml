@@ -388,10 +388,11 @@ changes:
     title: Tesla stops selling Full Self-Driving outright, leaving a subscription
     question: When did Tesla stop selling FSD?
     what_changed: >-
-      Tesla stopped selling Full Self-Driving as a one-time purchase in the US on 14 February 2026,
-      leaving a $99 a month subscription there. Electrek had reported on 14 January that Elon Musk
-      said it would, when it cost $8,000 upfront. Since April 2026 new customers in Australia and New
-      Zealand can only subscribe too.
+      Tesla stopped selling Full Self-Driving as a one-time purchase in the US and Canada on 14
+      February 2026, leaving a subscription at $99 a month in the US. Electrek had reported on 14
+      January that Elon Musk said it would, when it cost $8,000 upfront. Since April 2026 new
+      customers in Australia and New Zealand can only subscribe too. Europe followed in May, where
+      it had cost €7,500 or £6,800, and is now €99 or £99 a month.
     before: $8,000 to buy in the US, or $99 a month
     after: $99 a month in the US, with no way to buy it
     user_impact: >-
@@ -399,7 +400,7 @@ changes:
       keep paying monthly instead, while cars it was already bought for kept it.
     severity: 2
     status: in-force
-    regions: [US, AU, NZ]
+    regions: [US, CA, AU, NZ, GB, NL, DE, FR]
     sources:
       - url: https://electrek.co/2026/10/21/tesla-fsd-subscriptions-1-74-million-musk-pay-package/
         publisher: Electrek
@@ -455,9 +456,70 @@ changes:
         quote: >-
           This means that the $10,100 outright purchase of the option is no longer available to new
           customers.
+      - url: https://www.iphoneincanada.ca/2026/01/23/tesla-ends-free-autopilot-why-new-canadian-owners-now-face-monthly-fees/
+        publisher: iPhone in Canada
+        kind: press
+        published: 2026-01-23
+        archive: pending
+        quote: >-
+          Buyers can still choose to purchase FSD outright for $11,000 CAD, though this buy-it-now
+          option is only available until February 14, 2026.
+      - url: https://www.iphoneincanada.ca/2026/11/12/tesla-fsd-referral-program-canada/
+        publisher: iPhone in Canada
+        kind: press
+        published: 2026-11-12
+        archive: pending
+        quote: >-
+          Tesla has been listing Full Self-Driving (Supervised) as a $99 CAD per month subscription.
+      - url: https://insideevs.com/news/796684/tesla-fsd-subscription-europe/
+        publisher: InsideEVs
+        kind: press
+        published: 2026-05-22
+        archive: pending
+        quote: >-
+          Tesla is no longer selling its Full Self-Driving (Supervised) driver assistance system as
+          a one-time purchase in Europe.
+      - url: https://insideevs.com/news/796684/tesla-fsd-subscription-europe/
+        publisher: InsideEVs
+        kind: press
+        published: 2026-05-22
+        archive: pending
+        quote: >-
+          Now, Tesla is asking for €99 or £99 per month
+      - url: https://insideevs.com/news/796684/tesla-fsd-subscription-europe/
+        publisher: InsideEVs
+        kind: press
+        published: 2026-05-22
+        archive: pending
+        quote: >-
+          Previously, customers could pay a one-time fee of €7,500 or £6,800
+      - url: https://electrek.co/2026/05/12/tesla-removes-basic-autopilot-netherlands-fsd-only/
+        publisher: Electrek
+        kind: press
+        published: 2026-05-12
+        archive: https://web.archive.org/web/20261001180029/https://electrek.co/2026/05/12/tesla-removes-basic-autopilot-netherlands-fsd-only/
+        quote: >-
+          The May 15 deadline for one-time FSD purchases in the Netherlands adds urgency
+      - url: https://www.deskmodder.de/blog/2026/12/23/tesla-assisted-driving-deutschland-erteilt-genehmigung-fuer-fahrerassistenzsystem/
+        publisher: Deskmodder
+        kind: press
+        published: 2026-12-23
+        archive: pending
+        quote: >-
+          Einen Einmalkauf sieht Tesla nicht mehr vor.
+      - url: https://www.macg.co/mobilites/2026/05/tesla-veut-supprimer-lautopilot-gratuit-en-europe-99-eu-par-mois-pour-un-maintien-dans-la-voie-de-plus-en-plus-banal-308561
+        publisher: MacGeneration
+        kind: press
+        published: 2026-05-13
+        archive: pending
+        quote: >-
+          le changement sera effectué partout, y compris en France
     corrections:
       - date: 2026-12-31
         what: Added Australia and New Zealand, which the entry had left out.
+      - date: 2026-12-31
+        what: >-
+          Added Canada and Europe, which the entry had left out.
     added: 2026-11-25
     updated: 2026-12-31
     sources_checked: 2026-11-25
@@ -473,8 +535,8 @@ changes:
       Tesla dropped Basic Autopilot as standard on new Model 3 and Model Y orders in North America on
       23 January 2026. New cars kept Traffic-Aware Cruise Control, but Autosteer lane keeping,
       standard for nearly 7 years, now needed Full Self-Driving, at $99 a month or $8,000 before it
-      went subscription only. The Netherlands followed in May 2026, with FSD at €99 a month or
-      €7,500 once.
+      went subscription only. The Netherlands followed in May 2026, with FSD at €99 a month, or
+      €7,500 once until 15 May.
     before: Traffic-Aware Cruise Control and Autosteer standard
     after: Traffic-Aware Cruise Control only, Autosteer with Full Self-Driving
     user_impact: >-
@@ -482,7 +544,7 @@ changes:
       earlier cars had included.
     severity: 2
     status: in-force
-    regions: [US, NL]
+    regions: [US, CA, NL]
     sources:
       - url: https://electrek.co/2026/01/23/tesla-cuts-standard-autopilot-paywalls-basic-safety-feature-behind-fsd-subscription/
         publisher: Electrek
@@ -532,7 +594,26 @@ changes:
         quote: >-
           the only driver-assistance option available is FSD (Supervised), offered as a €99/month
           subscription, a €7,500 one-time purchase, or “Add later.”
+      - url: https://www.iphoneincanada.ca/2026/01/23/tesla-ends-free-autopilot-why-new-canadian-owners-now-face-monthly-fees/
+        publisher: iPhone in Canada
+        kind: press
+        published: 2026-01-23
+        archive: pending
+        quote: >-
+          Tesla has made a major change to its vehicle lineup in Canada and the United States by
+          officially discontinuing Autopilot as a standard feature.
+      - url: https://electrek.co/2026/05/12/tesla-removes-basic-autopilot-netherlands-fsd-only/
+        publisher: Electrek
+        kind: press
+        published: 2026-05-12
+        archive: https://web.archive.org/web/20261001180029/https://electrek.co/2026/05/12/tesla-removes-basic-autopilot-netherlands-fsd-only/
+        quote: >-
+          The May 15 deadline for one-time FSD purchases in the Netherlands adds urgency
+    corrections:
+      - date: 2026-12-31
+        what: >-
+          Added Canada to the countries, and when the Netherlands lost the €7,500 option.
     added: 2026-11-25
-    updated: 2026-11-25
+    updated: 2026-12-31
     sources_checked: 2026-11-25
-    status_checked: 2026-11-25
+    status_checked: 2026-12-31

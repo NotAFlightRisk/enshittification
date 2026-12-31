@@ -17,7 +17,8 @@ changes:
       out or after a year. After that, open source projects could ask support for more credits,
       which Travis CI said it would hand out case by case, or pay for a plan. When it had told them
       to move from travis-ci.org to travis-ci.com, it said open source projects would stay free as
-      they always had.
+      they always had. Its docs now say that the free trial is unavailable, though open source
+      projects can still ask support for credits.
     before: Free public-repository builds on travis-ci.com
     after: 10K trial credits, then ask for more or pay
     user_impact: >-
@@ -102,7 +103,26 @@ changes:
         archive: https://web.archive.org/web/20201102030228/https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing
         quote: >-
           (on travis-ci.com, with no paid subscription)
+      - url: https://docs.travis-ci.com/user/billing-overview/
+        publisher: Travis CI Docs
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          Free Trial Plans are currently unavailable.
+      - url: https://docs.travis-ci.com/user/billing-faq/
+        publisher: Travis CI Docs
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          Travis CI may grant an amount of special OSS credits per month assigned to run builds only
+          on public repositories.
+    corrections:
+      - date: 2026-12-31
+        what: >-
+          Added that the free trial isn't offered any more.
     added: 2026-12-17
-    updated: 2026-12-17
+    updated: 2026-12-31
     sources_checked: 2026-12-17
-    status_checked: 2026-12-17
+    status_checked: 2026-12-31
