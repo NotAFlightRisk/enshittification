@@ -131,13 +131,13 @@ changes:
         archive: pending
         quote: >-
           As of March 30, 2026, no models will support the app.
-      - url: https://www.tek.no/nyheter/nyhet/i/1658XW/nissan-kutter-app-stoette-for-eldre-elbiler
-        publisher: Tek.no
-        kind: press
-        published: 2026-03-04
+      - url: https://www.nissan.ie/ownership/maintenance-page.html
+        publisher: Nissan Ireland
+        kind: primary
+        published: 2026-12-31
         archive: pending
         quote: >-
-          Selskapet skal avvikle «NissanConnect EV»-appen fra 30. mars.
+          e-NV200 vehicles (produced up until 2022) will cease operation from 30th March 2026
     corrections:
       - date: 2026-12-31
         what: Nissan's notices were for Europe, and it said everywhere.
