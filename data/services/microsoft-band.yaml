@@ -1,0 +1,62 @@
+service: microsoft-band
+name: Microsoft Band
+company: microsoft
+url: https://support.microsoft.com/en-us/help/4467073/end-of-support-for-the-microsoft-health-dashboard-applications
+wikipedia: https://en.wikipedia.org/wiki/Microsoft_Band
+
+changes:
+  - id: apps-and-services-end
+    date: 2019-05-31
+    date_kind: effective
+    category: removed-feature
+    title: Microsoft shuts down the Band's app, and deletes the health data stored with it
+    question: What happened to the Microsoft Band?
+    what_changed: >-
+      Microsoft shut down the app and website for its Band fitness trackers on 31 May 2019, and
+      deleted the health data stored there that people hadn't exported. The Band still counts steps,
+      tracks sleep and sets alarms by itself. It can't be set up again if it's ever reset, though.
+    user_impact: >-
+      Owners lost everything that needed the phone app or the cloud. People with a warranty, or
+      who'd synced a Band between 1 December 2018 and 1 March 2019, could claim $79.99 for a Band 1
+      or $175 for a Band 2 until 30 August 2019.
+    company_said: >-
+      Microsoft said that "functionality will be limited to what's available on the Band device".
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://support.microsoft.com/en-us/help/4467073/end-of-support-for-the-microsoft-health-dashboard-applications
+        publisher: Microsoft
+        kind: primary
+        published: 2019-07-16
+        archive: https://web.archive.org/web/20190716150443/https://support.microsoft.com/en-us/help/4467073/end-of-support-for-the-microsoft-health-dashboard-applications
+        quote: All data in the Microsoft Health Dashboard will be deleted on 5/31/2019.
+      - url: https://support.microsoft.com/en-us/help/4467073/end-of-support-for-the-microsoft-health-dashboard-applications
+        publisher: Microsoft
+        kind: primary
+        published: 2019-07-16
+        archive: https://web.archive.org/web/20190716150443/https://support.microsoft.com/en-us/help/4467073/end-of-support-for-the-microsoft-health-dashboard-applications
+        quote: >-
+          Resetting the device after the service been discontinued will make it impossible to set up
+          the device again.
+      - url: https://support.microsoft.com/en-us/help/4467073/end-of-support-for-the-microsoft-health-dashboard-applications
+        publisher: Microsoft
+        kind: primary
+        published: 2019-07-16
+        archive: https://web.archive.org/web/20190716150443/https://support.microsoft.com/en-us/help/4467073/end-of-support-for-the-microsoft-health-dashboard-applications
+        quote: functionality will be limited to what’s available on the Band device
+      - url: https://www.theverge.com/2019/3/1/18246794/microsoft-band-refunds-apps-services-end-of-support-may-fitness-tracker
+        publisher: The Verge
+        kind: press
+        published: 2019-03-01
+        archive: https://web.archive.org/web/20190303210146/https://www.theverge.com/2019/3/1/18246794/microsoft-band-refunds-apps-services-end-of-support-may-fitness-tracker
+        quote: Microsoft is offering $79.99 for Band 1 owners, and $175 for Band 2 devices
+      - url: https://www.engadget.com/2019/03/02/microsoft-ends-band-wearable-support/
+        publisher: Engadget
+        kind: press
+        published: 2019-03-02
+        archive: https://web.archive.org/web/20190306113407/https://www.engadget.com/2019/03/02/microsoft-ends-band-wearable-support/
+        quote: it's shutting down the Health Dashboard and pulling all Band apps
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
