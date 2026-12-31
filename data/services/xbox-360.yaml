@@ -1,0 +1,59 @@
+service: xbox-360
+name: Xbox 360
+company: microsoft
+url: https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/
+wikipedia: https://en.wikipedia.org/wiki/Xbox_360
+
+changes:
+  - id: store-closes
+    date: 2024-07-29
+    date_kind: effective
+    category: removed-feature
+    title: Microsoft closes the Xbox 360 Store, and stops films and TV playing on the console
+    question: When did the Xbox 360 Store close?
+    what_changed: >-
+      Microsoft closed the Xbox 360 Store and its marketplace website on 29 July 2024, so people
+      can't buy games or add-ons for the console there any more. The Movies & TV app stopped working
+      on it that day too. Games that people already own still work, and many can still be bought on
+      newer Xboxes.
+    before: Games, add-ons, films and TV to buy
+    after: Nothing new to buy on the console
+    user_impact: >-
+      People need a newer Xbox or a Windows PC to watch the films and TV that they bought on it. The
+      Video Game History Foundation said that a lot of games and add-ons were left with no legal way
+      to buy them.
+    severity: 2
+    status: in-force
+    related: [nintendo-eshop/wii-u-3ds-purchases-end, playstation/ps3-vita-stores-close-2027]
+    sources:
+      - url: https://www.pcgamer.com/gaming-industry/game-archivists-lament-the-end-of-the-xbox-360-marketplace
+        publisher: PC Gamer
+        kind: press
+        published: 2024-07-30
+        archive: https://web.archive.org/web/20240802204258/https://www.pcgamer.com/gaming-industry/game-archivists-lament-the-end-of-the-xbox-360-marketplace/
+        quote: >-
+          You can't buy games on the Xbox 360 digital store after today, but owned games still work.
+      - url: https://www.pcgamer.com/gaming-industry/game-archivists-lament-the-end-of-the-xbox-360-marketplace
+        publisher: PC Gamer
+        kind: press
+        published: 2024-07-30
+        archive: https://web.archive.org/web/20240802204258/https://www.pcgamer.com/gaming-industry/game-archivists-lament-the-end-of-the-xbox-360-marketplace/
+        quote: taking hundreds of games and DLC off the market, with no legal way to access them
+      - url: https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/
+        publisher: Xbox Wire
+        kind: primary
+        published: 2023-08-17
+        archive: https://web.archive.org/web/20230821112314/https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/
+        quote: the Microsoft Movies & TV app will no longer function on Xbox 360
+      - url: https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/
+        publisher: Xbox Wire
+        kind: primary
+        published: 2023-08-17
+        archive: https://web.archive.org/web/20230821112314/https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/
+        quote: >-
+          This change will not affect your ability to play Xbox 360 games or DLC you have already
+          purchased
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
