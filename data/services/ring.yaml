@@ -371,7 +371,8 @@ changes:
       through Axon, after ending them in January 2024. Community Requests began rolling out in the US
       on 4 September 2025, notifying owners near an incident, with any videos they share going
       straight to Axon Evidence. Ring said in October 2025 it planned a Flock Safety integration,
-      then cancelled it on 12 February 2026 before it launched.
+      then cancelled it on 12 February 2026 before it launched. It has also said it plans to bring
+      Community Requests to the UK.
     before: No police video requests in the Neighbors app
     after: Police using Axon can ask nearby owners for videos
     user_impact: >-
@@ -423,10 +424,20 @@ changes:
         quote: >-
           we have made the joint decision to cancel the planned integration. The integration never
           launched, so no Ring customer videos were ever sent to Flock Safety.
+      - url: https://en-uk.ring.com/blogs/alwayshome/ring-brings-neighbours-to-the-uk
+        publisher: Ring (UK)
+        kind: primary
+        published: 2026-09-16
+        archive: pending
+        quote: >-
+          like Community Requests and Neighbours Verified, available in the UK in the coming months
+    corrections:
+      - date: 2026-12-31
+        what: Added that Ring plans to bring it to the UK.
     added: 2026-11-23
-    updated: 2026-11-23
+    updated: 2026-12-31
     sources_checked: 2026-11-23
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: search-party-on-by-default
     date: 2025-10-23
