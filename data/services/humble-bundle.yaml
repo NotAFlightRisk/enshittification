@@ -9,15 +9,15 @@ changes:
     date: 2021-07
     date_kind: effective
     category: removed-feature
-    title: Humble Bundle stops people giving all of their money to charity
+    title: Humble Bundle puts a minimum on its cut, so people can't give it all to charity
     question: When did Humble Bundle stop letting you give 100% to charity?
     what_changed: >-
-      Humble Bundle put a minimum on its own cut of most bundles in July 2021, usually from 15% to
-      30%, so people can't set it to 0 any more. The sliders had let them send everything they paid
-      to charity for the 10 years before. It had backed off from a stricter limit that spring, after
-      complaints.
+      Humble Bundle put a minimum on its own cut of most bundles in July 2021, from 15% to 30% on
+      average, so people can't set it to 0 any more. The sliders had let them send everything they
+      paid to charity for the 10 years before. It had backed off from a stricter limit that spring,
+      after complaints.
     before: Up to 100% to charity
-    after: Humble keeps a cut of most bundles, usually 15% to 30%
+    after: Humble keeps a cut of most bundles, 15% to 30% on average
     user_impact: >-
       People who bought bundles as a way to donate now give Humble a share of it. The minimum is
       different for each bundle, and is shown as a grey section on the slider. Humble said it would
@@ -81,7 +81,8 @@ changes:
     after: A library for Windows only, through the Humble app
     user_impact: >-
       Subscribers on a Mac or Linux lost the versions that run on their computers, apart from the
-      ones they'd already downloaded. Many of the Windows versions stayed.
+      ones they'd already downloaded. Many of the Windows versions stayed, and Humble's store and
+      bundles didn't change.
     severity: 2
     status: in-force
     sources:
