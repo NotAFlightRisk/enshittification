@@ -1,0 +1,63 @@
+service: 500px
+name: 500px
+company: visual-china-group
+url: https://500px.com
+wikipedia: https://en.wikipedia.org/wiki/500px
+
+changes:
+  - id: creative-commons-removed
+    date: 2018-07-01
+    date_kind: reported
+    category: removed-feature
+    title: 500px drops Creative Commons, and takes away the search for those photos
+    what_changed: >-
+      500px stopped letting photographers share their photos under Creative Commons licences, The
+      Verge reported on 1 July 2018. It also took away the way to search for and download the ones
+      already there, and had no plan for moving them. Its own photo marketplace closed the day
+      before, and photographers who'd signed up for it had their photos passed on to Getty Images,
+      or to Visual China Group in China.
+    before: Creative Commons photos to search and download
+    after: No Creative Commons option
+    user_impact: >-
+      Photographers can't offer their work for free reuse on 500px, and nobody can search for or
+      download the photos that others had shared that way.
+    company_said: >-
+      500px said it wasn't seeing a lot of activity with Creative Commons photos, and that searching
+      for them had bugs. It told The Verge that they could come back.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        publisher: The Verge
+        kind: press
+        published: 2018-07-01
+        archive: https://web.archive.org/web/20180710021211/https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        quote: is removing the functionality to search and download such images
+      - url: https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        publisher: The Verge
+        kind: press
+        published: 2018-07-01
+        archive: https://web.archive.org/web/20180710021211/https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        quote: >-
+          it also isn’t providing a migration plan for contributors with existing Creative Commons
+          images
+      - url: https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        publisher: The Verge
+        kind: press
+        published: 2018-07-01
+        archive: https://web.archive.org/web/20180710021211/https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        quote: >-
+          there may be an opportunity to integrate Creative Commons back into our platform in the
+          future
+      - url: https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        publisher: The Verge
+        kind: press
+        published: 2018-07-01
+        archive: https://web.archive.org/web/20180710021211/https://www.theverge.com/2018/7/1/17521456/500px-marketplace-creative-commons-getty-images-visual-china-group-photography-open-access
+        quote: >-
+          they weren’t seeing a lot of activity with Creative Commons images, that they still had a
+          number of bugs
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
