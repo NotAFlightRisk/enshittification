@@ -461,6 +461,11 @@
   url: https://www.nissan-global.com/EN/
   wikipedia: https://en.wikipedia.org/wiki/Nissan
 
+- id: nintendo
+  name: Nintendo
+  url: https://www.nintendo.com
+  wikipedia: https://en.wikipedia.org/wiki/Nintendo
+
 - id: mercedes-benz-group
   name: Mercedes-Benz Group
   url: https://group.mercedes-benz.com
