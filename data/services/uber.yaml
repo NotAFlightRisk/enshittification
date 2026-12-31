@@ -232,12 +232,14 @@ changes:
       swap the moving icon for one of its own. They run from when a rider opens the app to when they
       arrive, for a limited time in each country.
     user_impact: >-
-      Riders have seen Coca-Cola delivery vehicles driving around the map. Uber's starting with 12
-      countries, including the US, UK, France, Spain, Australia, Mexico and Brazil.
+      Riders have seen Coca-Cola delivery vehicles driving around the map. Uber started
+      with the US, Canada, the UK, Ireland, France, Spain, Portugal, Australia, New Zealand, Japan,
+      Taiwan, Mexico and Brazil.
     company_said: >-
       Uber said they "transform routine trips into immersive storytelling moments".
     severity: 1
     status: in-force
+    regions: [AU, BR, CA, ES, FR, GB, IE, JP, MX, NZ, PT, TW, US]
     related: [uber/ads]
     sources:
       - url: https://www.uber.com/blog/introducing-journey-takeovers/
@@ -256,7 +258,18 @@ changes:
         quote: >-
           Riders saw Coca-Cola delivery vehicles navigating Uber’s iconic map as custom creative
           icons
+      - url: https://www.uber.com/blog/introducing-journey-takeovers/
+        publisher: Uber
+        kind: primary
+        published: 2026-01-06
+        archive: https://web.archive.org/web/20260304043431/https://www.uber.com/blog/introducing-journey-takeovers/
+        quote: >-
+          Initial markets include the U.S., Canada, UK & Ireland, France, Spain, Portugal,
+          Australia, New Zealand, Japan, Taiwan, Mexico, and Brazil.
+    corrections:
+      - date: 2026-12-31
+        what: Listed the countries, as it said everywhere.
     added: 2026-12-27
-    updated: 2026-12-27
+    updated: 2026-12-31
     sources_checked: 2026-12-27
     status_checked: 2026-12-27

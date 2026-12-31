@@ -660,7 +660,8 @@ changes:
     title: X Premium+ goes from $16 to $22 a month in the US
     what_changed: >-
       X raised US Premium+ from $16 to $22 a month in December 2024, and the annual plan from $168
-      to $229. Basic and Premium stayed at $3 and $8.
+      to $229. Basic and Premium stayed at $3 and $8. Premium+ went up by about as much in Europe,
+      the UK, Canada and Australia.
     before: $16 a month
     after: $22 a month
     user_impact: >-
@@ -686,8 +687,19 @@ changes:
         quote: >-
           Existing users on monthly subscriptions will keep their current rates until January 20th,
           and price for other tiers (Basic and Premium) remain unchanged.
+      - url: https://www.engadget.com/social-media/x-hikes-ad-free-premium-subscription-price-from-16-to-22-133016526.html
+        publisher: Engadget
+        kind: press
+        published: 2024-12-23
+        archive: https://web.archive.org/web/20241223145426/https://www.engadget.com/social-media/x-hikes-ad-free-premium-subscription-price-from-16-to-22-133016526.html
+        quote: >-
+          Premium+ prices are also rising by a similar amount in Europe, the UK, Canada and
+          Australia.
+    corrections:
+      - date: 2026-12-31
+        what: Added that it went up outside the US too.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2026-12-31
     sources_checked: 2026-11-20
     status_checked: 2026-11-20
 
@@ -698,7 +710,8 @@ changes:
     title: X Premium+ goes from $22 to $40 a month in the US
     what_changed: >-
       X raised US Premium+ from $22 to $40 a month in February 2025, and the annual plan to $395,
-      under 2 months after the last rise.
+      under 2 months after the last rise. It also went from £17 to £35 a month in the UK, and from
+      €21 to €38 in countries like France and Germany.
     before: $22 a month
     after: $40 a month
     user_impact: >-
@@ -723,8 +736,19 @@ changes:
         quote: >-
           This is the second time X is raising the price for the Premium+ plan in the past couple of
           months.
+      - url: https://techcrunch.com/2025/02/19/x-doubles-its-premium-plan-prices-after-xai-releases-grok-3/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-02-19
+        archive: pending
+        quote: >-
+          For instance, in the U.K., pricing rose from £17 to £35 a month, and in European countries
+          like France and Germany, the price went from €21 to €38 per month.
+    corrections:
+      - date: 2026-12-31
+        what: Added the UK, France and Germany, where it went up a day later.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2026-12-31
     sources_checked: 2026-11-20
     status_checked: 2026-12-29
 

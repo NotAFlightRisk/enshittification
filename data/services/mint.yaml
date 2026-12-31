@@ -26,6 +26,7 @@ changes:
       get Credit Karma's features along with some of Mint's most popular ones.
     severity: 3
     status: in-force
+    regions: [CA, US]
     sources:
       - url: https://mint.intuit.com/support/en-us/help-article/export-transactions/need-know-mint-moving-credit-karma/L30uqxD8W_US_en_US
         publisher: Mint Help
@@ -107,7 +108,17 @@ changes:
         published: 2023-11-02
         archive: https://web.archive.org/web/20231102203937/https://www.theverge.com/2023/11/2/23943254/mint-intuit-shutting-down-credit-karma
         quote: Mint had 3.6 million monthly active users as of 2021, Bloomberg reports
+      - url: https://betakit.com/as-intuit-winds-down-mint-financial-planning-app-monarch-money-comes-to-canada/
+        publisher: BetaKit
+        kind: press
+        published: 2023-12-14
+        archive: pending
+        quote: >-
+          “There were so many Canadian Mint users,”
+    corrections:
+      - date: 2026-12-31
+        what: Listed the US and Canada, as it said everywhere.
     added: 2026-11-30
-    updated: 2026-11-30
+    updated: 2026-12-31
     sources_checked: 2026-11-30
     status_checked: 2026-11-30

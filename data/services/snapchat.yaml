@@ -117,13 +117,14 @@ changes:
       Snap said on 8 October 2024 it was starting to test Sponsored Snaps, full-screen video ads
       sent to the Chat inbox, with Disney as the launch partner. TechCrunch noted Snapchat had kept
       the Chat tab free from ads until then. By September 2025 Snap's advertiser site was offering
-      them as a new ad format in Chat.
+      them as a new ad format in Chat, but not to people in the EU. They came to the EU in June
+      2026.
     before: No ads in the Chat tab
     after: Sponsored Snaps from advertisers in the Chat inbox
     user_impact: >-
-      Snapchatters outside the EU who got them started seeing ads in Chat, the app's most popular
-      tab, next to messages from their friends, though Sponsored Snaps come without a push
-      notification and disappear if left unopened.
+      Snapchatters who got them started seeing ads in Chat, the app's most popular tab, next to
+      messages from their friends, though Sponsored Snaps come without a push notification and
+      disappear if left unopened.
     company_said: >-
       Snap called the new placements a natural extension of the way people already engage with
       businesses on Snapchat.
@@ -179,10 +180,20 @@ changes:
         quote: >-
           Sponsored Snaps are not served to Snapchatters located in the European Union due to
           privacy regulations.
+      - url: https://www.techbook.de/mobile-lifestyle/apps/snapchat-werbung
+        publisher: Techbook
+        kind: press
+        published: 2026-06-20
+        archive: pending
+        quote: >-
+          Zunächst war es nur in den USA verfügbar. Nun erfolgt der Roll-out auch in der EU.
+    corrections:
+      - date: 2026-12-31
+        what: They reached the EU in June 2026, and it still said they hadn't.
     added: 2026-12-07
-    updated: 2026-12-07
+    updated: 2026-12-31
     sources_checked: 2026-12-07
-    status_checked: 2026-12-07
+    status_checked: 2026-12-31
 
   - id: memories-storage-limit
     date: 2025-09-26
