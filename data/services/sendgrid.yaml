@@ -1,0 +1,72 @@
+service: sendgrid
+name: SendGrid
+company: twilio
+url: https://sendgrid.com
+wikipedia: https://en.wikipedia.org/wiki/SendGrid
+
+changes:
+  - id: free-plan-ends
+    date: 2025-05-27
+    date_kind: effective
+    category: paywall
+    title: SendGrid ends its free plan, so free accounts have to pay to keep sending email
+    question: When did SendGrid get rid of its free plan?
+    what_changed: >-
+      SendGrid's owner Twilio started ending its free plans on 27 May 2025, and gave people 60 days
+      to upgrade before their emails were paused. Its free marketing tools went too, and any
+      contacts over a limit of 100 were deleted, though people could export them first. New accounts
+      had already been switched to a 60 day trial that March.
+    before: 100 emails a day for free
+    after: A 60 day trial, then from $19.95 a month for the email API
+    user_impact: >-
+      Anyone sending their site's or app's email through a free account had to start paying or move
+      to another service.
+    company_said: >-
+      Twilio said that it's "committed to supporting them with the same trusted delivery, tools, and
+      service they've come to rely on".
+    severity: 3
+    status: in-force
+    related: [heroku/free-plans-end]
+    sources:
+      - url: https://www.twilio.com/en-us/changelog/sendgrid-free-plan
+        publisher: Twilio
+        kind: primary
+        published: 2025-05-27
+        archive: https://web.archive.org/web/20250530200656/https://www.twilio.com/en-us/changelog/sendgrid-free-plan
+        quote: >-
+          Twilio SendGrid will be retiring its Free Email API and Free Marketing Campaigns plan
+          starting May 27, 2025.
+      - url: https://www.twilio.com/en-us/changelog/sendgrid-free-plan
+        publisher: Twilio
+        kind: primary
+        published: 2025-05-27
+        archive: https://web.archive.org/web/20250530200656/https://www.twilio.com/en-us/changelog/sendgrid-free-plan
+        quote: Email sending will be paused for accounts on all free plans
+      - url: https://www.twilio.com/en-us/changelog/sendgrid-free-plan
+        publisher: Twilio
+        kind: primary
+        published: 2025-05-27
+        archive: https://web.archive.org/web/20250530200656/https://www.twilio.com/en-us/changelog/sendgrid-free-plan
+        quote: Contacts stored over the 100-contact limit will be deleted and cannot be restored
+      - url: https://www.twilio.com/docs/sendgrid/ui/account-and-settings/billing
+        publisher: Twilio
+        kind: primary
+        published: 2024-07-11
+        archive: https://web.archive.org/web/20240711002119/https://www.twilio.com/docs/sendgrid/ui/account-and-settings/billing
+        quote: Free 100 emails/day
+      - url: https://support.sendgrid.com/hc/en-us/articles/35270136965403-Overview-of-60-Day-Free-Trial-Plans-for-New-SendGrid-Accounts
+        publisher: Twilio SendGrid
+        kind: primary
+        published: 2026-12-06
+        archive: https://web.archive.org/web/20261206165846/https://support.sendgrid.com/hc/en-us/articles/35270136965403-Overview-of-60-Day-Free-Trial-Plans-for-New-SendGrid-Accounts
+        quote: users will be given a 60 day timed free trial plan
+      - url: https://sendgrid.com/en-us/pricing
+        publisher: Twilio SendGrid
+        kind: pricing-page
+        published: 2025-04-04
+        archive: https://web.archive.org/web/20250404001927/https://sendgrid.com/en-us/pricing
+        quote: Essentials starting at $19.95/mo
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
