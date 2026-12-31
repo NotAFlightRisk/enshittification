@@ -654,7 +654,10 @@ changes:
     what_changed: >-
       Amazon said on 22 September 2023 that Prime Video films and shows would carry ads from early
       2024 unless US members paid $2.99 a month more. Ads started on 29 January 2024 in the US and
-      after 5 February in the UK and Germany, where ad-free cost £2.99 in the UK.
+      after 5 February in the UK and Germany, where ad-free cost £2.99 in the UK. By March 2026
+      they'd reached Australia, Austria, Brazil, Canada, France, India, Italy, Japan, Mexico, the
+      Netherlands, New Zealand, Spain and Sweden too, and Amazon planned to add Belgium, Denmark,
+      Norway and Turkey that year.
     before: No ads in films and shows
     after: Ads, or $2.99 a month more in the US
     user_impact: >-
@@ -663,7 +666,7 @@ changes:
     company_said: Amazon said ads would let it keep investing in content over a long period of time.
     severity: 3
     status: in-force
-    regions: [US, GB, DE, CA]
+    regions: [US, GB, DE, CA, AT, AU, BR, ES, FR, IN, IT, JP, MX, NL, NZ, SE]
     sources:
       - url: https://www.aboutamazon.com/news/entertainment/prime-video-update-announces-limited-ads
         publisher: About Amazon
@@ -714,10 +717,31 @@ changes:
         quote: >-
           Subscribers to Amazon’s Prime Video streaming service will start seeing commercials in films
           and TV shows from early next year unless they pay an extra £2.99 for an ad-free experience.
+      - url: https://advertising.amazon.com/library/news/prime-video-advertising-2026
+        publisher: Amazon Ads
+        kind: primary
+        published: 2026-03-17
+        archive: pending
+        quote: >-
+          Prime Video ads are currently available in Australia, Austria, Brazil, Canada, France,
+          Germany, India, Italy, Japan, Mexico, the Netherlands, New Zealand, Spain, Sweden, the
+          U.K., and the U.S.
+      - url: https://advertising.amazon.com/library/news/prime-video-advertising-2026
+        publisher: Amazon Ads
+        kind: primary
+        published: 2026-03-17
+        archive: pending
+        quote: >-
+          Advertising on Prime Video will be introduced in Belgium, Denmark, Norway, and Turkey in
+          2026.
+    corrections:
+      - date: 2026-12-31
+        what: >-
+          Added the 12 other countries that have ads now. The entry had only the first 4.
     added: 2026-11-19
-    updated: 2026-11-19
+    updated: 2026-12-31
     sources_checked: 2026-11-19
-    status_checked: 2026-12-13
+    status_checked: 2026-12-31
 
   - id: dolby-off-ad-plan
     date: 2024-02-12

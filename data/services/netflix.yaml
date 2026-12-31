@@ -499,7 +499,9 @@ changes:
     what_changed: >-
       Netflix stopped offering its $9.99 Basic plan to new and rejoining members in the US on 19 July
       2023, and in the UK too. That left the $6.99 ad plan as the cheapest, and $15.49 Standard as
-      the cheapest without ads, while people already on Basic could keep it.
+      the cheapest without ads, while people already on Basic could keep it. Canada had already
+      lost it. Italy did too, then Netflix said in October that Germany, Spain, Japan, Mexico,
+      Australia and Brazil were next. South Korea's help page says the same now.
     before: Cheapest plan without ads $9.99 a month
     after: Cheapest plan without ads $15.49 a month
     user_impact: New and rejoining members who didn't want ads paid $15.49 a month instead of $9.99.
@@ -507,7 +509,7 @@ changes:
       Netflix said its entry prices were great value given the breadth and quality of its catalogue.
     severity: 2
     status: in-force
-    regions: [US, GB]
+    regions: [US, GB, CA, IT, DE, ES, JP, MX, AU, BR, KR]
     related: [netflix/basic-plan-ended]
     sources:
       - url: https://help.netflix.com/en/node/24926/us
@@ -524,10 +526,37 @@ changes:
         quote: >-
           Netflix's support page in both countries states that the $9.99 (£6.99) / month basic plan is
           no longer available "for new or rejoining members."
+      - url: https://techcrunch.com/2023/07/19/netflix-removes-its-basic-tier-in-the-us-and-the-uk/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-07-19
+        archive: pending
+        quote: >-
+          After removing the basic subscription plan in Canada
+      - url: https://www.theverge.com/2023/10/18/23922319/netflix-q3-earnings-2023-price-hike-increase-basic-premium
+        publisher: The Verge
+        kind: press
+        published: 2023-10-18
+        archive: https://web.archive.org/web/20231018215231/https://www.theverge.com/2023/10/18/23922319/netflix-q3-earnings-2023-price-hike-increase-basic-premium
+        quote: >-
+          And since removing the Basic plan in the US, UK, and Italy "boosted adoption" of Netflix's
+          ads and Standard plans, the company announced that it will be making the same change in
+          Germany, Spain, Japan, Mexico, Australia, and Brazil next week.
+      - url: https://help.netflix.com/en/node/24926/kr
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan is no longer available for new or rejoining members.
+    corrections:
+      - date: 2026-12-31
+        what: >-
+          Added the other countries that lost the plan. The entry had only the US and the UK.
     added: 2026-11-19
-    updated: 2026-11-19
+    updated: 2026-12-31
     sources_checked: 2026-11-19
-    status_checked: 2026-12-07
+    status_checked: 2026-12-31
 
   - id: price-2023
     date: 2023-10-18
@@ -581,12 +610,13 @@ changes:
     date: 2024-07-18
     date_kind: announced
     category: removed-feature
-    title: Netflix ends its Basic plan for existing US members
+    title: Netflix ends its Basic plan for existing members too
     question: When did Netflix get rid of the Basic plan?
     what_changed: >-
-      Netflix said on 18 July 2024 that the US was next for phasing out its Basic plan, a year after
-      it stopped offering it to new members. Within days its US help page said the plan had been
-      discontinued.
+      Netflix said on 18 July 2024 that the US and France were next for phasing out its Basic plan, a
+      year after it stopped offering it to new US members. It had started on Canada and the UK
+      earlier that month. Within days its US help page said the plan had been discontinued. The
+      pages for Germany, Italy, Spain, Australia, Japan, Mexico and Brazil say the same now.
     before: Basic, without ads, $11.99 a month
     after: Standard with ads $6.99 or Standard $15.49 a month
     user_impact: >-
@@ -594,7 +624,7 @@ changes:
       $15.49 a month for Standard.
     severity: 2
     status: in-force
-    regions: [US]
+    regions: [US, CA, GB, FR, DE, IT, ES, AU, JP, MX, BR]
     related: [netflix/basic-dropped-for-new-members]
     sources:
       - url: https://help.netflix.com/en/node/24926/us
@@ -626,10 +656,93 @@ changes:
           As part of the streamer's third quarter earnings results, Netflix announced that starting
           today, users on its $9.99 per month Basic plan will now have to pay $11.99, and those paying
           $19.99 per month for Premium will have to pay $22.99.
+      - url: https://www.theverge.com/2024/7/18/24201360/netflix-earnings-q2-2024-ads-advertising
+        publisher: The Verge
+        kind: press
+        published: 2024-07-18
+        archive: https://web.archive.org/web/20240718210801/https://www.theverge.com/2024/7/18/24201360/netflix-earnings-q2-2024-ads-advertising
+        quote: >-
+          Netflix started phasing out its cheapest commercial-free plan for existing subscribers in
+          Canada and the UK earlier this month.
+      - url: https://help.netflix.com/en/node/24926/ca
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/gb
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/fr
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/de
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/it
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/es
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/au
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/jp
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/mx
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+      - url: https://help.netflix.com/en/node/24926/br
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-31
+        archive: pending
+        quote: >-
+          The Basic plan has been discontinued.
+    corrections:
+      - date: 2026-12-31
+        what: >-
+          The entry said this happened only in the US. Added the 10 other countries whose help pages
+          say the same.
     added: 2026-11-19
-    updated: 2026-11-19
+    updated: 2026-12-31
     sources_checked: 2026-11-19
-    status_checked: 2026-12-07
+    status_checked: 2026-12-31
 
   - id: price-2025
     date: 2025-01-21
