@@ -1,0 +1,116 @@
+service: google-tv
+name: Google TV
+company: google
+url: https://tv.google
+wikipedia: https://en.wikipedia.org/wiki/Google_TV
+
+changes:
+  - id: autoplay-video-ads
+    date: 2021-06-25
+    date_kind: reported
+    category: ads
+    title: Google TV's home screen starts playing video ads by itself
+    what_changed: >-
+      Google TV began playing video ads by itself on the home screen, 9to5Google reported on 25 June
+      2021. They start once you move onto the row of recommendations at the top, aren't muted by
+      default, and go almost full screen after a few seconds. 9to5Google couldn't find a setting to
+      stop them.
+    before: A slideshow, usually with an ad in the first slot
+    after: Video ads that play once you move onto the slideshow
+    user_impact: >-
+      Pressing any of the direction buttons gets rid of the ad, and it won't play on the slideshow's
+      next loop. It does play again after going to another screen and back.
+    severity: 2
+    status: in-force
+    related: [fire-tv/startup-video-ads, nvidia-shield/home-screen-ads]
+    sources:
+      - url: https://9to5google.com/2021/06/25/google-tv-autoplay-ad/
+        publisher: 9to5Google
+        kind: press
+        published: 2021-06-25
+        archive: https://web.archive.org/web/20210703173509/https://9to5google.com/2021/06/25/google-tv-autoplay-ad/
+        quote: they begin to autoplay a video right on your home screen
+      - url: https://9to5google.com/2021/06/25/google-tv-autoplay-ad/
+        publisher: 9to5Google
+        kind: press
+        published: 2021-06-25
+        archive: https://web.archive.org/web/20210703173509/https://9to5google.com/2021/06/25/google-tv-autoplay-ad/
+        quote: this video ad includes audio which is not muted by default
+      - url: https://9to5google.com/2021/06/25/google-tv-autoplay-ad/
+        publisher: 9to5Google
+        kind: press
+        published: 2021-06-25
+        archive: https://web.archive.org/web/20210703173509/https://9to5google.com/2021/06/25/google-tv-autoplay-ad/
+        quote: >-
+          So far, we haven’t found any option in Google TV’s settings to disable autoplay for these
+          ads.
+      - url: https://www.aftvnews.com/google-tv-devices-now-have-full-screen-autoplaying-video-ads-like-fire-tvs/
+        publisher: AFTVnews
+        kind: press
+        published: 2024-01-30
+        archive: https://web.archive.org/web/20240130202545/https://www.aftvnews.com/google-tv-devices-now-have-full-screen-autoplaying-video-ads-like-fire-tvs/
+        quote: >-
+          Google TV devices have long had autoplaying full-screen video ads on their home screen
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
+
+  - id: fast-food-video-ads
+    date: 2024-01-30
+    date_kind: reported
+    category: ads
+    title: Google TV plays video ads for fast food on the home screen
+    what_changed: >-
+      People with a Chromecast with Google TV began getting a video ad for Carl's Jr. chicken wraps
+      on the home screen, Android Authority reported on 30 January 2024. It played by itself with
+      sound, and went almost full screen. Until then the video ads there had usually been for shows
+      and films.
+    user_impact: >-
+      Installing a different launcher was the way to avoid it. By 2026, Android Authority said the
+      first thing on the home screen could be a full-screen ad for Taco Bell.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.androidauthority.com/chromecast-with-google-tv-full-screen-auto-playing-ads-3409326/
+        publisher: Android Authority
+        kind: press
+        published: 2024-01-30
+        archive: https://web.archive.org/web/20240201140718/https://www.androidauthority.com/chromecast-with-google-tv-full-screen-auto-playing-ads-3409326/
+        quote: >-
+          This appears to be the first time an advertisement for a physical product has appeared as
+          an auto-playing full-screen video directly on the home screen.
+      - url: https://www.androidauthority.com/chromecast-with-google-tv-full-screen-auto-playing-ads-3409326/
+        publisher: Android Authority
+        kind: press
+        published: 2024-01-30
+        archive: https://web.archive.org/web/20240201140718/https://www.androidauthority.com/chromecast-with-google-tv-full-screen-auto-playing-ads-3409326/
+        quote: it pushes all the other UI elements out of focus and goes almost full-screen
+      - url: https://www.aftvnews.com/google-tv-devices-now-have-full-screen-autoplaying-video-ads-like-fire-tvs/
+        publisher: AFTVnews
+        kind: press
+        published: 2024-01-30
+        archive: https://web.archive.org/web/20240130202545/https://www.aftvnews.com/google-tv-devices-now-have-full-screen-autoplaying-video-ads-like-fire-tvs/
+        quote: >-
+          turning on a Google TV Chromecast device now blasts you with autoplaying video ads for
+          fast food
+      - url: https://www.androidauthority.com/google-tv-star-wars-coca-cola-home-screen-ad-3577173/
+        publisher: Android Authority
+        kind: press
+        published: 2025-07-14
+        archive: https://web.archive.org/web/20250729161958/https://www.androidauthority.com/google-tv-star-wars-coca-cola-home-screen-ad-3577173/
+        quote: >-
+          The new ad is displayed at the top of the For You page and takes over the majority of the
+          UI.
+      - url: https://www.androidauthority.com/google-tv-in-trouble-april-2026-update-makes-worse-3662027/
+        publisher: Android Authority
+        kind: press
+        published: 2026-04-30
+        archive: https://web.archive.org/web/20261129073053/https://www.androidauthority.com/google-tv-in-trouble-april-2026-update-makes-worse-3662027/
+        quote: >-
+          The first thing you see at the top of the home screen could be a sponsored show or a
+          full-screen ad for Taco Bell.
+    added: 2026-12-31
+    updated: 2026-12-31
+    sources_checked: 2026-12-31
+    status_checked: 2026-12-31
