@@ -100,7 +100,7 @@ changes:
     added: 2026-11-23
     updated: 2026-11-23
     sources_checked: 2026-11-23
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: dynamic-dns-ends
     date: 2023-10-19
@@ -161,4 +161,4 @@ changes:
     added: 2026-11-23
     updated: 2026-11-23
     sources_checked: 2026-11-23
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31

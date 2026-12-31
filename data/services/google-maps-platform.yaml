@@ -108,7 +108,7 @@ changes:
     added: 2026-11-23
     updated: 2026-12-01
     sources_checked: 2026-11-23
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
 
   - id: free-caps-replace-credit
     date: 2025-03-01
@@ -167,4 +167,4 @@ changes:
     added: 2026-11-23
     updated: 2026-12-01
     sources_checked: 2026-11-23
-    status_checked: 2026-11-23
+    status_checked: 2026-12-31
