@@ -626,7 +626,7 @@ changes:
         publisher: YouTube Help
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101225101/https://support.google.com/youtube/answer/2467968?hl=en
         quote: On TVs only, may be 30 seconds.
     corrections:
       - date: 2026-12-31
