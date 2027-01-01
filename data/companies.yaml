@@ -123,6 +123,10 @@
   url: https://www.linksys.com
   wikipedia: https://en.wikipedia.org/wiki/Linksys
 
+- id: netgate
+  name: Netgate
+  url: https://www.netgate.com
+
 - id: electrolux
   name: Electrolux
   url: https://www.electroluxgroup.com
