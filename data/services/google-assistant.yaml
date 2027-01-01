@@ -134,10 +134,11 @@ changes:
       Google told 9to5Google on 7 October 2022 that it would shut down the Assistant driving mode
       dashboard on 21 November. The dashboard had media suggestions, audio controls and shortcuts for
       calls and texts, and was effectively a replacement for the Android Auto phone app Google had
-      already shut down. Driving mode inside Google Maps stayed.
+      already shut down. Driving mode inside Google Maps stayed, until Google said
+      in April 2025 that it had removed that too.
     user_impact: >-
       Android users who drove with the Assistant driving mode dashboard lost it, leaving the simpler
-      driving mode in Google Maps.
+      driving mode in Google Maps until 2025.
     company_said: >-
       Google said it was focusing on driving mode in Google Maps, which it found most people were
       using anyway.
@@ -168,10 +169,22 @@ changes:
           The feature gives users an Android Auto-lite experience on their smartphone while driving,
           and was effectively a replacement for the Android Auto smartphone app, which itself was
           killed last year
+      - url: https://www.ghacks.net/2025/04/28/google-confirms-that-driving-mode-has-been-removed-from-google-assistant/
+        publisher: gHacks
+        kind: press
+        published: 2025-04-28
+        archive: https://web.archive.org/web/20250430064424/https://www.ghacks.net/2025/04/28/google-confirms-that-driving-mode-has-been-removed-from-google-assistant/
+        quote: >-
+          Google has officially announced that it has removed Assistant Driving Mode from Google Maps on
+          Android
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It said that driving mode in Google Maps stayed, and Google had removed it by April 2025.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2027-01-01
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2027-01-01
 
   - id: assistant-features-cut-2024
     date: 2024-01-11
