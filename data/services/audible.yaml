@@ -310,3 +310,81 @@ changes:
     updated: 2026-12-05
     sources_checked: 2026-12-05
     status_checked: 2026-12-05
+
+  - id: old-royalties-end
+    date: 2026-05-26
+    date_kind: announced
+    effective: 2027-01-01
+    category: lock-out
+    title: Audible pulls audiobooks whose authors don't move to its new royalties
+    what_changed: >-
+      Audible said on 26 May 2026 that its old royalties would end that year, and that authors had to move their audiobooks to the new ones or take them off Audible. It starts pulling the rest on 1 January 2027, though they can come back if the author accepts the new terms. A credit spent on a book used to earn its author a payment of its own. Now what a member pays for the month, after taxes and fees, is shared between all the titles they used, by price. The author's cut goes up, from 40% to 50% for books that are only on Audible, Amazon and Apple, and from 25% to 30% for the others. Books bought for cash still pay on their own price.
+    before: Each credit spent on a book paid its author
+    after: A member's monthly fee is shared between all the titles they used
+    user_impact: >-
+      Self-published authors have to accept the new terms to stay on Audible, and what a book pays them now depends on what else its listener used that month.
+    company_said: >-
+      Audible said 64% of the self-publishing authors who'd moved earned more overall, comparing the same titles in their first 1-2 months.
+    severity: 2
+    status: scheduled
+    sources:
+      - url: https://www.acx.com/mp/blog/audible-new-royalty-model
+        publisher: ACX (Audible)
+        kind: primary
+        published: 2026-05-26
+        archive: https://web.archive.org/web/20261222084518/https://www.acx.com/mp/blog/audible-new-royalty-model
+        quote: >-
+          By end of year, the legacy royalty model will be discontinued. By that time, you must either choose to enroll your titles in the new model or discontinue distribution if you prefer.
+      - url: https://www.acx.com/mp/blog/audible-new-royalty-model
+        publisher: ACX (Audible)
+        kind: primary
+        published: 2026-05-26
+        archive: https://web.archive.org/web/20261222084518/https://www.acx.com/mp/blog/audible-new-royalty-model
+        quote: >-
+          That total is then divided proportionally among the titles the member engaged with based on their a la carte price, and your share is multiplied by your contractual royalty rate to determine your payment.
+      - url: https://www.acx.com/mp/blog/audible-new-royalty-model
+        publisher: ACX (Audible)
+        kind: primary
+        published: 2026-10-16
+        archive: https://web.archive.org/web/20261222084518/https://www.acx.com/mp/blog/audible-new-royalty-model
+        quote: >-
+          collectively earned over 26% more in total royalties in their first 1-2 months, and 64% of creators earned more overall.
+      - url: https://www.audible.com/mk/r/royalties
+        publisher: Audible
+        kind: primary
+        published: 2026-10-22
+        archive: https://web.archive.org/web/20261022021334/https://www.audible.com/mk/r/royalties
+        quote: >-
+          Titles that are not enrolled by year-end 2026 will be archived and become unavailable to listeners.
+      - url: https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        publisher: Alliance of Independent Authors
+        kind: press
+        published: 2026-10-14
+        archive: https://web.archive.org/web/20261118044109/https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        quote: >-
+          Starting January 1, 2027, we will begin the process to stop distributing titles not enrolled in Audible’s new royalty model by December 31, 2026.
+      - url: https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        publisher: Alliance of Independent Authors
+        kind: press
+        published: 2026-10-14
+        archive: https://web.archive.org/web/20261118044109/https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        quote: >-
+          A credit spent by a listener on your book earned you an individual payment
+      - url: https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        publisher: Alliance of Independent Authors
+        kind: press
+        published: 2026-10-14
+        archive: https://web.archive.org/web/20261118044109/https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        quote: >-
+          Cash purchases, whether by members or non-members, are unaffected; they continue to pay on list price.
+      - url: https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        publisher: Alliance of Independent Authors
+        kind: press
+        published: 2026-10-14
+        archive: https://web.archive.org/web/20261118044109/https://selfpublishingadvice.org/acx-and-audibles-new-payment-model-what-you-need-to-decide-before-31-december/
+        quote: >-
+          Withdrawn titles can be reinstated, with their reviews, ranking history and Whispersync pairing intact, by agreeing to the new terms
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
