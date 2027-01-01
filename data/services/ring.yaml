@@ -492,14 +492,14 @@ changes:
         publisher: Ring
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101133329/https://ring.com/support/articles/pkhj7/search-party
         quote: >-
           Search Party is available to users in the United States (US) and United Kingdom (UK).
       - url: https://www.t3.com/home-living/smart-home/rings-new-feature-helps-neighbours-share-local-alerts-and-safety-updates-and-its-entirely-free
         publisher: T3
         kind: press
         published: 2026-09-16
-        archive: pending
+        archive: https://web.archive.org/web/20260916173316/https://www.t3.com/home-living/smart-home/rings-new-feature-helps-neighbours-share-local-alerts-and-safety-updates-and-its-entirely-free
         quote: >-
           Neighbours will launch in the UK in October, making the UK the first country outside the
           US to get the feature.
@@ -507,7 +507,7 @@ changes:
         publisher: T3
         kind: press
         published: 2026-09-16
-        archive: pending
+        archive: https://web.archive.org/web/20260916173316/https://www.t3.com/home-living/smart-home/rings-new-feature-helps-neighbours-share-local-alerts-and-safety-updates-and-its-entirely-free
         quote: >-
           The launch will also include Search Party for Dogs
     corrections:
