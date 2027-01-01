@@ -504,7 +504,7 @@ changes:
         publisher: TechCrunch
         kind: press
         published: 2023-07-19
-        archive: pending
+        archive: https://web.archive.org/web/20261011105820/https://techcrunch.com/2023/07/19/netflix-gains-nearly-6m-subscribers-as-paid-sharing-soars/
         quote: >-
           The company added that today it’s rolling out paid sharing to “almost all the remaining
           countries,” including Croatia, Kenya, Indonesia and India.
@@ -557,7 +557,7 @@ changes:
         publisher: TechCrunch
         kind: press
         published: 2023-07-19
-        archive: pending
+        archive: https://web.archive.org/web/20251030042540/https://techcrunch.com/2023/07/19/netflix-removes-its-basic-tier-in-the-us-and-the-uk/
         quote: >-
           After removing the basic subscription plan in Canada
       - url: https://www.theverge.com/2023/10/18/23922319/netflix-q3-earnings-2023-price-hike-increase-basic-premium
@@ -573,7 +573,7 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101020648/https://help.netflix.com/en/node/24926/kr
         quote: >-
           The Basic plan is no longer available for new or rejoining members.
     corrections:
@@ -695,14 +695,14 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101020758/https://help.netflix.com/en/node/24926/ca
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/gb
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101020843/https://help.netflix.com/en/node/24926/gb
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/fr
@@ -716,7 +716,7 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101021204/https://help.netflix.com/en/node/24926/de
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/it
@@ -730,7 +730,7 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101021415/https://help.netflix.com/en/node/24926/es
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/au
