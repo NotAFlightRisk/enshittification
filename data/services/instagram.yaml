@@ -345,12 +345,13 @@ changes:
     date: 2024-06-10
     date_kind: announced
     category: ai
-    title: Meta plans to train its AI on EU and UK public Instagram posts unless people object
+    title: Meta trains its AI on people's public Instagram posts in Europe unless they object
     what_changed: >-
       Meta said on 10 June 2024 that it would train its AI on public posts, comments and photos
       shared by adults in the EU, unless they sent an objection form. It paused on 14 June 2024 after
       the Irish Data Protection Commission asked it to delay, said on 13 September 2024 it would
-      start in the UK, and planned to begin in the EU on 27 May 2025.
+      start in the UK, and planned to begin in the EU on 27 May 2025. It did, after a court in
+      Cologne turned down a bid to stop it.
     user_impact: >-
       Adults in the EU and UK had to send an objection form to keep their public Instagram posts out
       of Meta's AI training.
@@ -413,10 +414,30 @@ changes:
         published: 2025-05-22
         archive: https://web.archive.org/web/20251211222915/https://www.theregister.com/2025/05/22/irish_data_protection_commission_gives/
         quote: Meta intends to begin training AI on EU citizens' data on May 27.
+      - url: https://www.computerweekly.com/news/366627521/Meta-AI-training-will-be-challenged-at-Europes-highest-court-says-data-protection-chief
+        publisher: Computer Weekly
+        kind: press
+        published: 2025-07-16
+        archive: https://web.archive.org/web/20250716165959/https://www.computerweekly.com/news/366627521/Meta-AI-training-will-be-challenged-at-Europes-highest-court-says-data-protection-chief
+        quote: >-
+          on its Facebook and Instagram social media platforms, the US big tech firm began its
+          training.
+      - url: https://www.computerweekly.com/news/366627521/Meta-AI-training-will-be-challenged-at-Europes-highest-court-says-data-protection-chief
+        publisher: Computer Weekly
+        kind: press
+        published: 2025-07-16
+        archive: https://web.archive.org/web/20250716165959/https://www.computerweekly.com/news/366627521/Meta-AI-training-will-be-challenged-at-Europes-highest-court-says-data-protection-chief
+        quote: >-
+          a Cologne Court rejected an emergency injunction by which an official German consumer
+          organisation tried to halt Meta’s EU AI training
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It only said that Meta planned to start in the EU, and it started in May 2025.
     added: 2026-11-21
-    updated: 2026-11-22
+    updated: 2027-01-01
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2027-01-01
 
   - id: basic-display-api-end
     date: 2024-09-04
