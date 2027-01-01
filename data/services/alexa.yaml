@@ -226,7 +226,7 @@ changes:
         publisher: Amazon Ads
         kind: primary
         published: 2025-07-24
-        archive: pending
+        archive: https://web.archive.org/web/20260612141949/https://advertising.amazon.com/resources/whats-new/managed-service-ads-on-new-alexa-homescreen
         quote: >-
           Managed service advertisers in US, UK, and DE can now use Component Based Creatives for
           display ads on the new Alexa+ powered Echo Show Devices (and on the original classic Alexa
@@ -235,7 +235,7 @@ changes:
         publisher: Amazon Ads
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101014708/https://advertising.amazon.com/resources/ad-specs/alexa-display-ads/home-screen
         quote: >-
           Ads display full screen on the Echo Show home screen, in rotation with other content such
           as weather, recipes, sports, or news.
