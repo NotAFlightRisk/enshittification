@@ -128,7 +128,7 @@ changes:
         publisher: Nissan UK
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101132815/https://www.nissan.co.uk/ownership/maintenance-page.html
         quote: >-
           As of March 30, 2026, no models will support the app.
       - url: https://www.nissan.ie/ownership/maintenance-page.html
