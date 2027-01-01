@@ -1,0 +1,68 @@
+service: meta-spark
+name: Meta Spark
+company: meta
+url: https://about.meta.com
+wikipedia: https://en.wikipedia.org/wiki/Meta_Spark_Studio
+
+changes:
+  - id: third-party-effects-removed
+    date: 2024-08-27
+    date_kind: announced
+    effective: 2025-01-14
+    category: removed-feature
+    title: Meta shuts Spark, and the Instagram and Facebook filters that other people made with it
+    question: Why did Instagram filters disappear?
+    what_changed: >-
+      Meta said on 27 August 2024 that it would close Meta Spark, the tool that people and brands
+      used to make filters for Instagram and Facebook, on 14 January 2025. Every filter that they'd
+      made with it would go from Meta's apps the same day, leaving only Meta's own. In 2021 it had
+      said that more than 600,000 creators had used it.
+    before: Filters made by anybody
+    after: Only the ones Meta makes
+    user_impact: >-
+      People lost the filters that they used on Instagram and Facebook. Some of the creators who
+      made them said that they'd be out of work, with under 5 months' notice.
+    company_said: >-
+      Meta said that it was putting other products first, ones it thought would best serve people
+      and businesses in future.
+    severity: 3
+    status: in-force
+    related: [instagram/basic-display-api-end]
+    sources:
+      - url: https://spark.meta.com/blog/meta-spark-announcement/
+        publisher: Meta Spark
+        kind: primary
+        published: 2024-08-27
+        archive: https://web.archive.org/web/20241002210328/https://spark.meta.com/blog/meta-spark-announcement/
+        quote: This means that the Augmented Reality (AR) effects built by third parties
+      - url: https://spark.meta.com/blog/meta-spark-announcement/
+        publisher: Meta Spark
+        kind: primary
+        published: 2024-08-27
+        archive: https://web.archive.org/web/20241002210328/https://spark.meta.com/blog/meta-spark-announcement/
+        quote: >-
+          will no longer be available beginning on this date. AR Effects owned by Meta will continue
+          to be available
+      - url: https://techcrunch.com/2024/08/27/creators-are-angered-by-metas-spark-ar-shutdown-saying-theyll-be-out-of-work-with-little-notice/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-08-27
+        archive: https://web.archive.org/web/20240831192405/https://techcrunch.com/2024/08/27/creators-are-angered-by-metas-spark-ar-shutdown-saying-theyll-be-out-of-work-with-little-notice/
+        quote: >-
+          more than 600,000 creators from over 190 countries had built AR effects using its tools
+      - url: https://techcrunch.com/2024/08/27/creators-are-angered-by-metas-spark-ar-shutdown-saying-theyll-be-out-of-work-with-little-notice/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-08-27
+        archive: https://web.archive.org/web/20240831192405/https://techcrunch.com/2024/08/27/creators-are-angered-by-metas-spark-ar-shutdown-saying-theyll-be-out-of-work-with-little-notice/
+        quote: for some of them, the move will put them out of work
+      - url: https://techcrunch.com/2025/06/04/snap-launches-lens-studio-ios-and-web-apps-for-creating-ar-lenses-with-ai-and-simple-tools/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-06-04
+        archive: https://web.archive.org/web/20250606083413/https://techcrunch.com/2025/06/04/snap-launches-lens-studio-ios-and-web-apps-for-creating-ar-lenses-with-ai-and-simple-tools/
+        quote: Meta angered creators after it decided to shut down its Spark AR platform
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
