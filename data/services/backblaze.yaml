@@ -367,3 +367,91 @@ changes:
     updated: 2026-12-25
     sources_checked: 2026-12-25
     status_checked: 2026-12-25
+
+  - id: file-names-to-linkedin
+    date: 2026-11
+    date_kind: reported
+    category: tracking
+    title: Backblaze's B2 website sends the names of people's files to LinkedIn
+    what_changed: >-
+      A customer found in November 2026 that the page for browsing files in Backblaze's B2 storage
+      had a LinkedIn tracker on it. Clicking on a file sent its name to LinkedIn, and details about
+      when it was uploaded. Backblaze had already done this once. From 8 to 21 March 2021, a
+      Facebook ad tracker on the same page took the names, sizes and upload dates of files that
+      people clicked on, and 9,245 users visited the page in that time.
+    user_impact: >-
+      People who clicked on their stored files on the website could have had the names of them
+      passed on to LinkedIn or Facebook. Backblaze said that no file contents were shared in 2021.
+    company_said: >-
+      Backblaze's CEO said that the LinkedIn problem was neither intentional nor a hack. In 2021 it
+      said that the Facebook tracker was only meant for its marketing pages.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2026-12
+      what: >-
+        Backblaze said that it had removed the LinkedIn tracker from the signed-in parts of its
+        website, and that it was still looking into the cause.
+      sources:
+        - url: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+          publisher: Ars Technica
+          kind: press
+          published: 2026-12-09
+          archive: https://web.archive.org/web/20261209235406/https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+          quote: >-
+            has been removed from the signed-in portions of our website, thus resolving that issue.
+        - url: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+          publisher: Ars Technica
+          kind: press
+          published: 2026-12-09
+          archive: https://web.archive.org/web/20261209235406/https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+          quote: We’re continuing to evaluate the causes of the issue
+    sources:
+      - url: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+        publisher: Ars Technica
+        kind: press
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261209235406/https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+        quote: >-
+          multiple trackers loaded on the interface for browsing uploaded files, including one for
+          LinkedIn
+      - url: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+        publisher: Ars Technica
+        kind: press
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261209235406/https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+        quote: the clicked filename (it includes path data if the file isn’t at the top level)
+      - url: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+        publisher: Ars Technica
+        kind: press
+        published: 2026-12-09
+        archive: https://web.archive.org/web/20261209235406/https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+        quote: was neither intentional, nor a hack.
+      - url: https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        publisher: Backblaze
+        kind: primary
+        published: 2021-03-22
+        archive: https://web.archive.org/web/20210526181518/https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        quote: 9,245 users visited that page during the window when the Facebook campaign was active
+      - url: https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        publisher: Backblaze
+        kind: primary
+        published: 2021-03-22
+        archive: https://web.archive.org/web/20210526181518/https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        quote: folder/file name, folder/file size, and the date the folder/file was uploaded
+      - url: https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        publisher: Backblaze
+        kind: primary
+        published: 2021-03-22
+        archive: https://web.archive.org/web/20210526181518/https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        quote: No actual files or file contents were shared at any time.
+      - url: https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        publisher: Backblaze
+        kind: primary
+        published: 2021-03-22
+        archive: https://web.archive.org/web/20210526181518/https://www.backblaze.com/blog/privacy-update-third-party-tracking/
+        quote: intended to only run on marketing web pages
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
