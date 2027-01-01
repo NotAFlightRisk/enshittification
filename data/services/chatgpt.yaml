@@ -91,7 +91,7 @@ changes:
         publisher: OpenAI
         kind: primary
         published: 2026-10-21
-        archive: pending
+        archive: https://web.archive.org/web/20261216201917/https://openai.com/index/chatgpt-ads-expands-26-new-countries/
         quote: >-
           Today, we’re expanding ChatGPT Ads to 26 additional countries, extending availability to
           89 countries worldwide.
@@ -99,7 +99,7 @@ changes:
         publisher: CNBC
         kind: press
         published: 2026-10-21
-        archive: pending
+        archive: https://web.archive.org/web/20261207150227/https://www.cnbc.com/2026/10/21/openai-chatgpt-ads-26-countries.html
         quote: >-
           The company's free users and Go subscribers in countries including Argentina, Peru,
           Nigeria, South Africa and Ukraine will start to see ads within ChatGPT.
