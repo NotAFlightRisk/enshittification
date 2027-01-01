@@ -18,7 +18,7 @@ changes:
       money back as a gift card.
     user_impact: >-
       People who'd bought a camera had to replace it. Everything else had to be turned on and off by
-      hand.
+      hand, apart from the one plug that worked with Apple's Home app.
     company_said: >-
       Best Buy said that the compensation wouldn't be a full refund, and would depend on the
       product.
@@ -45,7 +45,20 @@ changes:
         quote: >-
           The compensation will not be a full refund of your product, and will be determined by
           product type.
+      - url: https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        publisher: The Register
+        kind: press
+        published: 2019-11-05
+        archive: https://web.archive.org/web/20191122095153/https://www.theregister.co.uk/2019/11/05/best_buy_iot/
+        quote: >-
+          while the NS-SP1XM8 smart plug with metering will work with Apple's Home app, via HomeKit,
+          the other plugs will just be normal plugs.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It said that everything but the cameras had to be used by hand, and one plug still worked
+          with Apple's Home app.
     added: 2026-12-30
-    updated: 2026-12-30
+    updated: 2027-01-01
     sources_checked: 2026-12-30
     status_checked: 2026-12-30
