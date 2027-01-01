@@ -1,0 +1,82 @@
+service: bitnami
+name: Bitnami
+company: broadcom
+url: https://bitnami.com
+wikipedia: https://en.wikipedia.org/wiki/Bitnami
+
+changes:
+  - id: free-images-cut
+    date: 2025-08-28
+    date_kind: effective
+    category: paywall
+    title: Bitnami puts most of its free container images behind a subscription
+    question: Are Bitnami images still free?
+    what_changed: >-
+      Broadcom stopped publishing new versions of most of Bitnami's free container images and Helm
+      charts to Docker Hub on 28 August 2025. Most of the old images went to an archive called
+      Bitnami Legacy, which gets no updates or support. A smaller set is still free, but it's meant
+      for development and only has the latest version of each image. The full catalogue, with older
+      versions and long-term support, comes with a Bitnami Secure Images subscription. The source
+      code is still free on GitHub.
+    before: Free images for every version, with updates
+    after: A smaller free set, latest version only
+    user_impact: >-
+      People whose servers pulled a set version of a Bitnami image had to subscribe, build it
+      themselves or point at the archive, where it stops getting security fixes.
+    company_said: >-
+      Broadcom said that its new images are more secure, and that the change makes room for them in
+      the main Bitnami catalogue.
+    severity: 3
+    status: in-force
+    related: [docker/free-team-sunset-2023, vmware/free-esxi-end]
+    sources:
+      - url: https://github.com/bitnami/charts/issues/35164
+        publisher: Bitnami on GitHub
+        kind: primary
+        published: 2025-07-16
+        archive: https://web.archive.org/web/20250902014724/https://github.com/bitnami/charts/issues/35164
+        quote: >-
+          since August 28th, we have not published new Bitnami container images or Helm charts to
+          Docker Hub in OCI format
+      - url: https://github.com/bitnami/charts/issues/35164
+        publisher: Bitnami on GitHub
+        kind: primary
+        published: 2025-07-16
+        archive: https://web.archive.org/web/20250902014724/https://github.com/bitnami/charts/issues/35164
+        quote: >-
+          This legacy catalog will receive no further updates or support and should only be used for
+          temporary migration purposes.
+      - url: https://github.com/bitnami/charts/issues/35164
+        publisher: Bitnami on GitHub
+        kind: primary
+        published: 2025-07-16
+        archive: https://web.archive.org/web/20250902014724/https://github.com/bitnami/charts/issues/35164
+        quote: These free images are intended for development and are only available on the
+      - url: https://community.broadcom.com/tanzu/blogs/beltran-rueda-borrego/2025/08/18/how-to-prepare-for-the-bitnami-changes-coming-soon
+        publisher: Broadcom
+        kind: primary
+        published: 2025-08-18
+        archive: https://web.archive.org/web/20250902054101/https://community.broadcom.com/tanzu/blogs/beltran-rueda-borrego/2025/08/18/how-to-prepare-for-the-bitnami-changes-coming-soon
+        quote: >-
+          a commercial subscription is recommended for access to the entire catalog, as well as
+          stable tags, long-term support versions, and more
+      - url: https://community.broadcom.com/tanzu/blogs/beltran-rueda-borrego/2025/08/18/how-to-prepare-for-the-bitnami-changes-coming-soon
+        publisher: Broadcom
+        kind: primary
+        published: 2025-08-18
+        archive: https://web.archive.org/web/20250902054101/https://community.broadcom.com/tanzu/blogs/beltran-rueda-borrego/2025/08/18/how-to-prepare-for-the-bitnami-changes-coming-soon
+        quote: >-
+          to make room for the new secure, hardened images that will eventually reside in the main
+          Bitnami registry
+      - url: https://github.com/bitnami/containers
+        publisher: Bitnami on GitHub
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261123085246/https://github.com/bitnami/containers
+        quote: >-
+          If you are looking for our previous generation of images based on Debian Linux, please see
+          the Bitnami Legacy registry
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
