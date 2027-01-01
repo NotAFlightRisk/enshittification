@@ -84,13 +84,14 @@ changes:
     before: $4.99 a month or $29.99 a year, $14.99 or $99.99 for Pro
     after: $5.99 a month or $39.99 a year, $16.99 or $119.99 for Pro
     user_impact: >-
-      Paying for EA Play by the year cost US members $10 more, and Pro $20 more. Existing members
-      paid it from their next bill on or after 10 May.
+      Paying for EA Play by the year cost US members $10 more, and Pro $20 more. In the UK the
+      yearly plan went from £19.99 to £35.99. Existing members paid it from their next bill on or
+      after 10 May.
     company_said: >-
       EA said it "allows us to maintain the high-quality services you've come to enjoy".
     severity: 2
     status: in-force
-    regions: [US]
+    regions: [US, GB]
     prices:
       - { plan: monthly-us, from: 4.99, to: 5.99 }
       - { plan: annual-us, from: 29.99, to: 39.99 }
@@ -144,7 +145,11 @@ changes:
         quote: >-
           EA Play is just $5.99 a month or $39.99 for a full year. EA Play Pro is $16.99 a month or
           $119.99 for a full year.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It left out the UK, where the yearly plan went up by far more.
     added: 2026-12-27
-    updated: 2026-12-27
+    updated: 2027-01-01
     sources_checked: 2026-12-27
     status_checked: 2026-12-27
