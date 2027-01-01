@@ -99,21 +99,82 @@ changes:
     title: Chamberlain's new myQ terms claim a perpetual licence to users' video, then drop it
     what_changed: >-
       The Verge reported on 4 December 2026 that Chamberlain's new myQ terms took a perpetual
-      licence to the video and data its products capture. It covered any purpose, including
-      training AI models, and turning off myQ's AI features didn't revoke it. Chamberlain rewrote
-      the terms on 10 December after an outcry. They no longer call the licence perpetual, and say
-      that users keep ownership of what's captured and can choose whether their video trains AI,
-      though they've stopped mentioning AI that doesn't use video. The terms start on 6 January
-      2027. They also swap 30 days' notice of fee changes for notice of subscription price rises in
-      accordance with applicable law.
+      licence to the video and data its products capture. They were due to start on 6 January 2027.
+      The licence covered any purpose, including training AI models, and turning off myQ's AI
+      features didn't revoke it.
+      The terms also swap 30 days' notice of fee changes for notice of subscription price rises in
+      accordance with applicable law, and that part's staying.
     before: A perpetual licence to content people shared, and a limited one to the rest
-    after: A licence to everything it captures, with AI training on video opt-in
+    after: A perpetual licence to everything it captures was due in January 2027, AI training included
     user_impact: >-
-      People using myQ's home garage door openers, cameras and app from 6 January 2027 still give
-      Chamberlain a licence to use what they capture to run, develop and improve its products, but
-      training AI on their video is now opt-in.
+      People using myQ's home garage door openers, cameras and app would have had to give Chamberlain
+      a permanent licence to what they capture, until it backed down. The new terms still let it use
+      that to run, develop and improve its products, even once they've left.
     severity: 1
-    status: scheduled
+    status: reversed
+    reversed:
+      date: 2026-12-10
+      what: >-
+        Chamberlain rewrote the terms after an outcry, before they'd started. They no longer call the
+        licence perpetual or cover any purpose, and say that users keep ownership of what's captured
+        and can choose whether their video trains AI, though they've stopped mentioning AI that
+        doesn't use video. The licence still carries on after someone stops using myQ.
+      sources:
+        - url: https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
+          publisher: The Verge
+          kind: press
+          published: 2026-12-11
+          archive: https://web.archive.org/web/20261220170720/https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
+          quote: >-
+            The January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own
+            your content, and that any AI training on your videos will be opt-in.
+        - url: https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
+          publisher: The Verge
+          kind: press
+          published: 2026-12-11
+          archive: https://web.archive.org/web/20261220170720/https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
+          quote: >-
+            But there’s no longer any mention of AI technologies that don’t necessarily use video that
+            were previously in the document
+        - url: https://www.myq.com/terms-of-use-2027
+          publisher: myQ
+          kind: primary
+          published: 2026-12-10
+          archive: https://web.archive.org/web/20261213100501/https://www.myq.com/terms-of-use-2027
+          quote: To become effective 1/6/27; last revised 12/10/26
+        - url: https://www.myq.com/terms-of-use-2027
+          publisher: myQ
+          kind: primary
+          published: 2026-12-10
+          archive: https://web.archive.org/web/20261213100501/https://www.myq.com/terms-of-use-2027
+          quote: >-
+            you hereby authorize and grant to CG and those authorized by CG a non-exclusive,
+            royalty-free, worldwide right and license to store, process, reproduce, modify, display,
+            distribute, and use the Content in connection with the operation, provision, development,
+            and improvement of CG products and services and our communications with you
+        - url: https://www.myq.com/terms-of-use-2027
+          publisher: myQ
+          kind: primary
+          published: 2026-12-10
+          archive: https://web.archive.org/web/20261213100501/https://www.myq.com/terms-of-use-2027
+          quote: As between you and CG, you retain all of your ownership rights in your Content.
+        - url: https://www.myq.com/terms-of-use-2027
+          publisher: myQ
+          kind: primary
+          published: 2026-12-10
+          archive: https://web.archive.org/web/20261213100501/https://www.myq.com/terms-of-use-2027
+          quote: >-
+            Section 2.8(a) (License to Content) (subject to the Privacy Notice and rights set forth
+            therein)
+        - url: https://www.myq.com/terms-of-use-2027
+          publisher: myQ
+          kind: primary
+          published: 2026-12-10
+          archive: https://web.archive.org/web/20261213100501/https://www.myq.com/terms-of-use-2027
+          quote: >-
+            CG also provides you with the ability from within the myQ App to elect to opt-in to CG
+            using certain of your video Content to improve the Video AI Processing Features and
+            associated technology and models, including by training those models
     related: [myq/third-party-apps-blocked]
     sources:
       - url: https://www.myq.com/terms-of-use-2027
@@ -199,8 +260,9 @@ changes:
         published: 2026-12-03
         archive: https://web.archive.org/web/20261203214752/https://www.myq.com/terms-of-use
         quote: >-
-          create derivative works from such Content that you share through our services for any
-          purpose and in any media format.
+          perpetual, worldwide right to use, distribute, store, delete, translate, copy, modify,
+          display, and create derivative works from such Content that you share through our services
+          for any purpose and in any media format.
       - url: https://www.myq.com/terms-of-use
         publisher: myQ
         kind: primary
@@ -218,59 +280,16 @@ changes:
         quote: >-
           License Fees are subject to change (including the imposition of new License Fees) by CG on
           thirty (30) days’ notice to you
-      - url: https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
-        publisher: The Verge
-        kind: press
-        published: 2026-12-11
-        archive: pending
-        quote: >-
-          The January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own
-          your content, and that any AI training on your videos will be opt-in.
-      - url: https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
-        publisher: The Verge
-        kind: press
-        published: 2026-12-11
-        archive: pending
-        quote: >-
-          But there’s no longer any mention of AI technologies that don’t necessarily use video that
-          were previously in the document
-      - url: https://www.myq.com/terms-of-use-2027
-        publisher: myQ
-        kind: primary
-        published: 2026-12-10
-        archive: pending
-        quote: To become effective 1/6/27; last revised 12/10/26
-      - url: https://www.myq.com/terms-of-use-2027
-        publisher: myQ
-        kind: primary
-        published: 2026-12-10
-        archive: pending
-        quote: >-
-          you hereby authorize and grant to CG and those authorized by CG a non-exclusive,
-          royalty-free, worldwide right and license to store, process, reproduce, modify, display,
-          distribute, and use the Content in connection with the operation, provision, development,
-          and improvement of CG products and services and our communications with you
-      - url: https://www.myq.com/terms-of-use-2027
-        publisher: myQ
-        kind: primary
-        published: 2026-12-10
-        archive: pending
-        quote: As between you and CG, you retain all of your ownership rights in your Content.
-      - url: https://www.myq.com/terms-of-use-2027
-        publisher: myQ
-        kind: primary
-        published: 2026-12-10
-        archive: pending
-        quote: >-
-          CG also provides you with the ability from within the myQ App to elect to opt-in to CG
-          using certain of your video Content to improve the Video AI Processing Features and
-          associated technology and models, including by training those models
     corrections:
       - date: 2026-12-31
         what: >-
           Chamberlain rewrote these terms on 10 December, so the title, text and before/after now say
           that the perpetual licence is gone and that AI training on video is opt-in.
+      - date: 2027-01-01
+        what: >-
+          Marked as reversed on 10 December, which is when Chamberlain dropped the perpetual licence.
+          It was down as still to come.
     added: 2026-12-05
-    updated: 2026-12-31
-    sources_checked: 2026-12-05
-    status_checked: 2026-12-31
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
