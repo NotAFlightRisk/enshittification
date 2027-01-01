@@ -488,7 +488,7 @@ changes:
         publisher: Reuters, on The Star
         kind: press
         published: 2023-05-24
-        archive: pending
+        archive: https://web.archive.org/web/20230930122358/https://www.thestar.com.my/tech/tech-news/2023/05/24/netflix-updates-policy-on-user-account-sharing
         quote: >-
           expanded its crackdown on password sharing to the United States and more than 100 other
           countries
@@ -496,7 +496,7 @@ changes:
         publisher: Netflix
         kind: primary
         published: 2023-02-08
-        archive: pending
+        archive: https://web.archive.org/web/20261114005123/https://about.netflix.com/en/news/an-update-on-sharing
         quote: >-
           we’re now ready to roll them out more broadly in the coming months, starting today in
           Canada, New Zealand, Portugal and Spain
@@ -709,7 +709,7 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101132113/https://help.netflix.com/en/node/24926/fr
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/de
@@ -744,14 +744,14 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101132457/https://help.netflix.com/en/node/24926/jp
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/mx
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101132545/https://help.netflix.com/en/node/24926/mx
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/br
