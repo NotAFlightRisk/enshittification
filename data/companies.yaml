@@ -796,6 +796,10 @@
   name: PlanetScale
   url: https://planetscale.com
 
+- id: localstack
+  name: LocalStack
+  url: https://www.localstack.cloud
+
 - id: jetbrains
   name: JetBrains
   url: https://www.jetbrains.com

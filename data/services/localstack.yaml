@@ -1,0 +1,86 @@
+service: localstack
+name: LocalStack
+company: localstack
+url: https://www.localstack.cloud
+
+changes:
+  - id: account-required
+    date: 2026-03-23
+    date_kind: effective
+    category: lock-out
+    title: LocalStack requires an account, and stops updating its open source version
+    question: Does LocalStack need an account?
+    what_changed: >-
+      LocalStack has needed an account and a token to run its latest version since 23 March 2026.
+      It's a tool that lets developers test Amazon cloud apps on their own computer. Its free, open
+      source Community edition no longer gets updates, and the code was archived on GitHub the same
+      day. There's still a free plan, but it's for non-commercial use only.
+    before: Free and open source, no account
+    after: An account and a token to run it
+    user_impact: >-
+      Developers whose projects or automated tests pulled the latest version had to sign up and add
+      a token, or stay on an old release with no security fixes. Companies need a paid plan to stay
+      up to date, as the free one can't be used for commercial work.
+    company_said: >-
+      LocalStack said that keeping it accurate and secure had got a lot harder, and that it needed
+      to know who its users were.
+    severity: 3
+    status: in-force
+    related: [insomnia/account-required, postman/scratch-pad-removed]
+    sources:
+      - url: https://blog.localstack.cloud/the-road-ahead-for-localstack/
+        publisher: LocalStack
+        kind: primary
+        published: 2025-12-18
+        archive: https://web.archive.org/web/20260225152756/https://blog.localstack.cloud/the-road-ahead-for-localstack/
+        quote: Users will need to create an account to run LocalStack for AWS
+      - url: https://blog.localstack.cloud/localstack-single-image-next-steps/
+        publisher: LocalStack
+        kind: primary
+        published: 2026-03
+        archive: https://web.archive.org/web/20260421143715/https://blog.localstack.cloud/localstack-single-image-next-steps/
+        quote: Beginning on March 23, 2026
+      - url: https://blog.localstack.cloud/localstack-single-image-next-steps/
+        publisher: LocalStack
+        kind: primary
+        published: 2026-03
+        archive: https://web.archive.org/web/20260421143715/https://blog.localstack.cloud/localstack-single-image-next-steps/
+        quote: An auth token (including for CI usage)
+      - url: https://github.com/localstack/localstack
+        publisher: LocalStack on GitHub
+        kind: primary
+        published: 2026-03-23
+        archive: https://web.archive.org/web/20260325200325/https://github.com/localstack/localstack
+        quote: This repository was archived by the owner on Mar 23, 2026.
+      - url: https://www.localstack.cloud/pricing
+        publisher: LocalStack
+        kind: primary
+        published: 2026-12
+        archive: https://web.archive.org/web/20261206220727/https://www.localstack.cloud/pricing
+        quote: The terms of the Hobby plan prohibit use for commercial purposes.
+      - url: https://www.localstack.cloud/pricing
+        publisher: LocalStack
+        kind: primary
+        published: 2026-12
+        archive: https://web.archive.org/web/20261206220727/https://www.localstack.cloud/pricing
+        quote: >-
+          The LocalStack Community emulator will no longer receive product updates going forward.
+      - url: https://blog.localstack.cloud/the-road-ahead-for-localstack/
+        publisher: LocalStack
+        kind: primary
+        published: 2025-12-18
+        archive: https://web.archive.org/web/20260225152756/https://blog.localstack.cloud/the-road-ahead-for-localstack/
+        quote: >-
+          Regular product enhancements and security patches will only be applied to the new version
+      - url: https://blog.localstack.cloud/the-road-ahead-for-localstack/
+        publisher: LocalStack
+        kind: primary
+        published: 2025-12-18
+        archive: https://web.archive.org/web/20260225152756/https://blog.localstack.cloud/the-road-ahead-for-localstack/
+        quote: >-
+          the scope, security requirements, and operational complexity of maintaining high-fidelity
+          AWS emulation have grown significantly
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
