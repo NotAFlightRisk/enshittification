@@ -444,7 +444,7 @@ changes:
         publisher: The Driven
         kind: press
         published: 2026-02-13
-        archive: pending
+        archive: https://web.archive.org/web/20260718054425/https://thedriven.io/2026/02/13/tesla-fsd-to-be-availably-only-by-subscription-in-australia-from-april/
         quote: >-
           From April 2026, customers who order a new Tesla will no longer be able to purchase FSD
           Supervised for life of the car.
@@ -452,7 +452,7 @@ changes:
         publisher: The Driven
         kind: press
         published: 2026-06-07
-        archive: pending
+        archive: https://web.archive.org/web/20260716135636/https://thedriven.io/2026/06/07/tesla-to-release-most-advanced-version-of-its-fsd-supervised-in-australia/
         quote: >-
           This means that the $10,100 outright purchase of the option is no longer available to new
           customers.
@@ -483,14 +483,14 @@ changes:
         publisher: InsideEVs
         kind: press
         published: 2026-05-22
-        archive: pending
+        archive: https://web.archive.org/web/20260609175149/https://insideevs.com/news/796684/tesla-fsd-subscription-europe/
         quote: >-
           Now, Tesla is asking for €99 or £99 per month
       - url: https://insideevs.com/news/796684/tesla-fsd-subscription-europe/
         publisher: InsideEVs
         kind: press
         published: 2026-05-22
-        archive: pending
+        archive: https://web.archive.org/web/20260609175149/https://insideevs.com/news/796684/tesla-fsd-subscription-europe/
         quote: >-
           Previously, customers could pay a one-time fee of €7,500 or £6,800
       - url: https://electrek.co/2026/05/12/tesla-removes-basic-autopilot-netherlands-fsd-only/
