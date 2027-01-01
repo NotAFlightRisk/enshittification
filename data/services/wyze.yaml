@@ -1,0 +1,231 @@
+service: wyze
+name: Wyze
+company: wyze
+url: https://www.wyze.com
+wikipedia: https://en.wikipedia.org/wiki/Wyze_Labs
+
+plans:
+  - id: cam-plus-monthly-us
+    name: Cam Plus (monthly)
+    region: US
+    currency: USD
+    billing: month
+    since: 2020-08-04
+    price: 1.99
+    source:
+      url: https://www.slashgear.com/wyze-cam-plus-subscription-launches-with-people-detection-and-price-boost-04631968/
+      publisher: SlashGear
+      kind: press
+      published: 2020-08-04
+      archive: https://web.archive.org/web/20210113115934/https://www.slashgear.com/wyze-cam-plus-subscription-launches-with-people-detection-and-price-boost-04631968/
+      quote: >-
+        Wyze Cam Plus is priced at $1.99/month, but customers have the option of getting a discount by paying for a full year upfront at $14.99 in total.
+
+  - id: cam-plus-annual-us
+    name: Cam Plus (yearly)
+    region: US
+    currency: USD
+    billing: year
+    since: 2020-08-04
+    price: 14.99
+    incomplete: >-
+      It had gone from $14.99 to $19.99 a year by October 2022, but we haven't found a notice that
+      dates it, so it's listed, not charted.
+    source:
+      url: https://www.slashgear.com/wyze-cam-plus-subscription-launches-with-people-detection-and-price-boost-04631968/
+      publisher: SlashGear
+      kind: press
+      published: 2020-08-04
+      archive: https://web.archive.org/web/20210113115934/https://www.slashgear.com/wyze-cam-plus-subscription-launches-with-people-detection-and-price-boost-04631968/
+      quote: >-
+        Wyze Cam Plus is priced at $1.99/month, but customers have the option of getting a discount by paying for a full year upfront at $14.99 in total.
+
+changes:
+  - id: free-clips-opt-in
+    date: 2022-01-11
+    date_kind: announced
+    category: paywall
+    title: Wyze moves its free 12-second cloud clips to a name-your-price plan
+    what_changed: >-
+      Wyze said on 11 January 2022 that cameras with no plan would stop saving 12-second clips to the
+      cloud. People had until 15 February to join Cam Plus Lite, a new plan that could cost $0, or
+      they'd only get a thumbnail of each event.
+    before: 12-second clips in the cloud with no plan
+    after: Thumbnails only, unless people join a plan that could cost $0
+    user_impact: >-
+      People using a Wyze camera with no plan had to opt in to keep getting cloud video of what it
+      spotted, though live streaming and recording to a microSD card stayed free.
+    company_said: >-
+      Wyze said that cloud storage adds to its costs, so it was asking people to contribute, but that
+      it didn't want to exclude anyone.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.androidcentral.com/wyze-cam-plus-lite-makes-ai-detection-cloud-storage-pay-what-you-want
+        publisher: Android Central
+        kind: press
+        published: 2022-01-12
+        archive: https://web.archive.org/web/20220113225930/https://www.androidcentral.com/wyze-cam-plus-lite-makes-ai-detection-cloud-storage-pay-what-you-want
+        quote: >-
+          Wyze Cam users must opt in to Wyze Cam Plus Lite by February 15, or else their cameras will take thumbnails of events and allow live streaming but won't record any cloud footage or offer AI detection.
+      - url: https://9to5mac.com/2022/01/12/wyze-cam-plus-lite-subscription/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-01-12
+        archive: https://web.archive.org/web/20220115071013/https://9to5mac.com/2022/01/12/wyze-cam-plus-lite-subscription/
+        quote: >-
+            The company says that the cloud storage of course adds to its operating costs, so it asks users to contribute, but doesn’t want anyone to be excluded.
+      - url: https://support.wyze.com/hc/en-us/articles/4415330946075-Cam-Plus-Lite-FAQ
+        publisher: Wyze
+        kind: primary
+        published: 2022-03-24
+        archive: https://web.archive.org/web/20220627074038/https://support.wyze.com/hc/en-us/articles/4415330946075-Cam-Plus-Lite-FAQ
+        quote: >-
+          Cam Plus Lite was announced January 11, 2022.
+      - url: https://support.wyze.com/hc/en-us/articles/25379731271323-Will-I-still-be-able-to-use-the-Events-tab
+        publisher: Wyze
+        kind: primary
+        published: 2024-05-06
+        archive: https://web.archive.org/web/20260601134348/https://support.wyze.com/hc/en-us/articles/25379731271323-Will-I-still-be-able-to-use-the-Events-tab
+        quote: >-
+          If you're not a subscriber, you'll see thumbnails on the Events tab rather than Event videos.
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
+
+  - id: cam-plus-monthly-2023
+    date: 2023-05-17
+    date_kind: announced
+    effective: 2023-06-20
+    category: price-rise
+    title: Wyze Cam Plus goes from $1.99 to $2.99 a month
+    what_changed: >-
+      Wyze said on 17 May 2023 that Cam Plus would go from $1.99 to $2.99 a month for each camera. It
+      hit everyone paying monthly, at their first bill after 20 June 2023, and the yearly price
+      stayed as it was.
+    before: $1.99 a month for each camera
+    after: $2.99 a month for each camera
+    user_impact: >-
+      People paying monthly for Cam Plus paid 50% more for each camera, unless they switched to
+      paying yearly.
+    company_said: >-
+      Wyze said it was putting its efforts into new AI features.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - plan: cam-plus-monthly-us
+        from: 1.99
+        to: 2.99
+    sources:
+      - url: https://support.wyze.com/hc/en-us/articles/15377372268315-Cam-Plus-Monthly-Price-Change-FAQ
+        publisher: Wyze
+        kind: primary
+        published: 2023-05-17
+        archive: https://web.archive.org/web/20230604223029/https://support.wyze.com/hc/en-us/articles/15377372268315-Cam-Plus-Monthly-Price-Change-FAQ
+        quote: >-
+          The price of our monthly Cam Plus plans will increase from $1.99 to $2.99 per camera per month.
+      - url: https://forums.wyze.com/t/we-re-updating-the-price-of-cam-plus-monthly-in-late-june-here-s-why-cam-plus-annual-prices-will-not-change-5-17-23/267384
+        publisher: Wyze
+        kind: primary
+        published: 2023-05-17
+        archive: https://web.archive.org/web/20230602021816/https://forums.wyze.com/t/we-re-updating-the-price-of-cam-plus-monthly-in-late-june-here-s-why-cam-plus-annual-prices-will-not-change-5-17-23/267384
+        quote: >-
+          The monthly Cam Plus price will change and be charged to payment methods on file in the first billing cycle on or after June 20, 2023.
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
+
+  - id: cam-plus-lite-closed
+    date: 2024-05-16
+    date_kind: announced
+    category: paywall
+    title: Wyze closes its name-your-price cloud plan to new customers
+    what_changed: >-
+      Wyze's help page said by 16 May 2024 that Cam Plus Lite was closed to new sign-ups. It had said
+      in March 2024 that it would keep the plan going for the people on it, but stop promoting it.
+      New customers need a paid plan to save cloud video.
+    before: 12-second cloud clips for as little as $0
+    after: Paid plans only for new customers
+    user_impact: >-
+      People who start using one of the older Wyze cameras that Cam Plus Lite covered can't get cloud
+      clips for $0 any more. Everyone already on the plan kept it.
+    company_said: >-
+      Wyze said Cam Plus Lite would be "maintained as a legacy plan, but we will no longer promote
+      it".
+    severity: 1
+    status: in-force
+    related: [wyze/free-clips-opt-in]
+    sources:
+      - url: https://support.wyze.com/hc/en-us/articles/4415330946075-Cam-Plus-Lite-FAQ
+        publisher: Wyze
+        kind: primary
+        published: 2024-05-16
+        archive: https://web.archive.org/web/20250120062537/https://support.wyze.com/hc/en-us/articles/4415330946075-Cam-Plus-Lite-FAQ
+        quote: >-
+          If you signed up for Cam Plus Lite prior to March 2022, you can still continue to use the service. However, Cam Plus Lite is no longer available to new users.
+      - url: https://support.wyze.com/hc/en-us/articles/23789630816795-What-will-happen-to-my-Cam-Plus-Lite-plan
+        publisher: Wyze
+        kind: primary
+        published: 2024-03-13
+        archive: https://web.archive.org/web/20260225115217/https://support.wyze.com/hc/en-us/articles/23789630816795-What-will-happen-to-my-Cam-Plus-Lite-plan
+        quote: >-
+          Cam Plus Lite will be maintained as a legacy plan, but we will no longer promote it.
+      - url: https://support.wyze.com/hc/en-us/articles/4696082051739-Cam-Plus-Lite-Getting-Started-Guide
+        publisher: Wyze
+        kind: primary
+        published: 2024-05-17
+        archive: https://web.archive.org/web/20260516053335/https://support.wyze.com/hc/en-us/articles/4696082051739-Cam-Plus-Lite-Getting-Started-Guide
+        quote: >-
+          Cam Plus Lite was our name-your-own-price service that let you keep 12-second cloud video recordings on specific Wyze Cam devices.
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
+
+  - id: cam-plus-annual-2026
+    date: 2026-03-02
+    date_kind: effective
+    category: price-rise
+    title: Wyze Cam Plus goes from $19.99 to $29.99 a year
+    what_changed: >-
+      Wyze put Cam Plus up from $19.99 to $29.99 a year for each camera in the US, for renewals from
+      2 March 2026. In Canada it went from CA$24.99 to CA$40.99. People who renewed just before then
+      got another year at the old price, so some only pay the new one from 2027. The monthly price
+      stayed at $2.99.
+    before: $19.99 a year for each camera
+    after: $29.99 a year for each camera
+    user_impact: >-
+      People paying yearly for Cam Plus in the US pay 50% more for each camera from their next
+      renewal.
+    company_said: >-
+      Wyze said the costs to run and support Cam Plus had increased significantly since it launched.
+    severity: 2
+    status: in-force
+    regions: [US, CA]
+    prices:
+      - plan: cam-plus-annual-us
+        from: 19.99
+        to: 29.99
+    related: [wyze/cam-plus-monthly-2023]
+    sources:
+      - url: https://support.wyze.com/hc/en-us/articles/46057417133851-Cam-Plus-Annual-Price-Increase-FAQ
+        publisher: Wyze
+        kind: primary
+        published: 2026-01-30
+        archive: https://web.archive.org/web/20260415231420/https://support.wyze.com/hc/en-us/articles/46057417133851-Cam-Plus-Annual-Price-Increase-FAQ
+        quote: >-
+          If your annual renewal date is on or after March 2, 2026 → You will be charged the new annual price for that renewal.
+      - url: https://www.wyze.com/pages/service-plans
+        publisher: Wyze
+        kind: pricing-page
+        published: 2026-12-05
+        archive: https://web.archive.org/web/20261205074829/https://www.wyze.com/pages/service-plans
+        quote: >-
+          $2.99/mo $2.49/mo per camera · billed monthly per camera · billed $29.99/yr
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
