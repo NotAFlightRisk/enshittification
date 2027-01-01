@@ -1,0 +1,95 @@
+service: pfsense
+name: pfSense
+company: netgate
+url: https://www.pfsense.org
+wikipedia: https://en.wikipedia.org/wiki/PfSense
+
+changes:
+  - id: plus-home-lab-ends
+    date: 2023-10-26
+    date_kind: announced
+    category: paywall
+    title: Netgate ends the free home version of pfSense Plus
+    question: Is pfSense Plus free for home use?
+    what_changed: >-
+      Netgate stopped offering its free Home+Lab version of pfSense Plus on 26 October 2023. It had
+      been free for home use since February 2022. Days later it offered a $129 a year subscription
+      to people who wanted Plus on their own hardware. The open source Community Edition stayed
+      free, but has fewer features. Netgate said on 29 October 2026 that its next release, 26.10,
+      will merge them into one and make everything free.
+    before: Free for home and lab use
+    after: $129 a year, or the Community Edition
+    user_impact: >-
+      People who wanted to put pfSense Plus on their own hardware at home had to pay, or use the
+      Community Edition. Anybody who already had it could keep it, but needed the subscription to
+      carry on getting updates.
+    company_said: >-
+      Netgate said sellers were putting the free version on their own hardware and selling it, which
+      broke its terms. It later apologised, and said it had reacted too quickly.
+    severity: 2
+    status: in-force
+    related: [vmware/free-esxi-end]
+    sources:
+      - url: https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        publisher: Netgate
+        kind: primary
+        published: 2023-10-26
+        archive: https://web.archive.org/web/20231031040835/https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        quote: >-
+          the Home+Lab version of pfSense Plus, the commercial fork of the popular open-source
+          firewall pfSense, is no longer available for free download
+      - url: https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        publisher: Netgate
+        kind: primary
+        published: 2023-10-26
+        archive: https://web.archive.org/web/20231031040835/https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        quote: >-
+          On February 14, 2022, we announced the availability of a no-cost Home+Lab upgrade path
+      - url: https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        publisher: Netgate
+        kind: primary
+        published: 2023-10-26
+        archive: https://web.archive.org/web/20231031040835/https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        quote: If you currently have pfSense Plus Home+Lab installed, you can continue to use it.
+      - url: https://www.netgate.com/blog/netgate-pfsense-plus-tac-lite-available-for-129-per-year
+        publisher: Netgate
+        kind: primary
+        published: 2023-10-30
+        archive: https://web.archive.org/web/20231031062449/https://www.netgate.com/blog/netgate-pfsense-plus-tac-lite-available-for-129-per-year
+        quote: Existing Home+Lab users will be able to select TAC Lite to continue receiving updates
+      - url: https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        publisher: Netgate
+        kind: primary
+        published: 2023-10-26
+        archive: https://web.archive.org/web/20231031040835/https://www.netgate.com/blog/addressing-changes-to-pfsense-plus-homelab
+        quote: >-
+          installing it on their own appliances, which they then sell on multiple online
+          marketplaces
+      - url: https://www.netgate.com/blog/netgate-pfsense-plus-tac-lite-available-for-129-per-year
+        publisher: Netgate
+        kind: primary
+        published: 2023-10-30
+        archive: https://web.archive.org/web/20231031062449/https://www.netgate.com/blog/netgate-pfsense-plus-tac-lite-available-for-129-per-year
+        quote: Netgate pfSense Plus TAC Lite Available for $129/year
+      - url: https://www.netgate.com/blog/pfsense-at-20
+        publisher: Netgate
+        kind: primary
+        published: 2026-10-29
+        archive: https://web.archive.org/web/20261031011723/https://www.netgate.com/blog/pfsense-at-20
+        quote: Starting with release 26.10, there is one edition of pfSense software.
+      - url: https://www.netgate.com/blog/pfsense-at-20
+        publisher: Netgate
+        kind: primary
+        published: 2026-10-29
+        archive: https://web.archive.org/web/20261031011723/https://www.netgate.com/blog/pfsense-at-20
+        quote: The full feature set, free on any amd64 hardware.
+      - url: https://www.netgate.com/blog/netgate-pfsense-plus-tac-lite-available-for-129-per-year
+        publisher: Netgate
+        kind: primary
+        published: 2023-10-30
+        archive: https://web.archive.org/web/20231031062449/https://www.netgate.com/blog/netgate-pfsense-plus-tac-lite-available-for-129-per-year
+        quote: The net result is we reacted too quickly, and doing so, we made mistakes.
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
