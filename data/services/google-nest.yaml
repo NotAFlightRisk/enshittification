@@ -261,8 +261,8 @@ changes:
       2024, losing the app, live streams and recording. Google offered eligible owners a free Nest
       Cam (indoor, wired) if they had Nest Aware, or 50% off one if they didn't.
     user_impact: >-
-      Every Dropcam and Dropcam Pro stopped working, and their video history went with them unless
-      owners downloaded it first.
+      Every Dropcam and Dropcam Pro stopped working. Any video history that owners hadn't downloaded
+      was gone within 60 days, or sooner on some Nest Aware plans.
     company_said: >-
       Google said it had become increasingly challenging to keep updating them given the early
       hardware.
@@ -295,8 +295,21 @@ changes:
         quote: >-
           Google just sent out its final reminder that Dropcam and Dropcam Pro cameras and Nest
           Secure home security systems will stop working next Monday, April 8th.
+      - url: https://www.theverge.com/2024/4/2/24119040/google-dropcam-nest-secure-support-ends-april-8th
+        publisher: The Verge
+        kind: press
+        published: 2024-04-02
+        archive: https://web.archive.org/web/20240402204301/https://www.theverge.com/2024/4/2/24119040/google-dropcam-nest-secure-support-ends-april-8th
+        quote: >-
+          Video history will remain available after April 8th, but the length of time depends on
+          your individual Nest Aware subscription version and tier, which range from five to 60
+          days.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It said that video history went with the cameras, and it stayed up for 5 to 60 days.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2027-01-01
     sources_checked: 2026-11-20
     status_checked: 2026-12-07
 

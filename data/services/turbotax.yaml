@@ -99,11 +99,21 @@ changes:
     severity: 2
     status: reversed
     reversed:
-      date: 2019-12-30
+      date: 2019-04-28
       what: >-
-        The IRS changed its deal with the tax companies, and barred them from hiding their free
-        versions from search engines.
+        Intuit changed the code on its page 2 days after ProPublica's story, so TurboTax Free File
+        was no longer hidden. At the end of 2019 the IRS barred the tax companies from hiding
+        their free versions from search engines.
       sources:
+        - url: https://www.propublica.org/article/turbotax-deliberately-hides-its-free-file-page-from-search-engines
+          publisher: ProPublica
+          kind: press
+          published: 2019-04-28
+          archive: https://web.archive.org/web/20190531201644/https://www.propublica.org/article/turbotax-deliberately-hides-its-free-file-page-from-search-engines
+          quote: >-
+            Update, April 28, 2019: Intuit has changed the code on its Free File page so that the
+            actually free version of TurboTax is no longer hidden from Google and other search
+            engines.
         - url: https://www.propublica.org/article/irs-reforms-free-file-program-drops-agreement-not-to-compete-with-turbotax
           publisher: ProPublica
           kind: press
@@ -145,8 +155,13 @@ changes:
         archive: https://web.archive.org/web/20191218190024/https://www.alternet.org/2019/10/irs-funded-review-confirms-turbotax-hid-free-filing-from-search-engines-but-says-theres-no-need-for-major-changes/
         quote: >-
           had hidden the free option from search engines.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It dated the end of this to 30 December 2019, when the IRS banned it. Intuit had stopped
+          doing it that April.
     added: 2026-12-25
-    updated: 2026-12-25
+    updated: 2027-01-01
     sources_checked: 2026-12-25
     status_checked: 2026-12-25
 

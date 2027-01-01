@@ -12,11 +12,11 @@ changes:
     question: Why was the Mazda integration removed from Home Assistant?
     what_changed: >-
       In October 2023, Mazda sent a cease and desist letter to the developer of an open source
-      library that connected its cars to Home Assistant. It also sent GitHub a DMCA notice. He took the
-      library down, and Home Assistant removed its Mazda Connected Services integration in a patch
-      release on 12 October. Owners had used it for things like checking the fuel before a commute
-      or remotely starting the car in the cold, and Home Assistant's analytics showed 227 users
-      shortly before it went.
+      library that connected its cars to Home Assistant. It also sent GitHub a DMCA notice. He took
+      the library down, and Home Assistant removed its Mazda Connected Services integration in a
+      patch release on 12 October. Owners had used it for things like checking the fuel before a
+      commute or remotely starting the car in the cold. Home Assistant's analytics showed 227 users
+      shortly before it went, which only counts the people who'd opted in.
     before: Mazda cars in Home Assistant
     after: Mazda's own app, no Home Assistant
     user_impact: >-
@@ -97,7 +97,12 @@ changes:
         archive: https://web.archive.org/web/20231017195426/https://arstechnica.com/cars/2023/10/mazdas-dmca-takedown-kills-a-hobbyists-smart-car-api-tool/
         quote: >-
           contained code that "provides functionality same as what is currently" in Mazda's apps
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It gave the 227 users without saying that only people who'd opted in to analytics are
+          counted.
     added: 2026-12-17
-    updated: 2026-12-17
+    updated: 2027-01-01
     sources_checked: 2026-12-17
     status_checked: 2026-12-17

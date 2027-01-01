@@ -348,7 +348,7 @@ changes:
     status_checked: 2026-12-23
 
   - id: price-2024
-    date: 2024-11-20
+    date: 2024-11-22
     date_kind: reported
     effective: 2024-12-20
     category: price-rise
@@ -390,8 +390,12 @@ changes:
         archive: https://web.archive.org/web/20260124011904/https://cordcuttersnews.com/sling-tv-is-raising-its-price-this-month/
         quote: >-
           base plans rose by $5.99, bringing Orange and Blue to $45.99 each and the combined Orange + Blue bundle to around $60.99
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It was dated 20 November 2024, and the report it cites is from 22 November.
     added: 2026-12-23
-    updated: 2026-12-23
+    updated: 2027-01-01
     sources_checked: 2026-12-23
     status_checked: 2026-12-23
 

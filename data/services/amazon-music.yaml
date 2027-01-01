@@ -199,7 +199,7 @@ changes:
       Amazon said it was updating prices "to help us bring you even more content and features".
     severity: 1
     status: in-force
-    regions: [US]
+    where: The US, the UK, Australia, Europe and South America
     prices:
       - { plan: family-monthly-us, from: 14.99, to: 15.99 }
       - { plan: family-annual-us, from: 149, to: 159 }
@@ -228,8 +228,12 @@ changes:
         quote: >-
           the prices for the Family Plan ($15.99/month) and Single-Device Plan ($4.99/month) appear
           to remain unchanged
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed only the US, though the plan went up in the other places too.
     added: 2026-12-27
-    updated: 2026-12-27
+    updated: 2027-01-01
     sources_checked: 2026-12-27
     status_checked: 2026-12-27
 
@@ -240,16 +244,17 @@ changes:
     title: Amazon Music Unlimited goes from $9.99 to $10.99 a month without Prime
     what_changed: >-
       Amazon Music Unlimited went from $9.99 to $10.99 a month for people without Prime on 21
-      February 2023, and the student plan from $4.99 to $5.99.
+      February 2023, and the student plan from $4.99 to $5.99. The UK paid the same amounts in
+      pounds.
     before: $9.99 a month, $4.99 for students
     after: $10.99 a month, $5.99 for students
     user_impact: >-
-      US subscribers without Prime and students paid $1 more a month.
+      Subscribers without Prime and students in the US and UK paid $1 or £1 more a month.
     company_said: >-
       Amazon said it was updating prices "to help us bring you even more content and features".
     severity: 1
     status: in-force
-    regions: [US]
+    regions: [US, GB]
     prices:
       - { plan: individual-us, from: 9.99, to: 10.99 }
       - { plan: student-us, from: 4.99, to: 5.99 }
@@ -279,8 +284,20 @@ changes:
         quote: >-
           “To help us bring you even more content and features, we’re updating the prices of select
           Amazon Music Unlimited plans,” Amazon wrote.
+      - url: https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-01-20
+        archive: https://web.archive.org/web/20230123101137/https://techcrunch.com/2023/01/20/amazons-music-unlimited-gets-a-price-hike-in-the-us-and-uk/
+        quote: >-
+          Starting on February 21, Amazon’s Music Unlimited streaming service will increase by $1/£1
+          in the U.S. and the U.K.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed only the US, and the UK's prices went up too.
     added: 2026-12-27
-    updated: 2026-12-27
+    updated: 2027-01-01
     sources_checked: 2026-12-27
     status_checked: 2026-12-27
 
@@ -458,7 +475,8 @@ changes:
     what_changed: >-
       Amazon Music Unlimited went up again for new customers on 3 February 2026, from $11.99 to
       $12.99 a month, or $10.99 to $11.99 with Prime. The Family plan went from $19.99 to $21.99 a
-      month, or $199 to $219 a year, and the annual plan for Prime members from $109 to $119.
+      month, or $199 to $219 a year, and the annual plan for Prime members from $109 to $119. The
+      UK's monthly plans went up to the same amounts in pounds.
     before: $10.99 a month with Prime, $11.99 without, $19.99 for Family
     after: $11.99 a month with Prime, $12.99 without, $21.99 for Family
     user_impact: >-
@@ -467,7 +485,7 @@ changes:
       Amazon said it was updating prices "in order to bring you even more content and new features".
     severity: 1
     status: in-force
-    regions: [US]
+    regions: [US, GB]
     prices:
       - { plan: individual-us, from: 11.99, to: 12.99 }
       - { plan: prime-monthly-us, from: 10.99, to: 11.99 }
@@ -516,8 +534,21 @@ changes:
           As a Prime member, you can join Amazon Music Unlimited for $11.99/month for a monthly
           subscription or $119/year for an annual subscription. Non-Prime customers pay
           $12.99/month.
+      - url: https://www.musicbusinessworldwide.com/amazon-music-raises-subscription-prices-in-the-us-and-uk/
+        publisher: Music Business Worldwide
+        kind: press
+        published: 2026-02-05
+        archive: https://web.archive.org/web/20260210175946/https://www.musicbusinessworldwide.com/amazon-music-raises-subscription-prices-in-the-us-and-uk/
+        quote: >-
+          In the UK, individual subscriptions have risen to £12.99, with Prime members charged
+          £11.99. Family plans have also increased, with the UK tier climbing from £19.99 to £21.99
+          per month
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed only the US, and the UK's prices went up too.
     added: 2026-12-27
-    updated: 2026-12-27
+    updated: 2027-01-01
     sources_checked: 2026-12-27
     status_checked: 2026-12-27
 
