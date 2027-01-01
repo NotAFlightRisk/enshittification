@@ -29,7 +29,7 @@ plans:
     since: 2020-08-04
     price: 14.99
     incomplete: >-
-      It had gone from $14.99 to $19.99 a year by October 2022, but we haven't found a notice that
+      It had gone from $14.99 to $19.99 a year by March 2023, but we haven't found a notice that
       dates it, so it's listed, not charted.
     source:
       url: https://www.slashgear.com/wyze-cam-plus-subscription-launches-with-people-detection-and-price-boost-04631968/
@@ -54,7 +54,7 @@ changes:
     after: Thumbnails only, unless people join a plan that could cost $0
     user_impact: >-
       People using a Wyze camera with no plan had to opt in to keep getting cloud video of what it
-      spotted, though live streaming and recording to a microSD card stayed free.
+      spotted, though they could still watch live and record to a microSD card.
     company_said: >-
       Wyze said that cloud storage adds to its costs, so it was asking people to contribute, but that
       it didn't want to exclude anyone.
@@ -110,7 +110,8 @@ changes:
       People paying monthly for Cam Plus paid 50% more for each camera, unless they switched to
       paying yearly.
     company_said: >-
-      Wyze said it was putting its efforts into new AI features.
+      Wyze said that new AI features, better hardware and higher operational costs made the rise
+      necessary.
     severity: 2
     status: in-force
     regions: [US]
@@ -146,12 +147,12 @@ changes:
     what_changed: >-
       Wyze's help page said by 16 May 2024 that Cam Plus Lite was closed to new sign-ups. It had said
       in March 2024 that it would keep the plan going for the people on it, but stop promoting it.
-      New customers need a paid plan to save cloud video.
+      Anyone without a plan only gets thumbnails of events.
     before: 12-second cloud clips for as little as $0
-    after: Paid plans only for new customers
+    after: Closed to new customers, and thumbnails only without a plan
     user_impact: >-
-      People who start using one of the older Wyze cameras that Cam Plus Lite covered can't get cloud
-      clips for $0 any more. Everyone already on the plan kept it.
+      People starting out with one of the older Wyze cameras that Cam Plus Lite covered can't sign up
+      for it any more, so they've lost the $0 option. Everyone already on the plan kept it.
     company_said: >-
       Wyze said Cam Plus Lite would be "maintained as a legacy plan, but we will no longer promote
       it".
@@ -180,6 +181,13 @@ changes:
         archive: https://web.archive.org/web/20260516053335/https://support.wyze.com/hc/en-us/articles/4696082051739-Cam-Plus-Lite-Getting-Started-Guide
         quote: >-
           Cam Plus Lite was our name-your-own-price service that let you keep 12-second cloud video recordings on specific Wyze Cam devices.
+      - url: https://support.wyze.com/hc/en-us/articles/25379731271323-Will-I-still-be-able-to-use-the-Events-tab
+        publisher: Wyze
+        kind: primary
+        published: 2024-05-06
+        archive: https://web.archive.org/web/20260601134348/https://support.wyze.com/hc/en-us/articles/25379731271323-Will-I-still-be-able-to-use-the-Events-tab
+        quote: >-
+          If you're not a subscriber, you'll see thumbnails on the Events tab rather than Event videos.
     added: 2027-01-01
     updated: 2027-01-01
     sources_checked: 2027-01-01
