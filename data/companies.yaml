@@ -391,6 +391,11 @@
   url: https://www.arlo.com
   wikipedia: https://en.wikipedia.org/wiki/Arlo_Technologies
 
+- id: wyze
+  name: Wyze Labs
+  url: https://www.wyze.com
+  wikipedia: https://en.wikipedia.org/wiki/Wyze_Labs
+
 - id: bose
   name: Bose
   url: https://www.bose.com
