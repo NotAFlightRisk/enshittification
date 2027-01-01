@@ -400,3 +400,115 @@ changes:
     updated: 2026-12-29
     sources_checked: 2026-12-29
     status_checked: 2026-12-29
+
+  - id: chat-titles-sent-to-sift
+    date: 2027-01-01
+    date_kind: announced
+    category: tracking
+    title: Claude sends people's chat titles, and some phone locations, to a fraud checking company
+    question: Did Claude share my chats with Sift?
+    what_changed: >-
+      Anthropic said on 1 January 2027 that it had sent the titles of people's chats, projects and
+      artifacts to Sift, a company it uses to spot fake accounts. It happened in Claude on the web
+      and in its desktop app from June 2024 to December 2026, on every plan, and in parts of Claude
+      Code and Claude Duet in 2026. Titles can quote what somebody typed word for word. Some page
+      addresses went too, which could include the prompt from a link, and so did the location of
+      some people who'd let its phone apps see it, in versions from September 2025 to July 2026.
+      Anthropic said that it was fixing it for everybody, and that Sift was working with it to
+      delete the data.
+    user_impact: >-
+      Anybody who used Claude on the web or desktop in those 2 and a half years could've had the
+      titles of their chats sent to another company. Full conversations weren't shared, and no
+      titles came from the API or from Claude Code in the terminal. The fix needs open tabs
+      refreshed, the desktop app restarted or the phone app updated.
+    company_said: >-
+      Anthropic said that it was unintentional, that Sift didn't need all of the data and that it
+      shouldn't have sent it. It said Sift had assured it that the titles weren't used to train its
+      models.
+    severity: 2
+    status: in-force
+    related: [claude/desktop-device-check]
+    sources:
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to
+          detect fake accounts and fraud
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          Claude on the web and Claude Desktop, all plans: June 2024 to December 2026
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          Claude Code on the web: January to May 2026
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          Claude Duet on the web and in Claude Desktop: September to December 2026
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          We're fixing the issue for all users, and Sift is working with us to promptly delete the
+          relevant data from their systems.
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: refresh any open tabs and restart Claude Desktop
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: they can also quote prompts word-for-word
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          Sift may have collected your device's location on apps released between September 2025 and
+          July 2026
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          If you opened Claude from a link with a pre-filled prompt, the address may have included
+          that prompt.
+      - url: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        publisher: Claude Help Center
+        kind: primary
+        published: 2027-01-01
+        archive: https://web.archive.org/web/20270101083635/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+        quote: >-
+          Sift has assured us it does not use this title data to train its models. Full
+          conversations were not shared.
+      - url: https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+        publisher: The Verge
+        kind: press
+        published: 2027-01-01
+        archive: pending
+        quote: for more than two years
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
