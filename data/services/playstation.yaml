@@ -383,7 +383,8 @@ changes:
     date: 2022-08-31
     date_kind: effective
     category: bricked
-    title: PlayStation pulls bought StudioCanal films from libraries in Germany and Austria
+    title: >-
+      PlayStation pulls bought StudioCanal films and shows from libraries in Germany and Austria
     what_changed: >-
       Sony said bought StudioCanal films and shows would leave PlayStation video libraries in
       Germany and Austria on 31 August 2022. Its notices listed the affected titles and gave its
@@ -416,8 +417,12 @@ changes:
           Lizenzvereinbarungen mit Inhaltsanbietern nicht mehr in der Lage sein, deine zuvor
           gekauften Inhalte von Studio Canal anzusehen, und sie werden aus deiner Video-Bibliothek
           entfernt.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          The title only mentioned films, and bought TV shows went too.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2027-01-01
     sources_checked: 2026-11-22
     status_checked: 2026-12-31
 

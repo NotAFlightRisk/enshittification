@@ -307,8 +307,8 @@ changes:
     before: $15.99 a month for Ad-Free, $19.99 for Ultimate
     after: $16.99 a month for Ad-Free, $20.99 for Ultimate
     user_impact: >-
-      Ad-free subscribers paid 6% more a month, or 13% more on a yearly Ad-Free plan, while the plan
-      with ads kept its price.
+      Ad-Free subscribers paid 6% more a month or 13% more a year, and Ultimate ones paid 5% more on
+      either. The plan with ads kept its price.
     severity: 1
     status: in-force
     regions: [US]
@@ -337,8 +337,12 @@ changes:
           The standard ad-free plan will rise from $149.99 per year to $169.99, while the 4K tier
           will go from $199.99 to $209.99. The ad-supported Max plan will go unchanged at $9.99 per
           month or $99.99 per year.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It gave the Ad-Free plan's 6% rise for both plans without ads, and Ultimate's was 5%.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2027-01-01
     sources_checked: 2026-11-21
     status_checked: 2026-12-11
 
