@@ -460,7 +460,7 @@ changes:
         publisher: iPhone in Canada
         kind: press
         published: 2026-01-23
-        archive: pending
+        archive: https://web.archive.org/web/20260131032030/https://www.iphoneincanada.ca/2026/01/23/tesla-ends-free-autopilot-why-new-canadian-owners-now-face-monthly-fees/
         quote: >-
           Buyers can still choose to purchase FSD outright for $11,000 CAD, though this buy-it-now
           option is only available until February 14, 2026.
@@ -468,7 +468,7 @@ changes:
         publisher: iPhone in Canada
         kind: press
         published: 2026-11-12
-        archive: pending
+        archive: https://web.archive.org/web/20270101224137/https://www.iphoneincanada.ca/2026/11/12/tesla-fsd-referral-program-canada/
         quote: >-
           Tesla has been listing Full Self-Driving (Supervised) as a $99 CAD per month subscription.
       - url: https://insideevs.com/news/796684/tesla-fsd-subscription-europe/
@@ -511,7 +511,7 @@ changes:
         publisher: MacGeneration
         kind: press
         published: 2026-05-13
-        archive: pending
+        archive: https://web.archive.org/web/20260610061250/https://www.macg.co/mobilites/2026/05/tesla-veut-supprimer-lautopilot-gratuit-en-europe-99-eu-par-mois-pour-un-maintien-dans-la-voie-de-plus-en-plus-banal-308561
         quote: >-
           le changement sera effectué partout, y compris en France
     corrections:
@@ -598,7 +598,7 @@ changes:
         publisher: iPhone in Canada
         kind: press
         published: 2026-01-23
-        archive: pending
+        archive: https://web.archive.org/web/20260131032030/https://www.iphoneincanada.ca/2026/01/23/tesla-ends-free-autopilot-why-new-canadian-owners-now-face-monthly-fees/
         quote: >-
           Tesla has made a major change to its vehicle lineup in Canada and the United States by
           officially discontinuing Autopilot as a standard feature.
