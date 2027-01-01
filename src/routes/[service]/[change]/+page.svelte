@@ -12,6 +12,9 @@
   let { data } = $props();
   const { entry } = $derived(data);
   const level = $derived(isHollow(entry.status) ? undefined : levelOf(entry.severity));
+  const neverStarted = $derived(
+    !!entry.effective && !!entry.reversed && entry.reversed.date < entry.effective
+  );
   const kinds = {
     primary: 'from the company',
     press: 'press',
@@ -74,7 +77,9 @@
         <dd>
           <time datetime={entry.date}>{formatDate(entry.date)}</time>, {dateKinds[
             entry.date_kind
-          ]}{#if entry.effective}, in force from {formatDate(entry.effective)}{/if}
+          ]}{#if entry.effective}, {neverStarted ? 'was due' : 'in force'} from {formatDate(
+              entry.effective
+            )}{/if}
         </dd>
       </div>
       <div>
