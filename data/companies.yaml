@@ -496,6 +496,11 @@
   url: https://about.gitlab.com
   wikipedia: https://en.wikipedia.org/wiki/GitLab_Inc.
 
+- id: minio
+  name: MinIO
+  url: https://www.min.io
+  wikipedia: https://en.wikipedia.org/wiki/MinIO
+
 - id: godaddy
   name: GoDaddy
   url: https://www.godaddy.com
