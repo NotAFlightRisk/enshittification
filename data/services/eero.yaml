@@ -1,0 +1,71 @@
+service: eero
+name: Eero
+company: amazon
+url: https://eero.com
+wikipedia: https://en.wikipedia.org/wiki/Eero_(brand)
+
+changes:
+  - id: secure-plan-dropped
+    date: 2022-10-13
+    date_kind: announced
+    effective: 2022-11-15
+    category: removed-feature
+    title: Eero drops its $2.99 a month plan and moves people to a $9.99 one
+    question: What happened to Eero Secure?
+    what_changed: >-
+      Amazon's Eero told people on 13 October 2022 that Eero Secure, its $2.99 a month plan, was
+      ending. From 15 November they'd be moved to Eero Plus at $9.99 a month or $99.99 a year when
+      they renewed, unless they cancelled first. Secure had cost $29.99 a year. Its features carried
+      on in Plus, next to others like a VPN and a password manager. Existing members got 50% off for
+      the first year.
+    before: $2.99 a month or $29.99 a year
+    after: $9.99 a month or $99.99 a year
+    user_impact: >-
+      Eero routers still work without a plan, but people who only wanted things like parental
+      controls and ad blocking had to pay about $70 more a year for them once the discount ended, as
+      Eero didn't offer them without a plan.
+    severity: 2
+    status: in-force
+    related: [arlo/basic-plan-dropped, ring/basic-price-2024]
+    sources:
+      - url: https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        publisher: The Verge
+        kind: press
+        published: 2022-10-13
+        archive: https://web.archive.org/web/20221021061844/https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        quote: >-
+          their plan was ending and would be transferred to the new — more expensive — Eero Plus
+          plan starting on November 15th
+      - url: https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        publisher: The Verge
+        kind: press
+        published: 2022-10-13
+        archive: https://web.archive.org/web/20221021061844/https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        quote: >-
+          still means they are paying at least $20 more than the $29.99 a year or $2.99 a month they
+          were paying
+      - url: https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        publisher: The Verge
+        kind: press
+        published: 2022-10-13
+        archive: https://web.archive.org/web/20221021061844/https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        quote: >-
+          After November 15th, existing Secure subscribers must cancel their plans before they renew
+          to avoid being automatically charged for the new Eero Plus service.
+      - url: https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        publisher: The Verge
+        kind: press
+        published: 2022-10-13
+        archive: https://web.archive.org/web/20221021061844/https://www.theverge.com/2022/10/13/23402305/eero-secure-discontinued-plus-subscription-wifi-features
+        quote: >-
+          without one, you can’t set parental controls or see how devices behave on your network
+      - url: https://eero.com/eero-plus
+        publisher: Eero
+        kind: pricing-page
+        published: 2026-12
+        archive: https://web.archive.org/web/20261206122428/https://www.eero.com/eero-plus
+        quote: $9.99/month
+    added: 2027-01-01
+    updated: 2027-01-01
+    sources_checked: 2027-01-01
+    status_checked: 2027-01-01
