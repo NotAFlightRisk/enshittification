@@ -139,7 +139,7 @@ changes:
         publisher: Kobo Help
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101223859/https://help.kobo.com/hc/en-us/articles/360017763753-Use-the-Pocket-App-with-your-Kobo-eReader
         quote: Instapaper is now available on Kobo eReaders!
     corrections:
       - date: 2026-12-31
