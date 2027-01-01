@@ -107,7 +107,7 @@ changes:
         publisher: OpenAI
         kind: primary
         published: 2026-08-18
-        archive: pending
+        archive: https://web.archive.org/web/20261223151016/https://openai.com/index/chatgpt-ads-expands-across-europe/
         quote: >-
           Next week, ChatGPT Ads will expand to 31 European countries, including Germany, France,
           Spain, Italy, Sweden, Norway, Denmark, the Netherlands, and Austria.
