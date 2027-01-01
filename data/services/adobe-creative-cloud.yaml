@@ -404,20 +404,23 @@ changes:
     category: price-rise
     title: Creative Cloud All Apps goes from $54.99 to $59.99 a month in the US
     what_changed: >-
-      Adobe said on 13 September 2023 that All Apps would go from $54.99 to $59.99 a month and
-      single apps from $20.99 to $22.99 from 1 November 2023. Single apps include Photoshop, and the
-      rise covered the Americas and Europe, on the annual plan paid monthly.
+      Adobe said on 13 September 2023 that All Apps would go from $54.99 to $59.99 a month from 1
+      November 2023, on the annual plan paid monthly. Single apps, such as Photoshop, went from
+      $20.99 to $22.99. It covered the Americas and Europe, then Africa, Asia and Australia from 5
+      March 2024. Adobe's post first said that nothing changed for students and teachers, but by
+      March 2024 it had been edited to add a rise from $29.99 to $34.99 a month for them, after
+      their first year.
     before: $54.99 a month
     after: $59.99 a month
     user_impact: >-
-      All Apps and single app members in the Americas and Europe paid more, while Photography plans
-      and student plans stayed the same.
+      All Apps and single app members paid more, and so did students and teachers once their first
+      year was up. Photography plans stayed the same.
     company_said: >-
       Adobe said the rise reflected the value it had already added and the new costs of generative
       AI content.
     severity: 1
     status: in-force
-    regions: [US]
+    where: The Americas and Europe, then Africa, Asia and Australia
     prices:
       - { plan: all-apps-us, from: 54.99, to: 59.99 }
       - { plan: photoshop-us, from: 20.99, to: 22.99 }
@@ -463,8 +466,37 @@ changes:
           To reflect the increased value that we have already delivered to our members and given new
           costs associated with producing generative AI content, today we’re announcing price updates
           for our individual and business offerings.
+      - url: https://helpx.adobe.com/x-productkb/policy-pricing/subscription-price-increase-2023-individual-plans.html
+        publisher: Adobe Help Center
+        kind: primary
+        published: 2024-02-01
+        archive: https://web.archive.org/web/20240208184132/https://helpx.adobe.com/x-productkb/policy-pricing/subscription-price-increase-2023-individual-plans.html
+        quote: >-
+          For customers in Africa, Asia, and Australia, the revised pricing will be reflected
+          starting March 5, 2024.
+      - url: https://blog.adobe.com/en/publish/2023/09/13/ai-creative-cloud-release-pricing-update
+        publisher: Adobe Blog
+        kind: primary
+        published: 2023-09-13
+        archive: https://web.archive.org/web/20230913140452/https://blog.adobe.com/en/publish/2023/09/13/ai-creative-cloud-release-pricing-update
+        quote: >-
+          No changes to Creative Cloud plans for students, teachers, and educational institutions.
+      - url: https://blog.adobe.com/en/publish/2023/09/13/ai-creative-cloud-release-pricing-update
+        publisher: Adobe Blog
+        kind: primary
+        published: 2024-03-27
+        archive: https://web.archive.org/web/20240327001516/https://blog.adobe.com/en/publish/2023/09/13/ai-creative-cloud-release-pricing-update
+        quote: >-
+          The renewal price of the Creative Cloud All Apps for students and teachers plan will
+          increase as follows: USD$5 increase for the annual billed monthly option Previously
+          USD$29.99, will be USD$34.99 per month
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It said that student plans stayed the same, as Adobe's post did until it was edited in
+          early 2024, and it left out Africa, Asia and Australia.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2027-01-01
     sources_checked: 2026-11-20
     status_checked: 2026-11-20
 

@@ -89,7 +89,7 @@ changes:
     user_impact: US students paid $5.99 a month, and the plan went up in Canada and the UK too.
     severity: 1
     status: in-force
-    regions: [US]
+    regions: [US, CA, GB]
     prices:
       - { plan: student-us, from: 4.99, to: 5.99 }
     sources:
@@ -108,7 +108,7 @@ changes:
         archive: https://web.archive.org/web/20261203141410/https://9to5mac.com/2022/06/23/apple-music-students-more-expensive/
         quote: Apple is yet to confirm the price increases with a statement.
     added: 2026-12-03
-    updated: 2026-12-03
+    updated: 2027-01-01
     sources_checked: 2026-12-03
     status_checked: 2026-12-03
 

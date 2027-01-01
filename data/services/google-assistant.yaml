@@ -315,9 +315,10 @@ changes:
     title: Gemini replaces Google Assistant on Android phones, with no switching back
     what_changed: >-
       Google said on 14 March 2025 that Gemini would replace Google Assistant on most phones.
-      Removal began on 4 September 2026, and the Gemini app dropped its "Switch to Google
-      Assistant" setting. Tablets, watches, headphones and phone-connected cars went too, though
-      cars with Google built-in kept Assistant.
+      Removal began on 4 September 2026, and by 28 September 9to5Google found Assistant gone from
+      every device it had checked in the US and Europe. The Gemini app dropped its "Switch to Google
+      Assistant" setting too. Tablets, watches, headphones and phone-connected cars were included,
+      though cars with Google built-in kept Assistant.
     user_impact: >-
       People using Assistant on Android phones, tablets and paired devices were moved to Gemini and
       can no longer use or switch back to Google Assistant there.
@@ -350,8 +351,19 @@ changes:
         archive: https://web.archive.org/web/20261022115251/https://www.9to5google.com/2026/09/28/google-assistant-gemini-android/
         quote: >-
           Notably, the Gemini app has removed the “Switch to Google Assistant” setting
+      - url: https://9to5google.com/2026/09/28/google-assistant-gemini-android/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-09-28
+        archive: https://web.archive.org/web/20261022115251/https://www.9to5google.com/2026/09/28/google-assistant-gemini-android/
+        quote: >-
+          Google Assistant is gone on all devices/accounts we checked in the US and Europe.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It didn't say where Assistant had been confirmed gone, which is the US and Europe.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2027-01-01
     sources_checked: 2026-11-20
     status_checked: 2026-12-07
 

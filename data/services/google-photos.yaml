@@ -13,9 +13,10 @@ changes:
     question: When did Google Photos stop free unlimited storage?
     what_changed: >-
       From 1 June 2021, new High quality photos and videos in Google Photos counted toward the free
-      15 GB of Google Account storage. Google announced it on 11 November 2020. Anything backed up
-      before then stayed free, and more space meant paying for Google One, from $1.99 a month for
-      100 GB in the US. High quality uploads from Pixel 1 to 5 phones stayed exempt.
+      15 GB of Google Account storage. Google announced it on 11 November 2020. High quality backups
+      from before then stayed free, while Original quality ones had always counted. More space meant
+      paying for Google One, from $1.99 a month for 100 GB in the US. High quality uploads from
+      Pixel 1 to 5 phones stayed exempt.
     before: Unlimited free High quality backups
     after: Counted toward the free 15 GB
     user_impact: >-
@@ -68,8 +69,21 @@ changes:
         archive: https://web.archive.org/web/20261118010946/https://support.google.com/photos/answer/6220791
         quote: >-
           Photos and videos backed up in Storage saver count toward your Google Account storage.
+      - url: https://blog.google/products/photos/storage-changes/
+        publisher: The Keyword (Google)
+        kind: primary
+        published: 2020-11-11
+        archive: https://web.archive.org/web/20201111190620/https://blog.google/products/photos/storage-changes/
+        quote: >-
+          As always, your Original quality photos and videos will continue to count toward your 15
+          GB of free storage across your Google Account.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It said that anything backed up before June 2021 stayed free, and only High quality
+          backups did.
     added: 2026-11-22
-    updated: 2026-11-22
+    updated: 2027-01-01
     sources_checked: 2026-11-22
     status_checked: 2026-12-30
 
