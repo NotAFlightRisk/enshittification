@@ -371,6 +371,11 @@
   name: Kong
   url: https://konghq.com
 
+- id: mattermost
+  name: Mattermost
+  url: https://mattermost.com
+  wikipedia: https://en.wikipedia.org/wiki/Mattermost
+
 - id: mozilla
   name: Mozilla
   url: https://www.mozilla.org
