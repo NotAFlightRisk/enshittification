@@ -59,7 +59,6 @@ changes:
       Backblaze said it had enhanced the service in many ways and storage costs had gone up.
     severity: 1
     status: in-force
-    regions: [US]
     prices:
       - { plan: computer-backup-us, from: 5, to: 6 }
       - { plan: computer-backup-annual-us, from: 50, to: 60 }
@@ -96,8 +95,12 @@ changes:
         quote: >-
           its month price will increase from $5 to $6, while its yearly price will go from $50
           to $60
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed only the US, and the announcement didn't limit it to one country.
     added: 2026-12-25
-    updated: 2026-12-25
+    updated: 2027-01-01
     sources_checked: 2026-12-25
     status_checked: 2026-12-25
 
@@ -120,7 +123,6 @@ changes:
       costs and wanting to keep investing in the service.
     severity: 1
     status: in-force
-    regions: [US]
     prices:
       - { plan: computer-backup-us, from: 6, to: 7 }
       - { plan: computer-backup-annual-us, from: 60, to: 70 }
@@ -158,8 +160,12 @@ changes:
         quote: >-
           The previous $6/month plan is increasing to $7/month, yearly is increasing from $60 to
           $70
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed only the US, and the announcement didn't limit it to one country.
     added: 2026-12-25
-    updated: 2026-12-25
+    updated: 2027-01-01
     sources_checked: 2026-12-25
     status_checked: 2026-12-25
 
@@ -184,7 +190,6 @@ changes:
       needed to align its pricing with its costs.
     severity: 2
     status: in-force
-    regions: [US]
     prices:
       - { plan: computer-backup-us, from: 7, to: 9 }
       - { plan: computer-backup-annual-us, from: 70, to: 99 }
@@ -229,8 +234,12 @@ changes:
           Today, Backblaze costs $7 per month, $70 per year, or $130 for a 2-year subscription.
           As of 3 October 2023, prices for new purchases and renewals will increase to $9 per
           month, $99 per year, or $189 for 2 years.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed only the US, and the announcement didn't limit it to one country.
     added: 2026-12-25
-    updated: 2026-12-25
+    updated: 2027-01-01
     sources_checked: 2026-12-25
     status_checked: 2026-12-25
 

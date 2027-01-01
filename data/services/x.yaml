@@ -198,8 +198,8 @@ changes:
       no word to their developers. On 19 January it added a clause to its developer agreement
       banning apps that substitute for its own.
     user_impact: >-
-      People using Tweetbot, Twitterrific, Fenix and other third-party apps had to move to Twitter's
-      own apps, and Twitterrific was discontinued.
+      People using Tweetbot, Twitterrific and other third-party apps had to move to Twitter's own
+      apps, and Twitterrific was discontinued.
     company_said: Twitter said it was "enforcing long-standing API rules", without saying which.
     severity: 4
     status: in-force
@@ -228,8 +228,12 @@ changes:
         quote: >-
           Twitter previously said it was "enforcing long-standing API rules," but hadn't cited which
           rules developers were violating.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed Fenix as cut off, and its iPhone app still worked at the time.
     added: 2026-11-20
-    updated: 2026-11-20
+    updated: 2027-01-01
     sources_checked: 2026-11-20
     status_checked: 2026-12-29
 

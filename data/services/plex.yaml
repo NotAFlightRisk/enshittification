@@ -60,7 +60,6 @@ changes:
       priced in an unsustainable way.
     severity: 2
     status: in-force
-    regions: [US]
     prices:
       - { plan: pass-us, from: 3.99, to: 4.99 }
       - { plan: pass-annual-us, from: 29.99, to: 39.99 }
@@ -74,8 +73,12 @@ changes:
           So on September 29, 2014 we’ll be making some changes to our Plex Pass subscription rates
           for new subscriptions (and to clarify, upgrades count as new subscriptions): Monthly Plex
           Pass subscriptions will increase from $3.99 to $4.99 per month.
+    corrections:
+      - date: 2027-01-01
+        what: >-
+          It listed only the US, and the announcement didn't limit it to one country.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2027-01-01
     sources_checked: 2026-11-21
     status_checked: 2026-11-21
 
