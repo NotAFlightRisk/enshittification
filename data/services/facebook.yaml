@@ -6,6 +6,70 @@ crw: https://consumerrights.wiki/w/Facebook
 wikipedia: https://en.wikipedia.org/wiki/Facebook
 
 changes:
+  - id: live-videos-deleted
+    date: 2025-02-18
+    date_kind: announced
+    effective: 2025-02-19
+    category: removed-feature
+    title: Facebook starts deleting live videos after 30 days, old ones included
+    question: Why is Facebook deleting my live videos?
+    what_changed: >-
+      Facebook said on 18 February 2025 that it would start deleting live videos 30 days after they
+      were broadcast. It used to keep them for good. It applied to new ones from 19 February, and
+      all the older ones were to go over the months after that. Owners got 90 days from Facebook's
+      notification to download theirs or turn them into reels, and could put it off for another 6
+      months.
+    before: Live videos kept indefinitely
+    after: Live videos deleted after 30 days
+    user_impact: >-
+      Anyone who'd left their live videos on Facebook had to save or convert them, or lose them.
+    company_said: >-
+      Meta said that live videos get most of their views within the first few weeks, and that the
+      change would bring its storage in line with industry standards.
+    severity: 2
+    status: in-force
+    related: [twitch/past-broadcasts-deleted]
+    sources:
+      - url: https://about.fb.com/news/2025/02/updating-our-facebook-live-video-storage-policy/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-02-18
+        archive: https://web.archive.org/web/20250220202402/https://about.fb.com/news/2025/02/updating-our-facebook-live-video-storage-policy/
+        quote: >-
+          Beginning on February 19th, any new live broadcast videos can be replayed, downloaded or
+          shared from your Facebook Pages or profiles for 30 days, after which they will
+          automatically be removed from Facebook.
+      - url: https://about.fb.com/news/2025/02/updating-our-facebook-live-video-storage-policy/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-02-18
+        archive: https://web.archive.org/web/20250220202402/https://about.fb.com/news/2025/02/updating-our-facebook-live-video-storage-policy/
+        quote: >-
+          all live videos currently older than 30 days will be removed, and you will not be able to
+          access them anymore.
+      - url: https://about.fb.com/news/2025/02/updating-our-facebook-live-video-storage-policy/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-02-18
+        archive: https://web.archive.org/web/20250220202402/https://about.fb.com/news/2025/02/updating-our-facebook-live-video-storage-policy/
+        quote: Once received, you will have 90 days to choose what to do with your old live content
+      - url: https://techcrunch.com/2025/02/18/facebook-now-only-stores-live-videos-for-30-days-will-delete-old-broadcasts/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-02-18
+        archive: https://web.archive.org/web/20250220042438/https://techcrunch.com/2025/02/18/facebook-now-only-stores-live-videos-for-30-days-will-delete-old-broadcasts/
+        quote: Previously, these videos were stored indefinitely.
+      - url: https://techcrunch.com/2025/02/18/facebook-now-only-stores-live-videos-for-30-days-will-delete-old-broadcasts/
+        publisher: TechCrunch
+        kind: press
+        published: 2025-02-18
+        archive: https://web.archive.org/web/20250220042438/https://techcrunch.com/2025/02/18/facebook-now-only-stores-live-videos-for-30-days-will-delete-old-broadcasts/
+        quote: they can choose to defer deletion for six months
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
+
   - id: beacon
     date: 2007-11-06
     date_kind: announced
