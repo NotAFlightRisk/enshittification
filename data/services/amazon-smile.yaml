@@ -1,0 +1,75 @@
+service: amazon-smile
+name: AmazonSmile
+company: amazon
+url: https://smile.amazon.com
+wikipedia: https://en.wikipedia.org/wiki/AmazonSmile
+
+changes:
+  - id: closed
+    date: 2023-02-20
+    date_kind: effective
+    category: removed-feature
+    title: Amazon ends AmazonSmile, which gave charities 0.5% of eligible purchases
+    question: Why did Amazon get rid of AmazonSmile?
+    what_changed: >-
+      Amazon closed AmazonSmile on 20 February 2023, a month after telling people that it would. It
+      had let shoppers choose a charity, which got 0.5% of the price of eligible items, at no extra
+      cost to them. Amazon gave the charities a one-off payment, worth 3 months of what they'd
+      earned from it in 2022.
+    before: 0.5% of what you spent on eligible items went to a charity you chose
+    after: No donation from what you spend
+    user_impact: >-
+      Charities lost the money that came in from people's shopping. In the UK they'd had £18.5m from
+      it since 2017, and Amazon said that worked out at £137 a year each on average.
+    company_said: >-
+      Amazon said that AmazonSmile hadn't had the impact that it had hoped for, as the money was
+      spread too thin over more than 1 million charities.
+    severity: 2
+    status: in-force
+    regions: [US, GB, DE, AT]
+    sources:
+      - url: https://www.aboutamazon.com/news/company-news/amazon-closing-amazonsmile-to-focus-its-philanthropic-giving-to-programs-with-greater-impact
+        publisher: About Amazon
+        kind: primary
+        published: 2023-01-18
+        archive: https://web.archive.org/web/20230120213604/https://www.aboutamazon.com/news/company-news/amazon-closing-amazonsmile-to-focus-its-philanthropic-giving-to-programs-with-greater-impact
+        quote: >-
+          We are writing to let you know that we plan to wind down AmazonSmile by February 20, 2023.
+      - url: https://www.aboutamazon.com/news/company-news/amazon-closing-amazonsmile-to-focus-its-philanthropic-giving-to-programs-with-greater-impact
+        publisher: About Amazon
+        kind: primary
+        published: 2023-01-18
+        archive: https://web.archive.org/web/20230120213604/https://www.aboutamazon.com/news/company-news/amazon-closing-amazonsmile-to-focus-its-philanthropic-giving-to-programs-with-greater-impact
+        quote: >-
+          With so many eligible organizations—more than 1 million globally—our ability to have an
+          impact was often spread too thin.
+      - url: https://techcrunch.com/2023/01/19/amazon-ends-charity-donation-program-amazonsmile/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-01-19
+        archive: https://web.archive.org/web/20230121010915/https://techcrunch.com/2023/01/19/amazon-ends-charity-donation-program-amazonsmile/
+        quote: >-
+          AmazonSmile is a donation program that redirects 0.5% of the cost of all eligible products
+          toward charities.
+      - url: https://www.civilsociety.co.uk/news/amazon-scraps-donation-tool-used-by-thousands-of-charities.html
+        publisher: Civil Society
+        kind: press
+        published: 2023-01-19
+        archive: https://web.archive.org/web/20230122220135/https://www.civilsociety.co.uk/news/amazon-scraps-donation-tool-used-by-thousands-of-charities.html
+        quote: collectively received £18.5m since the programme's launch in 2017
+      - url: https://www.civilsociety.co.uk/news/amazon-scraps-donation-tool-used-by-thousands-of-charities.html
+        publisher: Civil Society
+        kind: press
+        published: 2023-01-19
+        archive: https://web.archive.org/web/20230122220135/https://www.civilsociety.co.uk/news/amazon-scraps-donation-tool-used-by-thousands-of-charities.html
+        quote: charities on average received £137 per year through AmazonSmile
+      - url: https://winfuture.de/news,134119.html
+        publisher: WinFuture
+        kind: press
+        published: 2023-01-19
+        archive: https://web.archive.org/web/20230206165524/https://winfuture.de/news,134119.html
+        quote: stehen bis dato mehr als 20.000 Organisationen zur Auswahl
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
