@@ -143,8 +143,9 @@ changes:
     category: paywall
     title: EE stops including Europe for its pay as you go customers
     what_changed: >-
-      EE began charging all its pay as you go customers to use their phones in Europe on 6 June 2023.
-      Their allowance had worked in the same 47 destinations until then.
+      EE began charging all its pay as you go customers to use their phones in Europe on 6 June 2023,
+      apart from in the Republic of Ireland. Their allowance had worked in the same 47 destinations
+      until then.
     before: Your allowance worked in 47 European destinations
     after: £2.50 a day or £10 for 7 days on top, or 70p a minute and 30p a text
     user_impact: >-
@@ -169,7 +170,10 @@ changes:
         quote: >-
           if you have an active 30-Day plan/Saver plan we'll send you a text to opt in to either of our roaming add-ons
     related: [ee/eu-roaming-charge, ee/payg-roaming-pass-price]
+    corrections:
+      - date: 2027-01-02
+        what: It didn't say that the Republic of Ireland is left out of the charge.
     added: 2026-12-29
-    updated: 2026-12-29
-    sources_checked: 2026-12-29
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-29

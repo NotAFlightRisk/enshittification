@@ -14,8 +14,9 @@ changes:
     what_changed: >-
       Telegram said on 18 November 2021 that it was launching sponsored messages, which are ads in
       public channels with 1000 or more members. Its FAQ had promised no ads, forever. They were in
-      test mode at first, and the FAQ now says they may appear in bots, public stories and public
-      search as well. Private chats and groups don't have any.
+      test mode at first, and in June 2022 they were still only shown in some countries. The FAQ now
+      says they may appear in bots, public stories and public search as well. Private chats and
+      groups don't have any.
     before: No ads from Telegram itself
     after: Ads that may appear in big public channels, bots, public stories and public search
     user_impact: >-
@@ -62,7 +63,10 @@ changes:
         archive: https://web.archive.org/web/20220619182911/https://telegram.org/blog/700-million-and-premium
         quote: >-
           will no longer appear for subscribers of Telegram Premium.
+    corrections:
+      - date: 2027-01-02
+        what: It didn't say that the ads were only shown in some countries to begin with.
     added: 2026-12-29
-    updated: 2026-12-29
-    sources_checked: 2026-12-29
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-29

@@ -13,9 +13,9 @@ changes:
     question: When did JetBrains switch to subscriptions?
     what_changed: >-
       On 2 November 2015, JetBrains started selling its IDEs by monthly or yearly subscription, and
-      stopped selling licences that never ran out. It announced this on 3 September 2015, and after a
-      lot of complaints it added a fallback on 18 September. Anyone who pays for 12 months in a row
-      can keep using the version from the start of those 12 months.
+      stopped selling licences that never ran out. It announced this on 3 September 2015, and after
+      feedback that it called "often negative", it added a fallback on 18 September. Anyone who pays
+      for 12 months in a row can keep using the version from the start of those 12 months.
     before: A licence to keep, with a year of updates
     after: A subscription, with an older version to keep if you pay for a year
     user_impact: >-
@@ -42,9 +42,14 @@ changes:
         archive: https://web.archive.org/web/20161110105101/https://blog.jetbrains.com/blog/2015/09/18/final-update-on-the-jetbrains-toolbox-announcement/
         quote: >-
           We are moving forward with subscriptions with important adjustments. You will receive a perpetual fallback license once you pay for a year up front or 12 consecutive months.
+    corrections:
+      - date: 2027-01-02
+        what: >-
+          It said there were a lot of complaints, where JetBrains only said that the feedback was
+          "often negative".
     added: 2026-12-29
-    updated: 2026-12-29
-    sources_checked: 2026-12-29
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-29
 
   - id: price-rise-2025
