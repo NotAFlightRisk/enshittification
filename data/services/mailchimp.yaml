@@ -110,3 +110,69 @@ changes:
     updated: 2026-12-29
     sources_checked: 2026-12-29
     status_checked: 2026-12-29
+
+  - id: mandrill-needs-paid-account
+    date: 2016-02-24
+    date_kind: announced
+    effective: 2016-04-27
+    category: paywall
+    title: Mailchimp makes Mandrill a paid add-on and shuts off accounts that don't switch
+    question: When did Mandrill stop being free?
+    what_changed: >-
+      Mailchimp said on 24 February 2016 that everyone using Mandrill, its service for sending
+      emails from apps, would need a paid Mailchimp account. They had until 27 April 2016, or their
+      Mandrill account would be disabled. Free accounts, free credits and discounts ended once the 2
+      were joined up. Mandrill's emails then came in blocks of 25,000, from $20 a month, on top of
+      the Mailchimp plan. In 2014 its first 12,000 emails a month had been "always free".
+    before: $9.95 a month for up to 25,000 emails, with no Mailchimp account
+    after: From $20 a month for 25,000 emails, plus a paid Mailchimp account
+    user_impact: >-
+      Developers who used Mandrill without Mailchimp had to start paying for both, or move their
+      emails to another service.
+    company_said: >-
+      Mailchimp said that it was closing the gap between its 2 products, and that it knew the change
+      was disruptive.
+    severity: 3
+    status: in-force
+    related: [sendgrid/free-plan-ends, heroku/free-plans-end]
+    sources:
+      - url: https://blog.mandrill.com/important-changes-to-mandrill.html
+        publisher: Mandrill Blog
+        kind: primary
+        published: 2016-02-24
+        archive: https://web.archive.org/web/20160309143056/http://blog.mandrill.com/important-changes-to-mandrill.html
+        quote: >-
+          Going forward, all Mandrill users will be required to have a paid monthly MailChimp
+          account
+      - url: https://blog.mandrill.com/important-changes-to-mandrill.html
+        publisher: Mandrill Blog
+        kind: primary
+        published: 2016-02-24
+        archive: https://web.archive.org/web/20160309143056/http://blog.mandrill.com/important-changes-to-mandrill.html
+        quote: >-
+          If you don’t have a paid monthly MailChimp account merged with your Mandrill account by
+          4/27, then your Mandrill account will be disabled.
+      - url: https://blog.mandrill.com/important-changes-to-mandrill.html
+        publisher: Mandrill Blog
+        kind: primary
+        published: 2016-02-24
+        archive: https://web.archive.org/web/20160309143056/http://blog.mandrill.com/important-changes-to-mandrill.html
+        quote: >-
+          Mandrill credits will be sold in blocks of 25,000 emails. Blocks will start at $20 per
+          month.
+      - url: https://www.mandrill.com/pricing/
+        publisher: Mandrill
+        kind: pricing-page
+        published: 2014-03-01
+        archive: https://web.archive.org/web/20140301070353/http://www.mandrill.com/pricing/
+        quote: Your first 12,000 emails per month are always free.
+      - url: https://www.mandrill.com/pricing
+        publisher: Mandrill
+        kind: pricing-page
+        published: 2015-12-03
+        archive: https://web.archive.org/web/20151203181231/http://www.mandrill.com/pricing
+        quote: $9.95 up to 25k emails per month
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
