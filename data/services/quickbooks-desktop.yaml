@@ -1,0 +1,110 @@
+service: quickbooks-desktop
+name: QuickBooks Desktop
+company: intuit
+url: https://quickbooks.intuit.com/desktop/
+wikipedia: https://en.wikipedia.org/wiki/QuickBooks
+
+changes:
+  - id: closed-to-new-customers
+    date: 2024-09-30
+    date_kind: effective
+    category: removed-feature
+    title: Intuit stops selling QuickBooks Desktop Pro, Premier and Mac to new customers
+    question: Can you still buy QuickBooks Desktop?
+    what_changed: >-
+      Intuit stopped selling QuickBooks Desktop Pro Plus, Premier Plus, Mac Plus and Enhanced
+      Payroll to new customers in the US after 30 September 2024. It had first said 31 July. People
+      who already subscribed could go on renewing. New customers could still buy Enterprise, and
+      Intuit pointed the rest to QuickBooks Online.
+    before: Anyone in the US could buy Pro Plus, Premier Plus or Mac Plus
+    after: Enterprise is the only Desktop version for new customers
+    user_impact: >-
+      People starting a small business in the US could no longer get the Pro, Premier or Mac
+      versions, which run on their own computer.
+    company_said: >-
+      Intuit said that it would keep updating and supporting them for the people who already
+      subscribed.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [quickbooks-desktop/subscription-only]
+    sources:
+      - url: https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/
+        publisher: Intuit QuickBooks
+        kind: primary
+        published: 2024-02-01
+        archive: https://web.archive.org/web/20241117065650/https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/
+        quote: >-
+          The deadline to purchase new subscriptions of the listed products has been extended from
+          July 31, 2024 to Sept. 30, 2024.
+      - url: https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/
+        publisher: Intuit QuickBooks
+        kind: primary
+        published: 2024-02-01
+        archive: https://web.archive.org/web/20241117065650/https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/
+        quote: >-
+          Existing QuickBooks Desktop Plus and Desktop Payroll subscribers can continue to renew
+          their subscriptions after Sept. 30, 2024*.
+      - url: https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/
+        publisher: Intuit QuickBooks
+        kind: primary
+        published: 2024-02-01
+        archive: https://web.archive.org/web/20241117065650/https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/
+        quote: This decision applies to the United States only.
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
+
+  - id: subscription-only
+    date: 2021-12-10
+    date_kind: effective
+    category: paywall
+    title: QuickBooks Desktop goes subscription only
+    question: When did QuickBooks Desktop become a subscription?
+    what_changed: >-
+      Intuit stopped selling QuickBooks Desktop Pro, Premier and Mac as a one-off purchase after 10
+      December 2021. From the 2022 version on, they only came as a subscription. People could still
+      buy the 2021 versions outright until that day, with support until May 2024. Intuit told
+      accountants about it in an email in September 2021.
+    before: Pay once for the version you want
+    after: Keep paying for a subscription
+    user_impact: >-
+      People who used to buy QuickBooks Desktop and keep it for a few years had to start a
+      subscription to get a new version.
+    company_said: >-
+      Intuit said that going subscription only would let it focus on adding more useful features,
+      and get people onto the latest version.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [quickbooks-desktop/closed-to-new-customers, jetbrains/subscription-switch]
+    sources:
+      - url: https://www.askwoody.com/2021/quickbooks-desktop-moves-to-subscription-model/
+        publisher: AskWoody
+        kind: press
+        published: 2021-09-07
+        archive: https://web.archive.org/web/20210907191332/https://www.askwoody.com/2021/quickbooks-desktop-moves-to-subscription-model/
+        quote: >-
+          we will now only be selling our Pro and Premier products as Pro Plus and Premier Plus
+          subscriptions in place of one-time purchase licenses
+      - url: https://www.askwoody.com/2021/quickbooks-desktop-moves-to-subscription-model/
+        publisher: AskWoody
+        kind: press
+        published: 2021-09-07
+        archive: https://web.archive.org/web/20210907191332/https://www.askwoody.com/2021/quickbooks-desktop-moves-to-subscription-model/
+        quote: >-
+          sales of QuickBooks Desktop 2021, one-time purchase versions, will be extended until
+          December 10, 2021
+      - url: https://www.askwoody.com/2021/quickbooks-desktop-moves-to-subscription-model/
+        publisher: AskWoody
+        kind: press
+        published: 2021-09-07
+        archive: https://web.archive.org/web/20210907191332/https://www.askwoody.com/2021/quickbooks-desktop-moves-to-subscription-model/
+        quote: >-
+          We will now be selling our Mac product subscription in place of one-time purchase
+          licenses.
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
