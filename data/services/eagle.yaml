@@ -1,0 +1,125 @@
+service: eagle
+name: EAGLE
+company: autodesk
+url: https://www.autodesk.com/products/eagle/overview
+wikipedia: https://en.wikipedia.org/wiki/EAGLE_(program)
+
+changes:
+  - id: shutdown
+    date: 2026-06-07
+    date_kind: effective
+    category: removed-feature
+    title: Autodesk shuts down EAGLE, its circuit board design software
+    question: Is Autodesk EAGLE still available?
+    what_changed: >-
+      Autodesk stopped selling, supporting and licensing EAGLE on 7 June 2026, which it had
+      announced on 7 June 2023. The free version stopped working too. Autodesk points people to
+      Fusion, which opens EAGLE's files and has a free plan for personal use. Licences that people
+      bought outright before Autodesk owned EAGLE still work.
+    user_impact: >-
+      People who used EAGLE for free or by subscription had to move their designs to Fusion or
+      another program.
+    company_said: >-
+      Autodesk said that it wanted to put its energy into the electronics side of Fusion, to have
+      electronics, mechanical design and manufacturing in one place.
+    severity: 3
+    status: in-force
+    related: [eagle/subscription-only, fusion-360/personal-use-cuts]
+    sources:
+      - url: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        publisher: Autodesk Support
+        kind: primary
+        published: 2026-08-04
+        archive: https://web.archive.org/web/20261022131840/https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        quote: Autodesk EAGLE is no longer available - Next steps and FAQ
+      - url: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        publisher: Autodesk Support
+        kind: primary
+        published: 2026-08-04
+        archive: https://web.archive.org/web/20261022131840/https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        quote: The licensing for EAGLE will no longer be active.
+      - url: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        publisher: Autodesk Support
+        kind: primary
+        published: 2026-08-04
+        archive: https://web.archive.org/web/20261022131840/https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        quote: After June 6th, 2026 you will no longer be able to access EAGLE Free.
+      - url: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        publisher: Autodesk Support
+        kind: primary
+        published: 2026-08-04
+        archive: https://web.archive.org/web/20261022131840/https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html
+        quote: >-
+          The version of EAGLE for which you purchased a perpetual license will continue to function
+          on your current machine.
+      - url: https://www.autodesk.com/products/fusion-360/blog/future-of-autodesk-eagle-fusion-360-electronics/
+        publisher: Autodesk
+        kind: primary
+        published: 2023-06-07
+        archive: https://web.archive.org/web/20230607182804/https://www.autodesk.com/products/fusion-360/blog/future-of-autodesk-eagle-fusion-360-electronics/
+        quote: >-
+          Effective June 7, 2026 , Autodesk will no longer sell or support EAGLE. Moving forward, we
+          will continue to invest our energy in Fusion 360 Electronics
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
+
+  - id: subscription-only
+    date: 2017-01-19
+    date_kind: reported
+    category: paywall
+    title: EAGLE goes subscription only, and loses its cheaper licence for hobbyists
+    what_changed: >-
+      Autodesk stopped selling EAGLE as a one-off purchase and moved it to subscriptions, Hackaday
+      reported on 19 January 2017. Its Premium version had cost $820, paid once, and the new one was
+      $65 a month or $500 a year. A new Standard version, with fewer layers and smaller boards, was
+      $15 a month or $100 a year. The $169 version for hobbyists went, though there was still a free
+      one.
+    before: $69, $169 or $820, paid once
+    after: $100 or $500 a year
+    user_impact: >-
+      People who used EAGLE for work could no longer pay once and keep a version for as long as they
+      liked.
+    company_said: >-
+      Autodesk said that it's not easy to pay a lump sum for updates every few years, and hard to
+      know when you'll need the money for one.
+    severity: 2
+    status: in-force
+    related: [eagle/shutdown, jetbrains/subscription-switch]
+    sources:
+      - url: https://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        publisher: Hackaday
+        kind: press
+        published: 2017-01-19
+        archive: https://web.archive.org/web/20170130203754/http://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        quote: >-
+          Autodesk has announced that EAGLE is now only available for purchase as a subscription.
+      - url: https://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        publisher: Hackaday
+        kind: press
+        published: 2017-01-19
+        archive: https://web.archive.org/web/20170130203754/http://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        quote: >-
+          Standard will cost $15/month or $100/year, and gives similar functionality to the old
+          Premium level, but with only 2 signal layers.
+      - url: https://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        publisher: Hackaday
+        kind: press
+        published: 2017-01-19
+        archive: https://web.archive.org/web/20170130203754/http://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        quote: >-
+          Autodesk also killed the lower cost options for non-commercial use, what used to be a $169
+          version that was positioned for hobbyists.
+      - url: https://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        publisher: Hackaday
+        kind: press
+        published: 2017-01-19
+        archive: https://web.archive.org/web/20170130203754/http://hackaday.com/2017/01/19/autodesk-moves-eagle-to-subscription-only-pricing/
+        quote: >-
+          It can be hard on your budget, and you never know when you need to have funds ready for
+          the next upgrade.
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
