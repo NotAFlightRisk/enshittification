@@ -1,0 +1,68 @@
+service: google-analytics
+name: Google Analytics
+company: google
+url: https://marketingplatform.google.com/about/analytics/
+wikipedia: https://en.wikipedia.org/wiki/Google_Analytics
+
+changes:
+  - id: universal-analytics-ends
+    date: 2024-07-01
+    date_kind: effective
+    category: removed-feature
+    title: Google shuts down Universal Analytics, and the old data goes with it
+    question: What happened to Universal Analytics data?
+    what_changed: >-
+      Google shut down Universal Analytics in the week of 1 July 2024, and said that any data people
+      hadn't exported would be permanently deleted. The standard version had stopped counting visits
+      a year before, on 1 July 2023, and the paid one got longer. Google had announced that on 16
+      March 2022, and told people to move to Google Analytics 4.
+    before: Website stats in Universal Analytics, with the old figures to look back on
+    after: Google Analytics 4, without the Universal Analytics data
+    user_impact: >-
+      People with a website had to move to Google Analytics 4 or something else to keep counting
+      visits, and lost their old figures if they didn't export them in time.
+    company_said: >-
+      Google said that Universal Analytics was built for an older kind of web, and that its way of
+      measuring was quickly becoming obsolete.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://support.google.com/analytics/answer/11583528
+        publisher: Google Analytics Help
+        kind: primary
+        published: 2024-07-08
+        archive: https://web.archive.org/web/20240711001358/https://support.google.com/analytics/answer/11583528
+        quote: >-
+          If this isn’t done through one of the methods provided below, your data will be
+          permanently deleted by Google and won’t be recoverable.
+      - url: https://support.google.com/analytics/answer/11583528
+        publisher: Google Analytics Help
+        kind: primary
+        published: 2024-12-12
+        archive: https://web.archive.org/web/20250316224801/https://support.google.com/analytics/answer/11583528
+        quote: >-
+          Starting the week of July 1, 2024: You will not have access to any current or historical
+          Universal Analytics data
+      - url: https://support.google.com/analytics/answer/11583528
+        publisher: Google Analytics Help
+        kind: primary
+        published: 2024-07-08
+        archive: https://web.archive.org/web/20240711001358/https://support.google.com/analytics/answer/11583528
+        quote: after July 1, you will only see GA4 properties in your account
+      - url: https://blog.google/products/marketingplatform/analytics/prepare-for-future-with-google-analytics-4/
+        publisher: Google
+        kind: primary
+        published: 2022-03-16
+        archive: https://web.archive.org/web/20220318183802/https://blog.google/products/marketingplatform/analytics/prepare-for-future-with-google-analytics-4/
+        quote: >-
+          All standard Universal Analytics properties will stop processing new hits on July 1, 2023.
+      - url: https://blog.google/products/marketingplatform/analytics/prepare-for-future-with-google-analytics-4/
+        publisher: Google
+        kind: primary
+        published: 2022-03-16
+        archive: https://web.archive.org/web/20220318183802/https://blog.google/products/marketingplatform/analytics/prepare-for-future-with-google-analytics-4/
+        quote: This measurement methodology is quickly becoming obsolete.
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
