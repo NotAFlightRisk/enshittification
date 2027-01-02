@@ -95,7 +95,7 @@ function waysToWrite(date: Date) {
     `${month}-${day}`,
     `${month}/${day}`,
     `${day}/${month}`,
-    `${day}.${month}.`
+    `${day}.${month}.\\d{4}`
   ].map(plainDates);
 }
 
