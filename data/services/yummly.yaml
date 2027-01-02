@@ -12,8 +12,8 @@ changes:
     title: Yummly's shutdown ends the app that its Smart Thermometer needs
     question: What happened to the Yummly Smart Thermometer?
     what_changed: >-
-      Whirlpool ended the app for its Yummly Smart Thermometer on 18 December 2024, and shut the
-      rest of Yummly down by 20 December. The thermometer needs the app to show a temperature.
+      Whirlpool ended the app for its Yummly Smart Thermometer on 18 December 2024, as part of
+      shutting down the whole of Yummly. The thermometer needs the app to show a temperature.
       People could download some of their saved recipes before it closed, but not all at once.
     user_impact: >-
       People who'd bought the thermometer were left without the app that it needs to show a
@@ -58,7 +58,10 @@ changes:
         quote: >-
           Whirlpool-owned Yummly is officially pulling the plug on its Smart Thermometer app this
           December.
+    corrections:
+      - date: 2027-01-02
+        what: It said the rest of Yummly was gone by 20 December, which its sources don't say.
     added: 2026-12-31
-    updated: 2026-12-31
-    sources_checked: 2026-12-31
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-31

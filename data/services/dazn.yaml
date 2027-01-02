@@ -31,7 +31,7 @@ changes:
     title: DAZN doubles its price in Germany from €14.99 to €29.99 a month
     question: Was DAZN's price rise in Germany legal?
     what_changed: >-
-      DAZN went from €14.99 to €29.99 a month in Germany on 1 February 2022 for new members, and on 1
+      DAZN went from €14.99 to €29.99 a month in Germany on 1 February 2022 for new members, and in
       August 2022 for existing ones. A court in Hamm ruled in November 2026 that the rise wasn't valid
       for people who were already signed up. The ruling isn't final yet, as DAZN can still appeal.
     before: €14.99 a month
@@ -71,9 +71,12 @@ changes:
         archive: https://web.archive.org/web/20261119174138/https://basic-tutorials.com/news/dazn-class-action-lawsuit-hamm-higher-regional-court-overturns-price-increases-about-8800-customers-hope-to-receive-compensation/
         quote: >-
           Hamm Higher Regional Court Overturns Price Increases; About 8,800 Customers Hope to Receive Compensation
+    corrections:
+      - date: 2027-01-02
+        what: It gave 1 August 2022 for existing members, and the sources only give the month.
     added: 2026-12-29
-    updated: 2026-12-29
-    sources_checked: 2026-12-29
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-29
 
   - id: uk-price-2023

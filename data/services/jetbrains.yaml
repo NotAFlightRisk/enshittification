@@ -65,7 +65,8 @@ changes:
     after: €199 for an individual's first year
     user_impact: >-
       Developers and companies had to pay more for new subscriptions and renewals, unless they'd
-      paid for up to 3 years up front at the old price.
+      paid up front at the old price. People on their own could do that for up to 3 years, and
+      companies for up to 2.
     company_said: >-
       JetBrains said it was "facing rising costs due to inflation" and couldn't keep its prices as
       they were.
@@ -87,9 +88,12 @@ changes:
         archive: https://web.archive.org/web/20250801083158/https://www.heise.de/en/news/JetBrains-Price-jump-for-development-environments-from-October-1-10506695.html
         quote: >-
           the cost of the IDE IntelliJ IDEA Ultimate for individual use will increase from 169 euros to 199 euros (plus VAT) for annual payments
+    corrections:
+      - date: 2027-01-02
+        what: It said companies could pay up front for 3 years as well, but they only got 2.
     added: 2026-12-29
-    updated: 2026-12-29
-    sources_checked: 2026-12-29
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-29
 
   - id: code-sharing-default
