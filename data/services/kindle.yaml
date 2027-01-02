@@ -22,6 +22,63 @@ plans:
         listen as much as they want to thousands of Audible audiobooks, all for only $9.99 a month
 
 changes:
+  - id: newsstand-ends
+    date: 2023-09-04
+    date_kind: effective
+    category: removed-feature
+    title: Amazon ends magazine and newspaper subscriptions on Kindle
+    question: When did Kindle Newsstand end?
+    what_changed: >-
+      Amazon stopped delivering magazine and newspaper subscriptions to Kindles after 4 September
+      2023. It had stopped selling them on 9 March 2023, along with subscriptions to print ones.
+      People kept the issues they already had, and were due money back for any they'd paid for that
+      hadn't come. Some titles carried on in Kindle Unlimited, which is a separate subscription.
+    before: Subscriptions to single magazines and newspapers, sent to your Kindle
+    after: Some titles, as part of Kindle Unlimited
+    user_impact: >-
+      People who read a paper or magazine on their Kindle stopped getting new issues, unless it was
+      in Kindle Unlimited and they paid for that.
+    company_said: >-
+      Amazon said that it was a difficult decision, made after a review of its magazine and
+      newspaper sales.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.theverge.com/2023/3/16/23643735/amazon-kindle-newsstand-print-magazine-newspaper-subscriptions-ending
+        publisher: The Verge
+        kind: press
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230317205520/https://www.theverge.com/2023/3/16/23643735/amazon-kindle-newsstand-print-magazine-newspaper-subscriptions-ending
+        quote: >-
+          Amazon is no longer selling magazine and newspaper subscriptions through Kindle Newsstand
+          and will stop delivering current Kindle Newsstand subscriptions in September
+      - url: https://www.theverge.com/2023/3/16/23643735/amazon-kindle-newsstand-print-magazine-newspaper-subscriptions-ending
+        publisher: The Verge
+        kind: press
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230317205520/https://www.theverge.com/2023/3/16/23643735/amazon-kindle-newsstand-print-magazine-newspaper-subscriptions-ending
+        quote: >-
+          select digital publications will be available through its own Kindle Unlimited
+          subscription
+      - url: https://www.theverge.com/2023/3/16/23643735/amazon-kindle-newsstand-print-magazine-newspaper-subscriptions-ending
+        publisher: The Verge
+        kind: press
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230317205520/https://www.theverge.com/2023/3/16/23643735/amazon-kindle-newsstand-print-magazine-newspaper-subscriptions-ending
+        quote: we have made the difficult decision to discontinue these services
+      - url: https://www.engadget.com/amazon-no-longer-sells-print-kindle-magazines-092833960.html
+        publisher: Engadget
+        kind: press
+        published: 2023-03-17
+        archive: https://web.archive.org/web/20230318174300/https://www.engadget.com/amazon-no-longer-sells-print-kindle-magazines-092833960.html
+        quote: >-
+          you'll still be able to access all the digital issues that have already been delivered,
+          and Amazon will send you a pro-rated refund for any undelivered issue
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
+
   - id: orwell-books-deleted
     date: 2009-07
     date_kind: effective
