@@ -1,0 +1,58 @@
+service: acuralink
+name: AcuraLink
+company: honda
+url: https://www.acura.com/acuralink
+wikipedia: https://en.wikipedia.org/wiki/AcuraLink
+
+changes:
+  - id: older-cars-cut-off
+    date: 2025-07-21
+    date_kind: effective
+    category: removed-feature
+    title: Acura switches off AcuraLink in cars from 2014 to 2022
+    question: Why did AcuraLink stop working?
+    what_changed: >-
+      Acura switched off AcuraLink in 6 of its models on 21 July 2025, about 2 months after writing
+      to owners. It's the service that lets you lock the car from your phone, find it if it's
+      stolen, and call for help in an emergency. It went from the RLX and MDX from 2014 to 2020, the
+      TLX from 2015 to 2020, the RDX from 2016 to 2018, the ILX from 2016 to 2022, and every NSX
+      from 2017 to 2022.
+    user_impact: Owners lost the connected features, in cars that could be as little as 3 years old.
+    company_said: >-
+      Acura said that only a limited number of customers with a paid subscription were affected, and
+      that they'd get a refund for what they hadn't used.
+    severity: 2
+    status: in-force
+    regions: [US, CA]
+    related: [nissan/nissanconnect-ev-ends]
+    sources:
+      - url: https://www.acura.ca/en/acuralink
+        publisher: Acura Canada
+        kind: primary
+        published: 2025-11-15
+        archive: https://web.archive.org/web/20251115070353/https://www.acura.ca/en/acuralink
+        quote: >-
+          As of July 21, 2025, AcuraLink services have been discontinued for the following vehicles
+      - url: https://www.thedrive.com/news/carmakers-can-just-disconnect-your-connected-car-whenever-they-feel-like-it
+        publisher: The Drive
+        kind: press
+        published: 2025-05-29
+        archive: https://web.archive.org/web/20250615022635/https://www.thedrive.com/news/carmakers-can-just-disconnect-your-connected-car-whenever-they-feel-like-it
+        quote: >-
+          As of July 21, 2025, AcuraLink services for certain Acura models will become inactive.
+      - url: https://www.thedrive.com/news/carmakers-can-just-disconnect-your-connected-car-whenever-they-feel-like-it
+        publisher: The Drive
+        kind: press
+        published: 2025-05-29
+        archive: https://web.archive.org/web/20250615022635/https://www.thedrive.com/news/carmakers-can-just-disconnect-your-connected-car-whenever-they-feel-like-it
+        quote: from roadside assistance to stolen vehicle tracking, remote locking, and concierge
+      - url: https://www.carscoops.com/2025/05/acura-cuts-remote-access-features-acuralink-shutdown-july-2025/
+        publisher: Carscoops
+        kind: press
+        published: 2025-05-28
+        archive: https://web.archive.org/web/20250528203354/https://www.carscoops.com/2025/05/acura-cuts-remote-access-features-acuralink-shutdown-july-2025/
+        quote: emergency call functions
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
