@@ -24,8 +24,8 @@ changes:
       automations for devices they'd bought, which mostly fell back to manual use, and support and
       the local API went subscriber-only too.
     company_said: >-
-      FHSD Connect, which bought the platform from the bankruptcy estate, said the subscription was
-      to secure stable operation, fund product development and provide support.
+      FHSD Connect, which runs the platform now, said the subscription was to secure stable
+      operation, fund product development and provide support.
     severity: 3
     status: in-force
     sources:
@@ -122,7 +122,12 @@ changes:
         archive: https://web.archive.org/web/20250718041503/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription
         quote: >-
           WHEN THE SUBSCRIPTION IS ACTIVATED ON JUNE 26
+    corrections:
+      - date: 2027-01-02
+        what: >-
+          It said FHSD Connect bought the platform. Former owners of Futurehome and Sikom Connect did,
+          and FHSD Connect runs it.
     added: 2026-12-17
-    updated: 2026-12-17
-    sources_checked: 2026-12-17
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-17
