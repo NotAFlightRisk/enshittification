@@ -620,7 +620,7 @@ changes:
         publisher: Google Ads Help
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270102115852/https://support.google.com/google-ads/answer/2375464?hl=en
         quote: Non-skippable in-stream ads are 60 seconds or shorter
       - url: https://support.google.com/youtube/answer/2467968?hl=en
         publisher: YouTube Help
