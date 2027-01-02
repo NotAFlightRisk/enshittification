@@ -33,7 +33,7 @@ npm run validate
 npm run check:sources -- <service>
 ```
 
-`check:sources` reads every source's snapshot and makes sure each quote is in it, and that every number in the entry turns up in one of its sources. It only proves the text is there, not that it's true, so someone still reads the source before anything merges.
+`check:sources` reads every source's snapshot and makes sure each quote is in it, and that every number in the entry turns up in one of its sources. It also warns about any date it can't find in them. It only proves the text is there, not that it's true, so someone still reads the source before anything merges.
 
 Give every change a `severity` from 1 to 5, which is how bad it was for the people using the service. Grade the change, not the company's reputation, and the same change gets the same grade at every service:
 

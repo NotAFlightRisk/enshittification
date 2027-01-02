@@ -71,3 +71,44 @@ export function missingNumbers(claim: string, sourceText: string, exempt: Set<st
     return !found.has(key) && !exempt.has(value.endsWith('%') ? `${key}%` : key);
   });
 }
+
+const locales = ['en-GB', 'en-US', 'de', 'fr', 'es', 'it', 'nl', 'pt', 'pl', 'sv', 'ja'];
+const monthStyles = ['long', 'short'] as const;
+
+/** Lowercase, with "Dec. 1st", "1st of December" and "01 December" boiled down to one shape */
+const plainDates = (text: string) =>
+  normalise(text)
+    .replace(/(\d)(?:st|nd|rd|th)\b(?: of)?/g, '$1')
+    .replace(/([a-z])\./g, '$1')
+    .replace(/\b0(\d)/g, '$1');
+
+/** A day and month the ways a page might write them, like "20 December", "Dec 20" and "12/20" */
+function waysToWrite(date: Date) {
+  const [month, day] = [date.getUTCMonth() + 1, date.getUTCDate()];
+  const named = locales.flatMap((locale) =>
+    monthStyles.map((style) =>
+      date.toLocaleDateString(locale, { day: 'numeric', month: style, timeZone: 'UTC' })
+    )
+  );
+  return [
+    ...named,
+    `${month}-${day}`,
+    `${month}/${day}`,
+    `${day}/${month}`,
+    `${day}.${month}.`
+  ].map(plainDates);
+}
+
+const dayAndMonth =
+  /\b\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December)\b/g;
+
+/** Dates in the claim, like "20 December", that no source text has in any usual form */
+export function missingDates(claim: string, sourceText: string) {
+  const text = plainDates(sourceText);
+  return [...new Set(claim.match(dayAndMonth) ?? [])].filter((value) => {
+    const ways = waysToWrite(new Date(`${value} 2024 UTC`))
+      .join('|')
+      .replaceAll('.', '\\.');
+    return !new RegExp(`(?:^|\\D)(?:${ways})(?!\\d)`).test(text);
+  });
+}

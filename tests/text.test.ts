@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { htmlToText, missingNumbers, quoteFound } from '#lib/text.ts';
+import { htmlToText, missingDates, missingNumbers, quoteFound } from '#lib/text.ts';
 
 describe('quoteFound', () => {
   it('ignores case, spacing and curly quotes', () => {
@@ -28,6 +28,32 @@ describe('missingNumbers', () => {
   it('lets off a from price and a matching percentage', () => {
     const exempt = new Set(['9.99', '10%']);
     expect(missingNumbers('$9.99 to $10.99, a 10% rise', 'now $10.99', exempt)).toEqual([]);
+  });
+});
+
+describe('missingDates', () => {
+  it('finds a date whose day only turns up somewhere else', () => {
+    const page = 'The app stops on December 18, 2024. Save 20 recipes at a time.';
+    expect(missingDates('It stopped on 18 December and shut on 20 December.', page)).toEqual([
+      '20 December'
+    ]);
+  });
+
+  it.each([
+    'Dec. 1st',
+    '1st of December',
+    '01 Dec',
+    '12/1/2024',
+    '2024-12-01',
+    '1. Dezember',
+    '01.12.2024',
+    '12月1日'
+  ])('reads %s', (written) => {
+    expect(missingDates('It shut on 1 December 2024.', `ends ${written}`)).toEqual([]);
+  });
+
+  it("doesn't take 18 December for 1 December", () => {
+    expect(missingDates('on 1 December', 'December 18 or 11 December')).toEqual(['1 December']);
   });
 });
 

@@ -8,7 +8,7 @@ import { history } from '#lib/data/build.ts';
 import { loadServices } from '#lib/data/load.ts';
 import { today } from '#lib/dates.ts';
 import { plural } from '#lib/format.ts';
-import { missingNumbers, quoteFound } from '#lib/text.ts';
+import { missingDates, missingNumbers, quoteFound } from '#lib/text.ts';
 import type { Change, Plan, ServiceFile, Source } from '#lib/data/types.ts';
 import { isSnapshot, livePage, snapshotText, Unavailable } from './wayback.ts';
 
@@ -143,17 +143,20 @@ async function readAll(key: string, sources: Source[]) {
       );
     }
   }
-  return { read, unread };
+  return { read, unread, published: sources.map((source) => source.published) };
 }
 
 function numbers(
   key: string,
   claim: (string | undefined)[],
-  { read, unread }: Awaited<ReturnType<typeof readAll>>,
+  { read, unread, published }: Awaited<ReturnType<typeof readAll>>,
   exempt = new Set<string>()
 ) {
   if (!read.length) return;
-  const missing = missingNumbers(claim.filter(Boolean).join(' '), read.join(' '), exempt);
+  const words = claim.filter(Boolean).join(' ');
+  const missing = missingNumbers(words, read.join(' '), exempt);
+  const dates = unread ? [] : missingDates(words, [...read, ...published].join(' '));
+  if (dates.length) note('warn', key, `no source seems to say ${dates.join(' or ')}`);
   if (!missing.length) console.log('  ✓ quotes and numbers found');
   else if (unread)
     note('warn', key, `numbers not checked, since ${plural(unread, 'source')} couldn't be fetched`);
