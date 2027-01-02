@@ -1,0 +1,60 @@
+service: fakespot
+name: Fakespot
+company: mozilla
+url: https://www.fakespot.com
+wikipedia: https://en.wikipedia.org/wiki/Fakespot
+
+changes:
+  - id: shutdown
+    date: 2025-07-01
+    date_kind: effective
+    category: removed-feature
+    title: Mozilla shuts down Fakespot, which checked reviews for fakes
+    question: Why did Fakespot shut down?
+    what_changed: >-
+      Mozilla shut down Fakespot's browser extensions, phone apps and website on 1 July 2025, after
+      announcing it on 22 May 2025. Review Checker, which was Fakespot built into Firefox, went on
+      10 June. Mozilla had bought Fakespot in May 2023, and said then that it would keep working in
+      every major browser and that it would keep investing in it.
+    user_impact: Shoppers who used it to spot fake reviews had to find something else.
+    company_said: >-
+      Mozilla said that the idea resonated with people, but it didn't fit a model that it could
+      sustain.
+    severity: 2
+    status: in-force
+    related: [pocket/shutdown]
+    sources:
+      - url: https://blog.mozilla.org/en/mozilla/building-whats-next/
+        publisher: Mozilla Blog
+        kind: primary
+        published: 2025-05-22
+        archive: https://web.archive.org/web/20250523165844/https://blog.mozilla.org/en/mozilla/building-whats-next/
+        quote: >-
+          You will no longer be able to use the Fakespot extensions, mobile apps, or website from
+          July 1, 2025.
+      - url: https://blog.mozilla.org/en/mozilla/building-whats-next/
+        publisher: Mozilla Blog
+        kind: primary
+        published: 2025-05-22
+        archive: https://web.archive.org/web/20250523165844/https://blog.mozilla.org/en/mozilla/building-whats-next/
+        quote: While the idea resonated, it didn’t fit a model we could sustain.
+      - url: https://blog.mozilla.org/en/mozilla/fakespot-joins-mozilla-firefox-shopping-announcement/
+        publisher: Mozilla Blog
+        kind: primary
+        published: 2023-05-02
+        archive: https://web.archive.org/web/20230504073523/https://blog.mozilla.org/en/mozilla/fakespot-joins-mozilla-firefox-shopping-announcement/
+        quote: >-
+          Fakespot will continue to work across all major web browsers and mobile devices, and the
+          Mozilla team will be investing in continuing to enhance the Fakespot experience
+      - url: https://support.mozilla.org/en-US/kb/review-checker-review-quality
+        publisher: Mozilla Support
+        kind: primary
+        published: 2025-05-22
+        archive: https://web.archive.org/web/20250708001124/https://support.mozilla.org/en-US/kb/review-checker-review-quality
+        quote: >-
+          The Review Checker feature is shutting down and will no longer be available after June 10,
+          2025.
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02
