@@ -107,14 +107,14 @@ changes:
         publisher: Travis CI Docs
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270102115550/https://docs.travis-ci.com/user/billing-overview/
         quote: >-
           Free Trial Plans are currently unavailable.
       - url: https://docs.travis-ci.com/user/billing-faq/
         publisher: Travis CI Docs
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270102115718/https://docs.travis-ci.com/user/billing-faq/
         quote: >-
           Travis CI may grant an amount of special OSS credits per month assigned to run builds only
           on public repositories.
