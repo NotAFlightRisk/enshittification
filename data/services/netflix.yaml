@@ -723,7 +723,7 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270102115121/https://help.netflix.com/en/node/24926/it
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/es
@@ -737,7 +737,7 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270101223329/https://help.netflix.com/en/node/24926/au
         quote: >-
           The Basic plan has been discontinued.
       - url: https://help.netflix.com/en/node/24926/jp
@@ -758,7 +758,7 @@ changes:
         publisher: Netflix Help Center
         kind: primary
         published: 2026-12-31
-        archive: pending
+        archive: https://web.archive.org/web/20270102115230/https://help.netflix.com/en/node/24926/br
         quote: >-
           The Basic plan has been discontinued.
     corrections:
