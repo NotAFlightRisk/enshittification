@@ -1,0 +1,76 @@
+service: atlas-device-sync
+name: Atlas Device Sync
+company: mongodb
+url: https://www.mongodb.com/docs/atlas/device-sdks/deprecation/
+wikipedia: https://en.wikipedia.org/wiki/Realm_(database)
+
+changes:
+  - id: shutdown
+    date: 2025-09-30
+    date_kind: effective
+    category: api-restriction
+    title: MongoDB shuts down Atlas Device Sync, the sync service for Realm apps
+    question: Is MongoDB Realm deprecated?
+    what_changed: >-
+      MongoDB shut down Atlas Device Sync on 30 September 2025, after saying in September 2024 that
+      it would. It kept the data in apps built with Realm in step with a database online. The
+      sign-in service that came with it went too. MongoDB pointed people to other companies' sync
+      services, and kept the database that runs on the phone itself going as an open source project.
+    before: Apps could sync their data through MongoDB
+    after: Apps have to sync some other way, or not at all
+    user_impact: >-
+      Developers whose apps used it had about a year to move them to another sync service, or take
+      the syncing out.
+    company_said: >-
+      MongoDB said that the decision wasn't taken lightly, and that it would let it put more into
+      its main database and other Atlas services.
+    severity: 4
+    status: in-force
+    related: [parse/shutdown]
+    sources:
+      - url: https://www.mongodb.com/docs/atlas/app-services/sync/
+        publisher: MongoDB Docs
+        kind: primary
+        published: 2024-07-28
+        archive: https://web.archive.org/web/20240728152209/https://www.mongodb.com/docs/atlas/app-services/sync/
+        quote: >-
+          Atlas Device Sync is a bridge between client apps using the Realm SDKs and a MongoDB
+          instance running in Atlas.
+      - url: https://www.mongodb.com/docs/atlas/device-sdks/deprecation/
+        publisher: MongoDB Docs
+        kind: primary
+        published: 2024-09
+        archive: https://web.archive.org/web/20251107062448/https://www.mongodb.com/docs/atlas/device-sdks/deprecation/
+        quote: Atlas Device SDKs will reach end-of-life and be removed on September 30, 2025
+      - url: https://www.mongodb.com/docs/atlas/device-sdks/deprecation/
+        publisher: MongoDB Docs
+        kind: primary
+        published: 2024-09
+        archive: https://web.archive.org/web/20251107062448/https://www.mongodb.com/docs/atlas/device-sdks/deprecation/
+        quote: >-
+          apps built using Sync need to move to an alternative solution or remove Sync before
+          September 30, 2025
+      - url: https://www.mongodb.com/community/forums/t/atlas-device-sync-end-of-life-and-deprecation/296687
+        publisher: MongoDB
+        kind: primary
+        published: 2024-09-11
+        archive: https://web.archive.org/web/20241003102236/https://www.mongodb.com/community/forums/t/atlas-device-sync-end-of-life-and-deprecation/296687
+        quote: The decision to deprecate those services was not taken lightly
+      - url: https://www.mongodb.com/community/forums/t/atlas-device-sync-end-of-life-and-deprecation/296687
+        publisher: MongoDB
+        kind: primary
+        published: 2024-09-11
+        archive: https://web.archive.org/web/20241003102236/https://www.mongodb.com/community/forums/t/atlas-device-sync-end-of-life-and-deprecation/296687
+        quote: The on-device database will continue to be an open-source project.
+      - url: https://www.mongodb.com/docs/atlas/app-services/deprecation/
+        publisher: MongoDB Docs
+        kind: primary
+        published: 2025-11-05
+        archive: https://web.archive.org/web/20251105225047/https://www.mongodb.com/docs/atlas/app-services/deprecation/
+        quote: >-
+          Atlas App Services has reached its end-of-life status and is no longer actively supported
+          by MongoDB
+    added: 2027-01-02
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
+    status_checked: 2027-01-02

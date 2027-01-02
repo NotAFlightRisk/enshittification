@@ -227,6 +227,11 @@
   url: https://www.magicleap.com
   wikipedia: https://en.wikipedia.org/wiki/Magic_Leap
 
+- id: mongodb
+  name: MongoDB
+  url: https://www.mongodb.com
+  wikipedia: https://en.wikipedia.org/wiki/MongoDB_Inc.
+
 - id: instacart
   name: Instacart
   url: https://www.instacart.com
