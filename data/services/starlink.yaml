@@ -257,7 +257,8 @@ changes:
       the price depends on how busy its network is in each area. It began in parts of Kansas,
       Missouri and Nebraska, then some customers in other states were told their price was going up
       by 10% to 20%, which made Residential Max as much as $156 a month. Others got a cut instead,
-      and places with room to spare had half-price offers for new customers.
+      and places with room to spare had half-price offers for new customers. In Canada, prices in
+      Toronto went up by 10%.
     before: $130 a month for Residential Max
     after: Up to $156 a month for Residential Max, depending on the area
     user_impact: >-
@@ -268,7 +269,7 @@ changes:
       prices could come down as it adds more.
     severity: 1
     status: in-force
-    regions: [US]
+    regions: [US, CA]
     related: [starlink/prices-by-capacity, starlink/price-2026]
     sources:
       - url: https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
@@ -316,7 +317,10 @@ changes:
         archive: https://web.archive.org/web/20261120163248/https://www.techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html
         quote: >-
           selling the same service to new customers for as much as half off
+    corrections:
+      - date: 2027-01-02
+        what: It said this was only in the US, but prices went up in Toronto as well.
     added: 2026-12-12
-    updated: 2026-12-12
-    sources_checked: 2026-12-12
+    updated: 2027-01-02
+    sources_checked: 2027-01-02
     status_checked: 2026-12-12
